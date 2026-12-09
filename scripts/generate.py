@@ -229,11 +229,8 @@ def strip_tags_text(s):
     return html.unescape(s).strip()
 
 
-def split_ticket(location):
-    """Split location into (main price, extra notes like U-25 / 学割)."""
-    loc = strip_tags_text(location)
-    if not loc:
-        return "", ""
+def _split_ticket_line(loc):
+    """Legacy single-line split: (price, trailing U-25 / 学割-style note)."""
     if "｜" in loc:
         main, _, extra = loc.partition("｜")
         return main.strip(), extra.strip()
@@ -241,6 +238,45 @@ def split_ticket(location):
     if m and m.start() > 0:
         return loc[:m.start()].strip(" 、,"), loc[m.start():].strip()
     return loc, ""
+
+
+def split_ticket(location):
+    """Split the calendar location field into (main price, extra notes).
+
+    The location field is the ticket block, in two shapes:
+    - Multi-line (lines separated by <br>, real newlines or literal
+      "\\n" sequences, as Google Calendar returns them): the first
+      line is the price itself, shown as written (parenthetical notes
+      like (DRINK代別) stay in place); URLs are dropped from the text
+      (they are carried by the play-guide pills instead); the
+      remaining lines are extra notes, kept in input order and joined
+      with "\\n" so they render one per line under the price.
+    - Single line (legacy): the price with any U-25 / 学割-style note
+      split off, as before.
+    """
+    raw = location or ""
+    lines = []
+    for chunk in re.split(r"<br\s*/?>|\r?\n|\\n", raw, flags=re.I):
+        text = html.unescape(re.sub(r"<[^>]+>", "", chunk)).strip()
+        if text:
+            lines.append(text)
+    if not lines:
+        return "", ""
+    if len(lines) == 1:
+        line = re.sub(r"\s{2,}", " ", URL_RE.sub("", lines[0])).strip(" 　")
+        if not line:
+            return "", ""
+        return _split_ticket_line(line)
+    cleaned = []
+    for ln in lines:
+        ln = re.sub(r"\s{2,}", " ", URL_RE.sub("", ln)).strip(" 　/・|")
+        if ln:
+            cleaned.append(ln)
+    if not cleaned:
+        return "", ""
+    main, first_extra = _split_ticket_line(cleaned[0])
+    rest = ([first_extra] if first_extra else []) + cleaned[1:]
+    return main, "\n".join(rest)
 
 
 # ------------------------------------------------------------- bar colour
@@ -492,6 +528,14 @@ def ticket_html(e):
     return h
 
 
+def extra_html(e):
+    """Extra ticket notes (U-25 / presale lines), one <p> per line."""
+    if not e["ticket_extra"]:
+        return ""
+    return "".join('<p class="extra-line">%s</p>' % esc(ln)
+                   for ln in e["ticket_extra"].split("\n"))
+
+
 def display_flyer(e, root):
     """URL for the on-page <img>: the local https copy when available."""
     if e.get("flyer_copy"):
@@ -526,7 +570,7 @@ def card_html(e, root):
     if e["ticket_main"]:
         parts.append(ticket_html(e))
     if e["ticket_extra"]:
-        parts.append('<p class="extra-line">%s</p>' % esc(e["ticket_extra"]))
+        parts.append(extra_html(e))
     if e["guides"]:
         pills = "".join('<a class="guide-pill" href="%s" target="_blank" rel="noopener">%s</a>' % (esc(g["url"]), esc(g["label"])) for g in e["guides"])
         parts.append('<div class="guides"><span class="lab">プレイガイド</span> %s</div>' % pills)
@@ -695,7 +739,7 @@ def detail_description(e):
     if e["ticket_main"]:
         t = "チケット %s" % e["ticket_main"]
         if e["ticket_extra"]:
-            t += "（%s）" % e["ticket_extra"]
+            t += "（%s）" % e["ticket_extra"].replace("\n", " ")
         parts.append(t + "。")
     return "".join(parts)
 
@@ -710,7 +754,7 @@ def detail_page(e, root, site_root_url):
     if e["guides"]:
         pills = "".join('<a class="guide-pill" href="%s" target="_blank" rel="noopener">%s</a>' % (esc(g["url"]), esc(g["label"])) for g in e["guides"])
         guides = '<div class="guides"><span class="lab">プレイガイド</span> %s</div>' % pills
-    extra = '<p class="extra-line">%s</p>' % esc(e["ticket_extra"]) if e["ticket_extra"] else ""
+    extra = extra_html(e)
     title = detail_title(e)
     return """<!DOCTYPE html>
 <html lang="ja">
