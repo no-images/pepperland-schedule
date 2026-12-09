@@ -38,6 +38,56 @@
     });
   });
 
+  // Top page only: after a short beat at the top, glide to today's show
+  // (or the next upcoming one). Any scroll / touch / key input from the
+  // viewer cancels the glide so it never fights the user.
+  if (window.AUTO_SCROLL_TODAY && !window.location.hash) {
+    var reduceMotion = window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // "Today" is judged on Asia/Tokyo time, wherever the viewer is.
+    var todayStr;
+    try {
+      todayStr = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit"
+      }).format(new Date());
+    } catch (e) {
+      var now = new Date();
+      todayStr = now.getFullYear() + "-" +
+        ("0" + (now.getMonth() + 1)).slice(-2) + "-" +
+        ("0" + now.getDate()).slice(-2);
+    }
+    var target = null;
+    document.querySelectorAll(".card[data-date]").forEach(function (card) {
+      if (!target && card.getAttribute("data-date") >= todayStr) target = card;
+    });
+    if (target) {
+      var cancelled = false;
+      function cancel() { cancelled = true; }
+      var cancelTypes = ["wheel", "touchstart", "keydown", "mousedown"];
+      cancelTypes.forEach(function (type) {
+        window.addEventListener(type, cancel, { passive: true });
+      });
+      var glide = function () {
+        cancelTypes.forEach(function (type) {
+          window.removeEventListener(type, cancel);
+        });
+        if (cancelled) return;
+        // The target is already comfortably in view: stay put.
+        var rect = target.getBoundingClientRect();
+        if (rect.top >= -10 && rect.top < window.innerHeight * 0.6) return;
+        target.scrollIntoView({
+          behavior: reduceMotion ? "auto" : "smooth",
+          block: "start"
+        });
+      };
+      if (document.readyState === "complete") {
+        setTimeout(glide, 700);
+      } else {
+        window.addEventListener("load", function () { setTimeout(glide, 700); });
+      }
+    }
+  }
+
   // Artist / event search against the generated index (all months)
   var q = document.getElementById("q");
   var qcount = document.getElementById("qcount");

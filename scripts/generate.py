@@ -922,7 +922,7 @@ def card_html(e, root):
     th_url = "https://www.threads.net/intent/post?text=%s" % urllib.parse.quote(share_text + " " + detail_url)
     gcal = google_cal_url(e)
     parts = []
-    parts.append('<article class="card" style="--barc:%s">' % e["bar"])
+    parts.append('<article class="card" data-date="%s" style="--barc:%s">' % (d.isoformat(), e["bar"]))
     parts.append('<div class="bar bar-top"><a href="%s">%s</a></div>' % (detail_url, esc(e["title"])))
     parts.append('<div class="card-body">')
     parts.append(
@@ -1012,7 +1012,7 @@ def month_pager(y, m, months, root, bottom=False):
             % (link(prev_m, prev_label, "pager-prev"), center, link(next_m, next_label, "pager-next")))
 
 
-def month_page(y, m, events, months, root, site_root_url):
+def month_page(y, m, events, months, root, site_root_url, is_top=False):
     title = "岡山のライブハウス PEPPERLAND ライブスケジュール（%d年%d月）" % (y, m)
     cards = "\n".join(card_html(e, root) for e in events)
     if not events:
@@ -1064,11 +1064,12 @@ def month_page(y, m, events, months, root, site_root_url):
 {footer}
 <div class="lightbox" id="lightbox" hidden><img alt=""></div>
 <div class="toast" id="toast" hidden>コピーしました</div>
-<script>window.SITE_ROOT = "{root}";</script>
+<script>window.SITE_ROOT = "{root}";{autoscroll}</script>
 <script src="{root}assets/app.js"></script>
 </body>
 </html>""".format(
         title=esc(title), y=y, m=m, root=root,
+        autoscroll="window.AUTO_SCROLL_TODAY = true;" if is_top else "",
         canonical=esc("%s%04d/%02d/" % (site_root_url, y, m)),
         og_image=esc(site_root_url + "assets/pepperlogo2.svg"),
         header=HEADER_TMPL.format(venue_url=VENUE_URL, root=root, translate_target=urllib.parse.quote(site_root_url + "%04d/%02d/" % (y, m))),
@@ -1346,7 +1347,7 @@ def main():
         future = [k for k in sorted(month_keys) if k >= cur]
         cur = future[0] if future else sorted(month_keys)[-1]
     with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as f:
-        f.write(month_page(cur[0], cur[1], months.get(cur, []), month_keys, "", base))
+        f.write(month_page(cur[0], cur[1], months.get(cur, []), month_keys, "", base, is_top=True))
 
     # detail pages + per-event ics
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
