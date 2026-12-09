@@ -516,8 +516,8 @@ def card_html(e, root):
     parts.append('<div class="card-body">')
     parts.append(
         '<div class="card-main">'
-        '<a class="flyer" href="%s" data-lightbox="%s"><img src="%s" alt="" loading="lazy" onerror="this.parentNode.classList.add(\'noimg\');this.remove()"><span class="noimg-label">フライヤー準備中</span></a>'
-        % (detail_url, esc(flyer), esc(flyer)))
+        '<a class="flyer" href="%s" data-lightbox="%s"><img class="flyer-bg" src="%s" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()"><img class="flyer-main" src="%s" alt="" loading="lazy" onerror="this.parentNode.classList.add(\'noimg\');this.remove()"><span class="noimg-label">フライヤー準備中</span></a>'
+        % (detail_url, esc(flyer), esc(flyer), esc(flyer)))
     parts.append('<div class="facts">')
     parts.append('<div class="ev-date"><a href="%s">%s</a> <span class="wd %s">%s</span></div>' % (
         detail_url, fmt_date(d), weekday_class(d), WEEKDAY_JP[d.weekday()]))
@@ -739,7 +739,7 @@ def detail_page(e, root, site_root_url):
     <div class="bar bar-top"><h1>{etitle}</h1></div>
     <div class="card-body">
       <div class="card-main">
-        <a class="flyer" href="{flyer_disp}" data-lightbox="{flyer_disp}"><img src="{flyer_disp}" alt="" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="noimg-label">フライヤー準備中</span></a>
+        <a class="flyer" href="{flyer_disp}" data-lightbox="{flyer_disp}"><img class="flyer-bg" src="{flyer_disp}" alt="" aria-hidden="true" onerror="this.remove()"><img class="flyer-main" src="{flyer_disp}" alt="" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="noimg-label">フライヤー準備中</span></a>
         <div class="facts">
           <div class="ev-date">{date} <span class="wd {wdcls}">{wd}</span></div>
           <div class="times"><span class="lab">OPEN</span> {open} <span class="lab">START</span> {start}</div>
