@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:aejs13r37dcq3r6j80lkjp26sg@google.com@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20260806T184500
 DTEND;TZID=Asia/Tokyo:20260806T193000
 SUMMARY:【See You Smile Presents\n"SUPERSONIC / COMET TOUR 2026"】
-DESCRIPTION:TICKET: 4000/4500(DRINK代別) https://livepocket.jp/e/jh4hw\
- n\nSee You Smile\n\nLauncher No.8
+DESCRIPTION:TICKET: 4000/4500(DRINK代別)\n\nSee You Smile\n\nLauncher N
+ o.8
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2026-08-06-1845/
 END:VEVENT

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:o656iddi6a3kpl8v37erc0rfhc@google.com_20220730T230000@pepperland-schedule
+DTSTAMP:20261209T222642Z
+DTSTART;TZID=Asia/Tokyo:20220730T230000
+DTEND;TZID=Asia/Tokyo:20220730T230000
+SUMMARY:岡山遊会
+DESCRIPTION:TICKET: 参加費は無料（レジュメなどのコピー
+ 代の実費はいただいております）\n\n月1回のペースで37
+ 年以上にわたり継続されている月例会。<br>\nミュージ
+ シャンの為のみならず、表現活動に携わる総ての人に
+ ひらかれている概念のバトルロイヤル。<br>\n編集内容
+ の先進性が今日でも伝説的に語られるobject magazine『遊
+ 』を手がけた松岡正剛氏が中心的コンセプトとして"遊
+ 学"を提唱した。<br>\nこのジャンルを問わぬ"概念の横
+ 超"を実践する場として『岡山遊会』が誕生し今日に至
+ っている。\n<br><br>\n基本的には毎月最後の土曜23：30か
+ ら行っております。参加費は無料（レジュメなどのコ
+ ピー代の実費はいただいております）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-07-30-2300/
+END:VEVENT
+END:VCALENDAR

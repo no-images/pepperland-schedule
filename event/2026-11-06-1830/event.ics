@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:A98DB39E-C069-4556-9FB4-F0F2A3E9D80D@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20261106T183000
 DTEND;TZID=Asia/Tokyo:20261106T190000
 SUMMARY:【ヤマナオートpresents - ギターウルフ \nシーラカ
  ンスギャラクシーツアー \nワンマンライブ】
-DESCRIPTION:TICKET: 4500/5000(DRINK代別) https://eplus.jp/sf/detail/460
- 5800001-P0030001\n\nギターウルフ\n\nワンマンライブ
+DESCRIPTION:TICKET: 4500/5000(DRINK代別)\n\nギターウルフ\n\nワ
+ ンマンライブ
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2026-11-06-1830/
 END:VEVENT

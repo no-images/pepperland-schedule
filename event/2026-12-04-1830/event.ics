@@ -2,18 +2,15 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
-UID:m12f5rc49qc6jjurm5r6q4o8dk@pepperland-schedule
-DTSTAMP:20261209T212221Z
+UID:m12f5rc49qc6jjurm5r6q4o8dk@google.com@pepperland-schedule
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20261204T183000
 DTEND;TZID=Asia/Tokyo:20261204T190000
 SUMMARY:【a flood of circle TOUR 革命未遂の蝶が見る夢】
 DESCRIPTION:TICKET: 4800(DRINK代別) 【オフィシャル先行：6/13(
  土)20:00～7/5(日)23:59】\n【チケット一般発売：2026年8月29
  日(土)10:00〜】\nぴあ / e＋ / ローチケ\n\na flood of circle\n\
- nhttps://w.pia.jp/t/afloodofcircle-tour2627/\n\n【オフィシャル先
- 行：6/13(土)20:00～7/5(日)23:59】\n\n【チケット一般発売：
- 2026年8月29日(土)10:00〜】\n\nぴあ / e＋ / ローチケ\n\ninfo 
- 夢番地 岡山 086-231-3531
+ ninfo 夢番地 岡山 086-231-3531
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2026-12-04-1830/
 END:VEVENT

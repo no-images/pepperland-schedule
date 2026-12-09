@@ -3,15 +3,14 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:smoeeo7ggvgnd5m6l844qu66l0@google.com@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20240623T163000
 DTEND;TZID=Asia/Tokyo:20240623T170000
 SUMMARY:【つしまみれ結成25周年記念全国ツアー「バンド
  は水物」】
-DESCRIPTION:TICKET: 2900 / 3400 (DRINK代別)  https://eplus.jp/sf/detail
- /4069060001-P0030001\n\nつしまみれ／赤いクラゲ／156／ｿｰ
- ﾌﾟﾗﾝﾄﾞ揉美山／\nオッス！オラ和人！／ローレ
- ライズ
+DESCRIPTION:TICKET: 2900 / 3400 (DRINK代別)\n\nつしまみれ／赤い
+ クラゲ／156／ｿｰﾌﾟﾗﾝﾄﾞ揉美山／\nオッス！オ
+ ラ和人！／ローレライズ
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2024-06-23-1630/
 END:VEVENT

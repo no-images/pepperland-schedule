@@ -3,22 +3,22 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:B9E93FA9-D335-4BEE-B22B-74C951D78B7D@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20141018T180000
 DTEND;TZID=Asia/Tokyo:20141018T183000
 SUMMARY:【MOJO BEAT vol.16&17\n10th anniversary 2days special!!】
-DESCRIPTION:TICKET: 1day   ticket ¥2500（＋1Drink¥500-）\n／2days t
- icket ¥4000（＋1Drink¥500-×2day)\n\nSHOTGUN RUNNERS(kanazawa)／LOS 
- NIAGOS(nagoya)／the GeeCees(kobe)／THE SiX BULLETS(kyoto)／chocomates
- ／trick-star\n\n「ジャンルを問わず素晴らしいバンドを
- 岡山に」をコンセプトとしてやってきたMOJOBEATですが
- 、今年で10年目を迎えました。縁あって、いつも来て
- くれるお客さん、支えてくれている先輩や後輩、力に
- なってくれる仲間たち。皆さんのおかげで10年続けて
- くる事ができました。本当にありがとうございます。
- 今回は第二弾として、10周年に相応しい豪華なバンド
- を迎えて2daysでお送りします。準備はいいかい？いつ
- もの場所で待ってます！
+DESCRIPTION:TICKET: 1day ticket ¥2500（＋1Drink¥500-） ／2days tick
+ et ¥4000（＋1Drink¥500-×2day)\n\nSHOTGUN RUNNERS(kanazawa)／LOS NIA
+ GOS(nagoya)／the GeeCees(kobe)／THE SiX BULLETS(kyoto)／chocomates／t
+ rick-star\n\n「ジャンルを問わず素晴らしいバンドを岡山
+ に」をコンセプトとしてやってきたMOJOBEATですが、今
+ 年で10年目を迎えました。縁あって、いつも来てくれ
+ るお客さん、支えてくれている先輩や後輩、力になっ
+ てくれる仲間たち。皆さんのおかげで10年続けてくる
+ 事ができました。本当にありがとうございます。今回
+ は第二弾として、10周年に相応しい豪華なバンドを迎
+ えて2daysでお送りします。準備はいいかい？いつもの
+ 場所で待ってます！
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2014-10-18-1800/
 END:VEVENT

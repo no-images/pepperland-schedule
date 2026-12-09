@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:13278461-7416-4A46-AF23-695D0FB0FD12_20210929T233000@pepperland-schedule
+DTSTAMP:20261209T222642Z
+DTSTART;TZID=Asia/Tokyo:20210929T233000
+DTEND;TZID=Asia/Tokyo:20210929T233000
+SUMMARY:【岡山遊会】
+DESCRIPTION:TICKET: 参加費は無料（レジュメなどのコピー
+ 代の実費はいただいております）\n\n月1回のペースで41
+ 年以上にわたり継続されている月例会。\nミュージシ
+ ャンの為のみならず、表現活動に携わる総ての人にひ
+ らかれている概念のバトルロイヤル。\n編集内容の先
+ 進性が今日でも伝説的に語られるobject magazine『遊』を
+ 手がけた松岡正剛氏が中心的コンセプトとして"遊学"
+ を提唱した。\nこのジャンルを問わぬ"概念の横超"を実
+ 践する場として『岡山遊会』が誕生し今日に至ってい
+ る。基本的には毎月最後の土曜23：30から行っておりま
+ す。参加費は無料（レジュメなどのコピー代の実費は
+ いただいております）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-09-29-2330/
+END:VEVENT
+END:VCALENDAR

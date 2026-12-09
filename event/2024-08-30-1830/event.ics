@@ -3,17 +3,17 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:5r4tqo30h2h0sj6p6dnjn1lrp4@google.com@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20240830T183000
 DTEND;TZID=Asia/Tokyo:20240830T190000
 SUMMARY:【公演延期:Enfants Tour [TIMEOUT]】
-DESCRIPTION:TICKET: 一般：¥4\,500/(DRINK代別) \n学生：¥3\,000/(
- DRINK代別) \nカメラマン：¥4\,500 (1drink付)*\n\n台風10号に
- 伴う8月30日(金）岡山公演延期のお知らせ\n\n＜岡山公
- 演振替公演決定のお知らせ＞\n\n台風10号の影響により
- 公演延期とさせていただいた8/30(金）岡山公演の追加
- 公演日程が決定しました。\n\n岡山 PEPPERLAND振替公演\n\n
- 11月13日(水)18:30 Open / 19:00 Start\n\n8/30(金)のチケットをお
+DESCRIPTION:TICKET: 一般：¥4\,500/(DRINK代別) 学生：¥3\,000/(DR
+ INK代別)\nカメラマン：¥4\,500 (1drink付)*\n\n台風10号に伴
+ う8月30日(金）岡山公演延期のお知らせ\n\n＜岡山公演
+ 振替公演決定のお知らせ＞\n\n台風10号の影響により公
+ 演延期とさせていただいた8/30(金）岡山公演の追加公
+ 演日程が決定しました。\n\n岡山 PEPPERLAND振替公演\n\n11
+ 月13日(水)18:30 Open / 19:00 Start\n\n8/30(金)のチケットをお
  持ちの方はそのままご利用いただけます。\n\n＜名古屋
  ・岡山公演チケット払い戻しのお知らせ＞\n\n岡山の振
  替公演へのご来場が叶わないお客様、また8/29(木)の名

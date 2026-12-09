@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:cdgjid9o6gp36bb3cdh34b9k6opjab9pchh38bb4cpijie1l64qmco9k64@google.com@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20180202T193000
 DTEND;TZID=Asia/Tokyo:20180202T200000
 SUMMARY:【aaps presents!『マジカルアタックvol.8』】

@@ -3,12 +3,11 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:kc8jc36rl5kelaoesr6dgdikes@google.com@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20230620T190000
 DTEND;TZID=Asia/Tokyo:20230620T193000
 SUMMARY:【Rama Amoeba15th Anniversary Tour 岡山編ワンマン】
-DESCRIPTION:TICKET: 5000/5500(DRINK代別) https://eplus.jp/sf/detail/384
- 1730001-P0030001\n\nRama Amoeba
+DESCRIPTION:TICKET: 5000/5500(DRINK代別)\n\nRama Amoeba
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2023-06-20-1900/
 END:VEVENT

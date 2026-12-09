@@ -3,13 +3,12 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:a2sobr9e5ui7p40ltuag6di33g@google.com@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20250824T153000
 DTEND;TZID=Asia/Tokyo:20250824T160000
 SUMMARY:【Neu:NOIZツアー2025→2026\n→ 地下天国 ←】
-DESCRIPTION:TICKET: 5000/5500(DRINK代別) e+ 購入ページURL https://
- eplus.jp/sf/detail/4369450001-P0030001\n\nNeu:NOIZ\n\nhttps://www.neu-noi
- z.com/
+DESCRIPTION:TICKET: 5000/5500(DRINK代別) e+ 購入ページURL\n\nNeu:N
+ OIZ\n\nhttps://www.neu-noiz.com/
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2025-08-24-1530/
 END:VEVENT

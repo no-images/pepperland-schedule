@@ -3,15 +3,14 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:34mb54h2gjbjselvvuinlhe3dc@google.com@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20261010T183000
 DTEND;TZID=Asia/Tokyo:20261010T190000
 SUMMARY:【Nothing Feels Real / Brightside Booking presents\nPraise / Dyn
  amite Japan Tour 2026】
-DESCRIPTION:TICKET: 5000/6000(DRINK代別) https://nothingfeelsreal.squar
- e.site/\n\nPraise (US)\n\nDynamite (UK)\n\nunderscreen (名古屋)\n\n詳
- 細：\n\nhttps://www.nothingfeelsreal.com/2026/08/praise-japan-tour-2026
- .html
+DESCRIPTION:TICKET: 5000/6000(DRINK代別)\n\nPraise (US)\n\nDynamite (UK
+ )\n\nunderscreen (名古屋)\n\n詳細：\n\nhttps://www.nothingfeelsreal
+ .com/2026/08/praise-japan-tour-2026.html
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2026-10-10-1830/
 END:VEVENT

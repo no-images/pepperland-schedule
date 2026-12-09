@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:CB0B9150-443E-4EA3-A0A2-733FB161DE8F@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20250312T190000
 DTEND;TZID=Asia/Tokyo:20250312T193000
 SUMMARY:【MUGAMICHILL\n"Demo 4 plus" release tour 2025】
 DESCRIPTION:TICKET: 5000/5500 (DRINK代別) 23歳以下前売り1\,500円
- \n当日2\,000円\n高校生以下無料　チケット購入【e+】\n\n
- MUGAMICHILL/ムガミチル\n\n中村弘二(electric-guitar&samples)    
+  当日2\,000円\n高校生以下無料　チケット購入【e+】\n\nM
+ UGAMICHILL/ムガミチル\n\n中村弘二(electric-guitar&samples)    
  中村達也 (drums\,percussions&many key factors)   ナスノミツル(e
  lectric-bass&devices)\n\nDemoシリーズ第4弾リリースを記念す
  る2025年早春ツアー！\n展開されるのは要注目の新曲コ

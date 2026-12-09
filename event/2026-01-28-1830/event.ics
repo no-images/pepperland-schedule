@@ -3,24 +3,23 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:0iocptsgice5itjm1u3mhcgg40@google.com@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20260128T183000
 DTEND;TZID=Asia/Tokyo:20260128T190000
 SUMMARY:【『世界の港町』\nRUBBER SNAKE CHARMERS\nfeaturing\nSEAN 
  WHEELER & MARIO LALLI\nJAPAN 2026\nWith BLASTING ROD】
-DESCRIPTION:TICKET: \\3500 / 当日 ¥4000\n(DRINK代別)\n 学割 ¥1000
-  OFF ※要学生証提示\n\nRUBBER SNAKE CHARMERS (featuring SEAN WHEEL
- ER & MARIO\nLALLI / USA)／BLASTING ROD（名古屋）／ロバQ／dios d
- el mal\n／MINDS BRUISER (Ketch Ishihara + Gareth.B)\n\nカリフォル
- ニアからデザートロックのゴッドファーザーと呼ばれ
- るMario Lalli (Across the River\, Fatso Jetson\, Yawning Man 他)によ
- る新プロジェクトRUBBER SNAKE CHARMERSが来日！デビューア
- ルバムはベースのMarioに加え、ギターにBrant Bjork (Kyuss\,
-  Fu Manchu)、ドラムスにRyan Güt (Brant Bjork\, Stoner)、ボーカ
- ルにSean Wheeler (Throw Rag)がクレジットされていますが、
- 今回はMarioとSeanの二人で来日するとのこと。名古屋のB
- lasting Rodの同行も決定！砂漠の生ける伝説を見逃すな
- ！
+DESCRIPTION:TICKET: \\3500 / 当日 ¥4000 (DRINK代別)\n学割 ¥1000 O
+ FF ※要学生証提示\n\nRUBBER SNAKE CHARMERS (featuring SEAN WHEELER
+  & MARIO\nLALLI / USA)／BLASTING ROD（名古屋）／ロバQ／dios del
+  mal\n／MINDS BRUISER (Ketch Ishihara + Gareth.B)\n\nカリフォルニ
+ アからデザートロックのゴッドファーザーと呼ばれるM
+ ario Lalli (Across the River\, Fatso Jetson\, Yawning Man 他)による
+ 新プロジェクトRUBBER SNAKE CHARMERSが来日！デビューアル
+ バムはベースのMarioに加え、ギターにBrant Bjork (Kyuss\, Fu
+  Manchu)、ドラムスにRyan Güt (Brant Bjork\, Stoner)、ボーカル
+ にSean Wheeler (Throw Rag)がクレジットされていますが、今
+ 回はMarioとSeanの二人で来日するとのこと。名古屋のBlas
+ ting Rodの同行も決定！砂漠の生ける伝説を見逃すな！
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2026-01-28-1830/
 END:VEVENT

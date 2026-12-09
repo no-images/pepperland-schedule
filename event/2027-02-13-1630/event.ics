@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:k6oi0olb0ttr6982vcddhcpfhk@google.com@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20270213T163000
 DTEND;TZID=Asia/Tokyo:20270213T170000
 SUMMARY:【めろんDJくぴぽの東名阪ツアー\n『怒恋死好2027
  冬』】
-DESCRIPTION:TICKET: 3300(DRINK代別)  https://tiget.net/events/537991\n\
- nDJ後藤まりこ\n\nめろん畑a go go\n\nくぴぽ
+DESCRIPTION:TICKET: 3300(DRINK代別)\n\nDJ後藤まりこ\n\nめろん
+ 畑a go go\n\nくぴぽ
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2027-02-13-1630/
 END:VEVENT

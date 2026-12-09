@@ -3,14 +3,13 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:F6497BB9-B552-46D0-AE90-77424EC5BF49@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20240630T110000
 DTEND;TZID=Asia/Tokyo:20240630T113000
 SUMMARY:ゆらぴこ全国TOUR 2024 『ゆらぴこ LUCKY🍀7 TOUR』
 DESCRIPTION:TICKET: 前売¥2700/当日¥3200 ゆらぴこ特典付VIP
  🎟️¥5000(各+1D) (特典:最優先入場／ゆらぴこスペシャ
- ルご当地デコチェキ)(DRINK代別) https://t.livepocket.jp/e/5-fh9
- \n\nゆらぴこ
+ ルご当地デコチェキ)(DRINK代別)\n\nゆらぴこ
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2024-06-30-1100/
 END:VEVENT

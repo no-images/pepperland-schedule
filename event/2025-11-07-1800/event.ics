@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:s29ge2thkq0loalug5mmqod5nk@google.com@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20251107T180000
 DTEND;TZID=Asia/Tokyo:20251107T190000
 SUMMARY:【大木裕之追悼　遺作『メタドラマティック』
  初公開！＋併映『オカクレ』】
-DESCRIPTION:TICKET: 1000円(ドリンク付き)＋カンパ  ※皆様か
+DESCRIPTION:TICKET: 1000円(ドリンク付き)＋カンパ ※皆様か
  らお預かりしたカンパは、大木監督のご遺族へのお見
  舞金、ならびに今後の追悼企画運営費に充当させてい
  ただきます。\n\n19:00 上映開始 （上映終了後、雑談会

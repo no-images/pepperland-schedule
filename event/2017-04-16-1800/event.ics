@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:102E23B9-330B-49AD-B834-17625AB91F46@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20170416T180000
 DTEND;TZID=Asia/Tokyo:20170416T183000
 SUMMARY:【VIVA ROCK 2017 】Vorchaosメジャーデビューアルバム
  発売記念ツアー!!
-DESCRIPTION:TICKET: ¥2500-／¥3000-（＋1Drink ¥500-） e+\n\nVorchao
- s／Re:my ／Xernormous／and more\n\ne+でのチケットの購入
+DESCRIPTION:TICKET: ¥2500-／¥3000-（＋1Drink ¥500-）<a href=" " ta
+ rget="_blank"> e+\n\nVorchaos／Re:my ／Xernormous／and more\n\ne+で
+ のチケットの購入
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2017-04-16-1800/
 END:VEVENT

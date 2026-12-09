@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:1dmm919vel3c4bmeq5srdinjp8@google.com@pepperland-schedule
-DTSTAMP:20261209T211609Z
+DTSTAMP:20261209T222642Z
 DTSTART;TZID=Asia/Tokyo:20240811T163000
 DTEND;TZID=Asia/Tokyo:20240811T170000
 SUMMARY:【NAOKEN オリジナル曲中心に好きな曲をカバーす
  るツアー】
-DESCRIPTION:TICKET: 4000(DRINK代別) ／大学生¥3000+drink代\n／高
+DESCRIPTION:TICKET: 4000(DRINK代別) ／大学生¥3000+drink代 ／高
  校生以下無料drink代のみ\n\nNAOKEN (Vo.橋本直樹(LIFE OF VIBRA
  NT ENERGY\, OUTRAGE etc / Gt.長谷川"もだん・ぎたー"健一(LIFE 
  OF VIBRANT ENERGY\, ズンコ etc))\n\nO.A. イサオ＆アホン＄ズ /
