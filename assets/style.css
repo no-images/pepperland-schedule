@@ -81,6 +81,8 @@ main > .month-pager{border-bottom:none;border-top:1px solid var(--line);margin-t
 .wd.sat{color:var(--sat)} .wd.sun{color:var(--sun)}
 .lab{color:var(--link-blue);font-size:12px;font-weight:700;letter-spacing:.05em;margin-right:4px}
 .facts .tk{flex:0 0 100%}
+.facts .extra-line{flex:0 0 100%;margin-top:2px}
+.facts .guides{flex:0 0 100%;margin-top:2px}
 .ticket-note{color:var(--gold);font-size:13px}
 .extra-line{margin:10px 0 0;font-size:14px;color:var(--ink2)}
 .guides{margin-top:8px;font-size:14px}
