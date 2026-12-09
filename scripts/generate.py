@@ -16,9 +16,16 @@ Data mapping (house rules, confirmed from real calendar data):
   location           -> ticket price text (may include U-25 / student
                         discount notes after a "｜" separator)
   description        -> first <a><img> tag URL = flyer image for THIS
-                        event (never build the URL from the date, so
-                        days with 2+ shows work); remaining HTML is
-                        the lineup / details free text.
+                        event (authoritative when present, so days with
+                        2+ shows work). When an event has NO flyer tag,
+                        the standard date-based URL
+                        (_userdata/ap/<year>ap/<YYYY-MM-DD>.jpg) is
+                        built instead, so staff no longer need to paste
+                        the long tag for a standard flyer. Either way,
+                        if the image file cannot be fetched, the flyer
+                        falls back to the 50th anniversary image.
+                        Remaining description HTML is the lineup /
+                        details free text.
 """
 import argparse
 import colorsys
@@ -252,6 +259,12 @@ def build_events(raw_events):
     events = []
     for e in raw_events:
         flyer = extract_flyer(e["description"])
+        if not flyer:
+            # No flyer tag in the description: build the standard
+            # date-based flyer URL (house file-naming rule).
+            d0 = e["open"].date()
+            flyer = "http://www.pepperland.net/_userdata/ap/%dap/%s.jpg" % (
+                d0.year, d0.strftime("%Y-%m-%d"))
         body = clean_body_text(e["description"])
         main_price, extra = split_ticket(e["location"])
         slug_base = e["open"].strftime("%Y-%m-%d-%H%M")
@@ -281,11 +294,18 @@ def fill_bar_colors(events):
     def job(e):
         if e["flyer"]:
             try:
-                c = dominant_bar_color(fetch_bytes(e["flyer"]))
+                data = fetch_bytes(e["flyer"])
+            except Exception:
+                data = None
+            if data is None:
+                # The flyer file does not actually exist (e.g. not yet
+                # uploaded): display the 50th anniversary image instead
+                # of a placeholder, like the current site does.
+                e["flyer"] = FALLBACK_FLYER
+            else:
+                c = dominant_bar_color(data)
                 if c:
                     return c
-            except Exception:
-                pass
         return fallback_bar_color(e["open"].date())
     with ThreadPoolExecutor(max_workers=8) as ex:
         for e, c in zip(events, ex.map(job, events)):
@@ -377,12 +397,12 @@ def card_html(e, root):
         e["open"].strftime("%H:%M"), e["start"].strftime("%H:%M")))
     if e["ticket_main"]:
         parts.append(ticket_html(e))
-    parts.append('</div></div>')  # facts / card-main
     if e["ticket_extra"]:
         parts.append('<p class="extra-line">%s</p>' % esc(e["ticket_extra"]))
     if e["guides"]:
         pills = "".join('<a class="guide-pill" href="%s" target="_blank" rel="noopener">%s</a>' % (esc(g["url"]), esc(g["label"])) for g in e["guides"])
         parts.append('<div class="guides"><span class="lab">プレイガイド</span> %s</div>' % pills)
+    parts.append('</div></div>')  # facts / card-main
     if e["body"]:
         body_html = "<br>\n".join(esc(ln) if ln else "" for ln in e["body"].split("\n"))
         parts.append('<div class="acts-box"><div class="acts-label">ARTIST / 詳細</div><p class="acts-line">%s</p></div>' % body_html)
@@ -553,10 +573,10 @@ def detail_page(e, root, site_root_url):
           <div class="ev-date">{date} <span class="wd {wdcls}">{wd}</span></div>
           <div class="times"><span class="lab">OPEN</span> {open} <span class="lab">START</span> {start}</div>
           {ticket}
+          {extra}
+          {guides}
         </div>
       </div>
-      {extra}
-      {guides}
       <div class="acts-box"><div class="acts-label">ARTIST / 詳細</div><p class="acts-line">{body}</p></div>
       <p class="detail-actions"><a href="{gcal}" target="_blank" rel="noopener">Googleカレンダーに追加</a> ｜ <a href="event.ics">カレンダーに追加（iCal）</a> ｜ <a href="{month_url}">← {y}年{m}月のスケジュールへ</a></p>
     </div>
