@@ -15,19 +15,29 @@ Data mapping (house rules, confirmed from real calendar data):
   end   (DTEND)      -> START time
   location           -> ticket price text (may include U-25 / student
                         discount notes after a "｜" separator)
-  description        -> first <a><img> tag URL = flyer image for THIS
-                        event (authoritative when present, so days with
-                        2+ shows work). When an event has NO flyer tag,
-                        the standard date-based URL
-                        (_userdata/ap/<year>ap/<YYYY-MM-DD>.jpg) is
-                        built instead, so staff no longer need to paste
-                        the long tag for a standard flyer. Either way,
-                        if the image file cannot be fetched, the flyer
-                        falls back to the 50th anniversary image.
-                        Remaining description HTML is the lineup /
-                        details free text.
+  description        -> flyer image for THIS event, resolved in this
+                        priority order:
+                        (1) first <a><img> tag URL in the description
+                            (authoritative when present, so days with
+                            2+ shows work);
+                        (2) a bare flyer filename marker in the body
+                            text matching \\d{4}-\\d{2}-\\d{2}(-\\d+)?.jpe?g
+                            (e.g. "2026-12-13-2.jpg"), resolved under
+                            _userdata/ap/<year>ap/ -- so for a second
+                            show on the same day, staff only need to
+                            write the filename, not the full HTML tag.
+                            The adopted marker is removed from the
+                            displayed body text;
+                        (3) the standard date-based URL
+                            (_userdata/ap/<year>ap/<YYYY-MM-DD>.jpg),
+                            built automatically.
+                        Either way, if the image file cannot be
+                        fetched, the flyer falls back to the 50th
+                        anniversary image. Remaining description HTML
+                        is the lineup / details free text.
 """
 import argparse
+import base64
 import colorsys
 import datetime as dt
 import hashlib
@@ -41,6 +51,15 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 JST = dt.timezone(dt.timedelta(hours=9))
+# ------------------------------------------------------------------
+# SITE BASE URL -- the single place to change at production launch.
+# Every absolute URL in the generated site (canonical, OGP, sitemap,
+# feed.ics event URLs) is built from this one value. To move the
+# site from the github.io test address to the production domain,
+# change this constant to "https://schedule.pepperland.net/"
+# (or set the PEPPERLAND_BASE_URL environment variable, or pass
+# --base-url) and regenerate. Nothing else needs editing.
+DEFAULT_BASE_URL = "https://no-images.github.io/pepperland-schedule/"
 CAL_ID = "runlmo3s6tu3jcd7j16i7eoeao@group.calendar.google.com"
 ICS_URL = "https://calendar.google.com/calendar/ical/" + CAL_ID.replace("@", "%40") + "/public/basic.ics"
 VENUE = "PEPPERLAND"
@@ -149,6 +168,15 @@ def events_from_connector_json(data):
 FLYER_BLOCK_RE = re.compile(r"<a\b[^>]*>\s*<img\b[^>]*>\s*</a>", re.I | re.S)
 IMG_SRC_RE = re.compile(r"<img\b[^>]*\bsrc=\"([^\"]+)\"", re.I)
 URL_RE = re.compile(r"https?://[^\s\"'<>\]]+")
+# Bare flyer filename written in the body text, e.g. "2026-12-13-2.jpg"
+# (the "-2" suffix marks the second show of the day). The year folder is
+# taken from the filename itself.
+FLYER_MARKER_RE = re.compile(r"\d{4}-\d{2}-\d{2}(-\d+)?\.jpe?g", re.I)
+
+
+def flyer_url_for_filename(filename):
+    year = filename[:4]
+    return "http://www.pepperland.net/_userdata/ap/%sap/%s" % (year, filename)
 
 
 def extract_flyer(desc_html):
@@ -258,14 +286,26 @@ def fetch_bytes(url, timeout=15):
 def build_events(raw_events):
     events = []
     for e in raw_events:
-        flyer = extract_flyer(e["description"])
+        desc = e["description"]
+        flyer = extract_flyer(desc)
+        desc_for_body = desc
         if not flyer:
-            # No flyer tag in the description: build the standard
-            # date-based flyer URL (house file-naming rule).
+            # No flyer tag: a bare filename marker in the body text
+            # (e.g. "2026-12-13-2.jpg" for the second show of a day)
+            # names this event's flyer file under _userdata/ap/<year>ap/.
+            m = FLYER_MARKER_RE.search(desc or "")
+            if m:
+                flyer = flyer_url_for_filename(m.group(0))
+                # The marker is staff notation, not display text:
+                # remove it from the body shown on the page.
+                desc_for_body = desc.replace(m.group(0), "")
+        if not flyer:
+            # Neither tag nor marker: build the standard date-based
+            # flyer URL (house file-naming rule).
             d0 = e["open"].date()
             flyer = "http://www.pepperland.net/_userdata/ap/%dap/%s.jpg" % (
                 d0.year, d0.strftime("%Y-%m-%d"))
-        body = clean_body_text(e["description"])
+        body = clean_body_text(desc_for_body)
         main_price, extra = split_ticket(e["location"])
         slug_base = e["open"].strftime("%Y-%m-%d-%H%M")
         events.append({
@@ -290,26 +330,107 @@ def build_events(raw_events):
     return events
 
 
-def fill_bar_colors(events):
-    def job(e):
-        if e["flyer"]:
+def fetch_flyer_bytes(events):
+    """Fetch each event's flyer image once (cached per URL).
+
+    If the resolved flyer file does not actually exist (e.g. not yet
+    uploaded), the event falls back to the 50th anniversary image,
+    like the current site does. The fetched bytes are kept on
+    e["_img"] for the bar-colour measurement and the local copy.
+    """
+    cache = {}
+
+    def get(url):
+        if url not in cache:
             try:
-                data = fetch_bytes(e["flyer"])
+                cache[url] = fetch_bytes(url)
             except Exception:
-                data = None
-            if data is None:
-                # The flyer file does not actually exist (e.g. not yet
-                # uploaded): display the 50th anniversary image instead
-                # of a placeholder, like the current site does.
-                e["flyer"] = FALLBACK_FLYER
-            else:
-                c = dominant_bar_color(data)
-                if c:
-                    return c
-        return fallback_bar_color(e["open"].date())
+                cache[url] = None
+        return cache[url]
+
+    def job(e):
+        data = get(e["flyer"]) if e["flyer"] else None
+        if data is None and e["flyer"] != FALLBACK_FLYER:
+            e["flyer"] = FALLBACK_FLYER
+            data = get(FALLBACK_FLYER)
+        e["_img"] = data
+
     with ThreadPoolExecutor(max_workers=8) as ex:
-        for e, c in zip(events, ex.map(job, events)):
-            e["bar"] = c
+        list(ex.map(job, events))
+
+
+def fill_bar_colors(events):
+    for e in events:
+        c = dominant_bar_color(e["_img"]) if e.get("_img") else None
+        e["bar"] = c or fallback_bar_color(e["open"].date())
+
+
+# ------------------------------------------------- local flyer copies
+# pepperland.net is http-only, while the new site is https: browsers
+# block the flyer images as mixed content. So at generation time each
+# flyer is fetched, re-compressed as JPEG (long edge capped, quality
+# tuned -- roughly halves the average file size) and stored on the new
+# site itself. The GitHub connector push path is text-only, so the
+# copy is an SVG file wrapping the JPEG as a data URI: browsers render
+# it in <img> exactly like a photo, and it travels through the text
+# push. Social crawlers do not render SVG og:images, so og:image keeps
+# pointing at the original flyer URL (crawlers fetch it server-side,
+# where mixed-content rules do not apply).
+
+FLYER_MAX_EDGE = 1000
+FLYER_JPEG_QUALITY = 80
+
+
+def compress_flyer(img_bytes):
+    """Re-encode as a smaller JPEG. Returns (jpeg_bytes, w, h) or None."""
+    try:
+        from PIL import Image
+        im = Image.open(io.BytesIO(img_bytes))
+        im.load()
+        if im.mode in ("RGBA", "LA", "P"):
+            bg = Image.new("RGB", im.size, (255, 255, 255))
+            im = im.convert("RGBA")
+            bg.paste(im, mask=im.split()[-1])
+            im = bg
+        else:
+            im = im.convert("RGB")
+        im.thumbnail((FLYER_MAX_EDGE, FLYER_MAX_EDGE))
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=FLYER_JPEG_QUALITY, optimize=True)
+        return buf.getvalue(), im.size[0], im.size[1]
+    except Exception:
+        return None
+
+
+def prepare_flyer_copies(events, out_dir):
+    """Write a local copy of every event's flyer under assets/flyers/.
+
+    Copies are deduplicated by source URL. Sets e["flyer_copy"] to the
+    site-root-relative path ("assets/flyers/<hash>.svg"), or None when
+    no copy could be produced (templates then use the remote URL).
+    """
+    flyer_dir = os.path.join(out_dir, "assets", "flyers")
+    os.makedirs(flyer_dir, exist_ok=True)
+    by_url = {}
+    for e in events:
+        url = e["flyer"]
+        if url not in by_url:
+            name = None
+            data = e.get("_img")
+            if data:
+                packed = compress_flyer(data)
+                if packed:
+                    jpeg, w, h = packed
+                    fname = hashlib.sha1(url.encode("utf-8")).hexdigest()[:12] + ".svg"
+                    svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
+                           'viewBox="0 0 %d %d"><image width="%d" height="%d" '
+                           'href="data:image/jpeg;base64,%s"/></svg>'
+                           % (w, h, w, h, w, h, base64.b64encode(jpeg).decode("ascii")))
+                    with open(os.path.join(flyer_dir, fname), "w", encoding="ascii") as f:
+                        f.write(svg)
+                    name = "assets/flyers/" + fname
+            by_url[url] = name
+        e["flyer_copy"] = by_url[url]
 
 
 # ---------------------------------------------------------------- templates
@@ -371,9 +492,16 @@ def ticket_html(e):
     return h
 
 
+def display_flyer(e, root):
+    """URL for the on-page <img>: the local https copy when available."""
+    if e.get("flyer_copy"):
+        return root + e["flyer_copy"]
+    return e["flyer"] or FALLBACK_FLYER
+
+
 def card_html(e, root):
     d = e["open"].date()
-    flyer = e["flyer"] or FALLBACK_FLYER
+    flyer = display_flyer(e, root)
     detail_url = "%sevent/%s/" % (root, e["slug"])
     share_text = "%s %s OPEN %s / START %s %s" % (
         d.strftime("%Y.%m.%d"), e["title"],
@@ -474,7 +602,7 @@ def month_pager(y, m, months, root, bottom=False):
 
 
 def month_page(y, m, events, months, root, site_root_url):
-    title = "PEPPERLAND LIVE SCHEDULE | %d年%d月" % (y, m)
+    title = "岡山のライブハウス PEPPERLAND ライブスケジュール（%d年%d月）" % (y, m)
     cards = "\n".join(card_html(e, root) for e in events)
     if not events:
         cards = '<p class="no-events">この月の公演はまだ登録されていません。</p>'
@@ -493,7 +621,14 @@ def month_page(y, m, events, months, root, site_root_url):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
-<meta name="description" content="岡山のライブハウス PEPPERLAND のライブスケジュール（{y}年{m}月）。">
+<meta name="description" content="岡山のライブハウス PEPPERLAND のライブスケジュール（{y}年{m}月）。出演者・OPEN/START・チケット情報を掲載しています。">
+<link rel="canonical" href="{canonical}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="岡山のライブハウス PEPPERLAND のライブスケジュール（{y}年{m}月）。出演者・OPEN/START・チケット情報を掲載しています。">
+<meta property="og:url" content="{canonical}">
+<meta property="og:image" content="{og_image}">
+<meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="{root}assets/style.css">
 <script type="application/ld+json">{jsonld}</script>
 </head>
@@ -501,7 +636,7 @@ def month_page(y, m, events, months, root, site_root_url):
 {header}
 <main class="wrap">
   <div class="month-head">
-    <h1 class="month-name">{month_en}</h1>
+    <h1 class="month-name">{month_en}<span class="sr-only"> ― 岡山のライブハウス PEPPERLAND ライブスケジュール（{y}年{m}月）</span></h1>
     {pager_top}
   </div>
   <div class="tools">
@@ -523,6 +658,8 @@ def month_page(y, m, events, months, root, site_root_url):
 </body>
 </html>""".format(
         title=esc(title), y=y, m=m, root=root,
+        canonical=esc("%s%04d/%02d/" % (site_root_url, y, m)),
+        og_image=esc(site_root_url + "assets/pepperlogo2.png"),
         header=HEADER_TMPL.format(venue_url=VENUE_URL, root=root, translate_target=urllib.parse.quote(site_root_url + "%04d/%02d/" % (y, m))),
         month_en=MONTH_EN[m - 1],
         pager_top=month_pager(y, m, months, root),
@@ -531,17 +668,50 @@ def month_page(y, m, events, months, root, site_root_url):
         jsonld=json.dumps(jsonld, ensure_ascii=False))
 
 
+def detail_title(e):
+    """SEO title: '{event}｜岡山 PEPPERLAND {date} ライブ'."""
+    d = e["open"].date()
+    name = e["title"].strip()
+    if not name:
+        for ln in e["body"].split("\n"):
+            if ln.strip():
+                name = ln.strip()
+                break
+    return "%s｜岡山 PEPPERLAND %d年%d月%d日（%s） ライブ" % (
+        name, d.year, d.month, d.day, WEEKDAY_JP[d.weekday()])
+
+
+def detail_description(e):
+    """Auto-generated meta description for an event detail page."""
+    d = e["open"].date()
+    parts = ["%d年%d月%d日（%s）、岡山のライブハウス PEPPERLANDで開催。"
+             % (d.year, d.month, d.day, WEEKDAY_JP[d.weekday()])]
+    for ln in e["body"].split("\n"):
+        if ln.strip():
+            parts.append("出演：%s。" % ln.strip()[:90])
+            break
+    parts.append("OPEN %s / START %s。"
+                 % (e["open"].strftime("%H:%M"), e["start"].strftime("%H:%M")))
+    if e["ticket_main"]:
+        t = "チケット %s" % e["ticket_main"]
+        if e["ticket_extra"]:
+            t += "（%s）" % e["ticket_extra"]
+        parts.append(t + "。")
+    return "".join(parts)
+
+
 def detail_page(e, root, site_root_url):
     d = e["open"].date()
     page_url = "%sevent/%s/" % (site_root_url, e["slug"])
     flyer = e["flyer"] or FALLBACK_FLYER
+    flyer_disp = display_flyer(e, root)
     body_html = "<br>\n".join(esc(ln) if ln else "" for ln in e["body"].split("\n")) if e["body"] else ""
     guides = ""
     if e["guides"]:
         pills = "".join('<a class="guide-pill" href="%s" target="_blank" rel="noopener">%s</a>' % (esc(g["url"]), esc(g["label"])) for g in e["guides"])
         guides = '<div class="guides"><span class="lab">プレイガイド</span> %s</div>' % pills
     extra = '<p class="extra-line">%s</p>' % esc(e["ticket_extra"]) if e["ticket_extra"] else ""
-    title = "%s | PEPPERLAND LIVE SCHEDULE" % e["title"]
+    title = detail_title(e)
     return """<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -549,6 +719,7 @@ def detail_page(e, root, site_root_url):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+<link rel="canonical" href="{page_url}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
@@ -565,10 +736,10 @@ def detail_page(e, root, site_root_url):
 {header}
 <main class="wrap">
   <article class="card detail" style="--barc:{bar}">
-    <div class="bar bar-top">{etitle}</div>
+    <div class="bar bar-top"><h1>{etitle}</h1></div>
     <div class="card-body">
       <div class="card-main">
-        <a class="flyer" href="{flyer}" data-lightbox="{flyer}"><img src="{flyer}" alt="" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="noimg-label">フライヤー準備中</span></a>
+        <a class="flyer" href="{flyer_disp}" data-lightbox="{flyer_disp}"><img src="{flyer_disp}" alt="" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="noimg-label">フライヤー準備中</span></a>
         <div class="facts">
           <div class="ev-date">{date} <span class="wd {wdcls}">{wd}</span></div>
           <div class="times"><span class="lab">OPEN</span> {open} <span class="lab">START</span> {start}</div>
@@ -590,8 +761,8 @@ def detail_page(e, root, site_root_url):
 <script src="{root}assets/app.js"></script>
 </body>
 </html>""".format(
-        title=esc(title), desc=esc(e["body"][:120].replace("\n", " ")),
-        page_url=page_url, flyer=esc(flyer), root=root,
+        title=esc(title), desc=esc(detail_description(e)),
+        page_url=page_url, flyer=esc(flyer), flyer_disp=esc(flyer_disp), root=root,
         header=HEADER_TMPL.format(venue_url=VENUE_URL, root=root, translate_target=urllib.parse.quote(page_url)),
         jsonld=json.dumps(event_jsonld(e, page_url), ensure_ascii=False),
         bar=e["bar"], etitle=esc(e["title"]),
@@ -621,7 +792,7 @@ def fold_line(line):
     return "\r\n".join(chunks)
 
 
-def event_ics(e, stamp):
+def event_ics(e, stamp, page_url=None):
     desc = e["body"]
     if e["ticket_main"]:
         desc = ("TICKET: " + e["ticket_main"] + (" " + e["ticket_extra"] if e["ticket_extra"] else "") + "\n\n" + desc).strip()
@@ -634,12 +805,14 @@ def event_ics(e, stamp):
         fold_line("SUMMARY:" + ical_escape(e["title"])),
         fold_line("DESCRIPTION:" + ical_escape(desc)),
         fold_line("LOCATION:" + ical_escape(VENUE)),
-        "END:VEVENT",
     ]
+    if page_url:
+        lines.append("URL:" + page_url)
+    lines.append("END:VEVENT")
     return "\r\n".join(lines)
 
 
-def feed_ics(events):
+def feed_ics(events, base):
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     parts = ["BEGIN:VCALENDAR", "VERSION:2.0",
              "PRODID:-//PEPPERLAND//Live Schedule//JA",
@@ -647,7 +820,7 @@ def feed_ics(events):
              "BEGIN:VTIMEZONE", "TZID:Asia/Tokyo",
              "BEGIN:STANDARD", "DTSTART:19700101T000000", "TZOFFSETFROM:+0900",
              "TZOFFSETTO:+0900", "TZNAME:JST", "END:STANDARD", "END:VTIMEZONE"]
-    parts += [event_ics(e, stamp) for e in events]
+    parts += [event_ics(e, stamp, "%sevent/%s/" % (base, e["slug"])) for e in events]
     parts.append("END:VCALENDAR")
     return "\r\n".join(parts) + "\r\n"
 
@@ -657,8 +830,10 @@ def feed_ics(events):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="out")
-    ap.add_argument("--base-url", default="https://no-images.github.io/pepperland-schedule/",
-                    help="public base URL of the site (for canonical/OGP/sitemap)")
+    ap.add_argument("--base-url",
+                    default=os.environ.get("PEPPERLAND_BASE_URL") or DEFAULT_BASE_URL,
+                    help="public base URL of the site (canonical/OGP/sitemap/feed); "
+                         "defaults to DEFAULT_BASE_URL or $PEPPERLAND_BASE_URL")
     ap.add_argument("--ics-url", default=ICS_URL)
     ap.add_argument("--source-ics", help="local .ics file instead of fetching")
     ap.add_argument("--source-json", help="local Google Calendar API JSON (connector export) instead of fetching")
@@ -685,6 +860,7 @@ def main():
         return 1
 
     events = build_events(raw)
+    fetch_flyer_bytes(events)
     fill_bar_colors(events)
     base = args.base_url
     if not base.endswith("/"):
@@ -717,6 +893,14 @@ def main():
             with open(src, "rb") as fsrc, open(os.path.join(assets_out, name), "wb") as fdst:
                 fdst.write(fsrc.read())
 
+    # local flyer copies (https delivery, avoids mixed-content blocks)
+    prepare_flyer_copies(events, out)
+    sizes = [len(e["_img"]) for e in events if e.get("_img")]
+    copies = {e["flyer_copy"] for e in events if e.get("flyer_copy")}
+    if sizes:
+        print("flyers: %d fetched (avg %d KB), %d local copies"
+              % (len(sizes), sum(sizes) // len(sizes) // 1024, len(copies)))
+
     # month pages
     for (y, m), evs in sorted(months.items()):
         d = os.path.join(out, "%04d" % y, "%02d" % m)
@@ -742,13 +926,14 @@ def main():
             f.write(detail_page(e, "../../", base))
         single = "\r\n".join(["BEGIN:VCALENDAR", "VERSION:2.0",
                               "PRODID:-//PEPPERLAND//Live Schedule//JA",
-                              event_ics(e, stamp), "END:VCALENDAR"]) + "\r\n"
+                              event_ics(e, stamp, "%sevent/%s/" % (base, e["slug"])),
+                              "END:VCALENDAR"]) + "\r\n"
         with open(os.path.join(d, "event.ics"), "w", encoding="utf-8", newline="") as f:
             f.write(single)
 
     # cleaned subscription feed
     with open(os.path.join(out, "feed.ics"), "w", encoding="utf-8", newline="") as f:
-        f.write(feed_ics(events))
+        f.write(feed_ics(events, base))
 
     # search index
     index = [{
