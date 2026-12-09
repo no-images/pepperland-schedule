@@ -3,12 +3,13 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:34lh2fhbej63hktscgqo62tdm0@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20261202T190000
 DTEND;TZID=Asia/Tokyo:20261202T193000
 SUMMARY:【天輪骸pre. 4ray Release Tour 岡山編】
 DESCRIPTION:TICKET: 前売¥1400当日¥1900(DRINK代別)\n\n4ray（松
  山）\n\n天輪骸\n\ncalendula\n\n鶴と亀のサンクチュアリ
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-12-02-1900/
 END:VEVENT
 END:VCALENDAR

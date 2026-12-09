@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:4lff56ogfa9qfsm0dblpgqqi1g@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20261111T200000
 DTEND;TZID=Asia/Tokyo:20261111T200000
 SUMMARY:【cafe Radio  PEPPERLAND at 喫茶ペパーランド】
@@ -33,5 +33,6 @@ DESCRIPTION:TICKET: ワンドリンクオーダー\n\nゲスト: BOOCUSS\
  オーダー\n(水曜日にライブ等イベントがあるときは喫
  茶営業休み)
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-11-11-2000/
 END:VEVENT
 END:VCALENDAR

@@ -3,12 +3,13 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:t3aalk90cdl7evf169tpk67b1c@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20261125T183000
 DTEND;TZID=Asia/Tokyo:20261125T190000
 SUMMARY:【anthologys】
 DESCRIPTION:TICKET: 1900(DRINK代別)\n\nSEDIMENTUM (canada)\n\n懺鉄\n\
  nSchau-Essen\n\nシノノメロマンス\n\ntender\n\nengawa moon
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-11-25-1830/
 END:VEVENT
 END:VCALENDAR

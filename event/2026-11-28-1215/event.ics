@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:gcecjtakfl08nqiov12l46pvl8@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20261128T121500
 DTEND;TZID=Asia/Tokyo:20261128T123000
 SUMMARY:【岡大軽音FOLK OB/OG LIVE\ns53〜s62 OLDWAVE IN 岡山\n2026
@@ -13,5 +13,6 @@ DESCRIPTION:TICKET: 無料(DRINK代別)\n\n百姓（田坂）\n\n吉備
  シュ\n\nBATZ4\n\nピープル\n\nタローでんせつ\n\n能勢慶子\
  n\n山崎らう
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-11-28-1215/
 END:VEVENT
 END:VCALENDAR

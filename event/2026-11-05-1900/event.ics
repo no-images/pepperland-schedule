@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:_6so4achn8h33ib9k6ks38b9k6ko36b9o64rj2ba368qj8h9o6goj0d9o6o@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20261105T190000
 DTEND;TZID=Asia/Tokyo:20261105T193000
 SUMMARY:【LETITBE!】
@@ -11,5 +11,6 @@ DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\nチカエ嬢\n\nマナブ⭐
  ︎ヘンダーソン\n\n黒チーム\n\n大塚洋子\n\nのべおか あ
  きら(ももいろダイヤモンドΩ)
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-11-05-1900/
 END:VEVENT
 END:VCALENDAR

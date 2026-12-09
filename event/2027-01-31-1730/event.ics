@@ -3,12 +3,13 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:rdj8pggvg55tph1p97jld9tfm4@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20270131T173000
 DTEND;TZID=Asia/Tokyo:20270131T180000
 SUMMARY:【Hammer Head Shark - air in hurt Tour】
 DESCRIPTION:TICKET: 3900(DRINK代別)\n\nHammer Head Shark\n\nHomecomings
  \n\n主催：YUMEBANCHI(岡⼭)\n086-231-3531\n\n制作：AIR FLAG Inc
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2027-01-31-1730/
 END:VEVENT
 END:VCALENDAR

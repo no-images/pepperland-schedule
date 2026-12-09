@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:9cdnmc7i8s3gdqk01l75mjchjk@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20261206T160000
 DTEND;TZID=Asia/Tokyo:20261206T163000
 SUMMARY:【LETITBE!】
@@ -12,5 +12,6 @@ DESCRIPTION:TICKET: ¥2400(DRINK代別)\n\n川﨑 知&芦田 伸広DUO\n\
  生カタリ\n\ncrazy chicken company\n\n黒チーム\n\nBecoming a speck
  \n\nDIPPERS
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-12-06-1600/
 END:VEVENT
 END:VCALENDAR

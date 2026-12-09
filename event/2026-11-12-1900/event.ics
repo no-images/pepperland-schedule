@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:_84rk6dhl84sjeb9h6cs34b9k8op3ib9p8l136b9k751j4cq26d2jac218c@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20261112T190000
 DTEND;TZID=Asia/Tokyo:20261112T193000
 SUMMARY:【LET IT BE !】
@@ -11,5 +11,6 @@ DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\n鮭オーケストラ\n\nyayo(
  北海道)\nウネダカズヒロwithカジニシ\n\nヤン\n\n黒チー
  ム\n\nイシイケンタ
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-11-12-1900/
 END:VEVENT
 END:VCALENDAR

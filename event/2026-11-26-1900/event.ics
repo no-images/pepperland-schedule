@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:_64pj0gq584qk2b9g6t23ab9k6t2k6ba18kqjgb9j8h330gi58gsjic9j6o@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20261126T190000
 DTEND;TZID=Asia/Tokyo:20261126T193000
 SUMMARY:【ExVISION - Nicolas Melmann & DJ-SPEEDFARMER JAPAN TOUR】
@@ -12,5 +12,6 @@ DESCRIPTION:TICKET: 2400(DRINK代別)\n\nNicolas Melmann (from Argentina)
  .instagram.com/reel/DZb5I02hEpI/?stkn=MWVvOTZobDJuODJkNA==\n\n巳巳\n\nR
  roseSelavy/Celine\n\nPlugman\n\nデンキヒツジ\n\n能勢遊神
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-11-26-1900/
 END:VEVENT
 END:VCALENDAR

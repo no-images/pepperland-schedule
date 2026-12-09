@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:umjgai0908okcm1pidf13hr5b0@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20270116T153000
 DTEND;TZID=Asia/Tokyo:20270116T160000
 SUMMARY:【アシタナンカクルナ】
@@ -11,5 +11,6 @@ DESCRIPTION:TICKET: 1900(DRINK代別)\n\nRozzo（大阪 十三）\n\n鶴
  と亀のサンクチュアリ\n\nKETCHUP HEADS\n\nアキラバンド\n\n
  とんちもり\n\nTender\n\nミグルミ。\n\nアシタリ
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2027-01-16-1530/
 END:VEVENT
 END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:_60sjggq26cqkab9o8cpk2b9k89146ba28cpjib9o6sqjee216gsj0cpg6g@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20261113T193000
 DTEND;TZID=Asia/Tokyo:20261113T200000
 SUMMARY:【オカルト・コレクター田中俊行の「トシが来
@@ -17,5 +17,6 @@ DESCRIPTION:TICKET: SOLDOUT!! 3500／4000(DRINK代別) 【チケット発
  お寄せいただくことはご遠慮ください。\nSalonアルハル
  宛にお願いいたします。
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-11-13-1930/
 END:VEVENT
 END:VCALENDAR

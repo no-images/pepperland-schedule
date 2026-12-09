@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:a23mcoj4fp7jica647v5f8qnbk@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20261115T170000
 DTEND;TZID=Asia/Tokyo:20261115T173000
 SUMMARY:【無音の残響】
@@ -11,5 +11,6 @@ DESCRIPTION:TICKET: 1900(DRINK代別)\n\n5F\n\n夕方童心団地（岩
  手）\n\nPeach Panic\n\nミミハギ\n\nトキコウジ\n\nkirinonaka\n\
  n能勢慶子
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-11-15-1700/
 END:VEVENT
 END:VCALENDAR

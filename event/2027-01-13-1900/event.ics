@@ -3,12 +3,13 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:_84r44c1n8oqjcb9o8go34b9k852j6ba16op3cba68gokaga589142dhn74@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20270113T190000
 DTEND;TZID=Asia/Tokyo:20270113T193000
 SUMMARY:【Paolo Montella Japan Tour】
 DESCRIPTION:TICKET: 未定(DRINK代別)\n\nPaolo Montella (from Italy)\nP
  lugman\n\n木村匡孝\n\n能勢遊神
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2027-01-13-1900/
 END:VEVENT
 END:VCALENDAR

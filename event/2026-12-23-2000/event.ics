@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:du0hgm5aa1i64l95a8vv4q9eh8@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20261223T200000
 DTEND;TZID=Asia/Tokyo:20261223T200500
 SUMMARY:【喫茶ペパーランド】
@@ -15,5 +15,6 @@ DESCRIPTION:TICKET: ワンドリンクオーダー\n\n仕事帰りに「
  ーダー\n\n(水曜日にライブ等イベントがあるときは喫
  茶営業休み)
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-12-23-2000/
 END:VEVENT
 END:VCALENDAR

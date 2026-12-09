@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:i25ku31j51up4b9kb4r50bnims@pepperland-schedule
-DTSTAMP:20261209T200600Z
+DTSTAMP:20261209T202937Z
 DTSTART;TZID=Asia/Tokyo:20261108T163000
 DTEND;TZID=Asia/Tokyo:20261108T170000
 SUMMARY:【hull × PEPPERLAND pre.『CHAMPLOO!! vol.1』】
@@ -11,5 +11,6 @@ DESCRIPTION:TICKET: 2400(DRINK代別)\n\n京極堂(from 和歌山)\n\nX-S
  ATAN\n\nファズモトヒロユキ\n\nジュース買い行こうか〜(
  S)\n\nロック変動時代\n\n森岡大輔\n\nO.A. hull
 LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-11-08-1630/
 END:VEVENT
 END:VCALENDAR
