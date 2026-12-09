@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6938F857-9F1F-4429-A2CE-DF438A5310C9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170118T210000
+DTEND;TZID=Asia/Tokyo:20170118T210000
+SUMMARY:【DTM講座 #4】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n講師：森山倫充
+ ／能勢遊神\n\n前回までDTMでの基礎知識、EQなどの基本
+ 的なプラグインの基礎理論を学んできたので今回は実
+ 習編と題し、講師の用意した楽曲ファイルを用いて講
+ 座時間内でミックスしていきます。今回の講座にはDAW
+ アプリケーションの種類は問いませんがDAWがインスト
+ ールされたパソコンを持参してください。DTMに興味の
+ ある方、理解できないことがある方、過去に参加され
+ てない方もお気軽に参加してください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-01-18-2100/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FFC2AA30-0034-4180-A70A-C60620AE248A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140428T190000
+DTEND;TZID=Asia/Tokyo:20140428T200000
+SUMMARY:【LISTEN TO YOUR RADIO】
+DESCRIPTION:TICKET: ¥3000／¥3500（＋1Drink¥500-） Lコード：615
+ 50\n\nNEON HEARTS(UK)／AGGS／aaps／ロンリー｜ DJ:モクオ(OPENIN
+ G UP) \,kawahara\n\n久しぶりに開催するこのイベントは2009
+ 年からPUNK\,POWER POP \,MOD\,NEW WAVE\,INDIE ROCKなどを中心に県
+ 外や海外からBANDを岡山に招いています！\n今回のゲス
+ トはUKよりNEON HEARTSです。パンクの紹介本でも紹介され
+ 日本でとても人気があるバンドで一部のメンバーは2012
+ 年に来日し岡山でのLIVEをおこなったNeo ModsバンドTHE CIR
+ CLESを結成します。岡山からのバンドはAGGS\,aaps\,ロンリ
+ ーで期待の若手バンドで盛り上げます！DJはなぜか頻
+ 繁にDJをしているkawaharaと大阪でなかなか手に入らない
+ PUNKのレコードをかけるmokuoで盛り上げます！(LISTEN TO YO
+ UR RADIO kawahara)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-04-28-1900/
+END:VEVENT
+END:VCALENDAR

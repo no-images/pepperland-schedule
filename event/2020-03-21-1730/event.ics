@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:29B1A7B4-A3C5-4188-BA2D-8F1A3090B37C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200321T173000
+DTEND;TZID=Asia/Tokyo:20200321T180000
+SUMMARY:【stained pre\n「CLEAR YOUR MIND vol.1」universe last a ward 1
+ st Album\n「N.9.S」release party in OKAYAMA】
+DESCRIPTION:TICKET: 2000／2500(DRINK代別)\n\nuniverse last a ward ／T
+ OLALL／Decasion／TIGER／DESERVE TO DIE／Stained／O.A Bring da Ruckus
+ （1st show)\n\n昨年9月にフルアルバムをリリースし、大
+ 反響を呼んだ福岡発叙情ニュースクールハードコア uni
+ verse last a wardのアルバム レコ発岡山公演！\n昨年始動
+ したばかりの岡山Stainedが初の単独企画として、各地か
+ ら選りすぐりのバンドを招聘しております。Bring da Ruck
+ usの記念すべき1st showでもありますので、お近くの方は
+ ぜひ足をお運び下さい！(Stained)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-03-21-1730/
+END:VEVENT
+END:VCALENDAR

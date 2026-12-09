@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:90F3CBC0-F3F4-4E7B-B314-F33F68C48E4F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190317T173001
+DTEND;TZID=Asia/Tokyo:20190317T180001
+SUMMARY:【シャムキャッツ Tour "Virgin Graffiti"】
+DESCRIPTION:TICKET: 3500-(1DRINK 600別) チケット一般発売日：20
+ 19/1/19(土)10:00〜\n\nシャムキャッツ\n\n◆お問合せ\n\nCANDY
+  PROMOTION岡山：086-221-8151\n\nオフィシャル抽選先行受付\n
+ \n12/8(土)12:00〜12/16(日)23:59\n\nhttp://w.pia.jp/t/siamesecats/\n\n
+ オフィシャル２次抽選先行受付\n\n12/22(土)12:00〜1/6(日)2
+ 3:59\n\nプロモーター会員先行・プレイガイド先行\n\n1/10
+ (木)〜\n\n待ってました！ようこそ！シャムキャッツin P
+ EPPERLAND！昨今のインディーロック、日本語ロック、シ
+ ティーロックの現場を端っこから攻め続けて、Vo.夏目
+ が書く甘くて柔らかく時に男らしい日本語の詩で、ロ
+ ックオンされる老若男女ファン多数！幼少期から聞い
+ ていた洋・邦楽ロックを感じて作り出される曲は、ア
+ ルバム毎に違う表情を出し進化し続ける。P-VINE所属か
+ ら自主レーベルへと移行してからもフェス、ツアー、
+ 企画など止まることを知らないシャムキャッツ。ずっ
+ とペパーランドのステージに立ちたいと言ってくれて
+ た彼らがペパーのステージとリンクし、どんな化学反
+ 応が起きるのかを目撃出来る夜に乞うご期待です！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-03-17-1730/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7CADA070-A94E-4011-8BD3-5195E8BA9D74@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131117T190000
+DTEND;TZID=Asia/Tokyo:20131117T193000
+SUMMARY:【青木泰憲＆ルージン Wレコ発パーティー】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nLUZHIN(GUEST:マビ
+ キ団)／青木泰憲(GUEST:ケッチ／清隆一)／沖島二朗\n\n「
+ やすのりと一緒にしたら？」というケッチ石原君のナ
+ イスな一言！青木泰憲（Fourleafclover、ロンリー）とLuzhi
+ nの初のスタジオ録音アルバムとなるCDの同時リリースL
+ IVE！いわゆるレコ発、お祭りだ。飲食、県外ゲスト、D
+ J、色々なお楽しみを考えた。でもまあ、シンプルに自
+ 分たちの音楽をスペシャルな形で届けることにした。
+ 青木泰憲のライブには、ケッチ、清隆一が、Luzhinのラ
+ イブにはマビキ団が出演！精一杯の感謝を込めて、ジ
+ ローさんから始まるパーティーナイト。カモン、ロッ
+ カーズ！(LUZHIN Gt.Vo.西村洋巳)\n■CD紹介\n・青木泰憲『
+ 青木泰憲』（予定）帰り道は真っ暗で、家に着いたら
+ お風呂に入って寝るだけ。誰かの家の灯を見て寂しく
+ なったりして、ちょっとまだ眠れない夜に出来た曲た
+ ちのなかからお気に入りを12曲。岡茂毅(ケッチ)プロデ
+ ュース。ケッチ、村岡ゆか、しんたろー(ロンリー)、
+ 藤井俊幸(駅前旅館)がゲスト参加。\n・Luzhin『Luzhin』（
+ ルージン）\nルージンはじめてもうすぐ10年。初期メン
+ バーは僕だけだけど、わくわくするようなロックンロ
+ ールとちょっとひねた歌詞が好きで作ってきた音楽は
+ ずっと変わっていないと思う。ケニー弘田、モニ片岡
+ のリズム隊に支えられた今のルージンの厳選したスタ
+ ジオ録音6曲＋ライブ音源の2枚組。Rock'n Roll Is  FUN FUN MU
+ SIC！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-11-17-1900/
+END:VEVENT
+END:VCALENDAR

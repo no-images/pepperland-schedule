@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:riea5h1dod3oq6p98of1v3i4o4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241014T180000
+DTEND;TZID=Asia/Tokyo:20241014T183000
+SUMMARY:【ザ・リローデッド TOUR 2024】
+DESCRIPTION:TICKET: 5900(DRINK代別)\n\n怒髪天(ワンマン)\n\n未
+ 就学児童入場不可(小学生以上のご入場される方全てに
+ チケット必要)\n\n一般発売日：8月3日（土）10:00\n● イ
+ ープラス　●チケットぴあ【Pコード：273-627】●ロー
+ ソンチケット【Lコード：62788】\n\ninfo. YUMEBANCHI(岡山) 08
+ 6-231-3531 （平日12:00～17:00）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-10-14-1800/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E2B6C7C6-74E7-46D4-BB14-338B32881BF2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171202T173000
+DTEND;TZID=Asia/Tokyo:20171202T180000
+SUMMARY:【GIGANOISE4 - 前夜祭】
+DESCRIPTION:TICKET: ￥3000/3500(DRINK代別)\n\n灰野敬二／ドラビ
+ デオ／ニーハオ！／FUCKER／Dj speed farmer／MANISDRON／MOLMOPL
+ UG／彼岸／無害／imagenos／木村匡孝／momo’s paw\n\nペパ
+ ーランドではもはやおなじみのドラびでおこと一楽氏
+ が主催するGIGAシリーズのGIGA NOISE4（山口・岡山・高松
+ ・大阪で開催）が岡山では前夜祭として開催！数年ぶ
+ りに来岡される灰野敬二氏が久々のペパーランドに出
+ 演されます！様々な楽器を用いて音を探求する灰野氏
+ の新システムが地方で披露されるのは今回が初！そし
+ て日本のアンダーグラウンド音楽シーンを調べている
+ 人は知っている「Less Than TV」を主宰する谷口氏のFUCKER
+ 、そしてニーハオ！も登場！最近発表されたドキュメ
+ ンタリー映画「MOTHER FUCKER」も話題となっております。
+ これまた初登場しGIGA NOISE4全箇所参加するDj Speed fumer！
+ 地元バンドもノイズのみならず様々な音が鳴り止まぬ
+ 一夜です！圧巻かつ贅沢な日ですので是非お見逃しな
+ く！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-12-02-1730/
+END:VEVENT
+END:VCALENDAR

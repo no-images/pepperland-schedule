@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C7263AD9-2424-442C-91F2-7800E1285437@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190920T183000
+DTEND;TZID=Asia/Tokyo:20190920T190000
+SUMMARY:【ズーカラデル『全国ツアー』】
+DESCRIPTION:TICKET: 3500(DRINK代別)\n\nズーカラデル\n\nチケッ
+ ト一般発売日：2019.07.27(土)\n\n販売場所：イープラス/
+ ぴあ( Pコード:151-198 )/ローソンチケット( Lコード:63868 )
+ \n\nお問合せ：夢番地(岡山) 086-231-3531 (平日11:00〜19:00)\n
+ \n＜公演に関するご案内＞\n\n・未就学児童の方のご入
+ 場はできません、小学生以上の方はお一人様1枚ずつチ
+ ケットが必要になります。\n・チケットの発売状況に
+ つきましては、公演日のコンサートプロモーターまで
+ お問合せください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-09-20-1830/
+END:VEVENT
+END:VCALENDAR

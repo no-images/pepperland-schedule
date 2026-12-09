@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:717689EF-16CD-4ABC-84AE-849F2FA5CC09@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191025T193000
+DTEND;TZID=Asia/Tokyo:20191025T200000
+SUMMARY:【BimBamBoom 3rd Album “Tokyo Aventure” Release tour「Nippo
+ n Aventure」】　
+DESCRIPTION:TICKET: 2500／3000（DRINK別）\n\nBimBamBoom／mildstep／
+ 炙りなタウン／Siberia
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-10-25-1930/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C0BE006D-06C1-4C24-BEF5-177109444D3F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180716T160000
+DTEND;TZID=Asia/Tokyo:20180716T163000
+SUMMARY:【全国弾き語りぼっちツアー 「カノエ襲来〜
+ また来たヨ!勇者全員集合!〜」】
+DESCRIPTION:TICKET: 3000／3500(+1DRINK代別 600) Lコード：66017／P
+ コード：114-849／e+\n\nカノエラナ\n\n※未就学児入場不
+ 可。12歳以下は保護者同伴・チケット購入の上入場可
+ 。\n\nお問合せ：YUMEBANCHI　夢番地(岡山)：086-231-3531\n\n
+ ＜平日11:00〜19:00＞\n\nウェブサイト http://www.yumebanchi.jp
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-07-16-1600/
+END:VEVENT
+END:VCALENDAR

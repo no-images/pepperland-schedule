@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:514977BC-CF89-48A1-9859-A857EF567CF1@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131027T160000
+DTEND;TZID=Asia/Tokyo:20131027T163000
+SUMMARY:【REFLECTION OF YOUTH presents ｢DAA-ENN｣】
+DESCRIPTION:TICKET: ¥1800-（＋1Drink¥500-）\n\nBLOOD BALL(京都)／
+ FAAFAAZ(兵庫)／MY OWN CHANGE(津山)／BLACK HUMOR CONTROL(津山)／H
+ ELL BRAIN／REFLECTION OF YOUTH／LIVE CLEAN STAY YOUNG\n\n今回3回目
+ となるREFLECTION OF YOUTH企画『DAA-ENN』。今回は京都から
+ 、ノイズと重低音にまみれた独自のブルータルサウン
+ ドを展開。関西要注目のニュースクールハードコアバ
+ ンド、BLOODBALL！兵庫から暴走ドタバタ熱血ハードパン
+ クバンド。猪突猛進とは正にこのことと言わんばかり
+ の勢いで見るものを圧倒！FAAFAAZ！津山から、80sイタリ
+ アンハードコアなど、消化した音楽は底知れず、beastie
+  boysをも感じさせる！新たな変貌をとげ再始動！ オー
+ ルドスクーラーMY OWN CHANGE！同じく津山からハードロッ
+ クミーツ名古屋HC。絶妙にブレンドして奏でる彼らの
+ オリジナルサウンドを頭のてっぺんから足の先まで体
+ 感してください！Black Humor Control！岡山勢は、9月にレ
+ コ発を成功させ、今まさに乗りに乗ってるHELL BRAIN、そ
+ して岡山のメロディックシーンをどこまでも牽引しつ
+ づける我らのメロディックハードコア番長LIVE CLEAN STAY 
+ YOUNG、そして僕たちREFLECTION OF YOUTHでお送りします！夕
+ 暮れ時から始まるハードコアパンクパーティ！過激な
+ 一夜になること間違いなし！！よろしくお願いします
+ ！(REFLECTION OF YOUTH Vo. YOUDIE)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-10-27-1600/
+END:VEVENT
+END:VCALENDAR

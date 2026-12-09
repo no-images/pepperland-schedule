@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3FF00B37-0C82-4376-8843-EECFA7B8E08C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170402T173300
+DTEND;TZID=Asia/Tokyo:20170402T180000
+SUMMARY:【俺達いつでもロックバカ！33周年ワンマン 〜EX
+ HIBITION GAME〜】
+DESCRIPTION:TICKET: 3300／3800（+1Drink500） e+でのチケットの
+ 購入\n\nニューロティカ\n\ne+でのチケットの購入\n☆中
+ 学生以下、保護者同伴で入場無料\n\n☆ライブ当日33歳
+ の方は入場無料\n\n問）：岡山PEPPERLAND 086-253-9758
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-04-02-1733/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D5821227-D82F-4521-B2CB-67C01E14DC21@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150226T193000
+DTEND;TZID=Asia/Tokyo:20150226T200000
+SUMMARY:【ViSiON! STREAM】<font color="#ff0000">★出演者募集中!!
+ </font>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nimagenos／OLD FLAG
+ ／n-style／木村匡考\n\nライブ放送アドレス\n\nhttps://www.y
+ outube.com/watch?v=5VEPYz3Aghs
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-02-26-1930/
+END:VEVENT
+END:VCALENDAR

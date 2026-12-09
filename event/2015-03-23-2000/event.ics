@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7D7A86B3-E84F-4FB9-BF1B-0F34D0128670@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150323T200000
+DTEND;TZID=Asia/Tokyo:20150323T200000
+SUMMARY:【 BLUEMONDAY 】
+DESCRIPTION:TICKET: ¥2000-（with2Drink付き)\n\nDJ okinu/まやぴん 
+ LIVE:和問\n\n普段はライブ主体のペパーランドをラウン
+ ジとして使用。岡山市内で活躍するDJにLoungeDJとしてDJ
+ してもらい、ペパーランドがお薦めする弾き語りミュ
+ ージシャンにライブしてもらいます。土日のど派手な
+ イベントも良いですがGoodMusicと種類の増えた美味しい
+ お酒達、そして楽しい話に花を咲かせて月曜の憂鬱を
+ 吹き飛ばそう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-03-23-2000/
+END:VEVENT
+END:VCALENDAR

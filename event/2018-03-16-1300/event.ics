@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:60qmap9h6cs68bb374q6ab9kc4pm6bb2c4pjcb9ocko36c9p6grmcc9hc4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180316T130000
+DTEND;TZID=Asia/Tokyo:20180316T133000
+SUMMARY:【「音楽室卒業ライブ」2018〜low guy〜】
+DESCRIPTION:TICKET: 500 (DRINK代別)\n\nTHE FOUR／マキシマムザコ
+ ピバン／ラフメイカーズ／卒業バンド／SKYHAIR／まきし
+ まむざおーらる／ワイhair is bad／えもすたーず
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-03-16-1300/
+END:VEVENT
+END:VCALENDAR

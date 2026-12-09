@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DB0ECDBA-0854-4C33-A5B1-46ADEFAFB77E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141221T170000
+DTEND;TZID=Asia/Tokyo:20141221T173000
+SUMMARY:【UCHUSENTAI:NOIZ KING OF ONEMAN TOUR〜 MONSTER maSH 2014 〜
+ 】
+DESCRIPTION:TICKET: ¥3900-/¥4500-（＋1Drink¥500-）【プレイガ
+ イド】8/30発売開始\n\nUCHUSENTAI:NOIZ\n\nバンド名がちょっ
+ と変わって装いも新たになった僕らの地球を守る為日
+ 夜戦い続けるNOIZがペパーランドに帰ってきます！POPで
+ キッチュな活動を続け、自分達でスタイルを模索し作
+ り続ける彼等は単なるヴィジュアル系という枠には収
+ まらないくらい自由でアグレッシブです。彼等のライ
+ ブを見れば一目瞭然。様々な音を取り込み進化し続け
+ る曲を聞けば、もうあなたもNOIZの虜です！ペパーラン
+ ドのステージをところ狭しと華麗に暴れるNOIZの岡山公
+ 演、必見です！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-12-21-1700/
+END:VEVENT
+END:VCALENDAR

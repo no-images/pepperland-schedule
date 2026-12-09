@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6pj30pb274r3gb9p71hjib9k60q62bb170sm2bb56gpj8eb56gqj2d9jc4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180324T183000
+DTEND;TZID=Asia/Tokyo:20180324T190000
+SUMMARY:【前原祭〜成人+5〜】
+DESCRIPTION:TICKET: 2000 (DRINK代別)\n\n裸族／TheAlternativeLove／S
+ UPER DISTORTION／ぐうたらマジック／BLUESAUDIO／hansuu／perfor
+ mer:\n\n[前原を知らない方へ]はじめまして。the front field
+ こと前原と申します。この度3月24日に私の自主企画を
+ させていただくこととなりました。この日は私が現在
+ 参加しているバンド6組のみによるイベントという、前
+ 原祭な1日になります。が、「前原ってだれ？」な方で
+ も気軽に参加していただけるイベントでもあると自負
+ しております。グランジ/ブルース/直球ギターロック/
+ 捻くれた歌モノなど、どのバンドも違った個性を持ち
+ バラエティ豊富。決して飽きることのないイベントを
+ お約束します。主催者の疲労によって場の空気は変わ
+ っていき、最終的にはそれなりにカオスな空間が出来
+ 上がることが予想されます。そんなムードだけでもた
+ のしんでいただければ幸いです。ペパーランドでお待
+ ちしております。\n[前原を知っている方へ]冷やかしで
+ もなんでもいいので遊びに来てください！！！！！お
+ ねがいします！！！！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-03-24-1830/
+END:VEVENT
+END:VCALENDAR

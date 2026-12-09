@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ua10v54fm8cvcmc3i28uk7urg0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250921T163000
+DTEND;TZID=Asia/Tokyo:20250921T170000
+SUMMARY:【defspiral tour 2025 “Nyx Nite fall:Eclipse”】
+DESCRIPTION:TICKET: 6000/6500(DRINK代別)\n\ndefspiral\n\n一般発売
+ 日 2025年6月28日(土)10:00\n\nhttps://eplus.jp/defspiral/\n\n企画/
+ 制作：defspiral/PLEDGE\n\nチケットに関する問い合わせ：
+ サイレン・エンタープライズ 03-3447-8822
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-09-21-1630/
+END:VEVENT
+END:VCALENDAR

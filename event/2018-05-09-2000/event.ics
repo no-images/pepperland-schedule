@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:839E0502-24BF-4F28-80FC-B01AFDC3D955@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180509T200000
+DTEND;TZID=Asia/Tokyo:20180509T200000
+SUMMARY:【太鼓部 ☆参加自由☆】
+DESCRIPTION:TICKET: Drink代のみ\n\n今年もやります、太鼓部
+ ！\n\nPEPPERLAND部活動「太鼓部」とは、スティック２本
+ でシンプルなリズムを叩いて楽しむサークルです！\n\n
+ http://youtu.be/r7kQ1sko74M/\n\nこのYouTubeのようなライヴを自
+ 分でもやってみたくなり、皆と一緒にチャレンジしよ
+ うと思い、太鼓部を立ち上げました。\n\n昨年の年末ラ
+ イブでは、太鼓部部員＋お客様で会場を盛り上げまし
+ た！\n\n月１〜２回練習して、今年もペパーランドの年
+ 末ライブ出演を目指します。\n\n部長 兼 講師に長谷川
+ 楽器の名物店員、博多竜太郎をお招きいたしました！\
+ n\n★練習参加も欠席も自由です！\n\n★ドラム未経験の
+ 方も大歓迎！\n\n皆で一緒に太鼓部を盛りあげましょう
+ ！\n\n参加費：１DRINKオーダー¥500＜BR>\n※アルコール類
+ はバーカウンターにて＋¥100かかります。\n\n※貸ステ
+ ィック有り
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-05-09-2000/
+END:VEVENT
+END:VCALENDAR

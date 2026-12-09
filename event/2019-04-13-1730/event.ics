@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FFB8F8AB-530D-459F-8A6D-5F57518359FE@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190413T173000
+DTEND;TZID=Asia/Tokyo:20190413T180000
+SUMMARY:【Boiler陸亀1st E.P RELEASE T0UR 2019『考えるな、赴け
+ ・・・！』ツアー】
+DESCRIPTION:TICKET: 2500／3000(DRINK代別)/e+\n\nBoiler陸亀／犬人
+ 間ニョンズ（京都）／炙りなタウン／Merry Donuts／andmore
+ \n\nメンバーが抜けたり、加わったり、バンドを続ける
+ 中で言ってしまえば「よくある」出来事の中、止まる
+ ことなく、辞めることなく自分達の力で進んだ結果、
+ 昨年\n香港で行われた『Hong Kong Asia Pacific Youth Band Sound C
+ ompetition2018』にて、見事優勝！だけではなくギューン
+ さんはベストヴォーカリスト賞、ショーンさんはベス
+ トベーシスト賞を獲得し、前代未聞の3タイトルを獲得
+ ！Boiler陸亀の魅力が国内だけでなく海外にまで届いた
+ のは嬉しい！香港に限らずもっともっと色んなところ
+ でキラキラした魅力を見せてくれる第一歩！そんな道
+ 半ばBoiler陸亀 史上最高傑作ついに完成!!3rd Mini Album\n『
+ 放牧』発売！そしてそのツアー！！見るっきゃないっ
+ しょ！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-04-13-1730/
+END:VEVENT
+END:VCALENDAR

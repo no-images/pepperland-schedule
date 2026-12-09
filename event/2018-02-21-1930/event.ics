@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E9837D60-723F-4F81-A08C-1D63B7E5273B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180221T193001
+DTEND;TZID=Asia/Tokyo:20180221T200001
+SUMMARY:【VISION!! - DAiKiRi - Octopoulpe - Digou / Japan Tour 2018】
+DESCRIPTION:TICKET: 1500 (DRINK代別)\n\nOctopoulpe (South Korea) ／Dig
+ ou (China) ／Daikiri (France) ／彼岸／モジュララ／human dogs
+ ／imagenos
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-02-21-1930/
+END:VEVENT
+END:VCALENDAR

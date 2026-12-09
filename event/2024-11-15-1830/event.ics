@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6thv8u7rqhsk1l1oo25p0lebo8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241115T183000
+DTEND;TZID=Asia/Tokyo:20241115T190000
+SUMMARY:【PEPPERLAND50周年企画“NOW!! Last Night of the Stone Age
+ ”】
+DESCRIPTION:TICKET: 3000(DRINK代別)\n\nLIVE :\n\nUntitled Band (Shun Ow
+ ada and friends)\n\nmember :\n\n大和田俊 / Shun Owada (electronics)
+ ／\n曽根裕 / Yutaka Sone (drums)／\n能勢伊勢雄 / Iseo Nose (Voi
+ ce)／\n村岡充 / Ju Muraoka (guitar)／\n木村匡孝 / Masataka Kimur
+ a (bass)／\n和山太郎 / Taro Wayama (guitar)／\n竹本法人 / Norih
+ ito Takemoto (guitar)／\ntelepathy with Bergium musicians
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-11-15-1830/
+END:VEVENT
+END:VCALENDAR

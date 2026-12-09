@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:01872B52-207E-480D-B852-D55C51CDE959@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20231011T200000
+DTEND;TZID=Asia/Tokyo:20231011T200000
+SUMMARY:【居酒屋はるこ - 喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\n仕事帰りに「
+ ふらッ！」っと寄ってDJさんも、バンドマンも、詩人
+ の方、何もしてない人でも、どんな方でも【雑談】が
+ できる、サロンとしてのペパーランドの喫茶営業に「
+ 居酒屋はるこ」が出店♪\n自家製おつまみと美味しい
+ お酒をご用意してお待ちしております♪\n\n毎週水曜日
+ 20:00から開店\n\nワンドリンクオーダー・軽食(サンドイ
+ ッチなど)あり\n\n(水曜日にライブ等イベントがあると
+ きは喫茶営業休み)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-10-11-2000/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:00D09DA6-99B3-4ABB-894A-99FA398A7531@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20130831T180000
+DTEND;TZID=Asia/Tokyo:20130831T230000
+SUMMARY:【Read Me Tonight】大島武士(詩人)／岩本文秀(創作
+ 朗読家)／モニ片岡／安納(謳歌)／へい太(詩人)／MACCOY
+ ／池上宣久(ゲスト・朗読詩人)／川原寝太郎(ゲスト・
+ 詩人)／岩村空太郎(ゲスト・朗読詩人)／アルハル／土
+ 岐幸司／kyarioka／越宗(OLD FLAG)／北牧涼輔(HASH NODE)／出
+ 演者多数\n｜\nOPEN 18:00予定\n¥1500-（＋1Drink¥500-）
+DESCRIPTION:大島武士(詩人)／岩本文秀(創作朗読家)／モニ
+ 片岡／安納(謳歌)／へい太(詩人)／MACCOY／池上宣久(ゲ
+ スト・朗読詩人)／川原寝太郎(ゲスト・詩人)／岩村空
+ 太郎(ゲスト・朗読詩人)／アルハル／土岐幸司／kyarioka
+ ／越宗(OLD FLAG)／北牧涼輔(HASH NODE)／出演者多数\n｜\nOPE
+ N 18:00予定\n¥1500-（＋1Drink¥500-）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-08-31-1800/
+END:VEVENT
+END:VCALENDAR

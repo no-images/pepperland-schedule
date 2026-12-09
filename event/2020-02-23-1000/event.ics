@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6656v0ocuabitn2lccc1o5fg68@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200223T100000
+DTEND;TZID=Asia/Tokyo:20200223T103000
+SUMMARY:【「A DAY IN THE AICHI 劇場版 さよならあいち」岡山
+ 上映会】
+DESCRIPTION:TICKET: 1800／2000 (DRINK別500)\n\n【内容】\n\nあの
+ 炎上したあいちトリエンナーレ2019で、静かに発表され
+ た\nあいち出身のAV監督・カンパニー松尾による身の回
+ りの記録と、\nあいちで出会った人々との対話がミッ
+ クスされた長編セルフドキュメンタリー。\n1日限りの
+ 岡山上映。５年ぶりにカンパニー松尾監督もやってき
+ ます！\n監督の故郷「あいち」をやさしく見つめた今
+ 作は、わが町の文化を考えるテキストにもな\nりうる
+ 作品です。\n\n※本編３時間２０分、途中休憩を挟んで
+ の上映となります\n\n※上映終了後、カンパニー松尾監
+ 督のトークあり\n\nチケット予約・問い合わせ\n\n夜の
+ 編集室　yoruhen@gmail.com\n\ntwitter ＠yoru_hen
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-02-23-1000/
+END:VEVENT
+END:VCALENDAR

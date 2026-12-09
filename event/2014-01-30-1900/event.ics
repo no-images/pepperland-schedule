@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:87F12A46-01F5-4FF1-93C0-C2314019548A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140130T190000
+DTEND;TZID=Asia/Tokyo:20140130T193000
+SUMMARY:【SOUND HOLI】<font color="#ff0000">★出演者募集中!!</fo
+ nt>
+DESCRIPTION:TICKET: ¥1000-（＋1Drink¥500-）\n\n3color heads／田邊
+ 裕樹／dayzer0／まびき団／武田充貴／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-01-30-1900/
+END:VEVENT
+END:VCALENDAR

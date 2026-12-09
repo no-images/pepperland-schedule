@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7DC54D60-CDEB-4DA4-8382-FEA616366497@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161002T180000
+DTEND;TZID=Asia/Tokyo:20161002T183000
+SUMMARY:【セプテンバーミーミニアルバム「絶対的未来
+ 奇譚」リリースツアーCRセプテンバーミー〜にゅーわ
+ ーるどおーだー〜】
+DESCRIPTION:TICKET: ￥2500-（＋1Drink¥500-）Ｌコード：63226／e
+ +\n\nセプテンバーミー／CRAZY VODKA TONIC\n\nhoshiotoが主催す
+ るライブイベント「oto note」の16回目として「セプテン
+ バーミー」と「CRAZY VODKA TONIC」のツーマンライブを開
+ 催します！新作「絶対的未来奇譚」のリリースツアー
+ を行うセプテンバーミーが岡山では地元CRAZY VODKA TONIC
+ とのツーマンライブというロングステージを見せてく
+ れる。去年の7月に感覚ピエロとココロオークションと
+ この2組とのイベントではソールドアウトし、とんでも
+ ない盛り上がりを見せただけにこの日はまた凄い事に
+ なりそうです！今、見るべき2組のガチンコのツーマン
+ ライブを是非目撃ください！hoshioto/藤井
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-10-02-1800/
+END:VEVENT
+END:VCALENDAR

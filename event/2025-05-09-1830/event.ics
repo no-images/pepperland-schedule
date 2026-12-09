@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:nj3mscqq42hr4e54ch3hep8glg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250509T183000
+DTEND;TZID=Asia/Tokyo:20250509T190000
+SUMMARY:【 『世界の港町』\nUŽ JSME DOMA 結成40周年記念ジ
+ ャパンツアー2025】
+DESCRIPTION:TICKET: 2500/3000(DRINK代別) ※学生は学生証の提示
+ で¥1000割引あり\n\nUŽ JSME DOMA (チェコ共和国)\n駅前旅館
+ ／\nFICUS LOT／\nKETCH\n\nかつてのチェコスロバキア時代か
+ ら活動を続けるチェコ共和国のリビングレジェンド、
+ アヴァンでパンクなオルタナティブロックバンドUŽ JSM
+ E DOMAが結成40周年を記念したジャパンツアーで再び！
+ レコメン系とも評されるそのサウンドは、プログレッ
+ シブなアンサンブルがパンクの熱量で爆発し、シンフ
+ ォニックで叙情的なムードを纏った唯一無二の世界観
+ を展開。そして愛嬌溢れまくるメンバーたちの佇まい
+ もひっくるめ、一度そのステージを見た者はすっかり
+ 魅了され忘れられなくなること必至。また、アメリカ
+ ンアヴァンギャルドの金字塔The Residentsとの親交や、ア
+ ートワーク監修メンバーとして参加しているチェコの
+ 美術家Martin Velíšekによるアルバムジャケットやステー
+ ジ衣装まで徹底されたビジョンにも彼らの理念が表れ
+ ている。今尚世界各地をツアーし続ける百戦錬磨のキ
+ ュートなおじさん達をお見逃しなく！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-05-09-1830/
+END:VEVENT
+END:VCALENDAR

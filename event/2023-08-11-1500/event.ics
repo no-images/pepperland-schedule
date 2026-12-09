@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:tjr4lckgpc0ehjn9fc8nvv45c4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230811T150000
+DTEND;TZID=Asia/Tokyo:20230811T153000
+SUMMARY:【YAMAMOTO SONIC 2023～男とは何ぞや？～& vIEW pOINT『R
+ EF∞rain』release tour】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n閃光玉／The7inch's／トキ
+ コウジバンド／オッス！オラ！和人！／Aurora Black／ア
+ シードテラー／DrainDust／SUFK／VANCO-HENDERSONS
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-08-11-1500/
+END:VEVENT
+END:VCALENDAR

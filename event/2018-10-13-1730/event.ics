@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3C2DF86F-0BE2-42F2-B414-0F4F2296A2D6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181013T173000
+DTEND;TZID=Asia/Tokyo:20181013T180000
+SUMMARY:【リアクション ザ ブッタ Tour2018@岡山PEPPERLAND】
+DESCRIPTION:TICKET: 2700(DRINK代別)　未就学児入場不可\n\nリ
+ アクション ザ ブッタ／SUNNY CAR WASH／CRAZY VODKA TONIC／alco
+ tt\n\n◆CNプレイガイド抽選\n\n2018年8月11日（土）15:00〜2
+ 018年8月15日（水）23:59\n\n※抽選受付となります。\n\n◆
+ Yahoo!チケット抽選先行\n\n2018年8月16日（木）15:00〜2018
+ 年8月20日（月）23:59\n\n※抽選受付となります。\n\n◆イ
+ ープラス抽選先行\n\n2018年8月16日（木）15:00〜2018年8月2
+ 1日（火）23:59\n\n※抽選受付となります。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-10-13-1730/
+END:VEVENT
+END:VCALENDAR

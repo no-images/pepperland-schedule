@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9156CABA-48D6-4E3A-B38D-83A881B79F28@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140704T230000
+DTEND;TZID=Asia/Tokyo:20140704T230000
+SUMMARY:【SUMMER OF DREAMS 】
+DESCRIPTION:TICKET: ¥2500-／¥3000-（＋1Drink¥500-）\n\n『GUEST DJ
+ 』DJ TANKO／K.U.D.O (MAJOR FORCE)／DJ NAOROCK(THE CREAMS/SZC RECORDS)\
+ n\nFVK zippers／SHINGO／fxjxtx\n\nチケット取扱い店\n\nFVK  http
+ ://fastverykef.com/\n\nBLOCK BASTA  http://blockbasta.blog107.fc2.com/\n\
+ nジュライフォースの7/4、ペパーランドで夏の夢気分を
+ 感じれるNEW PARTYを始めちゃいます！今回のゲストは日
+ 本初のHIPHOPレーベル【MAJOR FORCE】の創立者で、スチャ
+ ダラパーやECDなどを世に輩出しマイケルジャクソン公
+ 式リミックスアルバムなどを手掛け、自身も元プラス
+ ティックスのメンバーとバンドを組んでいた経歴もあ
+ るK.U.D.O氏。NYに渡米した際に出会ったHIPHOPで様々なイ
+ ベントやリミックスを手掛け、関西のHIPHOPのドンであ
+ り今もなお全国で「HIPHOPは感覚」という証言の元、ク
+ リエイティブに活動しているDJ TANKO 。大阪ファッショ
+ ン界の女番長でもありTHE SLITS\,ESGを匂わせるバンドTHE C
+ REAMSのドラマーでもありDJでは、NEW WAVEからELECTRONICA\,HIP
+ HOPとハイブリッドなプレイで、場所や人を問わず唯一
+ 無二の空間を作り出すDJ NAOROCK。そして岡山のストリー
+ トカルチャーでは欠かせないFVK zippers\,SHINGO\,fxjxtxの3組
+ です！音楽に左右されない空間とボーダーレスなサウ
+ ンドを味わいにゼヒお越しください〜！(アヤカ)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-07-04-2300/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:36B29714-EDBD-4D7A-9DCE-417AE827FEE5@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160302T111100
+DTEND;TZID=Asia/Tokyo:20160302T111100
+SUMMARY:【LET IT BE】<font color="#ff0000">★出演者募集中!!</fon
+ t>
+DESCRIPTION:TICKET: ¥未定（＋1Drink¥500-）\n\nBizarre Lives／Rros
+ eCeravy/Celine／Electric　BananaMoon／U.M／加治昇一郎／
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-03-02-1111/
+END:VEVENT
+END:VCALENDAR

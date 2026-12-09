@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B70A237B-8AF9-4A90-9036-2A1A8790418A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190708T190000
+DTEND;TZID=Asia/Tokyo:20190708T193000
+SUMMARY:【GEZAN 「Silence Will Speak 」Release Party ドロップオ
+ フ100】
+DESCRIPTION:TICKET: 2500／3000(DRINK代別)\n\nGEZAN／Tillewing／LEARN
+ ERS／やっほー\n\nチケット問合せ\n\nペパーランド 086-253
+ -9758\n\nやっほー　yahhooooo.japan@gmail.com\n\n大阪産From東京
+ 、オルタナティブロックバンド！GEZANが新譜「Silence Wil
+ l Speak 」をひっさげやってくる！「全感覚祭」という
+ 野外フェスを行い、国内外の様々なアーティストを紹
+ 介するレーベル・十三月の甲虫を主催。これまでに四
+ 枚のフルアルバムをリリース。またスプリットとしてL
+ OSTAGEや踊ってばかりの国、テニスコーツ などクロスオ
+ ーバーな動きを展開。そして岡山に初めてやってくるL
+ EARNERS！モデルとして活動しシンガーとしても活躍する
+ 紗羅マリーさん、CHIE ＆ THE WOLF BAITSでも活動するCHIEさ
+ んに、CUBISMO GRAFICO FIVE、riddim saunterなどで活動するチャ
+ ーベさん、HAMAのお二人、KONKOSの太一さん！！そして岡
+ 山からはTILL EWINGに、ロンリーのドラムで活動しロード
+ トリップレコーズ主宰、今回のイベント主催のやっほ
+ ー！売り切れ必死！見逃すな！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-07-08-1900/
+END:VEVENT
+END:VCALENDAR

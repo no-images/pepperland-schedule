@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:cgrjecr6chj66b9g61i6cb9k6gsjcb9p6gp66b9j70s32e9g68q3epb16c@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260314T163000
+DTEND;TZID=Asia/Tokyo:20260314T165000
+SUMMARY:【risoluto presents Opera vol.7】
+DESCRIPTION:TICKET: 前売¥2900/当日¥3400(DRINK代別)\n\n独楽樹
+ ハル／白〆SNEA'K／TPガールズ／neomelty／きみねむ。／ris
+ oluto
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-03-14-1630/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:flcjr9ltt0bbiidducuf68qugo@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251229T163000
+DTEND;TZID=Asia/Tokyo:20251229T170000
+SUMMARY:【51th Anniversary 2025 - 2026 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n岡山を拠点に頑張って
+ いるバンドの為のイベントですが県内外問わず、初ラ
+ イブ、一回限りのバンド、どんなアーティストでも参
+ 加できます。社会人になってブランクがある方、コピ
+ ーバンドで出演したい方も気軽に出演していただきた
+ いです。今年1年の総決算、新年度へのステップとして
+ 奮ってご参加下さい。 http://www.pepperland.net/final.html\n\n
+ 【現在の出演予定（アーティストの出演予定の日にち
+ が移動や変更などあるかもしれません）】\n\n17:00岡茂
+ 毅\n\n17:30タニユウキ＆ボルキャニックス\n\n18:00BELCH\n\n1
+ 8:30爆奏天使\n\n19:00岡村なお\n\n19:30Freiadler\n\n20:00Sweet Chi
+ cken★\n\n20:30良ロ病-YOROSiCK-\n\n21:00ウチダユキトモ\n\n21:3
+ 0猫だましい\n\n22:00KOKI\n\n22:30See Emily Play\n\n23:00subways\n\n2
+ 3:30かちゃ\n\n24:00Schau-Essen
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-12-29-1630/
+END:VEVENT
+END:VCALENDAR

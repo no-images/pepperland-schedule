@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:gjj3flbvc0kbsajhfhumbq8v4s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200323T190000
+DTEND;TZID=Asia/Tokyo:20200323T193000
+SUMMARY:公演中止-【PARIS on the City！いろいろめぐるちゃ
+ んツアー2020】
+DESCRIPTION:TICKET: 1700(DRINK代別)\n\nPARIS on the City！／ぐうた
+ らマジック／and more\n\nチケットの事前予約は\nPARIS.onthe
+ city@gmail.comへ下記事項を記入の上メールをお願いしま
+ す。\n\n■お名前（フルネームカタカナ）\n\n■枚数\n\n
+ ■希望の公演日程（ツアー他会場の事前予約も受け付
+ けております！）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-03-23-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B4DCE0DA-7527-4541-B4E3-676802A1BA21@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20211114T163000
+DTEND;TZID=Asia/Tokyo:20211114T170000
+SUMMARY:【Ex-VISION 轟音爆音祭】
+DESCRIPTION:TICKET: 1400(DRINK代別) 入場問診票\n\n能勢遊神／d
+ ios del mal／IllIllIllill／彼岸／Little lamp light／Holy Piss\n\n
+ 入場など、ライブハウスでのお客様の流れ\n\n入場する
+ までに時間がかかりますので予め読んでいただけると
+ スムーズになりますのでご協力ください。\n\nhttp://www.p
+ epperland.net/COVID.html\n上記URLのコロナウイルス対策を実
+ 施しております。\n来場されるお客様、出演者の皆様
+ は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-11-14-1630/
+END:VEVENT
+END:VCALENDAR

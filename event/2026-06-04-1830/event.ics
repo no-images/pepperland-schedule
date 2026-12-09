@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:01FCF00C-5FE7-4B7A-9622-9DB97A2C8E1C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260604T183000
+DTEND;TZID=Asia/Tokyo:20260604T190000
+SUMMARY:【世界の港町】
+DESCRIPTION:TICKET: 2500(DRINK代別) 学割¥1\,000引 ※要学生証\n
+ \nKuthi Jin (Italy)／\nDilian (Mexico / USA)／\nT.CONTSU (MIZO\, CER\, 
+ temple ATS)／\nFever (of 8-bit fanclub\, SHIT BLIZZARD)／\nクラタカ
+ ナデ (of Human Dogs\, possession)／\nMIND's CRUISER (of KETCH\, BOMB K
+ ETCH)／\nand more!?\n\nKuthi Jin\n\nイタリア出身のアーティス
+ トであり、実験的ダンスミュージックとノイズを横断
+ するコレクティブ"CLAM"の創設者。CLAMは音楽レーベルに
+ とどまらず、空間・身体・音の関係性を探るインスタ
+ レーションや即興的パフォーマンス、集団的創作を横
+ 断する実装として展開されている。ローテックな音響
+ 、崩れたリズム、偶然性や不条理を内包した表現を通
+ じて、知覚や身体感覚をひらく「体験としての音楽」
+ を提示する。\n\nDilian\n\n音を構築するのではなく、歪
+ ませ、解体し、再配置することで生成するプロデュー
+ サー。ノイズや微細な音響操作、断片化されたリズム
+ が重なり合い、論理を逸脱したサウンドスケープを立
+ ち上げる。ビートと非ビート、音と空白のあいだを往
+ 復するその構造は、クラブ的な時間感覚を解体し、職
+ 取そのものを更新する。NYCとブリュッセルを拠点に、I
+ nternational Winners (IW) Collectiveの中核として、ヨーロッパ
+ 各地のフェスティバルや美術館でのパフォーマンスを
+ 展開するほか、映像作品や他アーティストへの楽曲提
+ 供も行う。\n\nT.CONTSU\n\n伝説的ヒップホップ集団「Temple
+ ATS」の結成初期より、「降神」や「志人」の音とビジ
+ ュアルを支え続けてきた鬼才・戸田真樹の現在進行形
+ 。クリエイティブユニット「t.conts」の核として、T.CONT
+ SUやもんごういか等の変名を通過した先にある、さら
+ に深く鋭く研ぎ澄まされた音響空間を構築。アブスト
+ ラクト、ドープビート、アンビエントを完全に融解さ
+ せ、フロアの意識をハックする。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-06-04-1830/
+END:VEVENT
+END:VCALENDAR

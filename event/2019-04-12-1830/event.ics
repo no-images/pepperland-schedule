@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:88146DA0-B656-4FBD-94D9-24EF96F3247E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190412T183000
+DTEND;TZID=Asia/Tokyo:20190412T190000
+SUMMARY:【SEXXXX CD発売ツアー Insane  '92 】
+DESCRIPTION:TICKET: 4000(1DRINK 600別)／e+\n\nSEXXXX／EAST BELL\n\n毎
+ 年LADIES ROOMのジョージさんが自身のソロ我孫子神音会
+ でツアーでペパーランドにやってこられていますが、
+ 今回はなんとSEXXXXでやってこられます！！そのメンバ
+ ーは以下に紹介しますが、その面々の豪華さたるや！
+ ！Vo&Ba.GEORGE [LADIES ROOM]\nGu.白田一秀 [ex.PRESENCE〜ex.GRAND SL
+ AM]\nKey.DIE [hide with Spread Beaver]\nDr.HIMAWARI [ex.SEX MACHINEGUNS]\
+ nという豪華なメンツ！岡山発ライブとなるこのライブ
+ ！そして対バンは岡山よりも県外で活動することが多
+ いような気がする地元バンドEASTBELL！我孫子神音会の
+ ツアーもずっと支え続け、岡山内外に限らずいろんな
+ バンドのOAを努め続けているバンド！見逃すべからず!!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-04-12-1830/
+END:VEVENT
+END:VCALENDAR

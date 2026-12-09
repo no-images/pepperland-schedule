@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:fi6obcufcq1anthfbjmbrgfhqk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191225T190000
+DTEND;TZID=Asia/Tokyo:20191225T193000
+SUMMARY:【『世界の港町』 2019 FINAL!!\n「Acid Mothers Temple & T
+ he Melting Paraiso U.F.O.  Western Japan Tour 2019」】
+DESCRIPTION:TICKET: 2500 / 3000(DRINK別)\n\nAcid Mothers Temple & The Me
+ lting Paraiso U.F.O.／ラフレシア／MANISDRON (of THE NOUP)／BOMB K
+ ETCH\n\n【世界的サイケデリックの権化、Acid Mothers Temple
+ が再び‼】\nリズム隊の若返りや新ボーカリストの加
+ 入を経て現編成で2年目、盟友にして米サイケ界の重鎮
+ Kinskiとの国内ツアーに始まり、豪州、北米、グラスト
+ ンベリーフェスを含む英国、インドから欧州、そして
+ 南米まで、今年も世界中を駆け抜けた我らがAcid Mothers 
+ Temple！そんな正真正銘の実戦部隊であるAMTが1年の総決
+ 算とする恒例の年末西日本行脚、その最終地が今年も
+ 岡山となり、『世界の港町』に再び降臨する！昨年は
+ ギター火あぶりまで炸裂し正に劫火の如く燃え上がっ
+ た狂熱のステージ、今回はどうなる！！！HawkwinkdやGong
+ 等のレジェンド達と並び「宇宙で最もスペーシーなバ
+ ンド 10選」に選出されるなど、世界が平伏す極彩色の
+ 剛腕サイケデリックサウンドをお見逃しなく！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-12-25-1900/
+END:VEVENT
+END:VCALENDAR

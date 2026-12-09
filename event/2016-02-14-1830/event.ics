@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3A56FF04-A2AC-4756-AD51-9F81D65AC38A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160214T183000
+DTEND;TZID=Asia/Tokyo:20160214T190000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: ¥2000-／¥2200-（＋1Drink¥500-）\n\n田中恵
+ 一(E.Guitar)&赤田晃一(Sax)ユニット+岩本象一(E.Guitar\,Percus
+ sion)／岸本寿男 ユニット [岸本寿男(尺八) 熱田昭夫(Clar
+ inet) 松本加代子(Piano) 荒木博司(Guitar) ]／Sensaround（セン
+ サラウンド）ゲスト金子泰子\n\nエレクトロニクスと生
+ 楽器がミックスしたSensaround（fromオーストラリア、ス
+ コットランド)と岡山のミュージシャンによる、即興や
+ 和楽器も楽しめる貴重な一夜限りのプログラムを是非
+ お聴きください！以下Sensaroundメンバーのプロフィール
+  。\n・Alister Spence アリスター・スペンス (Sydney\, Australi
+ a) Fender Rhodes\nsamples\,Pedals\n・Raymond MacDonald レイモンド
+ ・マクドナルド(Scotland\,UK) Alto + SopranoSaxophone\n・Shoeb Ahm
+ ad ショアップ・アフマッド(Canberra \, Australia) Boss SP-202 +
+  SP-303\,Pedals
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-02-14-1830/
+END:VEVENT
+END:VCALENDAR

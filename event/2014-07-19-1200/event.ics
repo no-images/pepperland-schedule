@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7BB90AC8-CAFB-4581-8F9D-D770E02E7772@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140719T120000
+DTEND;TZID=Asia/Tokyo:20140719T123000
+SUMMARY:【OSAMU YOKOYAMA MEMORIAL PARTY】
+DESCRIPTION:TICKET: ¥1500（＋1Drink¥500-）\n\n青木泰憲バンド
+ ／AGGS／アマガミ／aaps／駅前旅館／OLDFLAG／かちどきラ
+ ラバイズ／金井省悟／ケッチ／逆走ランニング／黒瀬
+ 尚彦／壊れたホテル／CONFUSION／JELY SLONE／タニユウキ／
+ D×D×D／トキコウジ／長田／NOTHING FACE FROM COLOMBIA／NOUP／
+ 能勢慶子／BROKEN HEARTS CLUB BAND／holeman／マビキ団／MIRROR 
+ LAKES／モリコー／MOLMOPULG／よいどれクラゲ／LUZHIN／冷
+ 凍人間／Rose Selavy/Celine／ロンリー\n\n横山 修・2013年12
+ 月18日急逝。\n\nバンド屋、モスキートンズ、河原龍峰
+ 楽団、モストン、TESTPATERN PRUJECTION、マビキ団、モスバ
+ ンド等々で其の都度圧倒的なパフォーマンスを披露し
+ た激烈GUITERISTが唐突にその半世紀の生涯を閉じた。彼
+ のステージングに居合わせることはもう出来ない。彼
+ の音を身体に浴びることももう出来ない。しかし彼が
+ その生き様の中で我々に残して来たた音を今も感じ続
+ けることは出来るのだと信じている。\n\n2014年７月19日
+ 。この日は我々が浴びて来た彼の音を確かめ直し、更
+ に今の先にある場へと前へ前へ進み続けるための宴だ
+ 。皆…集まって欲しい！\n\n※当日は…マビキ団房備品
+ のビールサーバーを持ち込んでの生BEER宴会！また、団
+ 房にストックしていた小物類を￥10均　￥100均　等で
+ 大放出の予定。それに…「ビール少年」を収録したシ
+ ングルCD「B-BOYS」と「ビール少年Tシャツ」も販売予定
+ ！！皆…集まって欲しい！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-07-19-1200/
+END:VEVENT
+END:VCALENDAR

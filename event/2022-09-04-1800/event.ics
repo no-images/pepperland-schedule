@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7C8C30F7-090A-4DB7-9049-EFB60470A1A7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220904T180000
+DTEND;TZID=Asia/Tokyo:20220904T183000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 1900(DRINK代別) 入場問診票\n\ndatkids(東京)
+ ／murmur／後藤さとみ(高松)／Electric Bananamoon／and more...\n
+ \n入場など、ライブハウスでのお客様の流れ\n\n入場す
+ るまでに時間がかかりますので予め読んでいただける
+ とスムーズになりますのでご協力ください。\n\nhttp://ww
+ w.pepperland.net/COVID.html\n上記URLのコロナウイルス対策を
+ 実施しております。\n来場されるお客様、出演者の皆
+ 様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-09-04-1800/
+END:VEVENT
+END:VCALENDAR

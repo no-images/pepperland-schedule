@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:70B85CAE-081F-4972-AF1D-216F9D4F1704@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150909T183000
+DTEND;TZID=Asia/Tokyo:20150909T190000
+SUMMARY:【Gargoyle映像作品 MV集 『龍の銃が死の影を結ぶ
+ 』 発売記念ツアー【髑髏龍】】
+DESCRIPTION:TICKET: ¥4000-／¥4500-（＋1Drink¥500-） Lコード：6
+ 9687\n\nGargoyle\n\n【Lコード：69687 / FC優先】\n入場順：①F
+ C優先→②ローソンチケット／チケット発売日：2015年7
+ 月26日（日）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-09-09-1830/
+END:VEVENT
+END:VCALENDAR

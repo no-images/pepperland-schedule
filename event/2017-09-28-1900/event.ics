@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B060DCF5-623A-4C25-A963-C6DB6729C179@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170928T190000
+DTEND;TZID=Asia/Tokyo:20170928T193000
+SUMMARY:【VISION!!!】
+DESCRIPTION:TICKET: 2000/2500(DRINK代別)\n\n山本精一／imagenos／h
+ oleman／木村匡孝／壊れたホテル／Takafumi Okada／Cats in a b
+ owl／彼岸\n\nBOREDOMS\,羅針盤\,想い出波止場など様々なバ
+ ンド、ユニットに在籍し、日本の人力トランスバンドR
+ OVOやPARAなど、いずれも日本のみならず世界的に評価を
+ 得ている。アンダーグラウンドシーンのみならず活動
+ 続けるなか、映画音楽にも関わり、画家、写真家、作
+ 家など「表現」に関するものに様々な活躍をしている
+ 山本精一がペパーランドにやってきます！ペパーラン
+ ドには過去に何度もソロで来ていますがノイズライブ
+ は今回が初！ギター、PCなどを用いて放たれる圧倒的
+ な轟音の波を体験できるライブはまさに圧巻の一言！
+ 対バンもノイズを始め、山本さんの活動してきたバン
+ ドなどに少なからず影響を受け音楽を続けているバン
+ ドばかり！アーティストのライブを見れることはあっ
+ ても、同じライブを見れることは二度とない！この機
+ 会を見逃すことなかれ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-09-28-1900/
+END:VEVENT
+END:VCALENDAR

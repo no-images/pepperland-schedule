@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C6672410-2C68-43FA-B59F-0161938C6867@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180416T190001
+DTEND;TZID=Asia/Tokyo:20180416T193001
+SUMMARY:【VISION!!! Jessica Sligter JAPAN TOUR】
+DESCRIPTION:TICKET: 1500 (DRINK代別)\n\nJessica Sligter(Oslo/Berlin)／
+ 遊神／OSTRO／モジュララ／よろめき／山下昴之(short*shor
+ t)／Xanadu\n\nノルウェーのフリー~音響系レーベル"HUBRO"
+ からシンガー・JESSICA SLIGTERの2016年作がリリースされ、
+ シンガーでありながらバックの音楽の美しさ、多様的
+ に変化していくさまはただの実験音楽だとか、アンビ
+ エントだとか言葉では表せない。夏に新しい音源をリ
+ リースする予定もあるのだとか。音源の美しさもさる
+ ことながら、体験でしか経験できないものもあり、ラ
+ イブが今から楽しみです。地元岡山のアーティストもP
+ OP、ROCK、DRONE、シューゲイズなど多種多様。見逃すべ
+ からず。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-04-16-1900/
+END:VEVENT
+END:VCALENDAR

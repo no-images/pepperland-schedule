@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8FAFAF9B-75F3-4077-8A39-FFCB6220E085@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131124T173000
+DTEND;TZID=Asia/Tokyo:20131124T180000
+SUMMARY:【穴あな企画&レコ発『同じ穴のムジナ』】
+DESCRIPTION:TICKET: ¥1000-（＋1Drink¥500-）\n\n穴あな／レトロ
+ カラーコレクション(香川)／冷凍人間／REAL FANTASY／allig
+ ator 13 foot／水色 on the sun／think about／FICUS LOT\n\nはじめ
+ まして、穴あなです。歌謡的なメロディーと浮遊感の
+ あるクセになる音楽をコンセプトに、岡山を中心に活
+ 動しています。この度、友達がいなさ過ぎるという悲
+ しい理由で今までできなかった穴あな初企画ライブ「
+ 同じ穴のムジナ」を企画させていただく運びとなりま
+ した！今回は、香川県より繊細なメロディと圧巻のラ
+ イブパフォーマンスで勢力的に活動中の3ピースギター
+ ロックバンド、レトロカラーコレクションを迎え、岡
+ 山からは新進気鋭の3ピース、alligator13 footをはじめ、
+ 勢いのある地元バンドに集まっていただくことができ
+ ました。また、僭越ながらこの日に穴あな3つ目となる
+ ６曲入り音源「考える穴」をリリース予定です！11月24
+ 日はぜひPEPPERLANDでみんなで、憂鬱な月曜日を迎えまし
+ ょう。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-11-24-1730/
+END:VEVENT
+END:VCALENDAR

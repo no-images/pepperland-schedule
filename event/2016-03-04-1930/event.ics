@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:775DB772-DF5F-4481-93A7-BD8D7D90D643@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160304T193000
+DTEND;TZID=Asia/Tokyo:20160304T200000
+SUMMARY:【holeman presents宇宙旅行】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nholeman／馬車馬(
+ 大阪)／賢いユリシリーズ(京都)／Supersize me(京都)／ロ
+ ンリー／井上調／and more\n\nholeman企画「宇宙旅行」今回
+ の出演者は、\n大阪からは脳天をブチ抜くアンダーグ
+ ラウンドハードサイケデュオ【馬車馬】鬱も吹き飛ば
+ します。\n京都からはノスタルジックな感触と、変化
+ を楽しみその先に進む眩しさが同居する【賢いユリシ
+ ーズ】彼らの演奏で生まれる優しく不思議な空間を是
+ 非体験してほしいです。\n同じく京都から謎多きドロ
+ ーンシューゲイザー【Supersize me】僕は今回初めて観る
+ のですが音源を聴いた印象は、幾つもの光が連なり重
+ なった生命の始まりを感じさせる心地良い音の波に包
+ まれる感覚が好きです。\n岡山からはみんな大好き！
+ ロンリーと僕たちholemanで迎えます。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-03-04-1930/
+END:VEVENT
+END:VCALENDAR

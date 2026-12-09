@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:om8bl71fskgkse16qp2kkjdkog@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170722T180000
+DTEND;TZID=Asia/Tokyo:20170722T183000
+SUMMARY:【STRIKE THREE!presents!!  - BRITISH BEAT MOVEMENT】
+DESCRIPTION:TICKET: 2000-／2500-（+1Drink¥500-）\n\nSTRIKE THREE!／T
+ he Mayflowers（京都)／cats in a bowl／micro giant／aaps／マッシ
+ ュ星川\n\nSTRIKE THREE!がお送りする\n"British Beat Movement"\n
+ 今回のゲストは...\n海外公演も精力的に行い、5度のUK
+ ツアー、ロサンゼルスツアーも敢行したブリティッシ
+ ュロックのスピリッツを継承した21世紀型ロックバン
+ ド"The Mayflowers"をお迎えします。\n今まで７枚のオリジ
+ ナルアルバム、海外より多数のコンピレーションアル
+ バムをリリース。\n新ギタリスト加入後3本目のライブ
+ が岡山で実現です。本格的なブリティッシュロックを
+ 体感できる夜になります。\n岡山からは、strike three！
+ 、aaps、マッシュ星川、MICROGIANT、cats in a bowlが参戦！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-07-22-1800/
+END:VEVENT
+END:VCALENDAR

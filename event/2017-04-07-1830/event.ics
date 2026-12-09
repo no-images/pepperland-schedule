@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9C563CE3-E1D0-43E9-B220-3CF4A6681208@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170407T183000
+DTEND;TZID=Asia/Tokyo:20170407T190000
+SUMMARY:【MADBEAVERS 2017 TOUR #2】
+DESCRIPTION:TICKET: 4500-／5000-（＋1Drink¥500-） e+\n\nMADBEAVERS\n
+ \n1998年、KIYOSHIのソロ活動としてKIYOSHI、JOE、CHIROLYNの三
+ 人でライブ活動を行ったのがバンドの始まりである。
+ この時はKIYOSHI'S MAD BEAVERSという名義で、主にKIYOSHI の
+ ソロの楽曲を演奏。ライブは必ず失神者が出るかとい
+ う程に熱いものであった。その後、個々の活動が忙し
+ くなりこのバンドとしての活動は忘れ去られたかの様
+ に無くなってしまったのだが、2005年のmachineにて三名
+ が顔を合わせる事になる。そこで再び3人での活動をや
+ りたいという話になり、復活。しかし2007年9月、方向
+ 性の違いでCHIROLYNが脱退。以後はKIYOSHIとJOEの二人で活
+ 動を続けていたが、2008年4月にEBIが正式加入し現在の
+ メンバーとなる。名義をMADBEAVERSに変え、2008年12月にア
+ ルバム「You are my Black sunshine.」をリリースし、再スタ
+ ートを切る。EBIの加入により磨きがかかったソリッド
+ なサウンド、そしてメロディアスな曲。見る者全てを
+ 魅了し、聴く者の全ての感覚を麻痺させる。そんなラ
+ イブは他のバンドに類を見ない。完全にして完璧のス
+ リーピース。それがMADBEAVERSだ。\n\ne+でのチケットの購
+ 入
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-04-07-1830/
+END:VEVENT
+END:VCALENDAR

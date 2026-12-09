@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:474F3A84-D310-4458-A4A7-3BA6C27D6858@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220402T180000
+DTEND;TZID=Asia/Tokyo:20220402T183000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 1900(DRINK代別) 入場問診票\n\nハンパ天国(
+ 福岡)／dôkutsu／能勢慶子／FICUSLOT／イサオ＆アホン＄
+ ズ／モジュララ\n\n入場など、ライブハウスでのお客様
+ の流れ\n\n入場するまでに時間がかかりますので予め読
+ んでいただけるとスムーズになりますのでご協力くだ
+ さい。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナ
+ ウイルス対策を実施しております。\n来場されるお客
+ 様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-04-02-1800/
+END:VEVENT
+END:VCALENDAR

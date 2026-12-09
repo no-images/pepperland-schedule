@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:555FBC80-532D-4423-9B50-16CA4A7FA6AB@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20231209T170000
+DTEND;TZID=Asia/Tokyo:20231209T173000
+SUMMARY:【kirinonaka presents Vol.1 「氷が水になる」】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\ncold's／ficus lot／水色の
+ 恋（香川）／long tail soup（神戸）／ニューエキスポ（
+ 大阪）／サァディンヘッド（尾道）／kirinonaka
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-12-09-1700/
+END:VEVENT
+END:VCALENDAR

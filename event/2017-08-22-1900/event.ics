@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FE1027CA-E3C2-4E7E-9FC6-F8F0395751F1@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170822T190000
+DTEND;TZID=Asia/Tokyo:20170822T193000
+SUMMARY:【VISION!!!】
+DESCRIPTION:TICKET: 2000 (DRINK代別)\n\nドラビデオ／imagenos／
+ モジュララ／水色赤／木村匡孝／molmoplug／彼岸\n\n五月
+ にドラ★美保でやってきたドラビデオがやってきます
+ ！今回は復活したレーザーではなく、オリジナル新型L
+ EDマシーン＋モジュラーシンセというすごそうなこと
+ は伝わって来るけど、想像が全くつかない新システム
+ でやってきます！しかもDriftBoxシリーズという凶悪な
+ までに極太シンセを製作しているREONとの共同開発との
+ ことなので、想像を遥かに凌駕したシステムになるこ
+ とでしょう！様々なシステムを既存のまま使うのでは
+ なく、無いものは作り自分の表現できるものの限界ま
+ で改良していく。自分の道をひたすらに切り開いて進
+ んでいく数少ないアーティストです。岡山のアーティ
+ ストも個性のあるメンツばかり。絶対に損はさせない
+ 一日です！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-08-22-1900/
+END:VEVENT
+END:VCALENDAR

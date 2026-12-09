@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4BFEF2FF-F9F2-48AD-9FFF-35DBBB3D3355@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190208T183000
+DTEND;TZID=Asia/Tokyo:20190208T190000
+SUMMARY:【ネクライトーキー「ONE!」リリースツアー“オ
+ ーキートーキー!全国編”】
+DESCRIPTION:TICKET: 3000／3500(1DRINK 600別) Lコード：６３８８
+ ９／Pコード：132-239／e+(イープラス)\n\nネクライトーキ
+ ー / みるきーうぇい\n\nお問合せ\n\nYUMEBANCHI　夢番地(岡
+ 山)：086-231-3531   平日11:00〜19:00\n\nウェブサイト\n\nwww.yu
+ mebanchi.jp
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-02-08-1830/
+END:VEVENT
+END:VCALENDAR

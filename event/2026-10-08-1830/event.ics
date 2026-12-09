@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B0F8EBD4-77F6-40C7-8FA3-B7611523E0B9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20261008T183000
+DTEND;TZID=Asia/Tokyo:20261008T190000
+SUMMARY:【District Five JAPAN TOUR 2026】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nDistrict Five (Switzerland)\n\np
+ ossession\n\nDaily Charm\n\nももいろダイヤモンドΩ\n\nLila\n\nN
+ -style
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-10-08-1830/
+END:VEVENT
+END:VCALENDAR

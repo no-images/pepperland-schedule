@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:80qu9a894do682dehm1jtld1uk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200408T183000
+DTEND;TZID=Asia/Tokyo:20200408T190000
+SUMMARY:公演延期【BACK LIFT presents  So long Tour 2020】
+DESCRIPTION:TICKET: 前売：2\,800円/当日：3\,300円/ドリンク：
+ 600円\n\nBACK LIFT／AIRFLIP／MAKI\n\nチケット一般発売：2019
+ 年12月28日（土）10：00〜\n\nお問い合わせ:岡山ペパーラ
+ ンド 086-253-9758
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-04-08-1830/
+END:VEVENT
+END:VCALENDAR

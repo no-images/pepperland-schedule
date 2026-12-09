@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:12B1BF70-7FEF-47C7-A901-68BFDA6B46A9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220204T183000
+DTEND;TZID=Asia/Tokyo:20220204T190000
+SUMMARY:【吉田省吾詩朗読】
+DESCRIPTION:TICKET: DRINK代のみ\n\n参加自由\n\n入場など、ラ
+ イブハウスでのお客様の流れ\n入場するまでに時間が
+ かかりますので予め読んでいただけるとスムーズにな
+ りますのでご協力ください。\n\nhttp://www.pepperland.net/COVI
+ D.html\n上記URLのコロナウイルス対策を実施しておりま
+ す。\n来場されるお客様、出演者の皆様は予めご一読
+ ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-02-04-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:31A529EF-84CC-405D-A9EB-4BE46D61410F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171127T200000
+DTEND;TZID=Asia/Tokyo:20171127T200000
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: 1500-(DRINK代別)\n\n選曲者:石ヶ坪恭亮\n\n
+ 普段はライブ主体のペパーランドをラウンジとして使
+ 用。岡山市内で活躍するDJやバンドマンがLoungeDJとして
+ 時に曲解説をしてもらいながらディスクジョッキーと
+ して参加します！週末のド派手なイベントも良いです
+ がGoodMusicと美味しいお酒とおつまみつまみながら、そ
+ して楽しい話に花を咲かせて新たな音楽の発見とブル
+ ーにならないハッピーな月曜日を送りに来てください
+ ♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-11-27-2000/
+END:VEVENT
+END:VCALENDAR

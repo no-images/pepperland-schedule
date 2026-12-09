@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5s0mj7jslk8kmefufbaiufs9nr@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181110T190001
+DTEND;TZID=Asia/Tokyo:20181110T200001
+SUMMARY:【KONCOS~The Starry Night One Man Show~】
+DESCRIPTION:TICKET: 3000 with Live Rec CASSETTE TAPE(DRINK代別)\n\n■L
+ IVE KONCOS\n\n■DJ kawahara\,cherry\,FxJxTx\n\nTICKET\n\n■Web Shop\nht
+ tp://anoraks.thebase.in/\n\n■PEPPERLAND店頭\n\n11/10\n\n元Riddim Sau
+ nterの古川太一と佐藤寛のアパレルを通じて始まったKON
+ COSがついに巡り巡ってペパーランドでワンマンライブ
+ を行いますー！(祝)。2人KONCOS時代には、やったことな
+ いピアノと楽曲制作をしながらいきなり"旅するコンコ
+ ス〜みんなのまちとぼくらのおんがく〜"と題して全国
+ 47カ所カフェツアーを実行し、修行しまくった2人！そ
+ のツアーを終えて気づいた事は、やはり原点はライブ
+ ハウスだったと。そして同郷でありライブを観に来て
+ た現ドラマー紺野清志を誘い、今の3ピースバンドのKON
+ COSが産まれたのである。そこでも全国津々浦々と駆け
+ 回り、大なり小なりもジャンルも問わないライブハウ
+ スや対バンと共演し出会った人達の街で、昨年からワ
+ ンマンライブを行いKONCOSなりの恩返しをしている。今
+ 年ももう2ヶ月。今年何回KONCOSがペパーランドへ来ただ
+ ろう？今まで見てきた人達、対バンした岡山のバンド
+ マン達、DJで共演した人達、ぜひ修行し日々パワーア
+ ップしている仲間のKONCOSを見に来て欲しい！逢いにき
+ て〜！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-11-10-1900/
+END:VEVENT
+END:VCALENDAR

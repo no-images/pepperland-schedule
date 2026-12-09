@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:198FB860-9787-45FA-9CA0-321EF75BE575@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170109T180000
+DTEND;TZID=Asia/Tokyo:20170109T183000
+SUMMARY:【SOUNDHOLI】masami takashima & cowbells release tour 
+DESCRIPTION:TICKET: ￥1500−(＋1Drink￥500−)\n\nMasami Takashima(
+ 香川)／COWBELLS(香川・愛媛)／MANISDRON／cats in a bowl／THE JE
+ LLY SLONE／さんだるズ／かねこきわの
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-01-09-1800/
+END:VEVENT
+END:VCALENDAR

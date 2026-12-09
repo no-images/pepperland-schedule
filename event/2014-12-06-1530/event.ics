@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6267BA33-1516-48A8-AA89-809FEFB3E44E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141206T153000
+DTEND;TZID=Asia/Tokyo:20141206T160000
+SUMMARY:【MASTER VIBRATION】
+DESCRIPTION:TICKET: ￥2000-／¥2500-（＋1Drink¥500-）\n\nFIVE NO RI
+ SK／TILL EWING／HAIR MONEY KIDS／BACKWARD REGION／ATEOTO／shuly to 1
+ 04kz／ANNY／THE NOUP／THE DISASTER POINTS(大阪)／OOZE(大阪)／KiM
+ (京都)／STRONG BLOSSOM(大阪)／NOT BELIKESOMEONE(京都)\n\nDJ：ONO
+ (DIGDIG)／SHO-KI\n\n今年で5回目を迎るFIVE NO RISKの鉄平氏が
+ 主催となって岡山ペパーランドで行われるマスターバ
+ イブレーション！総勢13バンドのフルボリュームライ
+ ブ！毎年出演してくれているバンドもあり、今年初参
+ 加、初ペパー出演のバンドもあり、今年も豪華なバン
+ ドでお届けします！今を生き、活動し進化し続ける岡
+ 山、関西の現在進行系のライブバンド達を是非体感し
+ に来てください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-12-06-1530/
+END:VEVENT
+END:VCALENDAR

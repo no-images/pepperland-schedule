@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5bc7g5n7d4m886498v6lsj34ro@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251209T190000
+DTEND;TZID=Asia/Tokyo:20251209T193000
+SUMMARY:【Rama Amoebaニューアルバム“Dirty Jewelry”発売記
+ 念Tour】
+DESCRIPTION:TICKET: ADV¥5\,000- DAY¥5\,500-(DRINK代別)\n\nRama Amoeba
+ \n\nチケット：チケット：2025/10/4～発売！\n\nhttps://eplus.
+ jp/sf/detail/4409010001-P0030001
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-12-09-1900/
+END:VEVENT
+END:VCALENDAR

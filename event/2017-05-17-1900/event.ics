@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4D4D322E-F701-4EBE-B97D-DE2774F28CAB@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170517T190000
+DTEND;TZID=Asia/Tokyo:20170517T193000
+SUMMARY:【VISION!!!】
+DESCRIPTION:TICKET: ¥1800-（+1Drink¥500-）\n\nJOIX live! (plunk! Reco
+ rdings / Mannheim\, Germany)／altermap／imagenos／彼岸／マッシ
+ ュ☆星川／n-style／norimitsu moriyama\n\nimagenosプレゼンツ「
+ VISION!!!」海の向こうからイカしたサウンドを出すやつ
+ がやってくる！二夜連続スペシャル！とでも題してし
+ まいたくなるような奇跡の2daysです。5/16は9万年先から
+ やってくるスペーシーかつエレクトリックテクノポッ
+ プなdoctor robot！サウンドからはギーク臭がプンプンで
+ どこか懐かしい未来のサウンドです。迎え撃つは地球
+ の日本在中、モルモプラネッツよりの刺客molmoplug！5/17
+ はドイツからデジュリドゥ、シンセサイザーを用いて
+ ダークなディープテクノなサウンドを放つJOIX！20年以
+ 上の活動実績は、ベルリンのTresorやEvosonicのようなラ
+ ジオ局や、南ドイツの農村の森林で行われた "Harlequins 
+ Castle"祭りなどの伝説的イベントなど多岐に渡っている
+ 。両方見逃すことのできないLIVEです！未来人、ドイツ
+ 人、宇宙人を迎え撃つのに岡山のアーティストも不足
+ なし！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-05-17-1900/
+END:VEVENT
+END:VCALENDAR

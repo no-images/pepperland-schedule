@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FE9C66FC-F3C8-4637-9FC2-21B27CF7D93F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170324T183000
+DTEND;TZID=Asia/Tokyo:20170324T190000
+SUMMARY:【Hardcore Ambience 086-087AREA】
+DESCRIPTION:TICKET: 3000-／3500-（＋1Drink¥500-）Lコード : 62822
+ ／ e+でのチケットの購入\n\nNYANTORA(ナカコー\,LAMA\,iLL\,ex
+ スーパーカー)／Duenn(福岡)／imagenos／HAKANA／SHIZKA\n\ne+
+ でのチケットの購入\n\nナカコー(LAMA\,iLL\,exスーパー
+ カー)のアンビエントプロジェクト「Nyantora」と
+ 、九州のカセットレーベル主宰のDuennのなどが
+ シーンの中心と なりアンビエント、ドローン、ハ
+ ードコア、ノイズなどを進化させた、Hardcore Ambi
+ ence のイベントをスタート。\n086-087AREA と題し、Nyanto
+ ra初上陸となる岡山・高松に登場。\nNyantoraは、FUJIROCK F
+ ES \,RISING SUN ROCK FESTIVAL、BAYCAMP、OTO TO TABI、sea of greenな
+ どフェスへの出演やROVOとのツアーなど昨 今意欲
+ 的に活動している。長きにわたり多種多様な音楽を作
+ リ出すナカコーの、音響に精通した世界観が遂に体
+ 感できるNyantoraはライブの 度に「完全に世界レヘ
+ ゙ル」とクラウドを震撼させたと評価されている。\
+ nDuennは、カセットテープでのみリリースを続け、
+ まどろむようなドローンを鳴らすミュージシャ
+ ンが設立した「duenn」レーベルの主宰であり、 
+ 「ex」というイベントも主催している。浅野忠信や
+ くるり岸田、Madeggといった国内のビッグネームか
+ ら、OvalやO.P.Nなど世界的なミュージシャン も出演
+ している。電子音楽界でのキーマンとして活躍中。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-03-24-1830/
+END:VEVENT
+END:VCALENDAR

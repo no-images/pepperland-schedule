@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:pd0lq4n2ihj2ushd136pdodl4g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170624T173000
+DTEND;TZID=Asia/Tokyo:20170624T180000
+SUMMARY:【DYGL "Saygoodbye to Memory Den Release tour】
+DESCRIPTION:TICKET: ¥3000-(+1Drink¥500-)\n\nDYGL\n\nチケットお問
+ い合わせ   夢番地:https://www.yumebanchi.jp/artists/15244
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-06-24-1730/
+END:VEVENT
+END:VCALENDAR

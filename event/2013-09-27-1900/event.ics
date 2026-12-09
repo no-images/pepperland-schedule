@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6C0BF8F2-63BE-42FE-92B6-3ECFE580F0B0@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20130927T190000
+DTEND;TZID=Asia/Tokyo:20130927T230000
+SUMMARY:【桃色神社×ひのきのぼう TOUR in 岡山】
+DESCRIPTION:桃色神社(大阪)／ひのきのぼう(大阪)／ぽたぽ
+ た焼き～ず／ケッチ／THE GLEAMS／クリトリック・リス(
+ 大阪)／hole man／and more\n\nOPEN 19:00／START 19:30\n\n¥1500-（
+ ＋1Drink¥500-）\n\n関西アンダーグラウンド音楽シーンを
+ 支え続けるライブハウス難波BEARS。そんなBEARSから2組
+ の刺客が送り込まれてきます！岡山ではお馴染みクリ
+ トリック・リスが立ち上げた「スカムなスタイルにお
+ 笑い要素を取り入れている」という所が特徴のジャン
+ ル「ネオスカム」。そんなネオスカム界のビッグバン
+ こと’’桃色神社’’。そしてなにわの小惑星歌もの
+ 童謡ユニット’’ひのきのぼう’’。関西弁丸出しの
+ 日常的な歌詞はとてもほんわかしますよ。さすがBEARS
+ という異色の組み合わせによるカップリングTOUR！そし
+ て更にこの日はネオスカム総帥のクリトリック・リス
+ も参戦決定！岡山バンドも負けず劣らずの濃い〜面々
+ です！ご来場お待ちしております！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-09-27-1900/
+END:VEVENT
+END:VCALENDAR

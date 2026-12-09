@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:d9vnhagd7vtlv4senrp4op57vo@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181015T180001
+DTEND;TZID=Asia/Tokyo:20181015T183001
+SUMMARY:【EARACHE】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nオハラケンジ／岡田耕
+ 平(OSTRO)／木村匡孝／ひらがきよしや／正射優希／遊神
+ ／There are no more four seasons(Switzerland)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-10-15-1800/
+END:VEVENT
+END:VCALENDAR

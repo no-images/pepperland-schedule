@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6lgj8php74q3gbb564s36b9kc4pjabb1c5hjcb9h6gq6cdr56dj64p1h6g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260329T163000
+DTEND;TZID=Asia/Tokyo:20260329T170000
+SUMMARY:【岡山ROCK秘宝館】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n駅前旅館／黒チーム／R5
+ 8／シノノメロマンス／DUN GUN\n\nROCK秘宝館TALK：野澤収
+ （R58\,ex.ねっぱり一座）・文谷昌弘（駅前旅館）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-03-29-1630/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8A7CE7DE-28A0-4759-8023-3F45449931A5@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161214T200000
+DTEND;TZID=Asia/Tokyo:20161214T203000
+SUMMARY:【MUSH星川定例会】<font color="#ff0000">★出演者募集
+ 中!!</font>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nマッシュ星川 
+ ／and more\n\nThe NothingFaceColombia、駅前旅館のベーシスト
+ として活躍する重政氏のソロ「MUSH★川」の主催するペ
+ パーランドの毎月定例イベント「MUSH★川定例会」。様
+ 々なアーティストを紹介しつつ、イベント来場者に配
+ 布される手書きのフリーペーパー「月刊カス」はファ
+ ンを増やしながら中毒者を拡大中！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-12-14-2000/
+END:VEVENT
+END:VCALENDAR

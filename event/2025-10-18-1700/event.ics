@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:qr4cmnojgfbbl4vq7hf077si1k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251018T170000
+DTEND;TZID=Asia/Tokyo:20251018T173000
+SUMMARY:【ぜんぶ君のせいだ。増変侵喰 愛rosion TOU
+ R【2nd Season】 岡山公演】
+DESCRIPTION:TICKET: 3500/4000(DRINK代別)\n\n＜夜公演＞ぜんふ
+ ゙君のせいだ。／幽世脅嚇(O.A.)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-10-18-1700/
+END:VEVENT
+END:VCALENDAR

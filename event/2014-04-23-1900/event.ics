@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4D0B9038-4612-48F7-878D-6B010F1CCC92@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140423T190000
+DTEND;TZID=Asia/Tokyo:20140423T193000
+SUMMARY:【ちょっと待て僕らはSHIROTOKIKAKU】<font color="#ff000
+ 0">★出演者募集中!!</font>
+DESCRIPTION:TICKET: ¥1000-（＋1Drink¥500-）\n\n能勢慶子／藤井
+  宙／橋本和樹／たけひご／水色赤／n-style／逆走ラン
+ ニング
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-04-23-1900/
+END:VEVENT
+END:VCALENDAR

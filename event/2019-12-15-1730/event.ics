@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2cngtk0cid1tqq5onccr2pgrf8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191215T173000
+DTEND;TZID=Asia/Tokyo:20191215T180000
+SUMMARY:【strike three!pre. AFOK pre release tour "SUPERSHIT"
+DESCRIPTION:TICKET: 2000／2500(DRINK代別)\n\nAFOK／TILL EWING／strik
+ e three！／zoo／神闘歌／スタールーズ／DJ キング・ク 
+ ウォータ＆赤毛のケリー\n\n2019.3.3をもってTHE DIDITITSは
+ 、ドラムのサオリさん卒業に伴い活動休止になりまし
+ たが、ハヤシさんは間髪入れずにドラムに上条欽也氏(
+ Hasta La Vista Babies)サポートギターに上条盛也氏(Hasta La Vi
+ sta babies)を迎え新バンドAFOKを結成。\nあれ？上条兄弟
+ ってPENPALSの？って勘の良い人は気づいたのではないで
+ しょうか。そう、AFOKはex.PENPALSプラスBassケンジ・ジョ
+ ージ(BlieAN、VICE POP)を加えた凄くスペシャルなバンドな
+ んです。最近まではPENPALSの曲もプレイしてましたが、
+ 今回６曲入りのデモ音源リリースに伴ったツアーとい
+ う事で、どのようなセットリストになるか楽しみです
+ 。(先月の福山と神戸をご一緒しましたが意外な曲もプ
+ レイしてましたよ！)\n地元からは、岡山で一番カッコ
+ いいハードコアバンドと言っても過言ではないTILL EWING
+ 。今年山口県での大型フェス、ワイルドバンチにも出
+ 演した飛ぶ鳥を落とす勢いのzoo。今年9年ぶりのアルバ
+ ム『切る憂』を発売し、全国ツアーを終えたばかりの
+ 神闘歌。\nそして我々strike three！が出演。\n今回はジャ
+ ンルに拘らず、『カッコいい』をキーワードにブッキ
+ ングしました。\n師走の忙しい時期ですが、15日はペパ
+ ーランドへ欲しいです！！(strike three!ザイマ)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-12-15-1730/
+END:VEVENT
+END:VCALENDAR

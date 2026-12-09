@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:81844FBE-4E5D-462B-88EA-F7053DB1BBEA@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141227T140000
+DTEND;TZID=Asia/Tokyo:20141227T143000
+SUMMARY:【40th Anniversary 2014 - 2015 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥500-）\n\n妹尾 和成／psyche
+ delic@／MOLMO PLUG ／なし崩しジューンブライド ／rubik ／
+ なゆたのつぶて／半袖長ズボン／Hot Tonic／Phankaleid ／
+ 柏原 健太 ／カプセル横山／ケッチ／FICUS LOT／THE HIPPOPO
+ TAMUS／Electric Banana Moon／★Pan Cameras★ ／Chise feat.輪廻転
+ 生／BOMB KETCH／トキコウジ ／かちどきララバイズ／aaps(
+ えーぴーず)／MIRROR LAKES／タニユウキ／MUSH星川
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-12-27-1400/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9E5AF497-2D76-49FB-8D9A-0151CE6BE35E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141027T200000
+DTEND;TZID=Asia/Tokyo:20141027T200000
+SUMMARY:【BLUE MONDAY】
+DESCRIPTION:TICKET: ¥2000-(with2Drink)\n\n能勢伊勢雄\n\n普段は
+ ライブ主体のペパーランドをラウンジとして使用。岡
+ 山市内で活躍するDJにLoungeDJとしてDJしてもらい、ペパ
+ ーランドがお薦めする弾き語りミュージシャンにライ
+ ブしてもらいます。土日のど派手なイベントも良いで
+ すがGoodMusicと種類の増えた美味しいお酒達、そして楽
+ しい話に花を咲かせて月曜の憂鬱を吹き飛ばそう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-10-27-2000/
+END:VEVENT
+END:VCALENDAR

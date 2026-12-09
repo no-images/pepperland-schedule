@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FC75F4E3-1534-4A3F-8742-987D2E9C2002@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161030T170000
+DTEND;TZID=Asia/Tokyo:20161030T173000
+SUMMARY:【And Summer Club 1st Full Album~HEAVY HAWAII PUNK~リリース
+ パーティー!!!】
+DESCRIPTION:TICKET: ¥2300-／¥2500-（＋1Drink¥500-）学生¥2000-(
+ 予約のみ)（＋1Drink¥500-）／e+\n\nAnd Summer Club(大阪)／neco
+ 眠る／くつした(京都)／cats in a bowl／井上調／aaps\n\n待
+ ちに待ったアンサマレコ発岡山編！\n今夏オシリペン
+ ペンズやneco眠る。のメンバーからなる関西アンダーグ
+ ラウンドレーベル"こんがりおんがく"からアルバム『HE
+ AVY HAWAII PUNK』(素晴らしい作品‼)をリリースした彼ら
+ の今年初めての岡山GIG！\n\n京都のインディーレーベル
+ セカンドロイヤルやまだまだ深い関西地下シーン等と
+ も交流がありパンクパワー全開のライブで名を広めま
+ くっている彼ら。しかも今年から正式加入した岡山が
+ 生んだ名ドラマー高山正浩(Revolution For Her Smile\,Solt of li
+ fe)や、ライブ以外でもよく岡山に遊びに来るし、いつ
+ か住みたい！と言っているベースのチャーケンをはじ
+ め岡山になにかしら縁があり大好きなAnd Summer Club。\n\n
+ 今回はそんな祝！レコ発なアンサマが関西からレーベ
+ ルの先輩でもあるneco眠る。や京都のおはんなり？！ガ
+ ールズバンドくつしたの2バンドを引き連れてやって来
+ てくれます！\n全力サポートするチーム岡山からは、
+ 井上調！aaps！cats in a bowl！\nレコ発応援団長兼フード
+ 出店は1/100000000酒場(ロンリー濱井慎太郎)が務めます。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-10-30-1700/
+END:VEVENT
+END:VCALENDAR

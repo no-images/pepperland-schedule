@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:EE383AA8-1E67-47AB-9823-43FAE1DFA018@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220908T190000
+DTEND;TZID=Asia/Tokyo:20220908T193000
+SUMMARY:【LET IT BE!】
+DESCRIPTION:TICKET: 1900(DRINK代別) 入場問診票\n\nJohannaElina Sul
+ kunen(Denmark) ／Zil Ricker (舞踏) and Tanner ／possession／中武
+ 敬文(UTAKATA)\n\n入場など、ライブハウスでのお客様の流
+ れ\n\n入場するまでに時間がかかりますので予め読んで
+ いただけるとスムーズになりますのでご協力ください
+ 。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウイ
+ ルス対策を実施しております。\n来場されるお客様、
+ 出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-09-08-1900/
+END:VEVENT
+END:VCALENDAR

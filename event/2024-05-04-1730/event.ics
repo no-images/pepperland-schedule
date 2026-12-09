@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9cnbeesosrm0vv0p8mceqc1a8c@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240504T173000
+DTEND;TZID=Asia/Tokyo:20240504T180000
+SUMMARY:【BELCHpre "YOUTH NEVERENDS" #6】
+DESCRIPTION:TICKET: 2500(DRINK代別)\n\npenisboys (東京)／\nNUILL (
+ 広島)／\nFIVE NO RISK (大阪)／\nSPACE GRINDER。(愛媛)／\nMACCOY
+ &fever／\nshort＊short／\nエクストラやっほー／\nBELCH
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-05-04-1730/
+END:VEVENT
+END:VCALENDAR

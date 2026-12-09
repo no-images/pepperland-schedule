@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:e0vcqo4g6qjpgc4vtmnaoi6b08@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250911T200000
+DTEND;TZID=Asia/Tokyo:20250911T200000
+SUMMARY:【感覚で触るDTM vol.1】
+DESCRIPTION:TICKET: 500(DRINK代別)\n\n寿司職人もしくは素人は
+ 勘で握るように、感覚で触るDTMがあっても良いのでは
+ ？DTMという千差万別の方法や知識がある音楽制作、編
+ 集ツールを持ち寄って参加者で会話をしつつ理解や技
+ 術を深めていく初心者大歓迎のイベント。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-09-11-2000/
+END:VEVENT
+END:VCALENDAR

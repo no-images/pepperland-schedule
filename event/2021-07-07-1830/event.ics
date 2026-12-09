@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:hbn9q55n33ct8scms2vue6cftg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210707T183000
+DTEND;TZID=Asia/Tokyo:20210707T190000
+SUMMARY:【後藤まりこ「君と僕のPOP」ツアー】(2/19\,5/15振
+ 替公演）
+DESCRIPTION:TICKET: 2800 / 3300(DRINK代別) : e+\n\n後藤まりこ／
+ クリトリックリス／能勢慶子／CITYeSCAPE\n\n再度公演延
+ 期となりました(7/7を予定)\n\n【2/19岡山公演開催延期の
+ お知らせ】\n\nライブハウスとの話し合いを重ねました
+ 結果、開催が厳しいとの判断になり2/19(金)後藤まりこ
+ アコースティックviolence POP「君と僕のPOP」岡山公演は
+ 延期が決定致しました。延期日程は決まり次第告知さ
+ せて頂きます。\n\nまた延期に伴う払い戻しも受付ます
+ ので、チケットを無くさずお持ちください。\n\nチケッ
+ トの払い戻し期間も決まりましたら告知させて頂きま
+ す。\n\n楽しみにしてくださっていた皆様にはギリギリ
+ での発表になり、申し訳ありません。\n\n日程　2月19日
+ (金)\n\n場所　岡山ペパーランド\n\n出演:後藤まりこア
+ コースティックviolence POP
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-07-07-1830/
+END:VEVENT
+END:VCALENDAR

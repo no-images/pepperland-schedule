@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DFFA9ABF-B7FA-40F8-AE46-693833C5AC5F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190228T193000
+DTEND;TZID=Asia/Tokyo:20190228T200000
+SUMMARY:【OTOTOBI japan tour2019】
+DESCRIPTION:TICKET: 2000／2300(DRINK代別)\n\nOTOTOBI(砂十島NANI+DJ:
+ Urine from Rotterdam)/ナナ ララ ファファファakaNANA／ケッチ
+ \n\n所謂"関西ゼロ世代"の中心的存在の一つであったバ
+ ンド・ZUINOSINを経て、現在は自身が率いるBOGULTAに加え
+ 、Acid Mothers Temple、津山篤のサイケ奉行や、山本精一と
+ の活動などで知られるハイパーボルテージドラムヒー
+ ロー・砂十島NANIと、割る/歪める/穴を開けるなどダメ
+ ージを施されたレコード盤を用い更には会場中の人々
+ をもライブの展開に巻き込んで行くと言う奇天烈スト
+ ロングスタイルなオランダはロッテルダムの奇人・DJ U
+ rineとのフレッシュなデュオ、その名も"OTOTOBI"が日本を
+ 巡ります！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-02-28-1930/
+END:VEVENT
+END:VCALENDAR

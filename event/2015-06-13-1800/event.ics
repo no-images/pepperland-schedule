@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A811F087-CC17-4BED-AED5-DCE5200E3EDB@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150613T180000
+DTEND;TZID=Asia/Tokyo:20150613T183000
+SUMMARY:【ゆたかなきもち&SUNN presents ”CARD 2nd album 「LUCKY
+  ME」release tour” 】
+DESCRIPTION:TICKET: ¥1800／¥2300-（＋1Drink¥500-）\n\nCARD(奈良)
+ ／folks／aaps／西村洋巳\n\n「lostage」のメンバーとして
+ 活動されていた中野さん、清水さんを中心に結成され
+ たオルタナティブギターロックバンド「CARD」そのCARD
+ の2月に発売になった2ndアルバム「Lucky Me」のレコ発ツ
+ アー岡山編となります。1st EP、1stアルバムに引き続き
+ 名古屋のstiffslackから発売されたこのアルバム、メンバ
+ ーの皆さんも「間違いない自信作」と言われている通
+ り素晴らしい内容になっていると思います。そして何
+ よりCARDはライブがいいです。中野さんの暖かくとろけ
+ る様なボーカルとそれを引き立てるコーラス、2本のギ
+ ターの絶妙なアンサンブルとライブならではのダイナ
+ ミズムとエモーショナル感、音源だけでは感じること
+ のできない魅力がライブには詰まりまくってます。音
+ 源や動画では聴いたり観たりしたことあるという人に
+ はこの機会に是非ライブ見て欲しいです。絶対に損は
+ しません。そして岡山からはaaps、folks、ルージンの西
+ 村君、今や岡山を代表する、岡山ならではの個性溢れ
+ る3組に出演してもらいます。僕がCARDのライブを初め
+ て観た2012年の春からずっと思い続けてきた「CARDのラ
+ イブを大好きなペパーランドで観たい！！」という夢
+ を、3年の年月を経て、まさか自分達で実現させること
+ ができるなんて思ってもみませんでした。間違いない
+ 日になると確信しています。6月13日は是非「雨、あが
+ りて」へお越しください。よろしくお願いします。(壊
+ れたホテル・熊本)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-06-13-1800/
+END:VEVENT
+END:VCALENDAR

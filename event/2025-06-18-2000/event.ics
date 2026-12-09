@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:90ld8hnok69gqg6tl7ea8q94ns@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250618T200000
+DTEND;TZID=Asia/Tokyo:20250618T200500
+SUMMARY:【居酒屋はるこ 特別編 SEKA-YAMA from ASOVIVA - 喫茶
+ ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\n三線とロック
+ をこよなく愛するSEKA-YAMAさんがASOVIVAからやってくる！
+ \n\n三線×ROCK×弾き語り！世界を舞台に活躍する「SEKA-YA
+ MA from ASOVIVA」が居酒屋イベントに登場！\n\nYouTubeでは
+ 人気の「本気でふまじめな三線cover」シリーズが話題
+ に。世界中のライブハウス・フェスで三線片手に熱い
+ パフォーマンスを繰り広げ、国営TVや雑誌にも登場！\n
+ \n三線製作職人としての顔も持ち、今回はお手持ちの
+ 三線のリペア・相談会も実施。\n\nさらに、三線と三味
+ 線を融合させた新しい和楽器「日本乃音（にっぽんの
+ おと）」の貴重な実演もあります！\n\n毎週水曜日20:00
+ から開店\n\nワンドリンクオーダー・軽食(サンドイッ
+ チなど)あり\n\n(水曜日にライブ等イベントがあるとき
+ は喫茶営業休み)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-06-18-2000/
+END:VEVENT
+END:VCALENDAR

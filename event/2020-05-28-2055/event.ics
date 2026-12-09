@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:m65onn5u6eh3tuvmrt57vgmsq8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200528T205500
+DTEND;TZID=Asia/Tokyo:20200528T210000
+SUMMARY:BROADCAST [MUSICK INFLUENCER] #13
+DESCRIPTION:TICKET: 投げ銭\n\nトキコウジバンド／Public domain
+ ／FICUS ROT\n\nhttps://www.youtube.com/user/xxxpepperland1974
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-05-28-2055/
+END:VEVENT
+END:VCALENDAR

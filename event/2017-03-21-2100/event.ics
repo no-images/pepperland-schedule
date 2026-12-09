@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:28BFEE40-8FEF-4A0D-BF52-EDDE17FFB73B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170321T210000
+DTEND;TZID=Asia/Tokyo:20170321T210000
+SUMMARY:【DTM講座 Vol.4「サンプリング＋ソフトシンセ MIDI
+ 打ち込み基本編」】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n講師：森山倫充
+ ／能勢遊神\n\n前回「Vol.3「シーケンス構成実践」では
+ サンプリングを用いてのビート作成を行いました。今
+ 回はそのビートをもとに、ソフトシンセのベース、メ
+ ロディ、ストリングス等のループを作成し曲のループ
+ を作成していくことを目標にし、ソフトシンセ概要の
+ 説明し、ソフトシンセを使ったビート、メロディなど
+ の作成、グリッド、クオンタイズの解説を行い、MIDIコ
+ ントローラーのアサイン（割り振り）方法の説明など
+ を行っていきます。\n\n【解説項目】\n\nソフトシンセ
+ 概要の説明\n\nMIDIコントローラーのアサイン（割り振
+ り）方法の説明\n\nサンプリング・ソフトシンセを使っ
+ たビート・メロディの作成\n\nグリッド、クオンタイズ
+ の解説\n\n※パソコン、MIDIコントローラーなどお持ち
+ でしたら持参していただけると実習時に作業が行え、
+ 講師による解説が可能ですので是非持ち込みください
+ 。（お持ちでなくても講座の参加は可能です。）\n\n森
+ 山倫充\n\n2004年頃からDJとして音楽活動を始めDUBSTEP/DRUM
+ 'N BASS//DUB/REGGAE等のバックグラウンドを現在のMachine Live
+ に反映する。東日本大震災義援金プロジェクトDIY HEARTS
+ に女性ラッパーRUMIのリミックスを提供。日本人初の日
+ 本人のみで作られたGRUZのDUBSTEPコンピレーションアル
+ バム1st Ascensionへ参加。イタリアの次世代ミニマルテク
+ ノレーベルSonntag Morgenから作品を発表する。\n\n能勢遊
+ 神\n\n岡山ペパーランドで音響を務め、レコーディング
+ も行う。個人ではimagenosという名義で活動し、Macで環
+ 境音などを組み合わせフィードバック、ループを用い
+ 、ドローン、アンビエント、ノイズ等の音楽を展開す
+ る。ソロの他にYES WE ARE ALL MEN、The Last Supperでも活動。
+ ノンビートの中に感じれるリズムを求め、反乱する音
+ の中から音を紡ぎ組み立てる。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-03-21-2100/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D94C7CF1-E511-42E0-966B-6CA960E98F31@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140315T173000
+DTEND;TZID=Asia/Tokyo:20140315T180000
+SUMMARY:【ガガガSPツアー2014 「くだまき男の飽き足らん
+ 生活」】
+DESCRIPTION:TICKET: ¥3000-／¥3500-（＋1Drink¥500-） Lコード：6
+ 9112｜Pコード：218-501｜e+\n\nガガガSP／清水アツシ／ク
+ リトリック・リス\n\n主催：YUMEBANCHI\n\n企画制作：俺様
+ レコード/LD&K\n\n問い合わせ先：夢番地（岡山）\nTEL：08
+ 6-231-3531\nURL：www.yumebanchi.jp\n\n■2013年10月24日（木）　 1
+ 2月18日（水）発売　NEW ALBUM 『くだまき男の飽き足らん
+ 生活』\n・2013年12月に結成17周年目に突入するガガガSP
+ 。　最古の青春パンクバンド”の新たな街道を刮目せ
+ よ！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-03-15-1730/
+END:VEVENT
+END:VCALENDAR

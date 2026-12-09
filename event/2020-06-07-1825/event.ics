@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:kqfvsfe8b80qd0i8hhsd4avhl0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200607T182500
+DTEND;TZID=Asia/Tokyo:20200607T183000
+SUMMARY:トキコウジプレゼンツ【ROCKDAY DAYs 2020 - 2】BROADCAS
+ T [MUSICK INFLUENCER] #17
+DESCRIPTION:TICKET: 投げ銭（当日限定音源付き！）\n\n山本
+ 高志／OLD FLAG／ポイスピナーユウヤ／\nRUBBISH／NINJA vs AK
+ UDAIKAN／向こう岸／DANCE MY DUNCE\n\nhttps://www.youtube.com/user/x
+ xxpepperland1974
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-06-07-1825/
+END:VEVENT
+END:VCALENDAR

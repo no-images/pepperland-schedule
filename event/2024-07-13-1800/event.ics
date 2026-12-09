@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A21EDA08-0C6F-4730-80E5-3DCE520F43EE@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240713T180000
+DTEND;TZID=Asia/Tokyo:20240713T183000
+SUMMARY:【yoromeki pre. [musick space]】
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\nyoromeki／\nFICUS LOT／\nメ
+ トロロ(和歌山)／\nmina mina(舞鶴)／\nZenZai(尾道)／\nヒミ
+ ツノコウドウ(香川)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-07-13-1800/
+END:VEVENT
+END:VCALENDAR

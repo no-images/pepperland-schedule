@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5A4BF6B3-4C9D-4B75-8B3D-63E81753DA9F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170921T183000
+DTEND;TZID=Asia/Tokyo:20170921T190000
+SUMMARY:【HACO「QOOSUI」レコ発 + TARNOVSKI (Gurun Gurun) 来日ツ
+ アー 2017】
+DESCRIPTION:TICKET: 2000-(DRINK代別) 大学生以下1500 (DRINK代別)\
+ n\nHaco（神戸）／TARNOVSKI (Gurun Gurun／チェコ) ／よろめき
+ ／Electric Banana Moon／中武敬文／三宅亮仁／ficus lot\n\n伝
+ 説のアヴァンポップバンド After Dinner の創始者、歌姫
+ ／作詞作曲家として世界中にフォロワーをもつHaco。元
+ 祖音響系女子ソロとして通算7枚目にあたる本作には、
+ 広島アンビエントシーンを代表する stabilo (speaker gain te
+ ardrop) と Gallery Six、チェコのエクスペリメンタル・エ
+ レクトロシーンを牽引する Tarnovski (Gurun Gurun) がコラボ
+ 参加。浮遊感あふれる電子音や自然音に透き通ったウ
+ イスパーボイスが幾重にも折り重なった、ドリーミー
+ ・アンビエント・ポップの最高峰
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-09-21-1830/
+END:VEVENT
+END:VCALENDAR

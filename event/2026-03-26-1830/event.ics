@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6or34cb46dijcb9gc8p3ib9k6th6abb170p3ib9jchj3gdpj74pjgp1lc8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260326T183000
+DTEND;TZID=Asia/Tokyo:20260326T190000
+SUMMARY:【PRAED JAPAN TOUR 2026 - ジャンルとかつまらんこと
+ 言わずにカッコええ音楽を体験していったらええんと
+ ちゃうん？】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nPRAED (Germany)／RYO(GLORY BOYS
+ )／トキコウジ／Atoms Lost in Space／タニユウキ／トラッ
+ シュ／n-style
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-03-26-1830/
+END:VEVENT
+END:VCALENDAR

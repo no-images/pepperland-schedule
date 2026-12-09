@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A7AC99B3-4567-4157-93B1-98983E9C3337@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221222T220000
+DTEND;TZID=Asia/Tokyo:20221222T223000
+SUMMARY:【能勢伊勢雄監督 (1975)\n山形国際ドキュメンタ
+ リー映画祭 95 上映作品\n『共同性の地平を求めて\n68/75
+  荻原勝ドキュメント』トークイベント】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\n能勢伊勢雄監督 (1975)\n
+ 山形国際ドキュメンタリー映画祭 95 上映作品\n『共同
+ 性の地平を求めて\n68/75 荻原勝ドキュメント』岡大上
+ 映会\n12/22（木）18:00～21:00（開場17：30）\n岡山大学一
+ 般教養棟A棟1階 A11講義室\n入場無料・事前申込不要\n主
+ 催：文学部プロジェクト研究「イメージの人文学」\n\n
+ 入場など、ライブハウスでのお客様の流れ\n\n入場する
+ までに時間がかかりますので予め読んでいただけると
+ スムーズになりますのでご協力ください。\n\nhttp://www.p
+ epperland.net/COVID.html\n上記URLのコロナウイルス対策を実
+ 施しております。\n来場されるお客様、出演者の皆様
+ は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-12-22-2200/
+END:VEVENT
+END:VCALENDAR

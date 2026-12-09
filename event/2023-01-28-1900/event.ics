@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:b9ls5eu2sdicjvo9ckhi0d1l38@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230128T190000
+DTEND;TZID=Asia/Tokyo:20230128T193000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\nジュース／くるぐる／
+ 加治昇一郎／能勢慶子\n\nhttp://www.pepperland.net/COVID.html\n
+ 上記URLのコロナウイルス対策を実施しております。\n
+ 来場されるお客様、出演者の皆様は予めご一読くださ
+ い。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-01-28-1900/
+END:VEVENT
+END:VCALENDAR

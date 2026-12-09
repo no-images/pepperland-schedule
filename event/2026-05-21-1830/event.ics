@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:c8oj6pj3cop3ab9i75h3gb9k6or3gb9pcksjcbb168pmao9pc9h3aohn64@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260521T183000
+DTEND;TZID=Asia/Tokyo:20260521T190000
+SUMMARY:【LETITBE】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n少年タイチ(茨城)／アソ
+ ビゴエ(兵庫)／トラッシュ／柏原健太／じょん／大原
+ バカ／田中恵一
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-05-21-1830/
+END:VEVENT
+END:VCALENDAR

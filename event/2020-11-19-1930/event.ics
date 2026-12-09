@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:uhu6trigbuhvhlgum46age9gdc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20201119T193000
+DTEND;TZID=Asia/Tokyo:20201119T200000
+SUMMARY:【GIGA MODULAR】
+DESCRIPTION:TICKET: 2000(DRINK代別600)\n\n岡崎絶太郎／YI SEUNGGYU
+ ／doravideo ／能勢遊神\n\n入場など、ライブハウスでの
+ お客様の流れ\n\n入場するまでに時間がかかりますので
+ 予め読んでいただけるとスムーズになりますのでご協
+ 力ください。\n\nhttp://www.pepperland.net/COVID.html\n上記URLの
+ コロナウイルス対策を実施しております。\n来場され
+ るお客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-11-19-1930/
+END:VEVENT
+END:VCALENDAR

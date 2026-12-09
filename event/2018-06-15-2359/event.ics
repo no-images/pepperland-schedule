@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0516796A-86F0-4822-BD7C-6254862A10D9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180615T235900
+DTEND;TZID=Asia/Tokyo:20180615T235900
+SUMMARY:【SLEEP VISION】
+DESCRIPTION:TICKET: 1500（DRINK代別）\n\n能勢遊神／44(高松)／
+ 下村(yoromeki)／三宅亮仁／the front field／and more\n\nライブ
+ を聞きながら本気で寝るための企画！通称「寝る企画
+ 」を久々にタイトル変えて開催します！「出演者が心
+ 地よい空間を作り、音楽を聞きながら寝る」という趣
+ 旨の企画です！ライブに来て音が気持ちよくて眠たく
+ なるけど寝たら失礼に思ってしまうこともあると思い
+ ますが、そこを完全に肯定し、出演者も眠りを意識し
+ たサウンドを提供し主催者もより良い眠りを提供しま
+ す。フロアにゴザと布団を敷いて朝まで眠るというイ
+ ベントです！マイ枕、布団、寝袋など持ち込み可能で
+ す！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-06-15-2359/
+END:VEVENT
+END:VCALENDAR

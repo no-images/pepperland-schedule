@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:EA4F0B1F-A1EA-4A3C-8EAF-E967924EF7F0@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141109T170000
+DTEND;TZID=Asia/Tokyo:20141109T173000
+SUMMARY:【LIVE + DRONE NIGHT】
+DESCRIPTION:TICKET: ¥1800-（＋1Drink¥500-）\n\nWEIRD KIDS／SIC／
+ ルーディ（香川）／P.R.E.M（谷崎テトラ + Rai）／imagenos
+ ／kyarioka／fat／田淵祐喜／airhead／n-style\n\n【P.R.E.M「FAR 
+ EAST DRONE」（Kanata Music）】エレクトロニカ以降のドロー
+ ンミュージック。いくえにも重層化した電子音響とサ
+ ンプリングされた環境音のディープチルアウトミック
+ ス。極東の地から、さらなる極東を指向する東方浄瑠
+ 璃浄土音楽。Kanata Musicの音響音楽ユニットP.R.E.Mによる
+ ノンビートのエレクトリックドローン集。電子音響と
+ 精緻なノイズによる響きの体験。「響きのないところ
+ に、人の心を動かすものはない。響きの本質はドロー
+ ンである」（音楽評論家・能勢伊勢雄）\n\nP.R.E.M プロ
+ フィール\n谷崎テトラ + RaiによるKanata Musicの音響音楽
+ ユニット。世界中で録音されたサウンドスケープと民
+ 族音楽、民族楽器の響きを再構築し、静謐なアンビエ
+ ントミュージックを追求する。谷崎テトラプロデュー
+ ス。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-11-09-1700/
+END:VEVENT
+END:VCALENDAR

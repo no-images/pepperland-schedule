@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A17061B6-F171-41C3-8D63-FE2B924678B6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230425T190000
+DTEND;TZID=Asia/Tokyo:20230425T193000
+SUMMARY:【Ex-VISION】
+DESCRIPTION:TICKET: 1400(DRINK代別)\n\ndprk(from Australia)／能勢遊
+ 神／public domain／Rrose Selavy/Celine／彼岸／and more\n\nhttp://w
+ ww.pepperland.net/COVID.html\n上記URLのコロナウイルス対策を
+ 実施しております。\n来場されるお客様、出演者の皆
+ 様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-04-25-1900/
+END:VEVENT
+END:VCALENDAR

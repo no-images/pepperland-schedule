@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CD53595E-701F-4A6F-8A83-E9C7138E88B6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260907T180000
+DTEND;TZID=Asia/Tokyo:20260907T183000
+SUMMARY:【ZART(Switzerland) JAPAN tour2026】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nZART(Switzerland)\n\n冷凍人
+ 間\n\nRrose Selavy/Celine\n\nPossession\n\nシノノメロマンス\n\nL
+ ittle lamp light\n\nAnasrava\n\no.a 能勢慶子
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-09-07-1800/
+END:VEVENT
+END:VCALENDAR

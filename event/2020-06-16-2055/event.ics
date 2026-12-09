@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:enqp8hoj9e2h2ob4u3gthvmirg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200616T205500
+DTEND;TZID=Asia/Tokyo:20200616T210000
+SUMMARY:【慶子の部屋 - 第4回】at BROADCAST [MUSICK INFLUENCER] #
+ 21
+DESCRIPTION:TICKET: 投げ銭\n\n配信先\n\nhttps://www.youtube.com/use
+ r/xxxpepperland1974\n\nゲスト：加藤鶴一（大阪堺FANDANGO店長
+ ）／千葉智紹（SETYOUFREE主宰）\n\nペパーランドのブッ
+ キングマネージャー・能勢慶子が様々なゲストを紹介
+ し、独特の雰囲気で進行するトーク番組！\n\n加藤鶴一
+ \n\n1966年大阪生まれ。\n1990年から十三ファンダンゴで
+ 勤務。\n2019年十三ファンダンゴ閉店を期に、大阪堺に
+ て堺ファンダンゴを立ち上げる。\n\n千葉智紹\n\n1975年
+ 生まれ44歳。\n1997年SET YOU FREEを始める。\n2006年プロレ
+ スデビュー。\n2012年よりバンディ日本代表スタッフ。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-06-16-2055/
+END:VEVENT
+END:VCALENDAR

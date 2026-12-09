@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6kp66dhg6kr66bb3cphj6b9kcpj34b9p6lh3eb9g6hhjcpb5clj3gob274@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171211T183000
+DTEND;TZID=Asia/Tokyo:20171211T190000
+SUMMARY:【ReVision of Sence 信者会ツアー】
+DESCRIPTION:TICKET: ￥920/(+1D代別途必要)\n\nReVision of Sence\n\n
+ ■TICKET INFO■\n\n各種プレイガイド 一般発売 2017/10/21(土
+ )12:00～\n\n■入場順について■\n\n①[A整番]オフィシャ
+ ルHP先行(9/25(月)22:00～10/10(火)23:59)\n②[B整番]ライブ会
+ 場手売りチケット\n③[C整番]各種プレイガイド一般発
+ 売(10/21(土)12:00～)\n\n以上の順番でのご入場となります
+ 。\n\n■INFORMATION■\n夢番地(086-231-3531)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-12-11-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8B792889-E0F7-4095-95BD-852794C9E296@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180714T183000
+DTEND;TZID=Asia/Tokyo:20180714T190000
+SUMMARY:【THIS IS JAPAN TOUR '18 "FROM ALTERNATIVE"】
+DESCRIPTION:TICKET: 2000／2500(+1DRINK代別)\n\nTHIS IS JAPAN／BALLOND
+ 'OR／dopebeatrockend／PICKLES／スティーク\n\n日本のバンド
+ で今、一番インパクトがある名前のTHIS IS JAPANが、更に
+ バンドサウンドを確信するかのようなタイトル「From Al
+ ternative」という2nd Mini Albumをリリースし、満を持して
+ ペパーランドに登場します！メンバーが影響を受けた9
+ 0年代の世界中のオルタナティブロックを、THIS IS JAPAN
+ 解釈で作り上げたサウンドで現代の日本のロックバン
+ ドとしてジワジワと注目を集めている。ペパーランド
+ のオーナー能勢伊勢雄氏も手にしている、トーキョー
+ オルタナシーンの旗手として、メインストリームにと
+ って変わる可能性を持った18組のアーティストを集め
+ たコンピレーションCD“NOT FORMAL ～NEW ALTERNATIVE～”を企
+ 画・制作。初回生産分が発売初日でメーカー在庫がな
+ くなるという、コンピでは昨今稀な現象が起こし注目
+ 度がさらに上昇した。共演は、Ballond'orとPICKLES、岡山
+ のDOPE BEAT ROCK ENDとスティークと、平成が生み出すオル
+ タナティブサウンドを目に耳に焼き付けれる一夜とな
+ ると思います！ぜひ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-07-14-1830/
+END:VEVENT
+END:VCALENDAR

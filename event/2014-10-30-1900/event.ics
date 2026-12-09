@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5AC8C2BF-37F2-40E8-A12F-1E19A8944C04@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141030T190000
+DTEND;TZID=Asia/Tokyo:20141030T193000
+SUMMARY:【VISION! STREAM!】<font color="#ff0000">★出演者募集中!
+ !</font>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nimagenos／おーた
+ け＠じぇーむす／n-style／ethnic image／FLIGH／いち\n\nPEPPER
+ LAND STAFFの遊神が企画する「ViSiON!!!」の特別企画として
+ 2014年から月一で行われている「ViSiON STREAM!!」。この企
+ 画はYouTubeを使いライブ配信を行う企画です。遠方の方
+ や家事、仕事で忙しくて会場に来れない方は是非御覧
+ ください。アンダーグラウンドで活躍するアーティス
+ トや旬なバンドなど、どんなライブに出会えるかはそ
+ の時次第！映像を見て気になったらライブ会場に足を
+ 運んでみるも良し！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-10-30-1900/
+END:VEVENT
+END:VCALENDAR

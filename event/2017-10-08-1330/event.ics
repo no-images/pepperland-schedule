@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3C6E5807-110F-4FCC-A668-D731029AB97D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171008T133000
+DTEND;TZID=Asia/Tokyo:20171008T140000
+SUMMARY:【OSAMU YOKOYAMA memorial party vol.4】
+DESCRIPTION:TICKET: ¥2000-(D代別途)\n\nBrokenHeartsClubBand／TILL EW
+ ING／田中恵一／田中雄大／冷凍人間／VANCO-HENDERSONS／ト
+ キコウジBAND／J・ROGER／水色赤／ICHIMURA BAND／イヌガヨ
+ ／マビキ団／OLDFLAG\n\nバンド屋、モスキートンス
+ ゙、河原龍峰楽団、モストン、TESTPATERN PROJECTION、マヒ
+ ゙キ団、モスバンド等々 で其の都度圧倒的なハ
+ ゚フォーマンスを披露した激烈ギタリストが唐突
+ にその半世紀の生涯を閉じてもう 4 年が 経ちまし
+ た。横さんのステージングに居合わせることはも
+ う出来ないし、彼の音を身体に浴びることももう出
+ 来な い。しかし彼がその生き様の中で我々に残し
+ て来た音と、感銘を受けたバンドマンが一同に
+ 集まり音を出す。4 年目ともなると横さんのことを知
+ らないバンドマンやお客さんも参加し、横さんの
+ 存在を間接的に知り広がって いく。横さんの音と存
+ 在を知らない人がいても、横さんの影響を受けたハ
+ ゙ンドマンが奏でる音、話しを聞き横さ\nんの
+ 存在を知り広がっていく。とか年月が経つにつれ
+ 、色々思うことはありますがこの日は騒ごうぜ!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-10-08-1330/
+END:VEVENT
+END:VCALENDAR

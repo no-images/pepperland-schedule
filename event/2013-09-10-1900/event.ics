@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:58AD026F-A63C-4FC9-B88D-3740676CD34E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20130910T190000
+DTEND;TZID=Asia/Tokyo:20130910T193000
+SUMMARY:【BREAK THE WALLS JAPAN TOUR】
+DESCRIPTION:KEN SOUTH ROCK／VANCO HENDERSONS／hole man／AGGS／勉強
+ ができない／THE NOUP／and more\n\nOPEN 未定／START 未定\n\n¥
+ 未定（＋1Drink¥500-）\n\n2010年11月ニューヨークにて、単
+ 独ライブツアーを敢行していた南と、ブルックリンで
+ のライブあとに、猛烈な勢いで「一緒にやろう!やるし
+ かないだろう!!!!!」と、アタックして来た男アダム。
+ 巡り合うべくして巡り合った彼らこそが"KEN SOUTH ROCK"で
+ ある！ 今回は最新作『BREAK THE WALLS』のリリースツアー
+ で来岡！結成当初からの勢いそのままに、まさに壁を
+ 壊しまくってる彼ら。火花散らしまくりのステージン
+ グは、どこまでも自由である！共演の地元バンドもロ
+ ックを軸に自由な表現をしているバンドばかり！ロッ
+ クの火花で燃え上がるPEPPERLANDをお見逃しなく！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-09-10-1900/
+END:VEVENT
+END:VCALENDAR

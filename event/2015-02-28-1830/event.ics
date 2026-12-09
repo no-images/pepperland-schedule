@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:097C230A-AEBC-423C-8588-495F2C34BE8C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150228T183000
+DTEND;TZID=Asia/Tokyo:20150228T190000
+SUMMARY:【HELLTER SKELTER vol.4】
+DESCRIPTION:TICKET: ¥1800-（＋1Drink¥500-）\n\naaps／AGGS／80billi
+ on of gamble／忘れてモーテルズ／鶴 & The Boogie Meister／HELL
+ BRAIN\n\n今回はロック色強めのキャスティングでペパー
+ ランドを熱くします!いや、燃やします!横浜からプロ
+ 並顔負けのパフォーマンスを見せるコミカルなロック
+ ンロールバンド「忘れてモーテルズ」と広島からは激
+ しくて速くてキャッチーなフレーズが印象的なハード
+ コアバンド「80billion of gamble」が来岡!!!迎え撃つ岡山勢
+ は岡山が誇るギャルバン「aaps」、魂のロックンロール
+ バンド「AGGS」、今や岡山ロック界のレジェンド「鶴＆
+ The Boogie Meister」、そして今回の企画バンド「HELLBRAIN」
+ 。総6バンドで岡山の寒さをぶっ飛ばします!!（HELL BRAIN
+ ）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-02-28-1830/
+END:VEVENT
+END:VCALENDAR

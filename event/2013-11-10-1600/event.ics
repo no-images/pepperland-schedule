@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6B9C2006-EA5B-4FB4-80E8-0D67621CF9E3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131110T160000
+DTEND;TZID=Asia/Tokyo:20131110T160000
+SUMMARY:【SPECIAL&LOVE SONG大会】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nGUEST:ほりゆうじ
+ \n草地大輔（at homekitchin）／藤原章博（at home kitchen）／
+ 羽藤大悟（at home kitchen）実友翔太（Yur bums）／西村洋
+ 巳（Luzhin）／MIRROR LAKES（かちどきララバイず）／ゆき
+ んろ〜（かちどきララバイず）／クララ（かちどきラ
+ ラバイず）／岡田高史（THE NOUP）／清原基之（THE NOUP）
+ ／和問／森 周平（股旅）／矢野駿典（THE NOUP）／浅原
+ 宏美（aaps）／パンダ（aaps）／藤村綾佳（aaps）／武内
+ 繭（AGGS）／河合翼（エビスヤプロ）／井上調（BrokenHea
+ rts ClubBand）／大倉真輔（BrokenHearts ClubBand）／たこちゃ
+ ん（BrokenHearts ClubBand）／越宗泰昭（OLD FLAG）／亀川沙
+ 央里（ぽたぽた焼きーず）／三島有紀子（ぽたぽた焼
+ きーず）／大島武士／名藤公平（BRAIN THE BRAINS）／MACCOY
+ （CONFUSION）／土井宣尚／登森誠也（NINJA vs AKUDAIKAN）／
+ 津和良典（S.E.X.4eva）／倫士（月一リンシ／音楽室）／
+ 藤野／ヨコカワヒロミ（6birds barked in the park）／YZ（SKM
+ ）／タニユウキ／近藤佑一（AKARI in the TV）／福島菖平
+ ／難波智之（pon'z）／チヒロック（ドグマチック天国
+ ）／妹尾和成／松本健太郎（the ER!C）／藤本良（Soundedg
+ E）／BAG（SKM）／遠藤祐紀／乙井恵美／池田拓哉（holema
+ n）／片山陽裕（AGGS）／小山茂（carburettors）／熊本年
+ 孝（壊れたホテル）／板谷咲希／笠原裕一郎（HELL BRAIN
+ ）／土岐幸司／カプセル横山（SxUxB）／イブ（REFLECTION 
+ OF YOUTH）／スマス（LET ME FALL）／熊沢正教／中川翔太／
+ 門崎学(VANCO HENDERSONS)／加治昇一郎／恵太(POPULAR?)／熊瀬
+ 智之(SUNLIGHT CHOICE)／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-11-10-1600/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AF6DEB84-E7B9-48AD-8B94-DB0E79363D1C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160914T200000
+DTEND;TZID=Asia/Tokyo:20160914T203000
+SUMMARY:【ACxDC JAPAN TOUR】
+DESCRIPTION:TICKET: ¥2\,500-／¥3\,000（＋1Drink¥500-）\n\nACxDC(US
+ A)／TAINTED DICKMEN(福岡)／TILL EWING／TINNITVS／DJ SHOKI／and mor
+ e\n\n2003年に登場して以降、現在までパワーヴァイオレ
+ ンス/グラインドシーンにおいて、もっとも注目を集め
+ 世界的人気を博しているAntichrist DemoncoreことACxDCがまさ
+ かの来日で岡山に！早く、うるさく、短く、そこにブ
+ ラックメタルやスラッジ的なアプローチを詰め込みブ
+ チキレテンションで駆け抜ける！全エクストリームミ
+ ュージックファン必見！しかし、残念ながら今回のツ
+ アーを最後に解散する事が決まっている…この機会を
+ 逃すわけにはいかんだろ！そして今回の日本ツアーを
+ サポートするのは福岡が産んだエクストリームバカ一
+ 代TAINTED DICKMEN！スラッシュ、グラインドを基調とした
+ サウンドで今日本でもっとも精力的に活動しているハ
+ ードコアバンド。岡山からは、結成間もないながらス
+ ラッジ、ドゥーム、グラインドの要素が絡み合った独
+ 自性が好評で音源が待ち望まれるTINNITVS。そして、ま
+ いどうんざりするくらいお馴染み、我々TILL EWINGでがっ
+ つりサポートします！とにかく過激な音を欲してる、
+ モッシュしたい暴れたい、酒が飲みたい、etc…このイ
+ ベントに来れば全部解決だ！ふるってご参加下さい！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-09-14-2000/
+END:VEVENT
+END:VCALENDAR

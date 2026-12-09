@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6672F7E9-BA05-4FB6-A512-7A7F6FE62528@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180506T114001
+DTEND;TZID=Asia/Tokyo:20180506T120001
+SUMMARY:【岡山アニカラ祭りVol.3】
+DESCRIPTION:TICKET: 1000／1500(DRINK代別)\n\nGUEST：Chisaki(香川)\n
+ \n12組の演者が熱唱熱演！\n\nみんなでアニソン、ゲー
+ ソン、ボカロ、特撮ソングを楽しもう！\n\nお問い合わ
+ せ\n岡山アニカラ祭りtwitter @okaaniinfo
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-05-06-1140/
+END:VEVENT
+END:VCALENDAR

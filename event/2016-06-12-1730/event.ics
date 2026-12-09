@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0ifsu1m7h03kv0onchiapb09q8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160612T173000
+DTEND;TZID=Asia/Tokyo:20160612T180000
+SUMMARY:【Boiller陸亀''『自伝』リリースツアー　～鳴か
+ せる前に鳴いたろか～】
+DESCRIPTION:TICKET: ¥2500- ／¥3000-（＋1Drink¥500-）\n\nBoiller陸
+ 亀／ビレッジマンズストア／JinnyOops!／Zoo／Cats In a bowl
+ ／
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-06-12-1730/
+END:VEVENT
+END:VCALENDAR

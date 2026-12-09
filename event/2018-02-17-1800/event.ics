@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ckpj8eb370ojcb9g6gq3eb9k74o30bb165h3gbb36oqjiphk70s66e9hcc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180217T180000
+DTEND;TZID=Asia/Tokyo:20180217T183000
+SUMMARY:【THE JELLY SLONE pre.\n内向的は罪なのか vol.5\n「Amia 
+ Calva 1st single"king of gold"\nRelease party 岡山編」】
+DESCRIPTION:TICKET: 2000 (DRINK代別)\n\nAmia Calva(京都)／穴あな
+ ／alligator 13 foot／THE JELLY SLONE\n\n8年間に渡り「内向的は
+ 罪なのか」と問い続けてきたTHE JELLY SLONE。ついに2/17を
+ 以て解散します。華を添えてくれるのは大学の後輩バ
+ ンドであり、近年より一層パワーを増した根暗ポップ
+ 穴あな、轟音ロックAlligator 13 foot。そして層の厚さで
+ は類を見ない京都インディシーンの中でも輝きを放つA
+ mia Calvaが新譜"king of gold"を携え来岡！果たして答えは
+ 出るのか？僕にも、あなたにも。目撃してください！
+ ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-02-17-1800/
+END:VEVENT
+END:VCALENDAR

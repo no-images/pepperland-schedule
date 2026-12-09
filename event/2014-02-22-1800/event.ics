@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:150734D5-2343-4678-9BF6-F02974A15D91@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140222T180000
+DTEND;TZID=Asia/Tokyo:20140222T183000
+SUMMARY:【DxDxD企画『DEATH恋 VOL.2』】
+DESCRIPTION:TICKET: ¥1000-（＋1Drink¥500-）\n\nBAND: DxDxD／koya／
+ 32x38／レトロヒューチャー／オッス！オラ和人!w／鶴&TH
+ E BOOGIE MEISTER／DANCE MY DUNCE\nFOOD：満月食堂\nDJ:TAKESHI JET／
+ キヨト\nSHOP:Blackmail／Scarface Company\n\n押忍！毎度！デス
+ 恋です！！前回は初企画にも関わらず、動員も空気も
+ 最高の夜になりました！地元バンドだけでもあんなに
+ 楽しい夜がつくれるんですよ！あの日あの空間にいた
+ 人達が思いっきり楽しんでくれたからできた世界です
+ ！今回もジャンルも世代もバラバラな豪華面子となっ
+ ております！年末ライブや地元バンドのツアーファイ
+ ナル、そんな日の盛り上がりが特別でなく、普通の日
+ 常になるライブハウスがそんなめっちゃ楽しい場所に
+ なるように、ぼく等も皆さんと共に走り続けます！今
+ 回は千葉から日本を代表するファンキー演歌歌謡、極
+ 惡いちご団がレコ発で来岡してくれます！テクニック
+ に酔しれ、ムーディーに揺られ、伝家の宝刀、オッパ
+ イ体操で踊りまくりましょう！２×２×２は、ぺパーラ
+ ンドへお越しやす！！(DxDxD Vo.ミッキー)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-02-22-1800/
+END:VEVENT
+END:VCALENDAR

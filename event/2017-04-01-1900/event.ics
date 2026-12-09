@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4E5E15BD-3683-4B4B-BAEE-4EDCEBA0EB6E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170401T190000
+DTEND;TZID=Asia/Tokyo:20170401T193000
+SUMMARY:【〜春に咲く、学生バンド大会〜】
+DESCRIPTION:TICKET: ¥1000-（＋1Drink¥500-）\n\nペンタゴンズ(
+ 音楽室)／ポイズンベリー(denon)／デリケン(denon)／yaba-po
+ ol(denon)／渦
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-04-01-1900/
+END:VEVENT
+END:VCALENDAR

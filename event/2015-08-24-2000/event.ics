@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BE6B1BF1-FB32-49BD-8720-9B20777928AB@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150824T200000
+DTEND;TZID=Asia/Tokyo:20150824T200000
+SUMMARY:【 BLUEMONDAY 】
+DESCRIPTION:TICKET: ¥2000-（with2Drink付き)\n\nand more\n\n普段は
+ ライブ主体のペパーランドをラウンジとして使用。岡
+ 山市内で活躍するDJにLoungeDJとしてDJしてもらい、ペパ
+ ーランドがお薦めする弾き語りミュージシャンにライ
+ ブしてもらいます。土日のど派手なイベントも良いで
+ すがGoodMusicと種類の増えた美味しいお酒達、そして楽
+ しい話に花を咲かせて月曜の憂鬱を吹き飛ばそう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-08-24-2000/
+END:VEVENT
+END:VCALENDAR

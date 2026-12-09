@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2C0BD0C2-DBDD-4537-B37E-867756D85617@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141024T190000
+DTEND;TZID=Asia/Tokyo:20141024T193000
+SUMMARY:【ケッチ Presents　フキダシくりだし　GREEN FLAMES w
+ est Japan tour】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（＋1Drink¥500-）\n\nGRREN FLAME
+ S（東京）／秘部痺れ（大阪）／Jugz／holeman／ケッチ／a
+ nd more\n\n日本ロック界の伝説たるタコやPsychedelic Speed Fr
+ eaks〜HIGH RISEなどで活動して来たギタリスト・成田宗弘
+ が、アシッドマザーズテンプルやZENI GEVA始め数多の活
+ 動で知られる田畑満等と結成した新バンド”GREEN FLAMES
+ ”が岡山初登場！現在は成田と同じくHIGH RISEで活動し
+ 、日本ハードコア伝説のバンド・EXCUTEのドラマーでも
+ あった氏家悠路が合流し、さらにスピーディなガレー
+ ジィ・サイケロックを展開中！また、兎に角とことん
+ ギターが鳴りまくる関西サイケ界隈の新星”秘部痺れ
+ ”も岡山初登場です！！（ケッチ／石原慧）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-10-24-1900/
+END:VEVENT
+END:VCALENDAR

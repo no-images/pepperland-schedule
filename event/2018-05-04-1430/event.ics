@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BE2E087A-DEFA-4B4D-9528-B823017EB582@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180504T143001
+DTEND;TZID=Asia/Tokyo:20180504T150001
+SUMMARY:【MUSH星川定例会 - 524式ROCKFES IN OKAYAMA】
+DESCRIPTION:TICKET: 1500 (DRINK代別)\n\nLIVE：PAPURIKA／USGKZ&The Equ
+ ipments／TheNothingFaceFromColombia／BOMB KETCH／沖島二朗／マッ
+ シュ星川&MIRROR LAKES\n\nDJ：KIYOTO\,nobee\,franken\,AYAKA\n\n恋愛
+ 相談：524524先生\n\n出張BAR：「P.S.I LOVE YOU」\n\n524式ROCKFE
+ Sは主に関西で開催されており、毎回個性的かつ斬新な
+ 表現や、愉快な催し（相撲など）が入り乱れて、出演
+ 者もお客さんもずっと笑ってる感じです。嬉しい事に5
+ /4は岡山で開催という事で、みんな〜！見・逃・す・
+ な・よ〜！！毎回悩める紳士淑女の相談に応えている5
+ 24524先生の恋愛相談や、都会の荒波に揉まれる手漕ぎ
+ 船のような我々を、優しく飲ませてくれちゃう浪花の
+ オアシス、BAR P.S.I LOVE YOU（524式の時のみ営業）もペパ
+ ーランドにやってくるぜ！LARGE400やBaconなどいろんなバ
+ ンドで鍵盤奏者として大活躍のシッキーのソロ・PAPURIK
+ Aや、歌心だけでなくバンド心もビンビンに感じさせて
+ くれる大阪ブルーズエクスプロージョン・USGKZ&The Equipm
+ entsもペパーをROCK ONしてくれる事でしょう〜！ボムケ
+ ッチ、ナスフロ、沖島二朗ソロに、アブラヤからはタ
+ ニユウキ&とんちゃんヌ〜ドルのレアな編成！マッシュ
+ &ミラーレイクスと地元濃厚ラインナップ！アーーーー
+ ンド！週末になれば、あちこちのパーティを盛り上げ
+ てる、岡ヤーマンなナイスDJズの選曲に揺れながら、
+ 初夏を感じてしまいたい！昼からやってるんで気軽に
+ 遊びに来てください〜！（マッシュ星川）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-05-04-1430/
+END:VEVENT
+END:VCALENDAR

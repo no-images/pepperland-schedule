@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:acfblmoojmfm2psrn9pp6vj978@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260717T183000
+DTEND;TZID=Asia/Tokyo:20260717T190000
+SUMMARY:【相対して冥】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\n鶴と亀のサンクチュア
+ リ\n「矢野ゾミ\nTeddism\n水色赤\nロジック\n天輪骸
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-07-17-1830/
+END:VEVENT
+END:VCALENDAR

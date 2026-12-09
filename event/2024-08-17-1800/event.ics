@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:uagmo0mpmmandjoglct72eamdg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240817T180000
+DTEND;TZID=Asia/Tokyo:20240817T183000
+SUMMARY:【ilska presents #1】
+DESCRIPTION:TICKET: 2400/2900(DRINK代別)\n\nFight It Out ／\nRUNNER 
+ ／\nELMO ／\nSugar ／\nilska ／\nZETTON
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-08-17-1800/
+END:VEVENT
+END:VCALENDAR

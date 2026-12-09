@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4F17A863-11C9-46D1-BACC-A5F38D8E982E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171230T123000
+DTEND;TZID=Asia/Tokyo:20171230T130000
+SUMMARY:【43th Anniversary 2017 - 2018 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥500-）\n\n13:00 るなちー\n\n
+ 13:30 私の畑BAND\n\n14:00 尾崎伸行&ホクロ\n\n14:30 諌山修一
+ \n\n15:00 アリモトタカヒロ\n\n15:30 Dot gather\n\n16:00 中嶋秀
+ 彰\n\n16:30 ザ・ジェニィズ\n\n17:00 野村泰史\n\n17:30 rich ri
+ ch\n\n18:00 DETAILS\n\n18:30 よろめき\n\n19:00 HITOLI\n\n19:30 LiveCl
+ eanStayYoung\n\n20:00 コットンキャンディーズ\n\n20:30 閃光
+ 玉\n\n21:00 BOOCUSS\n\n21:30 老人バックドロップ\n\n22:00 SABRET
+ OOTH\n\n22:30 TILL EWING\n\n23:00 猫田にこ\n\n23:30 津和良典\n\n0
+ :00 humandogs\n\n0:30 Alter map\n\n1:00 MANISDRON\n\n1:30 bomb ketch\n\nF
+ OOD : FREEDOM TACOS
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-12-30-1230/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1g9u9nm3f4q0qnk1tk410t5nus@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240408T190000
+DTEND;TZID=Asia/Tokyo:20240408T193000
+SUMMARY:【Mitsuru Nasuno Solo ＋ Plus】
+DESCRIPTION:TICKET: 2500/3000(DRINK代別)\n\nナスノミツル ソロ
+ ／possession\n／RroseSelavy/Celine  twin\n／Betts(JP)\n／Electric Ban
+ ana moon twin\n\n1990 年代後半に内橋和久、 吉垣安洋と結
+ 成した 「アルタードステイツ」 がインプロヴィゼイ
+ ションシーンに衝撃を与える。 以後、 大友良英、灰
+ 野敬二、 山本精一、 吉田達也、 菊地成孔らとのユニ
+ ット、さらには布袋寅泰など国内外、メジャーとアン
+ ダーグラウンドが交錯する膨大な数のセッションを繰
+ り返し今日に至る。2015 年、元ヘンリーカウのクリス
+ カトラーらの新プロジェクト「Half the Sky」に参加。\n\n
+ 2016年からは中村達也、中村弘二とのトリオによるアブ
+ ストラクトロックトリオ「MUGAMICHILL/ムガミチル」を主
+ 宰。\n\n2022年9月「MUGAMICHILL/ムガミチル」名義の22曲入
+ り4枚組ファーストアルバムを、2023年4月アナログ盤「N
+ o.9」をクラウドファンディングにて制作、リリース。\
+ n\n2023年2月には最新ソロ作「Life」を、6月にはピアニス
+ ト大和田千弘とのデュオ「NOU」の1stアルバム"Beginning"
+ を発表。\n\n松山を拠点に活動する\n\n"SPACEGRINDER"との遠
+ 距離デスヴォイスデュオ「Ambient Core」の活動も活発化
+ している。\n\n即興におけるそのエレクトリックベース
+ の可能性と存在感は他の追随を許さない。\n\n2024年ソ
+ ロツアー\n「Mitsuru Nasuno Solo ＋ Plus\n／ナスノミツル ソ
+ ロ プラス」\nを敢行‼︎
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-04-08-1900/
+END:VEVENT
+END:VCALENDAR

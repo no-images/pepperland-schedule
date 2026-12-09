@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9dfavki6eoufgst530iqhpc87o@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170327T200000
+DTEND;TZID=Asia/Tokyo:20170327T200000
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: ¥1500-/学生¥1000-(+1Drink¥500-)\n\n選曲者:ヤ
+ スモトヒロユキ(strike three!)／\n\n普段はライブ主体のペ
+ パーランドをラウンジとして使用。岡山市内で活躍す
+ るDJやバンドマンがLoungeDJとして時に曲解説をしてもら
+ いながらDJとして参加します！週末のド派手なイベン
+ トも良いですがGoodMusicとペパーランドの種類の増えた
+ 美味しいお酒達、そして楽しい話に花を咲かせて新た
+ な音楽の発見とブルーにならないハッピーな月曜日を
+ 送りに来てください♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-03-27-2000/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:836FBBC0-4345-42C2-B4A0-17BBE8900920@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150429T150000
+DTEND;TZID=Asia/Tokyo:20150429T150000
+SUMMARY:【アルティメット 鍋 バトル 2015〜岡山バンド界
+ の鍋キングに輝くのは誰だ！？〜二回戦】
+DESCRIPTION:TICKET: ¥1000- +（鍋3杯分¥600-）（＋1Drink¥500-）\
+ n\n鍋:慎太郎／モリタク／マナブヘンダーソン\n\nLIVE:イ
+ ロヅカン／THE GLEAMS／オッス！オラ和人！／HELL BRAIN／Ho
+ wl of unelerdogs／and more\n\n「自分を表現するという行為に
+ は楽器のみならず料理でもある！」とある日のペパー
+ ランドスタッフの「鍋が食べたい」という発言から飛
+ 躍して生まれたこの企画。岡山バンドマンにいる料理
+ が上手いと噂の人から、バンドの企画時に炊き出しを
+ している人など、演奏だけでなく料理でも自信のある
+ バンドマンが岡山一の鍋キングという栄冠を目指して
+ のガチンコ勝負の鍋バトル！待望の第二回戦が行われ
+ ます！\n鍋を食べた方々の投票数で鍋王者が決定しま
+ す。みなさんで鍋とライブを楽しみに来てください！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-04-29-1500/
+END:VEVENT
+END:VCALENDAR

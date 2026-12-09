@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:416AFB43-1697-4921-9AB7-46246839FD6B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181008T180001
+DTEND;TZID=Asia/Tokyo:20181008T183001
+SUMMARY:【SOUND HOLI-LOOOP岡山篇-】
+DESCRIPTION:TICKET: 1800(DRINK代別)\n\nThe loupes（広島）／ロケ
+ ットオーケストラ（広島）／さんだるズ／タニユウキ&
+ アブラヤバンド／cats in a bowl／マドベ／まつだれみ／DJ
+  ZAKI\,のりんちょ(広島)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-10-08-1800/
+END:VEVENT
+END:VCALENDAR

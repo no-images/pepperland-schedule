@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:34v809vltfkcbr78c1dod6l4dn@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181020T163001
+DTEND;TZID=Asia/Tokyo:20181020T170001
+SUMMARY:【BRAND NEW ROCKN'ROLL SHOW&スタールーズpresents!】
+DESCRIPTION:TICKET: 2500／3000(DRINK代別)\n\n炙りなタウン/The Do
+ mino Cats／strike three!／トキコウジバンド／オクムラユウ
+ スケ／宇宙三輪車／THE SEE-SAW／The Tuesday／鶴＆The Boogie M
+ eister／スタールーズ\n\n2017年からスタートした鶴&The Boo
+ gie Meisterとスタールーズによる合同イベント「Brand New R
+ ock'n Roll Show＆スタールーズPresents!」前回に引き続き今
+ 年も我々がロックンロールを通じて出会った県内外の
+ 最高のアーティスト10組をPEPPERLANDにお招きしました！1
+ バンドづつ紹介をしたいのですがあまりも文字数がめ
+ ちゃくちゃかかる！しかし全出演者共通して言えるの
+ が「最高のロック」です！言葉じゃなく是非観て聞い
+ てロックを感じて頂きたいです！\n\nそしてこの日がLas
+ t Liveとなる「鶴&The Boogie Meister」のDrタナベコウジの勇
+ 姿と、初めてレコーディングスタジオで録音した音源
+ をリリースする「スタールーズ」両岡山ロックンロー
+ ルバンドの新たな歴史の1ページ是非見逃さないで下さ
+ い！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-10-20-1630/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ED1C81D3-84DA-459D-A5C2-0DD53645817F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170522T183000
+DTEND;TZID=Asia/Tokyo:20170522T190000
+SUMMARY:【dios del mal presents「LET IT BLEED vol.3」】
+DESCRIPTION:TICKET: 1800（＋1Drink¥500-）\n\ndumbuk korkuluk(フラ
+ ンス)／濁郎(東京) ／ごのせん(東京)／デスライクサイ
+ レンス／水色赤／dios del mal
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-05-22-1830/
+END:VEVENT
+END:VCALENDAR

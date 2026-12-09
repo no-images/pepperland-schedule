@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E0763AF5-42BF-4842-BF41-7E783F7F90D4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210516T173000
+DTEND;TZID=Asia/Tokyo:20210516T180000
+SUMMARY:【ONE MAN TOUR “バック・トゥー・ザ・フューチャ
+ ーⅢ”】
+DESCRIPTION:TICKET: 3500(DRINK代別)\n\nw.o.d\n\n[ チケット一般発
+ 売 ]\n\n発売開始：4/3(土) 10:00~\n\n受付方法：先着販売\n\
+ n取扱いPG：イープラス / ローソンチケット / チケット
+ ぴあ\n\n※電子チケットのみの取り扱いとなります\n\n
+ ※予定枚数に達し次第販売終了となります\n\n問い合わ
+ せ：夢番地 岡山 086-231-3531\n\nチケットご購入の前に、
+ 注意事項を必ずお読みください。\n\n入場など、ライブ
+ ハウスでのお客様の流れ\n\n入場するまでに時間がかか
+ りますので予め読んでいただけるとスムーズになりま
+ すのでご協力ください。\n\nhttp://www.pepperland.net/COVID.html
+ \n上記URLのコロナウイルス対策を実施しております。\n
+ 来場されるお客様、出演者の皆様は予めご一読くださ
+ い。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-05-16-1730/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F3F04381-9755-4C09-ADCB-67D61CADFC69@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250218T200000
+DTEND;TZID=Asia/Tokyo:20250218T200000
+SUMMARY:Ready Steady Go!!
+DESCRIPTION:TICKET: 500(DRINK代別)\n\n新企画始めました。\n\n
+ あんまり、Bluesに馴染みが無い私(manager能勢慶子)が、
+ 雑誌読んだりするより生きているミュージシャンから
+ 教えて貰いたい気持ちから始めた企画です。縛られず
+ 、不定期で続けられたら💪🤨\n\n【松岡博之にBluesを
+ 雑談混じりに教えて貰う会】\n\nペパーランドが未だ木
+ 造だった40年位前に新宿LOFTまで紹介もなく、単身LIVEを
+ 敢行した地元バンド"THE STRATS"Vo.gu.松岡博之による雑談
+ からBlues、R&Rを拾い上げる夜を開始させて頂きます。\n
+ 申込みも無く、フラリと、来てみて下さい。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-02-18-2000/
+END:VEVENT
+END:VCALENDAR

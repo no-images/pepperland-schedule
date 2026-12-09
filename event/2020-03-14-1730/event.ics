@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:fbv8ml0hcj7anu4tl7r7t5ruio@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200314T173000
+DTEND;TZID=Asia/Tokyo:20200314T180000
+SUMMARY:公演中止【Tour #2 "Windmill"】
+DESCRIPTION:TICKET: 3000 / 3500(DRINK代別600)\n\nRestofChildhood\n\nい
+ つもRest​ of Childhoodを応援していただきありがとうご
+ ざいます。\n\nTour #2 "Windmill"チケットの払い戻しに関し
+ て、下記にて対応させていただきます。\n\n詳細をご確
+ 認の上、手順に沿って払い戻しをしていただきますよ
+ うお願いいたします。\n\n※払い戻し期間を過ぎてしま
+ うと、対応が出来ませんのでご注意ください。\n\n※尚
+ 、お客様ご自身の意思を含む諸事情にて、払い戻さず
+ 未使用のチケットをお持ちの場合、\n後日オリジナル
+ アイテムと交換させていただけるような企画を準備し
+ ております。\n\n​\n\n​\n■払戻期間\n\n2019年2月28日(金
+ )〜2019年3月16日(月) 23:59\n\n​\n\n■払戻方法\n\nご自身の
+ 受取状況をご確認の上、下記サイトの手順に沿って払
+ い戻しを行いください。\n\n※既にチケットを受け取り
+ 済みの方は、クレジットカーと決済の場合も必ず払い
+ 戻し手続きが\n必要となります。\n\n​\n\n払戻方法確認
+ チャート\n\nhttps://eplus.jp/sf/refund1\n\n​\n\n【払戻方法に
+ 関するご案内・お問合せ】\n\nhttp://eplus.jp/refund-toiawase/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-03-14-1730/
+END:VEVENT
+END:VCALENDAR

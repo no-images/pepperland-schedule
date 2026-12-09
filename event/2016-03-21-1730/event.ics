@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:17B3141C-5481-4F6E-AE66-EADBAC1C4AFF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160321T173000
+DTEND;TZID=Asia/Tokyo:20160321T180000
+SUMMARY:【踊ってばかりの国×おとぎ話 カップリングツ
+ アー】
+DESCRIPTION:TICKET: ¥3000-（＋1Drink¥500-）\n\n踊ってばかりの
+ 国／おとぎ話／PennyBlack\n\n昨年のカップリングツアー
+ も大成功に終えた2バンドがカムバック！二バンドの踊
+ ってばかりの国の浮遊感の中の鋭く放たれる世間に遠
+ 慮などない歌詞たちと、"おとぎ話"という村に吸い込
+ まれるかのような物語のあるライブは、ただライブを
+ するだけじゃない彼らの伝えたいこと、自分達のオリ
+ ジナル精神を確信に持てていて、それを一緒に見てい
+ る人たちと共有してるところ。生半可な気持ちじゃな
+ いってのがステージに現れてて、ただの一夜が過ぎた
+ 訳ではなかったのが記憶に新しい。今回は、地元それ
+ ぞれの対バンも各地方で要チェックなバンドばかり。
+ 岡山は、若さ溢れるフレッシュ&パワフルな懐かしサウ
+ ンドのロックンロールバンドPennyBlackが迎え撃つ。今回
+ は会場限定のCDも発売が決定されていて、内容もお互
+ いの曲がカバーされたものや新曲などそこでしか買え
+ ない内容になっているので、それも合わせて来てほし
+ い！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-03-21-1730/
+END:VEVENT
+END:VCALENDAR

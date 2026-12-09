@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:hmp0feopnihe3caatndmsecs3s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250328T183000
+DTEND;TZID=Asia/Tokyo:20250328T190000
+SUMMARY:【『世界の港町』\nThe Color Forty Nine Japan Tour 2025】
+DESCRIPTION:TICKET: 3000(DRINK代別) ※学生証提示で¥1000割引\n
+ \nThe Color Forty Nine (San Diego CA US)\n\nぐうたらマジック (愛
+ 媛)\n\npossession\n\nLgt Stuff\n\nKETCH\n\nAcid Mothers Templeやテニ
+ スコーツ等との交友も深く過去に5度もの来日を果たし
+ たサンディエゴの極上アシッドフォークバンド・Maquila
+ doraのメンバーだったフィルを中心に、the Black Heart Proce
+ ssion\, the Album Leaf\, little white teeth\, System’s Officer\, the Jo
+ hn Meeks Band等といったカリフォルニア・アンダーグラウ
+ ンド・フォークロックシーンのバンドや、Eric Bachmann\, 
+ Pinbackのツアーメンバー等も務めた手練達により結成さ
+ れたバンド・The Color Forty Nineが再び寄港！メキシコと
+ 接するエリアの複雑な状況やその地のランドスケープ
+ を背景に、創作と告白が溶け合う極上のアメリカーナ
+ バラッドを是非！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-03-28-1830/
+END:VEVENT
+END:VCALENDAR

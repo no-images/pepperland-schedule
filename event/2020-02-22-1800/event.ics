@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2E0C0AE2-3203-4629-AB0B-A8297CE731D8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200222T180000
+DTEND;TZID=Asia/Tokyo:20200222T183000
+SUMMARY:【strike three!企画 POWERPOP MOVEMENT Vol.8】
+DESCRIPTION:TICKET: 2000 / 2500 (DRINK代別)\n\nstrike three!／re-Peat
+ （東京）／The lostnumbers（福山）／KETCHUP HEADS ／aaps\n\nさ
+ て今回のstrike three!プレゼンツPOWERPOP MOVEMENTですが、満
+ を持して東京から盟友re-Peatを呼んで開催します！\n\nre
+ -Peatは90sなグラスゴーギターポップ／USパワーポップを
+ 純粋に鳴らし続ける3ピースバンド。メロ立ちしたグッ
+ ドミュージックが好きなみんななら絶対気に入ってく
+ れるはず！\n\nそして福山からはThe lostnumbers！\n去年？
+ 編成に変更があり楽器パートのコンバートと4ピース→
+ 3ピースになり、モッド&パンクなポップミュージック
+ もよりソリッドでキャッチーに！一度聴いたらすぐに
+ シンガロングしたくなるメロディーの訴求力はマジで
+ ヤバい！\n\nそしてライブ久しぶりな、みんな大好きaap
+ s。\nメンバーの環境の変化（主にプライベートの充実
+ ぶり）によりここしばらくライブお休みしてたけど9か
+ 月ぶりにあのシンプルでグッドメロディーな歌が聴け
+ るよ！素朴で飾らないライブを全国のaapsファンはこの
+ タイミングを逃しちゃダメ！\n\nそしてそして岡山ロッ
+ クのレジェンドと言っても過言ではないKETCHUP HEADSは今
+ 回のイベントのキーパーソン的存在！人気絶頂の中9年
+ ほど前に突如活動休止してしまい、当時一度も生でケ
+ チャップを観れなかったぼくは酷く後悔したのだけど 
+ サポートメンバー（元THE BEAMのシンゴ！）を迎えて去
+ 年から活動再開！コレは絶対自分たちのイベントで演
+ ってもらわなきゃ！ということでオファー即OKという
+ フットワークの軽さもサイコーでした！\n\nそして気づ
+ けば出演バンド全部3ピースというトリオ祭り！\n最小
+ 限で最大限のことをやろうとする3ピースバンドのそれ
+ ぞれの魅力を全力でお伝えするので、ぜひ遊びに来て
+ ね！！！\nstrike three!（ファズモト）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-02-22-1800/
+END:VEVENT
+END:VCALENDAR

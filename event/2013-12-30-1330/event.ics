@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AA67CBF0-320D-4FA2-B225-908E27917EE9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131230T133000
+DTEND;TZID=Asia/Tokyo:20131230T140000
+SUMMARY:【2013 - 2014 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥300-）\n\nタニユウキ／Lect
+ ure Of Geography　／大江戸ホット(O-EDO HOT)／Swim(スイム)／
+ 岩村空太郎／OLDFLAG／folks／holeman／THE GLEAMS／2chords／REAL
+  FANTASY／BOOCUSS／SABRETOOTH／頭士奈生樹／BROKEN HEARTS CLUB BA
+ ND／the instigation／田淵祐喜／Ｄ×Ｄ×Ｄ／ANNY／THE コー
+ クスクリュー／輪廻転生／aaps／emiko／ラッセル原田／O
+ UTaDISK／逆走ランニング\n\nFOOD：フリーダムタコス（16:0
+ 0〜）\,COTAN\,聖紅食堂\n（タイムテーブルは専用ページ
+ をご確認ください　http://www.pepperland.net/2013final.html）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-12-30-1330/
+END:VEVENT
+END:VCALENDAR

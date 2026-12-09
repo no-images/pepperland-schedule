@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:snn8khle6e5832s1k9j4hdfih4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170623T111100
+DTEND;TZID=Asia/Tokyo:20170623T111100
+SUMMARY:【よりみち】
+DESCRIPTION:TICKET: ¥1500-(+1Drink¥500-)\n\n杏樹／テルシ／中川
+ まや／さいとうゆうき／小田上晃士／dottles
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-06-23-1111/
+END:VEVENT
+END:VCALENDAR

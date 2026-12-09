@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:65hj8d9o68o36b9mccom2b9k6hgj4bb2c8sjab9ncpimcob46dhjgo9gcg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171009T183000
+DTEND;TZID=Asia/Tokyo:20171009T190000
+SUMMARY:【JOHN LENNON 産まれてきてくれてありがとう！】<f
+ ont color="#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: ￥1500-(D代別途)\n\nジェニイズ(高松)／Up&
+ Downs／石ヶ坪恭亮／渚☆\n／コットンキャンデーズ／加
+ 治昇一郎／岡田コウメイ紘明
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-10-09-1830/
+END:VEVENT
+END:VCALENDAR

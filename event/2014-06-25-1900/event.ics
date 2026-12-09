@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9C8ACDF2-F699-450C-B727-398E5C2D43A7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140625T190000
+DTEND;TZID=Asia/Tokyo:20140625T193000
+SUMMARY:【VISION! STREAM!】<font color="#ff0000">★出演者募集中!
+ !</font>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nshort*short／岡田
+ 高史／木村匡孝／UM／imagenos／カフズ\n\n動画再生ペー
+ ジ\n\nhttps://www.youtube.com/watch?v=BZ6AqesMhUc\n\nPEPPERLAND STAFFの
+ 遊神が企画する「ViSiON!!!」の特別企画として2014年から
+ 月一で行われている「ViSiON STREAM!!」。この企画はYouTube
+ を使いライブ配信を行う企画です。遠方の方や家事、
+ 仕事で忙しくて会場に来れない方は是非御覧ください
+ 。アンダーグラウンドで活躍するアーティストや旬な
+ バンドなど、どんなライブに出会えるかはその時次第
+ ！映像を見て気になったらライブ会場に足を運んでみ
+ るも良し！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-06-25-1900/
+END:VEVENT
+END:VCALENDAR

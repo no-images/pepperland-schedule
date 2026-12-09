@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BA1C18EC-D55D-44F2-B77F-2044DB0F444A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140927T190000
+DTEND;TZID=Asia/Tokyo:20140927T193000
+SUMMARY:【マジカルアタック vol.2】
+DESCRIPTION:TICKET: ¥2000-（＋1Drink¥500-）\n\naaps／白い汽笛(
+ 大阪)／ラフレシア／ジョセフ・アルフ・ポルカ(名古
+ 屋)／ロンリー／BROKEN HEARTS CLUB BAND／青木泰憲&ウェザー
+ リポーターズ\n\n第二回となるaapsプレゼンツ！マジカ
+ ルアタック！！今回のゲストは、大阪より生活にしっ
+ とりと寄り添う素敵なうたとインストを奏でる、ギタ
+ ーとうた・オルガンとウクレレ・ベースからなるトリ
+ オ「白い汽笛」名古屋よりニューアルバム「天声人語
+ 」をリリースしたばかりの絶妙なバランスがクセにな
+ るポップでロックなバンド「ジョセフ・アルフ・ポル
+ カ」を迎えます！そして、ミニマルなシーケンスに浮
+ 遊感たっぷりなギターと、遠くに飛んでいってしまい
+ そうな飛飛機械(ピュンピュンマシーン)で脳内奥まで
+ 抉り込んでくる極上ダンスサウンドのラフレシア。岡
+ 山の知る人ぞ知るシンガーソングライターの集まり、
+ 青木泰憲率いる青木泰憲＆ウェザーリポーターズ。全
+ 国駆け回り、各地に”岡山のロンリー”の跡を着実に
+ 増やし、7inchをリリースしたばかりの楽しいvoidロンリ
+ ー。「最高の彼女」が最高にハッピーチューンなbroken 
+ hearts club band。そして我らがaapsで、夏の終わりがけに
+ ぴったりでたっぷり満足、HAPPYな一夜をお送りします
+ 〜！(aaps)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-09-27-1900/
+END:VEVENT
+END:VCALENDAR

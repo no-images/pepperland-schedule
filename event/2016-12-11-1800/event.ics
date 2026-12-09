@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1DE6E650-9A52-417F-85C6-337095B96F7D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161211T180000
+DTEND;TZID=Asia/Tokyo:20161211T183000
+SUMMARY:【STRIKE THREE!presents~THE DIDITITS”TEENAGE PUNK LOVE"リリ
+ ースツアーin岡山】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（＋1Drink¥500-）\n\nTHE DIDITIT
+ S(東京)／aaps／AGGS／cats in a bowl／STRIKE THREE!／MICROGIANT\n\n
+ '90年代を駆け抜けて、'05年のカウントダウンジャパン
+ で解散したPENPALSのフロントマンハヤシさん率いる新し
+ いバンドTHE DIDITITSが、今年6月の来岡から半年のスパン
+ でNEW e.p."TEENAGE PUNK LOVE"を引っさげ再び岡山にやってき
+ ます！！\nPENPALS解散後REVERSLOW〜NACANOを経て満を持した
+ とこで、やっぱりみんなこれが聴きたいよね？と言わ
+ んばかりのオルタナティブ、パンク、ギターポップ、
+ パワーポップ、ローファイ、グランジ全てが詰まった
+ 音をペパーランドで体感してください。\n"あの頃"を知
+ ってる人も、"あの頃"はまだ子供だったあなたも、是
+ 非見て欲しい！\n全ての世代の人に初期衝動を与える(
+ 思い出させる)こと間違いなしです。\n岡山からはaaps、
+ AGGS、The Nothing Face From Colombia、MICROGIANT、strike three！が
+ 対バンします！\n師走の忙しい時期、色んなイベント
+ がありますが12月11日はペパーランドへ是非お越しくだ
+ さい。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-12-11-1800/
+END:VEVENT
+END:VCALENDAR

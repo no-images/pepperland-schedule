@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:68ECA289-EC66-4165-B5A3-42D28BADBB78@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150705T180000
+DTEND;TZID=Asia/Tokyo:20150705T190000
+SUMMARY:【aaps presentsマジカルアタック vol.3 Baby It's You 恋
+ は時限爆弾 〜Bang Bang Bang〜 Release Tour】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（＋1Drink¥500-）\n\nBaby It's Y
+ ou（東京）／バレンタインズ（大阪）／ヤングパーソ
+ ンクラブ（徳島）／AGGS／aaps ／easy／DJ:soejima\,fxjxtx／FOO
+ D:SKUNK COFFEE\,KAMPカレー\n\nお久しぶりです！aaps企画《マ
+ ジカルアタック！！vol.3》\n今回も、ジャンル問わずみ
+ んながハッピーになれるイベントをご用意しました！
+ ゲストは、ロックンロールバンド元ムーンライツのメ
+ ンバーからなるBaby it's you!\nこの日は、リリースパーテ
+ ィーとして岡山をロックンロールに、染めます！そし
+ て大阪から甘辛キュートポップロック、バレンタイン
+ ズ。徳島から 激ゆる猪突猛進グッドメロディー、ヤン
+ グパーソンクラブ。そして岡山は、ロックンロールパ
+ ワーピーポー AGGS と新生 インディーガールズ easy。DJ
+ は、この2人にBGM任せれば、どんなパーティーでも踊れ
+ る、Mr.オールラウンダー soejima & fxjxtx！ご飯も スパイ
+ スと宇宙 求め続けるKAMPカレーと、直島移動コーヒーSK
+ UNK COFFEE。18:00オープンから、食べて飲んで踊って19:00
+ から、ガッツリライブで汗まみれ！なロックパーティ
+ ーをaapsがお届けしまーす！(aaps アヤカ)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-07-05-1800/
+END:VEVENT
+END:VCALENDAR

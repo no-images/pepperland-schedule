@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F0984EE9-837B-4774-A431-9646FED2ABF0@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180727T190001
+DTEND;TZID=Asia/Tokyo:20180727T193001
+SUMMARY:【STRIKE THREE!presents."BRITISH POP MOVEMENT"】
+DESCRIPTION:TICKET: 2000／2500(+1DRINK代別)\n\nTheMayflowers(京都)
+ ／STRIKE THREE!／MOJO BEAT／AGGS／ザ・ラフターズ／PennyBlack\
+ n\n5/16に待望のニューアルバム〝WILD ONE〟を発表し、2週
+ 間に及ぶUKツアーを成功させ、その勢いのまま国内ツ
+ アーを開始したThe Mayflowers\nちょうど1年前に岡山でハ
+ ードでビートリッシュなアツいブリティッシュロック
+ で盛り上げた彼らが再び来岡！\n今回は対バンに、レ
+ ミーでジーンなブリティッシュハードロックからパン
+ クまですごい勢いと音圧感の2ピースバンドAGGS、モジ
+ ョでマージーでモッドなブリティッシュビートバンドM
+ OJO BEAT、アーシーでソウルフルでアツい3ピースバンド 
+ ザ・ラフターズ、ブリティッシュロックンロールを鳴
+ らす若手バンドPenny Black、そしてイベントをオーガナ
+ イズするstrike three!が出演します！\nロンドンのパブよ
+ ろしくみんなでビール飲みまくりましょう！(strike three
+ !ヤスモト)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-07-27-1900/
+END:VEVENT
+END:VCALENDAR

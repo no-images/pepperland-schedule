@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B3979DA7-8A72-4395-8503-FD4CE6821401@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141126T183000
+DTEND;TZID=Asia/Tokyo:20141126T190000
+SUMMARY:【MADBEAVERS TOUR 2014『最高現象』】
+DESCRIPTION:TICKET: ￥4500-／¥5000-（＋1Drink¥500-） e+\n\nMAD BEA
+ VERS\n\n1998年、KIYOSHIのソロ活動としてKIYOSHI、JOE、CHIROLYN
+ の三人でライブ活動を行ったのがバンドの始まりであ
+ る。この時はKIYOSHI'S MAD BEAVERSという名義で、主にKIYOSHI
+  のソロの楽曲を演奏。ライブは必ず失神者が出るかと
+ いう程に熱いものであった。\nその後、個々の活動が
+ 忙しくなりこのバンドとしての活動は忘れ去られたか
+ の様に無くなってしまったのだが、2005年のmachineにて
+ 三名が顔を合わせる事になる。そこで再び3人での活動
+ をやりたいという話になり、復活。\nしかし2007年9月、
+ 方向性の違いでCHIROLYNが脱退。\n以後はKIYOSHIとJOEの二
+ 人で活動を続けていたが、2008年4月にEBIが正式加入し
+ 現在のメンバーとなる。\n名義をMADBEAVERSに変え、2008年
+ 12月にアルバム「You are my Black sunshine.」をリリースし、
+ 再スタートを切る。\nEBIの加入により磨きがかかった
+ ソリッドなサウンド、そしてメロディアスな曲。見る
+ 者全てを魅了し、聴く者の全ての感覚を麻痺させる。
+ そんなライブは他のバンドに類を見ない。完全にして
+ 完璧のスリーピース。それがMADBEAVERSだ。\n\nKiyoshi\n\n数
+ 々のバンド経験を経て、92年以降、自身のバンドmedia yo
+ uthの他、SUGIZO、hide with Spread Beaver等のツアーに参加。
+ 現在も、今井寿（BUCK-TICK）、岡崎達成とのバンド「Lucy
+ 」、HAKUEI（PENICILLIN）とのユニット「machine」としての
+ 活動など、様々なARTISTのプロジェクトに参加している
+ 。最近ではfreemanというアコースティックなライブ活動
+ など、更に多岐なミュージシャンとセッションを重ね
+ ている。\n\nEBI\n\n1987年にユニコーンのベーシストとし
+ てデビュー。解散後はソロ活動を経てARBに加入(2006年AR
+ B活動停止)。2009年再結成した「ユニコーン」、「電大
+ 」(川西幸一\, 手島いさむ\, EBI)で活動中。\n\nJOE\n\n伝説
+ のハードロックバンド44MAGNUMのドラマーとして衝撃的
+ なデビューを果たした後、RED WARRIORS、ダイアモンド☆
+ ユカイ等に参加。その後、ZIGGYやhide with Spread Beaverへの
+ 加入で人気・実力共に日本最高のロックドラマーとし
+ ての地位を不動のものとする。現在、様々なミュージ
+ シャンのサポートメンバーとしても活躍中。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-11-26-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0F534E2C-B4B4-4792-ABCE-C0C8DEAB4020@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150712T170001
+DTEND;TZID=Asia/Tokyo:20150712T173001
+SUMMARY:【イロヅカンpresents「五色海老は悪くない」】
+DESCRIPTION:TICKET: ￥1500-（＋1Drink¥500-）\n\nイロヅカン／un
+ iTONE／あいうえお／ビバップガール／alligator13foot／よ
+ ろめき／穴ふたり\n\n現実逃避ガールズポップバンド「
+ イロヅカン」の3曲入りCD「1stE.P.」のレコ発ライブを行
+ います！そしてレコ発を祝いに穴あなが半分帰ってき
+ た！岡山の星、根暗ポップバンド穴あなより新生ユニ
+ ット「穴ふたり」を始め、先日自主企画で大成功を収
+ めたポップロックモンスター「uniTONE」、昨今飛ぶ鳥を
+ 落とす勢いで活動を広げる若きオルタナ界の雄「alligat
+ or13foot」など素晴らしいバンドを迎えまして、更にジ
+ ャンルという概念に収まらない鬼才ガールズバンド「
+ あいうえお」、独自の幻想的な空間を創り上げる「よ
+ ろめき」、ギターレス編成からトリッキーな楽曲を繰
+ り出すインストバンド「ビバップガール」といったよ
+ うに年齢もジャンルも幅広く、まさに千紫万紅な夜に
+ なりそうです！イロヅカンレコ発「五色海老は悪くな
+ い」是非お立ち寄りください！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-07-12-1700/
+END:VEVENT
+END:VCALENDAR

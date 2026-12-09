@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:10juphi241pc0uhgk4esr0qb60@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250629T160000
+DTEND;TZID=Asia/Tokyo:20250629T163000
+SUMMARY:【エリア1020 TOUR】
+DESCRIPTION:TICKET: 6000(DRINK代別)\n\n怒髪天（ワンマン）\n\n
+ 一般発売日：5月31日（土）10:00\n\n● イープラス　●チ
+ ケットぴあ　●ローソンチケット\n\ninfo. YUMEBANCHI(岡山)
+  086-231-3531（平日12:00～17:00) https://www.yumebanchi.jp/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-06-29-1600/
+END:VEVENT
+END:VCALENDAR

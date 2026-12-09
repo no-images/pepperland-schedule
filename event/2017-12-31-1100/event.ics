@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0D6480D9-123C-407C-9C24-3F12D6AF30D3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171231T110000
+DTEND;TZID=Asia/Tokyo:20171231T113000
+SUMMARY:【43th Anniversary 2017 - 2018 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥500-）\n\n11:30 デミタス一
+ 郎\n\n12:00 ちんたら〜ず\n\n12:30 WELTGEIST(ヴェルトガイス
+ ト)\n\n13:00 yaafus\n\n13:30 冷凍人間\n\n14:00 垂乳根剥製博物
+ 館\n\n14:30 内田幸知\n\n15:00 Up&Down's\n\n15:30 向こう岸\n\n16:
+ 00 DANCE MY DUNCE\n\n16:30 朗読詩人ホムラ\n\n17:00 TRASH\n\n17:30 
+ 佐竹紀秋\n\n18:00 空蝉-utsusemi-\n\n18:30 ハッカとニッキ\n\n
+ 19:00 ゆきことなつみ\n\n19:30 dios del mal\n\n20:00 ぽたぽた
+ 焼き〜ず\n\n20:30 ☆NORi☆\n\n21:00 The Alternative Love\n\n21:30 S
+ UPER DISTORTION\n\n22:00 はまいしんたろう\n\n22:30 みやまバ
+ ンド\n\n23:00 炭太郎\n\n23:30 タニユウキ&アブラヤバンド\
+ n\n0:00 彼岸\n\n0:30 ぐうたらマジック\n\nFOOD：KITCHEN GUY TRA
+ SH
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-12-31-1100/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AE31F621-48CF-4EFA-AF06-C234351B304B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131204T190000
+DTEND;TZID=Asia/Tokyo:20131204T193000
+SUMMARY:【BOMB KETCH提供『世界の港町』】
+DESCRIPTION:TICKET: ¥1800-／¥2300-（＋1Drink¥500-）\n\nドラ☆
+ 美保(doravideo+ストリッパー・若林美保)／SeeBooZ(高知)／
+ 七曲竜／オッス！オラ和人！w／dayzero／BOMB KETCH／彼岸\
+ n\n今年の最終回となるボムケッチ提供【世界の港町】
+ をご案内。来たる12月4日、世界レベルのメディアアー
+ トシーンからアンダーグラウンドミュージックシーン
+ を股に活躍する山口が生んだ鬼才音楽家、ご存知一楽
+ 儀光氏によるプロジェクト《ドラびでお》が、浅草ロ
+ ック座にも所属するセクシーマルチパフォーマー・若
+ 林美保嬢との爆弾タッグ《ドラ☆美保》で岡山初登場
+ ！一楽氏が”ハイパー・メディア・ビジュアル・エロ
+ ・ショック・SM・アート・ストリップ・ユニット”と
+ 語る、目にも耳にも股間にも刺激的な美女と野獣デュ
+ オ！このツアーをもって、現行のドラびでおシステム
+ ”DORAnome2”による活動は最後になるとの事なので、皆
+ 様お見逃し無く！！！更に、我が国切ってのパンクレ
+ ーベル”男道”や、ライブハウス”カオティックノイ
+ ズ”を率いる高知シーンの大親分・井上社長がベース
+ として参加するオルタナバンド《SeeBooZ》も登場！(ボ
+ ムケッチ Gt.Vo.石原慧)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-12-04-1900/
+END:VEVENT
+END:VCALENDAR

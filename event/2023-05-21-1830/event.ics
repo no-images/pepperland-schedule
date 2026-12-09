@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:gmfq4t30a8bpeb6ntqrkr6h9c4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230521T183000
+DTEND;TZID=Asia/Tokyo:20230521T190000
+SUMMARY:【KHACT BOMB CHOSS and PEPPERLAND Presents】
+DESCRIPTION:TICKET: 1400(DRINK代別)\n\nSan Marino (OuriK\, 脱兎\, NOX
+ \, Gliss)／CENTER THE MIC／KHACT BOMB CHOSS／トキコウジバンド
+ ／能勢遊神／and more...\n\nhttp://www.pepperland.net/COVID.html\n
+ 上記URLのコロナウイルス対策を実施しております。\n
+ 来場されるお客様、出演者の皆様は予めご一読くださ
+ い。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-05-21-1830/
+END:VEVENT
+END:VCALENDAR

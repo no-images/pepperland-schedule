@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9277FD27-218E-4AFF-98F8-A9B7A2D19CD3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180522T193000
+DTEND;TZID=Asia/Tokyo:20180522T200000
+SUMMARY:【GIGA MODULAR 岡山】
+DESCRIPTION:TICKET: 1800(DRINK代別)\n\nドラびでお／遊神(岡山)
+ ／ippen(香川)／Plugman(岡山)／矢儀哲也(山口)／大山エイ
+ ト(山口)／barium(大阪)\n\nGIGA NOISEを始めとして様々なGIGA
+ シリーズを行うドラびでおの一楽氏の企画の好例企画
+ 【GIGA MODULAR】が岡山で堂々開催！！当初は「西日本モ
+ ジュラー振興会 -田舎にモジュラーシンセは本当に必
+ 要なのか？」というタイトルで予定されていたこの企
+ 画。5/22はモジュラーシンセに卓越した各地のアーティ
+ ストが集い、様々な音を体験できモジュラーシンセに
+ 関しても知識を得ることのできる貴重なイベントとな
+ っております！この機会を見逃すことなかれ！！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-05-22-1930/
+END:VEVENT
+END:VCALENDAR

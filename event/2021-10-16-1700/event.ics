@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:27C27E95-C294-48F8-B4E2-44A2005A8B13@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20211016T170000
+DTEND;TZID=Asia/Tokyo:20211016T173000
+SUMMARY:【BLAND NEW ROCK'N ROLL SHOW】
+DESCRIPTION:TICKET: 2500／3000(DRINK代別) 入場問診票\n\nサント
+ ワマミーズ(大阪)／よあけのばん(大阪)／ぐるぐる／1.4
+ 0秒／156\n\n入場など、ライブハウスでのお客様の流れ\n
+ \n入場するまでに時間がかかりますので予め読んでい
+ ただけるとスムーズになりますのでご協力ください。\
+ n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウイル
+ ス対策を実施しております。\n来場されるお客様、出
+ 演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-10-16-1700/
+END:VEVENT
+END:VCALENDAR

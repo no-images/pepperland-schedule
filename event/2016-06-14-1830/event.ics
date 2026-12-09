@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CD17A3B9-3CBD-4139-AD2F-41002A6FB6D6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160614T183000
+DTEND;TZID=Asia/Tokyo:20160614T190000
+SUMMARY:【ちょっと待て僕らはみんないきている】
+DESCRIPTION:TICKET: ¥1800−（＋1Drink¥500-）\n\nはるお幕府(千
+ 葉)／ワゴム／バランスボール／むしょく／ファモピル
+ チー／ficus lot／速水つむぎ／上田哲也／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-06-14-1830/
+END:VEVENT
+END:VCALENDAR

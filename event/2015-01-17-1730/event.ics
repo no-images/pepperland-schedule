@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:57479A17-21A4-4351-9B19-47F1D7148A4D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150117T173000
+DTEND;TZID=Asia/Tokyo:20150117T180000
+SUMMARY:【穴あな企画『同じ穴のムジナVol.2』】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n穴あな／ひまわ
+ り畑（大阪）／オオハシ（大阪）／uniTONE／ふちなし／
+ alligator13foot\n\n穴あな自主企画「同じ穴のムジナ」第２
+ 弾！１年ぶりの開催となった今回は、大阪より、夢心
+ 地なサウンドでピースフルな歌を奏でるサイケデリッ
+ クロックスリーピース「ひまわり畑」、ポストロック
+ 、オルタナ、プログレを消化し、鮮やかで幻想的な楽
+ 曲を生み出すスリーピースバンド「オオハシ」の２組
+ を迎えます！対する岡山からは前回の企画にも出演し
+ てくれたオルタナティブギターロックの両雄「uniTONE」
+ 「alligator13foot」、若き天才女子３人によるギターレス
+ バンド「ふちなし」と、我々「穴あな」の４組が出演
+ します！鳴らされる音楽にどっぷり浸りながら、ゆら
+ ゆら揺れるには最高すぎるメンツが揃いました！2015年
+ 、新たな一年の始まりに、マイノリティたちの音楽会
+ に是非ともご参加ください！（穴あな）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-01-17-1730/
+END:VEVENT
+END:VCALENDAR

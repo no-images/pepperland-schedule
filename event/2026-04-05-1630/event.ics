@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:lhdfgdjkvjk7m8bssprq4j5264@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260405T163000
+DTEND;TZID=Asia/Tokyo:20260405T170000
+SUMMARY:【JUNKY58% \n「1st album リリースツアー\nJUNKY BOMB RELE
+ ASE TOUR 2025-2026」】
+DESCRIPTION:TICKET: 3000/3500(DRINK代別)\n\nJUNKY58%／\nwalkslowly／\
+ n古墳シスターズ／\nstrike three!／\nきのこ島
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-04-05-1630/
+END:VEVENT
+END:VCALENDAR

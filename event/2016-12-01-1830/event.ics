@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B2FA9EAF-E02A-4293-8EE9-E236F8B4DDC5@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161201T183000
+DTEND;TZID=Asia/Tokyo:20161201T190000
+SUMMARY:【LIPHLICH ONE MAN TOUR 2016『発明』】
+DESCRIPTION:TICKET: ¥3500-／¥4000-（＋1Drink¥500-） Lコード:
+ 63639／Pコード:308-216／e+\n\nLIPHLICH　12/1岡山公演　中
+ 止のお知らせ\n\n平素はLIPHLICHをご愛顧頂き誠にありが
+ とう御座います。\n\n本日の会場入り後、Gt.新井崇之が
+ 体調不良を訴え、急遽医師の診察を受けた結果「風邪
+ による高熱」及び、医師より「本日ならびに明日の公
+ 演へ出演は止めさせるべき」との診断を受けました。\
+ n\nそれにつきまして、誠に申し訳御座いませんが、本
+ 日11月30日(水)の高松TOONICE公演は「無料公演(進藤渉/小
+ 林孝聡によるトーク&JAMセッションイベント)」とさせ
+ て頂き、明日の12月1日(木)岡山PEPPER LAND公演は中止とさ
+ せていただきます。\n\n※12月3日(土)広島Cave-Be公演　公
+ 演については、明日OFFICIAL HP/夢番地HPにてお知らせ致
+ します。\n\n以下に記載のとおり、各公演につきまして
+ は払い戻し及び振替公演をさせて頂きますので、お手
+ 数ご迷惑お掛けいたしますが、ご確認の程お願い申し
+ 上げます。\n\n改めまして、この度の高松/岡山公演中
+ 止(高松公演は無料公演に変更)につきまして、公演を
+ 楽しみにして頂いていた皆様には、大変なご迷惑とご
+ 心配をお掛け致しますことを、重ねて深くお詫び申し
+ 上げます。\n\n株式会社フジプロダクション\n\n夢番地\n
+ \nLIPHLICH\n\n【岡山：振替公演につきまして】\n\n※お持
+ ちのチケットで振替公演日にのみご入場できます。他
+ 日程/他会場へのご入場はできませんのでご了承くださ
+ い。\n\n※現在お手持ちのチケット(半券のついた未使
+ 用のチケットのみ)はそのまま有効となりますので、振
+ 替の公演日まで大切に保管下さい。\n\n【12月1日(木)岡
+ 山PEPPER LAND】→2017年4月17日(月)\n\n開場18:30 開演19:00\n\n
+ 問い合わせ：YUMEBANCHI 夢番地(岡山):086-231-3531  www.yumebanc
+ hi.jp
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-12-01-1830/
+END:VEVENT
+END:VCALENDAR

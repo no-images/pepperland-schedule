@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4D799058-DC37-44E8-A8E4-3F5126EC0B58@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160505T183001
+DTEND;TZID=Asia/Tokyo:20160505T190001
+SUMMARY:【Let it Be】<font color="#ff0000">★出演者募集中!!</fon
+ t>
+DESCRIPTION:TICKET: ￥1800-（＋1Drink¥500-）\n\n竹内ゆえと猫
+ の倫理／banana moon／三宅亮仁／おーたけ@じぇーむず／
+ 藤井映子／ふたりマビキ団
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-05-05-1830/
+END:VEVENT
+END:VCALENDAR

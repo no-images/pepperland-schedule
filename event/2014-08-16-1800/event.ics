@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A3B5E7E2-F41C-4D5D-B192-2A7596B6A5E8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140816T180000
+DTEND;TZID=Asia/Tokyo:20140816T183000
+SUMMARY:【けいたX遊神X宙企画】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）※高校生以下は¥50
+ 0（＋1Drink¥500-）\n\nDANCE MY DUNCE／1.40秒／VANCO HENDERSONS／P
+ OPULAR?／ALOE BELLAH／The Chieri／and more\n\n社会人になり生活
+ と仕事に追われ楽器を手放していくバンドマンもいる
+ 最中、仕事をしても自分達の好きなことを好きなよう
+ に表現しつづけるバンドも居ます。そんなバンドで今
+ 年新社会人となり懸命に仕事とバンド活動を続け、初
+ 期衝動を失わないケイタ（ALOE BELLAH／POPULAR?）の初企画
+ ！に、ペパーランドスタッフが一緒になって作ったイ
+ ベントです！ベテランの社会人が集うバンド、大学生
+ バンド、数カ月前は高校生だったバンドとが集い、様
+ 々な想いが溢れる暑い夏の熱い一夜となりそうです！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-08-16-1800/
+END:VEVENT
+END:VCALENDAR

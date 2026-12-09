@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:pfidiskhma43ndn4rpodttff2s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150114T190000
+DTEND;TZID=Asia/Tokyo:20150114T193000
+SUMMARY:【空き缶蹴飛ばすあの感じ vol.11】
+DESCRIPTION:TICKET: ¥1200-（＋1Drink¥500-）\n\n向こう岸／BELCH
+ ／hansuu／folks／タニユウキ＆チームアブラヤ／holeman／a
+ nd more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-01-14-1900/
+END:VEVENT
+END:VCALENDAR

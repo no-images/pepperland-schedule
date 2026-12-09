@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:tg4bdkle16joc52v436t5gg5ss@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240308T180000
+DTEND;TZID=Asia/Tokyo:20240308T183000
+SUMMARY:【ホンモノ 無料ワンマンツアー\n『清廉潔白 relo
+ aded』\nAll over the country\n無性の愛を津々浦々まで】
+DESCRIPTION:TICKET: 無料(DRINK代別)\n\nホンモノ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-03-08-1800/
+END:VEVENT
+END:VCALENDAR

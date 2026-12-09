@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AFCFA92C-4CBB-4DF4-AAB6-10AC782D6145@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160415T193000
+DTEND;TZID=Asia/Tokyo:20160415T200000
+SUMMARY:【ビーバップみのるのおしゃべり？な夜「劇場
+ 版501」上映 ＆ ビーバップみのるトークライブ】
+DESCRIPTION:TICKET: ¥1800-/¥2000-（＋1Drink¥500-）Lコード 61839
+ （※R－１８指定　１８歳未満の方は入場できません。
+ 当日、年齢確認ができる身分証をお持ちください。）\
+ n\n「テレキャノ」「BiSキャノ」で記憶に残る名場面を
+ 観客に突き付けた “おしゃべりAV監督” ビーバップみ
+ のるが放つ混迷のドキュメント「劇場版501」が岡山上
+ 陸！公開直後から賛否両論を巻き起こした“ビーバッ
+ プみのるのその場限りの宇宙”を楽しむ夜。※幾度か
+ 編集を重ねての「岡山バージョン」で上映です！！\n\n
+ ■主催　夜の編集室　twitter @yoru_hen\n\nチケット予約 　
+ yoruhen@gmail.com\n\n「劇場版501」予告編\n\nhttps://www.youtube.c
+ om/watch?v=FoY0IdGJRa0
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-04-15-1930/
+END:VEVENT
+END:VCALENDAR

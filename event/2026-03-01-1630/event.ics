@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6F43F131-9A14-44D4-91AC-52343E73BBD2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260301T163000
+DTEND;TZID=Asia/Tokyo:20260301T170000
+SUMMARY:【空き缶蹴飛ばすあの感じvol.41】
+DESCRIPTION:TICKET: 2500(DRINK代別)\n\n虻蜂とらず(神戸)／BORN I
+ N SUMMER(京都)／energyPOW(愛媛、高知)／亀岡寛明（札幌）
+ ／ぐうたらマジック／Lila／ターコイズ／plant some life
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-03-01-1630/
+END:VEVENT
+END:VCALENDAR

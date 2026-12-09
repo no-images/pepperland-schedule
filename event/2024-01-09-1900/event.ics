@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:uf64e7v9co2gifntnqdbhite5c@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240109T190000
+DTEND;TZID=Asia/Tokyo:20240109T192000
+SUMMARY:【LET IT BE - Voicehandler Japan Tour 】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nVoicehandler (from San Francisco
+ )／Rrose Selavy/celine／JAHMONS／YAMAWARASHI YOSHINO +E-Da＋Kentaro Y
+ oshizaki ＋KEYWON and more...／MIND’s CRUISER／A Tribe Called NoiZ v
+ s 能勢遊神／DJ 女8♡3／VJ KzO\n\nhttps://youtube.com/playlist?lis
+ t=PL_HPASqyjYfKMW8R2sV6xM-3-8qGu4Wb4\n\nhttp://heule.us/voicehandler/\n\n
+ https://humbler.bandcamp.com/album/light-from-another-light\n\nhttps://so
+ undcloud.com/voicehandler
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-01-09-1900/
+END:VEVENT
+END:VCALENDAR

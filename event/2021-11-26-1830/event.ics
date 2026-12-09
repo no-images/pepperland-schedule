@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6D4C513C-7133-47A5-9226-8EF5D7BCB780@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20211126T183000
+DTEND;TZID=Asia/Tokyo:20211126T190000
+SUMMARY:【共同性の地平を求めて】
+DESCRIPTION:TICKET: 未定(DRINK代別) 入場問診票\n\n出演多数\n
+ \n入場など、ライブハウスでのお客様の流れ\n\n入場す
+ るまでに時間がかかりますので予め読んでいただける
+ とスムーズになりますのでご協力ください。\n\nhttp://ww
+ w.pepperland.net/COVID.html\n上記URLのコロナウイルス対策を
+ 実施しております。\n来場されるお客様、出演者の皆
+ 様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-11-26-1830/
+END:VEVENT
+END:VCALENDAR

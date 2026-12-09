@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E99F1739-1CC9-4B77-94D4-5E7E9A116C37@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140827T183000
+DTEND;TZID=Asia/Tokyo:20140827T190000
+SUMMARY:【8th Anniversary Oneman Live“レトロスペクティヴ・
+ ザ・ツアー”】
+DESCRIPTION:TICKET: ¥3240-（＋1Drink¥500-）Lコード Pコード｜e
+ ＋\n\na flood of circle\n\ntotal info：VINTAGE ROCK tel03-3770-6900\n\n
+ ※各日リクエストを募り曲目を決定予定、応募方法は
+ 後日発表いたします\n\n■オフィシャルサイトHP先行\n\n
+ 受付期間:6.28(sat)13:00～7.6(sun)23:00\n\n受付URL:http://l-tike.co
+ m/afoc2014ticket/\n\n当落確認＆チケット引換期間:7.8（tue）
+ 15:00～7.13(sun)23:00
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-08-27-1830/
+END:VEVENT
+END:VCALENDAR

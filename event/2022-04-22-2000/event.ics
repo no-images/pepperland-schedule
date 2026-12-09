@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:07A1A802-A0DA-4B3E-AA76-5E935AC7D5CC@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220422T200000
+DTEND;TZID=Asia/Tokyo:20220422T203000
+SUMMARY:【Loosen vol.3】
+DESCRIPTION:TICKET: 1500/1800(DRINK代別) 入場問診票\n\n裏フレ
+ シア／胡蝶の夢／isson／Ryo／MANISDRON\n\n入場など、ライ
+ ブハウスでのお客様の流れ\n\n入場するまでに時間がか
+ かりますので予め読んでいただけるとスムーズになり
+ ますのでご協力ください。\n\nhttp://www.pepperland.net/COVID.h
+ tml\n上記URLのコロナウイルス対策を実施しております
+ 。\n来場されるお客様、出演者の皆様は予めご一読く
+ ださい。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-04-22-2000/
+END:VEVENT
+END:VCALENDAR

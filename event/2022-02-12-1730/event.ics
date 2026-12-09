@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0FC3E193-0050-4B2C-B4CB-2F4963DD208D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220212T173000
+DTEND;TZID=Asia/Tokyo:20220212T180000
+SUMMARY:【'SCOOP SPEECH SPEED ツアー】
+DESCRIPTION:TICKET: 2700(DRINK代別) 入場問診票\n\nBye-Bye-Handの
+ 方程式／bokula.／COWCITY CLUB BAND\n\n一般発売(チケットぴ
+ あ)：2021年12月18日(土)10:00 〜\n\nATFIELD inc.\n\n入場など、
+ ライブハウスでのお客様の流れ\n\n入場するまでに時間
+ がかかりますので予め読んでいただけるとスムーズに
+ なりますのでご協力ください。\n\nhttp://www.pepperland.net/C
+ OVID.html\n上記URLのコロナウイルス対策を実施しており
+ ます。\n来場されるお客様、出演者の皆様は予めご一
+ 読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-02-12-1730/
+END:VEVENT
+END:VCALENDAR

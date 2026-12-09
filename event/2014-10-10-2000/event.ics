@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:71245A49-8D58-4CAD-A49E-527E9D641B8D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141010T200000
+DTEND;TZID=Asia/Tokyo:20141010T200000
+SUMMARY:【ViSiON! 「SATOL "Enhance Cell Survival" Release Tour」】
+DESCRIPTION:TICKET: ¥2000-/¥2500-（＋1Drink¥500-）\n\nSATOL(from Be
+ rlin)／dayzero／norimitsu moriyama／kondo daisuke／DJ ZEN／imagneos
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-10-10-2000/
+END:VEVENT
+END:VCALENDAR

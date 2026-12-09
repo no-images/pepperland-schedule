@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9oi7g8n63rjlpum4dpoocj80ec@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240505T173000
+DTEND;TZID=Asia/Tokyo:20240505T180000
+SUMMARY:【＜PEPPERLAND五十周年企画＞\nPSYCHIC LEFT ー サイキ
+ ックレフト ー】
+DESCRIPTION:TICKET: 2500/3000(DRINK代別)\n\n超現実としての呪術
+ と芸術\n\n現実としての超現実≒シュルレアリテ\n\n根
+ 源への回帰を標榜する密教系芸術集団・混沌の首、初
+ 期インダストリアルのラディカリズムを体現するノイ
+ ズユニットErehwonが、西日本のサイケデリック文化を牽
+ 引してきた能勢伊勢雄の主宰する伝説的ライブハウス
+ ・ペパーランドにて儀式/ライブ「サイキックレフト」
+ を決行。儀式後には能勢伊勢雄、石川雷太、羅入のト
+ ークも行います。\n\n- program -\n\n1. ライブ｜Erehwon／2. 
+ 瞑 想｜観客参加型*誘導：羅入、映像：Shun Ito "Orbit3-Bla
+ ck Eyed Sun"より／3. 儀 式｜混沌の首:羅入、石川雷太、
+ 神林和雄、北野美月、山田遼、NAHMAN（ゲスト）／4. 鼎 
+ 談｜能勢伊勢雄、石川雷太、羅入\n\n*「瞑 想｜観客参
+ 加型」は、混沌の首を深くご体感いただくために無意
+ 識を優位にする時間です。稀にこちらの意図せぬ影響
+ の出る方もおりますので、自己責任でご参加下さい。
+ ご不安な方は冒頭の誘導の言葉をお聞きにならないよ
+ うお願いいたします。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-05-05-1730/
+END:VEVENT
+END:VCALENDAR

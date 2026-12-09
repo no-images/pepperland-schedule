@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:hebkaf5e3a4rlval5hqp2rin3g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240922T163000
+DTEND;TZID=Asia/Tokyo:20240922T170000
+SUMMARY:【OOIOO \nfor \nthe 50th anniversary of PEPPERLAND】
+DESCRIPTION:TICKET: 4000/5000(DRINK代別)\n\nOOIOO\n／\n三宅洋平\n(
+ 犬式 INUSHIKI)\n／\nKEYWON\n\nFOOD:\n菜食印度カレー\nいなほ
+ 屋\n\nDRINK:\n自然食コタン
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-09-22-1630/
+END:VEVENT
+END:VCALENDAR

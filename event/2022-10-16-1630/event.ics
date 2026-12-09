@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:786E5DBB-F81A-4A3F-BB2A-F4B7CC14D64F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221016T163000
+DTEND;TZID=Asia/Tokyo:20221016T164500
+SUMMARY:【「高知VS岡山」】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\n能勢慶子（岡山）／Fake 
+ Tribal Dance（高知）／dios del mal（岡山）／不良外人（高
+ 知）／神闘歌（岡山）／SPEED!!NOISE!!HELL!!（高知)／TILLEWI
+ NG（岡山）／SCEN SICK（高知）／駅前旅館（岡山）／DeeVo
+ oZ-X（高知）／オッス！オラ和人！（岡山）\n※全転換
+ アクト　トキコウジ（岡山）\n\nhttp://www.pepperland.net/COVI
+ D.html\n上記URLのコロナウイルス対策を実施しておりま
+ す。\n来場されるお客様、出演者の皆様は予めご一読
+ ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-10-16-1630/
+END:VEVENT
+END:VCALENDAR

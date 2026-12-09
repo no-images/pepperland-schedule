@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8ABD4BB2-18D5-4502-B5D7-23570E003E2C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150620T170000
+DTEND;TZID=Asia/Tokyo:20150620T173000
+SUMMARY:【ガガガSP 全国行脚ツアー2015「ガガガを聴いた
+ らコンニチワ！！」】
+DESCRIPTION:TICKET: ¥3000-/¥3500-（＋1Drink¥500-）\n\nガガガSP
+ ／プププランド／Theサード\n\n青春パンク！神戸のゴキ
+ ブリ！ガガガSPが10枚目のアルバム【ガガガを聴いたら
+ サヨウナラ】を、発売し全国行脚ツアーにて、半年振
+ りに岡山へカムバック！昭和的な蒼くささと、弾丸の
+ ように放たれる言葉の数々は、悲しみや怒りの人生を
+ 露わにした様にもとれる。結成17年青春パンクを貫い
+ てきたガガガSPの生き様を聴け！と言わんばかりのド
+ 根性魂を是非ともライブハウスで味わってほしいです
+ ！ゲストバンドは、ガガガSPと同郷の神戸にて、2012年
+ に結成しRO69JACKに優勝しROCK IN JAPAN FESに出場したり、り
+ んご音楽祭にも出演したりと今青春真っ只中なプププ
+ ランド！そして、コザック前田氏の別バンド、THEサー
+ ドも出演！ガガガSPファンには、たまらない青春爆走
+ ナイトをペパーランドで！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-06-20-1700/
+END:VEVENT
+END:VCALENDAR

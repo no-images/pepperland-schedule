@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B64F5914-F10F-44A8-B30C-CDC44AA1FD47@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240331T163000
+DTEND;TZID=Asia/Tokyo:20240331T170000
+SUMMARY:【「女たちへのエレジー」2024 Easter】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nTheeノリノリサーファー'
+ s\n／シベリア\n／Scream of Stupid／陸蟲\n／OPPAI CATS (広島)\
+ n／ワンチャン(Inukai Yoshiko)\n／ジュース(広島)\n／魔女
+ オランジーナ(愛媛)\n／水色赤
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-03-31-1630/
+END:VEVENT
+END:VCALENDAR

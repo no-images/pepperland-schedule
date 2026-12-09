@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5FA2F462-9243-4EF3-8B2B-5D6D801B40A5@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150510T173000
+DTEND;TZID=Asia/Tokyo:20150510T180000
+SUMMARY:【極東最前線/巡業2015「ボトムオブザワールド人
+ 間達」】
+DESCRIPTION:TICKET: ¥3500-/¥4000-（＋1Drink¥500-） Lコード：661
+ 46／Pコード：250-064／e+\n\neastern youth\n\nYUMEBANCHI岡山\n086-
+ 231-3531\n\n”北海道の雄”ロック魂だけで走り続けるeast
+ ern youth が一本勝負！ワンマンでペパーランドにきます
+ ！今回のツアーは、なんといっても23年間ずっと吉野
+ 氏と共に走り続けてきたBa.の二宮氏の脱退が発表され
+ てからのツアーである。それだからと言って何かが変
+ わるわけではないしeastern youthの何くそロック魂が変わ
+ るわけではない。今作『ボトムオブザワールド』の1曲
+ 目でもある『街の底』では、しょっぱなから吉野氏の
+ 伝えたい気持ちが湧き溢れまくっており、今までのeast
+ ern youthの生き方を象徴しているかのような代表曲だと
+ 感じました！とにかく生きて走り続ける！ギターを弾
+ きライブをし続ける！そんなeastern youthのまだまだまだ
+ まだ止まることない一筆書きな人生を、是非ともペパ
+ ーランドで目撃してほしいです！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-05-10-1730/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:09vmjmji2n4qhmr00glangqe6g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160607T183000
+DTEND;TZID=Asia/Tokyo:20160607T190000
+SUMMARY: 【ガガガSP × SET YOU FREE TOUR 2016 〜ROAD TO 20th ANNIVER
+ SARY〜】
+DESCRIPTION:TICKET: ¥3000-/¥3500-（＋1Drink¥500-）\n\nガガガSP
+ ／KING BROTHERS／ギャーギャーズ ／最終少女ひかさ／ク
+ リトリック・リス\n\nペパーランドお馴染みのSET YOU FREE
+ がガガガSPと手を組んだ?!これは爆発間違いないでしょ
+ う!!ガガガSP、SET YOU FREE 共に来年20周年を迎えるという
+ ことで企画された今ツアー、ガガガSPはさることなが
+ らツアーサポートのメンツもセッチューならではの豪
+ 華な顔ぶれ!!KING BROTHERS、ギャーギャーズ、クリトリッ
+ クリスに最終少女ひかさ!!今改めてこの文字列を眺め
+ るだけでヨダレが出ちゃう人もいるんじゃないでしょ
+ うか!?友達にも『いいから来て!!!!とりあえず動きやす
+ い格好でっ!!』って言いたくなる程ワクワクが止まり
+ ません!!つん裂くギター、どっしりドラム、ぐんぐん
+ 音を押し出してくるベースに、誰もが頷くようなちょ
+ っぴりセンチな歌詞が乗っかって音の洪水があなたの
+ 耳に響いてきます。毎夜毎夜、そうやって大大大好き
+ なことを、勝ち取って続けてきたガガガSPとSET YOU FREE
+ の19年間。そして20年目に向かう両雄の目には何が映っ
+ ているのでしょうか!!ペパーランドに来りゃ分かる!!心
+ のこもった歌をあなたに!!\n\n【チケット発売】\n\nプレ
+ イガイド発売：4/23（土）10:00より開始
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-06-07-1830/
+END:VEVENT
+END:VCALENDAR

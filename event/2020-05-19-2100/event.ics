@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5hobj874hp373ipeded6qvfno8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200519T210000
+DTEND;TZID=Asia/Tokyo:20200519T213000
+SUMMARY:【慶子の部屋】at BROADCAST [MUSICK INFLUENCER] #8
+DESCRIPTION:TICKET: 投げ銭\n\nゲスト：沖島二朗（Idol Punch \,
+  NothingFace From Colombia）\, 重政淳志（駅前旅館\, マッシ
+ ュ星川\, NothingFace From Colombia）\n\nペパーランドのブッ
+ キングマネージャー・能勢慶子が様々なゲストを紹介
+ し、独特の雰囲気で進行するトーク番組！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-05-19-2100/
+END:VEVENT
+END:VCALENDAR

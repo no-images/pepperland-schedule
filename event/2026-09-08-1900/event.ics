@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:91481101-3F6C-4BF9-8BFA-D46F20564A34@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260908T190000
+DTEND;TZID=Asia/Tokyo:20260908T193000
+SUMMARY:【世界の港町× SOUNDHOLI presents\nPLANET EARTH JAPAN TOUR
+ 】
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\nPLANET EARTH (Olympia WA USA)\n\
+ nPlugman\n\n滸浸（ほとりひたり / p.vo. 大塚洋子 & evc. 近
+ 藤良 of 増間\, マーマーヨ)\n\nミミハギ(山岡迷子+能勢
+ 遊神)\n\nいどほり（Fever × クラタカナデ × MIND's CRUISER
+ ）\n\nKレコーズのお膝元でお馴染みの米シアトルはオ
+ リンピアから、サウンド/ビジュアルアーティストのMax
+  NordileとMarissa Magicによるエレクトロニクスに管楽器や
+ 小物も絡む質感豊かなノイズユニット"PLANET EARTH"が来
+ 日！岡山編はペパーランドのブッキングシリーズ"SOUNDH
+ OLI"と当方"世界の港町"との共同開催でお贈りします。
+ 二人が参加するローファイなパンクバンド"Debt Rag"もと
+ ても魅力的なのでこの機会に要チェックです！地元勢
+ も、普段はソロやバンドで活動する個性派たちによる
+ レアなコラボユニットが多数集結！耳の穴かっぽじり
+ で応答願いマス
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-09-08-1900/
+END:VEVENT
+END:VCALENDAR

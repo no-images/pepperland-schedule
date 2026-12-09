@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AFFA2AA2-A6BC-4C5F-886A-6D28287FA7DF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190622T230000
+DTEND;TZID=Asia/Tokyo:20190622T230000
+SUMMARY:【Anime Remix&Internet party『subclimation3』】
+DESCRIPTION:TICKET: 2500／県外・学生2000(DRINK代別)\n\nSP GUEST D
+ J:神と和解せよ feat.嘯\n\nGUEST DJ:okazu\,upu\n\nGUEST VJ:novu\,ni
+ go\n\nRABO\,風乃助\,dj cherry\,IZU\,業者
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-06-22-2300/
+END:VEVENT
+END:VCALENDAR

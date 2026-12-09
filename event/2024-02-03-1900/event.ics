@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:62096648-2BD8-41A9-87ED-D8890675E0C0@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240203T190001
+DTEND;TZID=Asia/Tokyo:20240203T193001
+SUMMARY:【ラブソング大会 2023】<font color="#ff0000">★出演
+ 者募集中!!</font>
+DESCRIPTION:TICKET: ¥1500(+DRINK代別)\n\n出演者多数！\n\n毎年
+ 恒例！LOVEソング大会！\n今年もやります！\n１人１曲
+ 、この日の為にラブソングを書き下ろして頂き、それ
+ を熱く歌いあげるピースフルなイベントです♪\n近頃
+ はビデオで県外アーティストさんにも参加してもらっ
+ たりと、年々盛り上がりをみせいています。\n空のこ
+ とを唄ってもラブソング。自分の苦手ポイントを唄っ
+ てもラブソング。世の中総てラブソングです。\nギタ
+ ーでもドラムでもアカペラでも、表現スタイルは自由
+ です。とっておきのオリジナルラブソングをお待ちし
+ ております！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-02-03-1900/
+END:VEVENT
+END:VCALENDAR

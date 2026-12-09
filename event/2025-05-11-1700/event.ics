@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ttg8vhsfkpf8ij1t77hhv0ujgc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250511T170000
+DTEND;TZID=Asia/Tokyo:20250511T173000
+SUMMARY:【Gym Battle tour 2025】
+DESCRIPTION:TICKET: 3000/3500(DRINK代別)\n\nペルシカリア／鉄風
+ 東京\n\n企画・制作:UKPM\n\nお問合せ:YUMEBANCHI(岡山) 086-231
+ -3531 (岡山公演)https://www.yumebanchi.jp/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-05-11-1700/
+END:VEVENT
+END:VCALENDAR

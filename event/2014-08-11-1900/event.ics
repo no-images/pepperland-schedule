@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8D34A71C-144E-478E-8998-B12775DB0AF1@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140811T190000
+DTEND;TZID=Asia/Tokyo:20140811T193000
+SUMMARY:【ViSiON!!!『BLACKEST SUMMER TOUR-MONARCH & BIRUSHANAH JAPAN TO
+ UR 2014-』】
+DESCRIPTION:TICKET: ¥2000／¥2500（＋1Drink¥500-）\n\nMONARCH／BIR
+ USHANAH／BOMB KETCH／THE NOUP／Jushayuga／YES WE ARE ALL MEN／武田
+ 充貴／MOLD／青木智幸(UP-TIGHT)+望月治孝／TILL EWING／DJ:go!
+ no!(DIG DIG)\n\n■チケット購入ページURL（パソコン／スマ
+ ートフォン／携帯共通）\n\nhttp://sort.eplus.jp/sys/T1U14P00108
+ 43P006001P002132527P0030001\n\n無数の蝋燭と祭壇のようなエフ
+ ェクトボードで儀式のようなステージを展開し儚い精
+ 霊の祈りから絶望と憎悪の絶叫で奈落に突き落とすフ
+ ィメールボーカル仏産メガトンドローンドゥームスラ
+ ッジの専制君主MONARCHが黒い血の雨を降らすべく盆の日
+ 本に三年半ぶりに襲来！！ 前回来日時と同じく浪速の
+ 汁まみれの鋼鉄音を轟かせるBIRUSHANAHのオーガナイズ&
+ 全日程帯同のもと行われる、地獄の釜から黒い汁滴る
+ 真夏の悪夢を体感できる盆の夜！そしてサックスと爆
+ 裂ギターでライブを見たものを魅了している、UP-TIGHT
+ の青木智幸氏（Gu.Vo.）と望月治孝氏（Sax）のレコ発ツ
+ アー初日！と豪華な内容で迎え撃つ岡山バンドは多方
+ 面で活躍しつづけるアーティストに初ライブ、久々の
+ ライブをするバンドまで、ジャンルも内容も多様にな
+ っております！二度と体験できないメンツと内容で盆
+ の始まりを迎えましょう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-08-11-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9q6rskfl433an483t3sb55sbus@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250628T153000
+DTEND;TZID=Asia/Tokyo:20250628T160000
+SUMMARY:【竹内アンナ 弾き語りツアー2025 “never mind\, danc
+ e”】
+DESCRIPTION:TICKET: 4700(DRINK代別)\n\n竹内アンナ\n\n▼各PGに
+ てチケット先行受付中\n\nhttps://linktr.ee/annatakeuchi\n\nお
+ 問い合わせ先:キャンディープロモーション岡山\n\n発
+ 売日:5月17日(土)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-06-28-1530/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BEB0354B-D4D3-402D-9BE6-D2DD94F3C76C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160618T180000
+DTEND;TZID=Asia/Tokyo:20160618T183000
+SUMMARY:【ALvino Adventures in Wonderland Tour「Lovely {H} Days」feat.
+ 潤】
+DESCRIPTION:TICKET: ¥5000-／￥5500-（＋1Drink¥500-）\n\nALvino\n\n
+ 【一般発売日】4/9[土]\n・チケットぴあ TEL 0570-02-9999／P
+ コード 287-783\n・ローソンチケット　TEL 0570-084-006／Lコ
+ ード 65383\n・イープラス http://eplus.jp/\n【お問合せ】キ
+ ャンディープロモーション岡山 / 086-221-8151
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-06-18-1800/
+END:VEVENT
+END:VCALENDAR

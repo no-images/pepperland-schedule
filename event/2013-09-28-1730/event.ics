@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:38E9A6F7-9A7C-4FC8-BB44-A98C61EE0AEF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20130928T173000
+DTEND;TZID=Asia/Tokyo:20130928T223000
+SUMMARY:【SEBASTIAN Xツアー2013 POWER OF NOISE】
+DESCRIPTION:SEBASTIAN X／パスピエ／うみのて／SuiseiNoboAz\n\nO
+ PEN 17:30／START 18:00\n\n¥2500-／¥3000-（+1Drink¥500-）\n\nPEPPER
+ LANDにも何度も来てくれている’’SEBASTIAN X’’が2年振
+ りのフル・アルバム『POWER OF NOISE』をリリースして久
+ 々の来岡！Vo.永原真夏の歌詞はより文学的に、演奏は
+ よりパワフルに！アルバム収録曲の『DNA』の壮大な世
+ 界観はホントに素晴らしい！ライブで聴くのが楽しみ
+ です！ゲストには、70s～00sまであらゆる時代 の音楽を
+ 同時に咀嚼するポップセンス、Vo.の大胡田なつきによ
+ るMusic Clip やアートワークが話題になっている’’パ
+ スピエ’’。Vo.Gt.笹口騒音の何気ない日常に潜む狂気
+ を歌った歌詞。激しくも美しい演奏。PV『もはや平和
+ ではない』が話題沸騰の’’うみのて’’。今年4月に
+ メジャーデビューを発表。そして自身でも傑作と語る
+ 通り衝動と衝撃に満ちたロックンロールが詰まったア
+ ルバム『ubik』をリリースした’’SuiseiNoboAz’’。とい
+ う3組！今まさに話題のバンドが岡山に集結しました！
+ 1バンドたりともお見逃しないようお願いします！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-09-28-1730/
+END:VEVENT
+END:VCALENDAR

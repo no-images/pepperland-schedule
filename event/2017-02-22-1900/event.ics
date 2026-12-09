@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F141BCF8-8FFB-4496-91C1-9141EE1B7776@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170222T190000
+DTEND;TZID=Asia/Tokyo:20170222T193000
+SUMMARY:【フキダシくりだし】
+DESCRIPTION:TICKET: ￥2000/¥2500−(＋1Drink￥500−)\n\n20GUILDERS
+ （タバタミツル＋スズキジュンゾ）／Jugz／増間／ケッ
+ チ／holeman\n\nのいつんずり、BOREDOMSやZENI GEVAでの活動を
+ 経て現在はACID MOTHERS TEMPLEの一員としても知られる万華
+ 鏡サウンドのギタリスト・タバタミツルと、国内屈指
+ のサイケデリア・みみのことの一員であり国内外での
+ 精力的なソロ活動を展開するドレッド頭でお馴染みの
+ 酔いどれブルースマン・スズキジュンゾと言う盟友二
+ 人が、共通のルーツである”うた”と”ロック”に焦
+ 点を当てて2007年に結成したデュオ・20 GUILDERSが、この
+ 度大阪の老舗名門レーベル・GYUUNE CASSETTEより約5年振り
+ のスタジオフルアルバムを発表し、リリースツアーを
+ 敢行！PEPPERLANDにも久々に登場です。絡み合う二本のギ
+ ターの酩酊感溢れる音のゆらぎの中に二人のうたが零
+ れ落ちる「酔いどれホッピーサイケ」をお見逃し無く
+ ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-02-22-1900/
+END:VEVENT
+END:VCALENDAR

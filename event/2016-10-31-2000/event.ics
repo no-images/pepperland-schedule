@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:603637EE-45D1-4B65-B1B6-7B51B2332F9B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161031T200000
+DTEND;TZID=Asia/Tokyo:20161031T200000
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: ¥1500-(+1Drink¥500-)\n\n選曲者:kawahara(listen t
+ o your radio)\,soejima\n\n普段はライブ主体のペパーランド
+ をラウンジとして使用。岡山市内で活躍するDJやバン
+ ドマンがLoungeDJとして時に曲解説をしてもらいながらDJ
+ として参加します！週末のド派手なイベントも良いで
+ すがGoodMusicとペパーランドの種類の増えた美味しいお
+ 酒達、そして楽しい話に花を咲かせて新たな音楽の発
+ 見とブルーにならないハッピーな月曜日を送りに来て
+ ください♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-10-31-2000/
+END:VEVENT
+END:VCALENDAR

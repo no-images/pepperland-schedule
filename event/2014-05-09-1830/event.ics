@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:08C0023B-7356-4B70-8E4F-2052D5D8ED4A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140509T183000
+DTEND;TZID=Asia/Tokyo:20140509T190000
+SUMMARY:【オワリカラNewアルバム「サイハテ・ソングス
+ 」リリースツアー『from TOKYO to SAIHATE』】
+DESCRIPTION:TICKET: ¥2500／¥3000（＋1Drink¥500-）Lコード：6971
+ 1\n\nオワリカラ／キュウソネコカミ／and more\n\nチケッ
+ ト発売：1/26(日)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-05-09-1830/
+END:VEVENT
+END:VCALENDAR

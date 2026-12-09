@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:c8ojeoj46gqm4b9k6timab9kc4pj8bb26dh66b9j6sp3ephi6gsm6d9hco@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171215T190000
+DTEND;TZID=Asia/Tokyo:20171215T193000
+SUMMARY:【AcidMothersTemple&TheMeltingParaiso U.F.O -Western japan tour2
+ 017-】
+DESCRIPTION:TICKET: 2500-／3000-（＋1Drink¥500-）\n\nAcidMothersTemp
+ le&TheMeltingParaiso U.F.O／liquidbiupil／Tinnitvs／cats in a bowl／4
+ 410／ケッチ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-12-15-1900/
+END:VEVENT
+END:VCALENDAR

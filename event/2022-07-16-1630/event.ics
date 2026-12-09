@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:68AA65FE-398A-4A53-87AA-EC132DBA8B9A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220716T163000
+DTEND;TZID=Asia/Tokyo:20220716T170000
+SUMMARY:【セノ presents [DEADEND vol.1]】
+DESCRIPTION:TICKET: 2000/2500(DRINK代別) 入場問診票\n\nAmsterdamne
+ d（大阪）／Koldwaltz（大阪）／Furate（山口）／メンフク
+ ロウ（高知）／short*short／Human Dogs／8-bit fanclub／strike th
+ ree!\n\n入場など、ライブハウスでのお客様の流れ\n\n入
+ 場するまでに時間がかかりますので予め読んでいただ
+ けるとスムーズになりますのでご協力ください。\n\nhtt
+ p://www.pepperland.net/COVID.html\n上記URLのコロナウイルス対
+ 策を実施しております。\n来場されるお客様、出演者
+ の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-07-16-1630/
+END:VEVENT
+END:VCALENDAR

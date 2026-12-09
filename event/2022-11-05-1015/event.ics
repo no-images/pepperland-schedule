@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BD746647-DF0A-44F1-B2C4-B8DF1D620181@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221105T101500
+DTEND;TZID=Asia/Tokyo:20221105T103000
+SUMMARY:【岡山大学軽音FOLK学祭】
+DESCRIPTION:TICKET: 無料(DRINK代のみ必要)\n\n出演バンド多数
+ \n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウイル
+ ス対策を実施しております。\n来場されるお客様、出
+ 演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-11-05-1015/
+END:VEVENT
+END:VCALENDAR

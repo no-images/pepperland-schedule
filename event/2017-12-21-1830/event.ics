@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:64rjgob560om2b9n64p64b9k71hjebb1cgq38b9k64q3ic1gc8o3gc9pc8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171221T183001
+DTEND;TZID=Asia/Tokyo:20171221T190001
+SUMMARY:【PennyBlack presents!『OUR TOWN BEAT』】
+DESCRIPTION:TICKET: ￥2000/￥2500(+1D代別途必要)\n\nPennyBlack／S
+ limcat(神戸)／the service(広島)／o.a.FESTA\n\nPenny Black3人体制
+ バージョンの集大成となる企画！キャリア初のシング
+ ルとなる『Sunny & the boy/C'mon Night!』をリリース！初の日
+ 本詞に挑戦したC'mon Night!そしてライブではお馴染みのS
+ unny & the boyを収録！そんなPenny Blackを迎え撃つのは、広
+ 島市を中心に活動するロックバンドthe service！黒のス
+ ーツで所狭しとステージを暴れまわる！代表曲「バン
+ ドワゴン」は一度聴いたら心を掴まれる事間違い無し
+ ！\n兵庫県西宮市からはTHE BAWDIESやgo!go!vanillasの所属す
+ るSEEZ RECORDSの新星Slimcatが2回目の岡山！1st Mini Album「Ame
+ rican Youth」を引っさげて登場！\nオールディッシュなサ
+ ウンドに乗せたポップでキャッチーなメロディーが思
+ わずあなたの身体を動かす！\nさらに岡山で今話題沸
+ 騰中の若手バンドFESTAを迎えた同世代4バンドが大集合
+ ！\nぜひ2017年の一年を締めくくる\nPennyBlackの渾身のイ
+ ベントへ\nぜひ起こしください！\n(PennyBlack 井上)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-12-21-1830/
+END:VEVENT
+END:VCALENDAR

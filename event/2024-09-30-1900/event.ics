@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:26mkjf2fav2kme3slsmj6p4h4c@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240930T190000
+DTEND;TZID=Asia/Tokyo:20240930T193000
+SUMMARY:【let it be!! - Lawson Jr'Music Japan Tour】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nLawson Jr'Music／liminal／名
+ 前をつけてやる／ツーソンズ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-09-30-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:46371FF7-B1D9-40E4-8136-5FD42AD61EF6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171114T190000
+DTEND;TZID=Asia/Tokyo:20171114T193000
+SUMMARY:【VISION !!!!! Tennis of All Kinds – Japan Tour】<font color=
+ "#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: ¥1800(DRINK代別)\n\nTennis of All Kinds／imagenos
+ ／田淵祐喜／side slow／石ヶ坪恭亮
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-11-14-1900/
+END:VEVENT
+END:VCALENDAR

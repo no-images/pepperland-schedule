@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:945ABFDB-88AF-45FB-864E-52334CBB417B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230531T173000
+DTEND;TZID=Asia/Tokyo:20230531T180000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nJAHMONS／A Tribe Called Noiz／
+ possession／The 刺激ex.／能勢慶子／PORTA CHIUSA／武田充貴
+ ／田中恵一\n\nPORTA CHIUSA（スイス）\n\nベイルート在住
+ の音楽家パド・コンカ率いるクラリネットトリオ。「
+ ポルタ・キウーザ」とは、”閉ざされた扉”の意を成
+ す。パドの楽曲には、微分音にて織りなされる奇想の
+ 和音がふんだんに盛り込まれ、未踏のハーモニーへの
+ 探究心は、時には倍音の指定まで至る。もとより卓越
+ した３人の奏者の数多の音の揺らぎは、極上のアンサ
+ ンブルに昇華される。未だ人々の間には、国家、人種
+ 、文化など、あらゆる軋轢が存在する。音楽も然り。
+ 果たして人間の尊厳とはどこへ潜んでしまったのだろ
+ うか。音階、調整をも融解させた全く未知なる楽曲は
+ 、無知を否定するための壁ではあらず、知らないこと
+ を受け入れるための扉とあいなる。その扉を開けるた
+ めの鍵は、聴衆の耳の中に隠されている。\n\nPORTA CHIUSA
+  Japan Tour 2023:\n\nhttp://www.paed.ch/portachiusajapantour23.html\n\nPO
+ RTA CHIUSA webpage:\n\nhttp://www.paed.ch/portachiusa.html\n\nhttp://www.
+ pepperland.net/COVID.html\n上記URLのコロナウイルス対策を実
+ 施しております。\n来場されるお客様、出演者の皆様
+ は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-05-31-1730/
+END:VEVENT
+END:VCALENDAR

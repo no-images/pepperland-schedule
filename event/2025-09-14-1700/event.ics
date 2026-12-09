@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2gilv5oscou1hu1bt9sgqkpb4k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250914T170000
+DTEND;TZID=Asia/Tokyo:20250914T173000
+SUMMARY:【LIVE！LIVE！！LIVE！！！\nぼくらはみんな生きて
+ いる】
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\nイヌガヨ(大阪)／\nCONCEPT
+ （香川）／\nCUSTOM RADiO（香川）／\nランデブーランデブ
+ ー／\nbug me／\nTheeノリノリサーファー's／\nイサオ&アホ
+ ン$ズ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-09-14-1700/
+END:VEVENT
+END:VCALENDAR

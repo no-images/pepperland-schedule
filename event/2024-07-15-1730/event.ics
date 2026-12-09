@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:10F959B0-2638-491E-80BA-8873AD9B17F7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240715T173000
+DTEND;TZID=Asia/Tokyo:20240715T180000
+SUMMARY:【Bye-Bye-Handの方程式 pre. Soft Vinyl Human Tour】
+DESCRIPTION:TICKET: 3000/4000(DRINK代別)\n\nBye-Bye-Handの方程式 / 
+ ジ･エンプティ\n\n※予定していたBrown Basket が出演で
+ きなくなりました。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-07-15-1730/
+END:VEVENT
+END:VCALENDAR

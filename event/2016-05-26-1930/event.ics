@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E4E427F7-6586-4688-8E9A-A4AE83D0C450@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160526T193000
+DTEND;TZID=Asia/Tokyo:20160526T200000
+SUMMARY:【ViSiON STREAM!】<font color="#ff0000">★出演者募集中!!
+ </font>
+DESCRIPTION:TICKET: ¥1500-(＋1Drink￥500-)\n\nmomo's pow／ethnic imag
+ e／大島武士／imagenos\n\nPEPPERLAND STAFFの遊神が企画する
+ 「ViSiON!!!」の特別企画として\n2014年から月一で行われ
+ ている「ViSiON STREAM!!」。この企画はYouTubeを使いライブ
+ 配信を行う企画。\n国境も関係なく配信され、閲覧可
+ 能なのでライブに行きたいけど仕事や家事で行けれな
+ い、\n遠方だから見に行くことができない等あるけど
+ 、この機会に岡山で頑張るアーティストに触れてみて
+ ください。\n国内のみならず新たな繋がりを生むきっ
+ かけになるかも？！ライブを小さな画面で見て知識と
+ して身に付けるのもいいですが、\nライブの空気感は
+ その場に居ないと体験することができないので予定が
+ ない方は是非見に来てください！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-05-26-1930/
+END:VEVENT
+END:VCALENDAR

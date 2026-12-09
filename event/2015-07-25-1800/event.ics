@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:EC78A76F-DA67-4729-B495-1C48668B2D9B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150725T180000
+DTEND;TZID=Asia/Tokyo:20150725T183000
+SUMMARY:【MOJO BEAT vol.9「Wレコ発パーティー!!」】
+DESCRIPTION:TICKET: ¥2000-（＋1Drink¥500-）\n\nTHEクルマ(大阪)
+ ／LosTailors(大阪)／AGGS／YERBUMS／DJ Kawahara(listen to your radio
+ )／FOOD:MOJO BEAT\n\nMOJOBEAT VOL.19が堂々開催！関西のMODS、
+ ガレージシーンで現在進行系のR&B、SOULを引っさげて全
+ 国各地の60sイベントで強烈なライブを展開し、2012年か
+ らはSKA、ロックステディなどジャマイカのリズムを取
+ り入れた音楽性に大幅な方向転換。そして今年３月に
+ ３枚目のアルバム｢極上テーラーズ！｣を発売。日本
+ 人の琴線にふれる郷愁感漂うメロディと詞で結成15年
+ を超えた今も尚、精力的に活動する「LosTailors」。殺傷
+ 感と哀愁感に満ち溢れた荒々しい日本語のヴォーカル
+ 、３人編成で繰り出される攻撃的で圧倒的な演奏力、
+ そしてソフトで美しく、ポップなメロディに溢れた約
+ ３年ぶり待望のサード・フルアルバム「コミュニケイ
+ トルーム」をリリースした「THE クルマ」を迎えてのW
+ レコ発パーティとなっております！お届けするMOJO BEAT
+ はもはやロックなイベント、パーティにはお馴染みと
+ いって過言ではない新婚ユニットAGGSと、現代までのロ
+ ックを咀嚼し真っ向からに表現しつづけるMOJOBEAT代表YE
+ RBUMS！！DJにはKawahara氏！この夏まっただ中にロックの
+ 炎でペパーランドが燃え上がるのは間違いない！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-07-25-1800/
+END:VEVENT
+END:VCALENDAR

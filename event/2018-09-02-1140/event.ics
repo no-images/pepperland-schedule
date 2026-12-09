@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1176D946-23F9-434A-8BE1-713AF5ED3AA2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180902T114001
+DTEND;TZID=Asia/Tokyo:20180902T120001
+SUMMARY:【岡山アニカラ祭りvol.4】
+DESCRIPTION:TICKET: 1000/1500(DRINK代別)\n\n岡山で開催のアニソ
+ ンメインの歌ってみたイベントです♪アニソン、ゲー
+ ソン、ボカロ、特撮ソングを楽しもうをコンセプトに
+ 、演者様が熱唱します！\n\n予約方法:\n\nツイプラ参加
+ 表明(Twitter   @okaaniinfo)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-09-02-1140/
+END:VEVENT
+END:VCALENDAR

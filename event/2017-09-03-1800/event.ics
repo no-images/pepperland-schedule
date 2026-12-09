@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:04B54119-A1CA-474C-BCE5-342111EC9A0B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170903T180000
+DTEND;TZID=Asia/Tokyo:20170903T183000
+SUMMARY:【STAY DOPE】
+DESCRIPTION:TICKET: ¥1.500(DRINK代別)\n\nLIVE CLEAN STAY YOUNG／1.40
+ 秒／Need For Speed／冷凍人間／立てる(大阪)／Electric Banana
+  Moon／ぐ〜たらマジック\n\nぐうたらマジックpresent「STA
+ Y DOPE」を開催します！\n2016年末liveから復活を成し遂げ
+ た岡山のがむしゃらぶっ飛ばしパンクバンドLIVE CLEAN ST
+ AY YOUNG！皆が待ち望んだ新曲を披露するとか？！Ｇt.ケ
+ イシ、Ba.ガレス、Dr.shadowのFCFS!に新たにVo.サワサカ(ex.M
+ OLD)が加入し名前を変え新体制でこの日初ライブとなる
+ need for speed！初期衝動とメンバー5人の絶妙なバランス
+ 感覚の1.40秒！冴えないおじさんの歌がなぜこんなに切
+ なく胸にしみるのか、、岡山のゆるキャラさながらな
+ 冷凍人間！ぺパーランドの母、ハイカラブッキングマ
+ ネージャー能勢慶子、301のバーテンダー村岡充(Test Patt
+ ern)、2個使いのSax.が魅力な近藤良(増間)のE.Bananamoon！
+ そしてストレートに心に響く歌詞が魅力の大阪の"立て
+ る"がやってきます！最後に主催者である始動間もない
+ ぐうたらマジックの7バンドでお送りします。\nジャン
+ ル、年齢の枠を超えてどこよりも熱い夜を約束！最高
+ の夜になること間違いなし！よろしくお願いします‼
+ ︎(ぐうたらマジック風花)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-09-03-1800/
+END:VEVENT
+END:VCALENDAR

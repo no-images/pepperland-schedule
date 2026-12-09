@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:19osmq61ii2c70pjutchsmgh4k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230725T190000
+DTEND;TZID=Asia/Tokyo:20230725T193000
+SUMMARY:【ミキサー界-ミキサーの音を聴き比べる持ち込
+ み視聴会】
+DESCRIPTION:TICKET: ドリンク代込み1000円\n\n【参加ミキサー
+ 】soundcraft spirit folio 12/2／\nLoco stereo mixer model MX-1200／\nt
+ eisco MX850／tamura ts-3539／\nSSL BigSiX／MIDAS DM12／Allen&Heath ZE
+ D10／etc...\n\nミキサー持ち込み参加大歓迎
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-07-25-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F6BEA790-0938-4489-9B29-8C94B04FB5EC@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190322T183001
+DTEND;TZID=Asia/Tokyo:20190322T190001
+SUMMARY:【リーガルリリーpresents!『春はあけぼのツアー
+ 』】
+DESCRIPTION:TICKET: 3000(DRINK代別)\n\nリーガルリリー／ズー
+ カラデル\n\n◆オフィシャル先行◆\n\nチケットぴあ\nhtt
+ p://w.pia.jp/t/dawn-in-spring/\n受付期間：1月5日(土) 22:00-1月20
+ 日(日)23:59\n\n◆一般発売◆\n各種プレイガイド(e＋、チ
+ ケットぴあ、ローチケ)、LINE TICKETにて販売。\n\nお問い
+ 合わせ：YUMEBANCHI 夢番地(岡山)：086-231-3531(平日11:00〜19:
+ 00)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-03-22-1830/
+END:VEVENT
+END:VCALENDAR

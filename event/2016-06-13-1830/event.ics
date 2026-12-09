@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:99013E2E-5B87-4C76-8010-229644B0CCE9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160613T183000
+DTEND;TZID=Asia/Tokyo:20160613T190000
+SUMMARY:【感覚ピエロ セカンドミニアルバム「不
+ 可能可能化」リリースツアー make the impossible possible ~俺
+ のいん・ぽっしぶる~】
+DESCRIPTION:TICKET: ¥2500-／￥3000-（＋1Drink¥500-）\n\n感覚ヒ
+ ゚エロ／ジラフポット
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-06-13-1830/
+END:VEVENT
+END:VCALENDAR

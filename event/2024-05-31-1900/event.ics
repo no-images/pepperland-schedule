@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5aljd064b4npra1d1q18nvpfss@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240531T190000
+DTEND;TZID=Asia/Tokyo:20240531T193000
+SUMMARY:【ボンチョスの楽しいラップゼミナール(初級編)
+ 】
+DESCRIPTION:TICKET: (DRINK代のみ)\n\nKHACT BOMB CHOSSによるラッ
+ プの作り方を学べるゼミが開講！ラップや歌詞作りの
+ 入り口に立つための初級編！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-05-31-1900/
+END:VEVENT
+END:VCALENDAR

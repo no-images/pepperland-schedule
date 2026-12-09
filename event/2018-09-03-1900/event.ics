@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:iv4fr10ubag4okrhnh7636u4uk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180903T190000
+DTEND;TZID=Asia/Tokyo:20180903T193000
+SUMMARY:【魁！音呼塾！】
+DESCRIPTION:TICKET: 500(DRINK代別)\n\nライブ時のバンド全体の
+ 音作り、リハの上手なやり方、音のバランスの作り方
+ を音に関する知識や、PAの大まかな仕組みを知り、ス
+ テージ内とお客さんに聞こえる外音に対しての悩みを
+ 解決していく企画。スタッフと一緒に音やバランス作
+ りの基本、応用を相談しながら実際に演奏しながら音
+ を作っていくという音の塾です！\n参加は予約制。1人1
+ 500円とワンドリンク500円。見学も予約制でドリンクの
+ み500円のみ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-09-03-1900/
+END:VEVENT
+END:VCALENDAR

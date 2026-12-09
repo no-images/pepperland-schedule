@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A3C2FAFF-2D2A-4342-9D1E-8494339F89D6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20231117T180000
+DTEND;TZID=Asia/Tokyo:20231117T183000
+SUMMARY:【ex.VISION】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n妖精ドラびでお（Doravide
+ o&妖精マリチェル(岩手) ）／Shinya Mikami (岩手)／YI SEUNGGY
+ U (from Korea)\n／能勢慶子／能勢遊神／MIND’s CRUISER／Eri m
+ inamiguchi／Wednesday／彼岸
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-11-17-1800/
+END:VEVENT
+END:VCALENDAR

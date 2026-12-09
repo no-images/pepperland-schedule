@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:86D79733-817D-4C43-B3F8-1BE1EB0A83B8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160627T200000
+DTEND;TZID=Asia/Tokyo:20160627T200000
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n選曲 マイルス
+ 、たすく  LIVE : sideslow／トキコウジ／板野グロリア／
+ マビキ団\n\n普段はライブ主体のペパーランドをラウン
+ ジとして使用。岡山市内で活躍するDJやバンドマンがLo
+ ungeDJとして時に曲解説をしてもらいながらDJとして参
+ 加します！週末のド派手なイベントも良いですがGoodMus
+ icとペパーランドの種類の増えた美味しいお酒達、そ
+ して楽しい話に花を咲かせて新たな音楽の発見とブル
+ ーにならないハッピーな月曜日を送りに来てください
+ ♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-06-27-2000/
+END:VEVENT
+END:VCALENDAR

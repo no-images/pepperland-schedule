@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:qdoei5ihbijreaiam6f3hkghfk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210321T163000
+DTEND;TZID=Asia/Tokyo:20210321T170000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nハナクソ（高知）／能
+ 勢慶子／マビキ団／白形風花／土屋雄太／森岡大輔／
+ トキコウジ\n\n入場など、ライブハウスでのお客様の流
+ れ\n\n入場するまでに時間がかかりますので予め読んで
+ いただけるとスムーズになりますのでご協力ください
+ 。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウイ
+ ルス対策を実施しております。\n来場されるお客様、
+ 出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-03-21-1630/
+END:VEVENT
+END:VCALENDAR

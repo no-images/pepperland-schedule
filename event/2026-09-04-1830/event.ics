@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:cl9v4oa0d7pf1b60a1rvn8esjc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260904T183000
+DTEND;TZID=Asia/Tokyo:20260904T190000
+SUMMARY:【湧水 TOUR 2026】
+DESCRIPTION:TICKET: 3800/4400(DRINK代別) / e+ https://eplus.jp/sf/detai
+ l/4541260001-P0030001P021001?P1=1221\n\nbacho／walkslowly\n\n企画/制
+ 作：凍土 / Junior Inc.\n\n主催\,問い合わせ：岡山ペパー
+ ランド：\n086-253-9758
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-09-04-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4F414F4B-2AE9-4A5D-9534-77FF378BBCD9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20211128T173000
+DTEND;TZID=Asia/Tokyo:20211128T180000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 1500(DRINK代別) 入場問診票\n\ntembo／CALL CLA
+ PMAN／Electric BananaMoon／太田バンド／yoromeki／and more\n\n入
+ 場など、ライブハウスでのお客様の流れ\n\n入場するま
+ でに時間がかかりますので予め読んでいただけるとス
+ ムーズになりますのでご協力ください。\n\nhttp://www.pepp
+ erland.net/COVID.html\n上記URLのコロナウイルス対策を実施
+ しております。\n来場されるお客様、出演者の皆様は
+ 予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-11-28-1730/
+END:VEVENT
+END:VCALENDAR

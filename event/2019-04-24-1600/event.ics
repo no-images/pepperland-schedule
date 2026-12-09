@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5E252438-6642-4D38-B008-3A2BC9AB6357@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190424T160001
+DTEND;TZID=Asia/Tokyo:20190424T163001
+SUMMARY:【岡大合同新歓LIVE】
+DESCRIPTION:TICKET: 無料(DRINK代別)\n\n出演者多数！\n\n岡山
+ 大学の軽音部、サークル5団体による新入生歓迎のイベ
+ ントです。\n軽音ロック、軽音フォーク、Sugar、音楽室
+ 、鹿田軽音楽部が参加します。\n新入生はもちろんそ
+ れ以外の方も楽しめるイベントになっています！\n5団
+ 体全てが一度に見れるイベントなので、これからどの
+ 団体に所属するか迷ってる方には是非来ていただきた
+ いです！\n先輩の熱いライブを体感して君も軽音にの
+ めりこもう！\nあなたの軽音生活をどの団体で過ごす
+ かはこのライブにかかっている！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-04-24-1600/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D2E86427-02E2-40DA-BE38-14E9DD9AC76B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150301T180000
+DTEND;TZID=Asia/Tokyo:20150301T183000
+SUMMARY:【~East Bell Presents~\nEast×West Sound Night Vol.1】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nEast Bell／miho with
+  山育ち／PLAYLOUD／Stardust Telescope／Alchemy
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-03-01-1800/
+END:VEVENT
+END:VCALENDAR

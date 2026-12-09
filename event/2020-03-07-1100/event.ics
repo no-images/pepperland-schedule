@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:p2d6f4gotun2fen8tsof0saet4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200307T110000
+DTEND;TZID=Asia/Tokyo:20200307T113000
+SUMMARY:【岡山アニカラ祭 vol.6】
+DESCRIPTION:TICKET: 1000／1500(DRINK代別)\n\nめぐ／いちこ／ゆ
+ うと／Rouge Marionetta／つづる／TOAH／緋奈多コウ／音羽
+ ／皆叶
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-03-07-1100/
+END:VEVENT
+END:VCALENDAR

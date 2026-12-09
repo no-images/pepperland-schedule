@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DDA8CEBF-8F35-43E2-A327-BB53BADFBAD8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150206T190000
+DTEND;TZID=Asia/Tokyo:20150206T193000
+SUMMARY:【世界の港町】
+DESCRIPTION:TICKET: ¥2000-/¥2500-（＋1Drink¥500-）\n\nドラびで
+ お （一楽儀光）／ドラびでお × Test Pattern Projection／神
+ 闘歌／BOMB KETCH／day zero\n\n2月6日の『世界の港町』は、
+ 特殊な音源装置と同時に最新鋭のレーザー照射装置二
+ 基を感覚的に操り演奏出来る音と光のオリジナル楽器
+ ”レーザーギター”で世界を舞台に暴れ回る山口の大
+ 音楽家《ドラびでお》こと一楽儀光氏が久々に単独で
+ の来岡！今回はレーザーギターのソロパフォーマンス
+ に加え、岡山バンド界のオールスターズ大集合でお贈
+ りする《Test Pattern Projection》との合体も決定！一夜限
+ りのド派手な共演をお見逃し無く。また、今年アメリ
+ カからのリリースを連発する岡山ベースミュージック
+ の新星《dayzero》や、研ぎまくった言葉が一本の抜き身
+ と化す”ワンマイクジャパコア”こと《神闘歌》も見
+ 逃せません！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-02-06-1900/
+END:VEVENT
+END:VCALENDAR

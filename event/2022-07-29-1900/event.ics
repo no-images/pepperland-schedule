@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C3329D6A-6A13-4AA8-9CF8-6B667CAEEEF7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220729T190000
+DTEND;TZID=Asia/Tokyo:20220729T193000
+SUMMARY:【Ex-VISION】
+DESCRIPTION:TICKET: 1900/2400(DRINK代別) 入場問診票\n\nMomose Yasu
+ naga／Dead Pudding／能勢遊神 vs Gareth／dios del mal／Masayoshi S
+ akaguchi／Plugman VS SPACEGRINDER\n\n入場など、ライブハウス
+ でのお客様の流れ\n\n入場するまでに時間がかかります
+ ので予め読んでいただけるとスムーズになりますので
+ ご協力ください。\n\nhttp://www.pepperland.net/COVID.html\n上記U
+ RLのコロナウイルス対策を実施しております。\n来場さ
+ れるお客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-07-29-1900/
+END:VEVENT
+END:VCALENDAR

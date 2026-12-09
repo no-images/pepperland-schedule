@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9j5vb4dkps944l8dj7bb6prisk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251013T160000
+DTEND;TZID=Asia/Tokyo:20251013T163000
+SUMMARY:【CASCADE Debut 30th Anniversary Tour 2025「 ネブラマクラ
+  」】
+DESCRIPTION:TICKET: 前売 ¥6\,000 / 当日 ¥7\,000(DRINK代別) https:
+ //eplus.jp/sf/detail/4312660001-P0030001\n\nCASCADE\n\nサポートベー
+ ス：リウ (メトロノーム)\n\n【プレオーダー】 5月11日(
+ 日)12:00～5月31日(土)23:59\n\n【一般発売】 7月6日(日)12:00
+ ～\n\n【お願い】\n\n・会場付近での入り/出待ちはご遠
+ 慮ください。\n\n・体調が芳しくない方は無理をせず来
+ 場をお控えください。\n\n・会場 /現地行政のガイドラ
+ インに沿って開催いたします。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-10-13-1600/
+END:VEVENT
+END:VCALENDAR

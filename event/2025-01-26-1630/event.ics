@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:hm5s49cdlkh2b7ie1flgb15lho@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250126T163000
+DTEND;TZID=Asia/Tokyo:20250126T170000
+SUMMARY:【夜公演】【ぜんぶ君のせいだ。× TOKYOてふてふ
+  SPLIT TOUR “NEO ROMANCE BUTTERFLY”】
+DESCRIPTION:TICKET: 3000/4000(DRINK代別)\n\nぜんぶ君のせいだ。
+  / TOKYOてふてふ\n\n主催：コドモメンタルINC.\n\nお問い
+ 合わせ：コドモメンタルINC.\n\n044-543-8900（平⽇10:00〜17:
+ 00）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-01-26-1630/
+END:VEVENT
+END:VCALENDAR

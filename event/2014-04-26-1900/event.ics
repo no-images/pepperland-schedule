@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6293781B-6880-4DB1-AB00-B0688F270DEC@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140426T190000
+DTEND;TZID=Asia/Tokyo:20140426T193000
+SUMMARY:【NOUP PARADE! 〜Zombie Forever cassete release party〜】
+DESCRIPTION:TICKET: ¥2000-（＋1Drink¥500-）\n\nNumb Turnpike／ケ
+ ッチ／THE NOUP／駅前旅館／folks／岡茂毅\n\n今回のNOUP PAR
+ ADE!は、岡山ロック将軍ケッチの殺人ギタリスト「岡茂
+ 毅」氏との共同企画での催し！ゲストに迎えるは東京
+ より、TOUCH AND GOやANTICONレーベルのサウンドを彷彿とさ
+ せるような脱力エレクトロNO WAVEパンクなバンド「NUMB T
+ URNPIKE」！とあるライブで流れていたBGMに耳を傾けると
+ なんとも聴きなれないクールなサウンドが、、その時
+ それを流していた岡茂毅氏にこれは誰かと確認するとN
+ UMB TURNPIKEだと。日本にもこんなバンドがいたのかー！
+ と興奮しそのまま岡山に招くことを決意。しかもそのN
+ UMB TURNPIKEの音源が「ZOMBIE FOREVER」というレーベルから
+ 出ていて、同レーベルカセットテープシリーズより、K
+ EVIN AYERSや山本精一などを思わせるアシッドフォークを
+ 奏でる岡茂毅氏のソロ音源が先日リリースされました
+ ！そこで、このNUMB TURNPIKEを招いて岡茂毅氏のカセット
+ リリースパーティーをしようということで今回のよう
+ な企画をすることを決定！なかなかお目にかかれないN
+ UMB TURNPIKEのようなバンドをライブで見れるのは非常に
+ 楽しみです。また楽曲や歌はもちろんのこと、近頃は
+ トークの方も絶好調な岡茂毅氏のソロステージはどん
+ なライブが飛び出すのか!?NUMB TURNPIKE、岡茂毅氏のカセ
+ ット音源共に岡山RECORD SHOP DIG DIGにて取扱中なので是非
+ よろしくお願いします！当日皆様のご来場お待ちして
+ おります！※尚当初決定していた「QURAGE」の出演は諸
+ 事情によりキャンセルとなりました。(岡田高史／THE NO
+ UP)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-04-26-1900/
+END:VEVENT
+END:VCALENDAR

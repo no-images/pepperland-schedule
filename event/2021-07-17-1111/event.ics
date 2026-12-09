@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:51CB668C-2B92-4EDC-9F4B-BA1CF6C81210@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210717T111100
+DTEND;TZID=Asia/Tokyo:20210717T111100
+SUMMARY:【PEPPERLANDpresents."LET IT BE！“\nstrike three！“THEY MI
+ GHT BEER GIANT“\n〜Release party !!! 〜】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\nstrike three!／o.a慶子SUN
+ ／SonoSheet (宇都宮)／アストロノーツ／cold's／and more\n\n
+ 入場など、ライブハウスでのお客様の流れ\n\n入場する
+ までに時間がかかりますので予め読んでいただけると
+ スムーズになりますのでご協力ください。\n\nhttp://www.p
+ epperland.net/COVID.html\n上記URLのコロナウイルス対策を実
+ 施しております。\n来場されるお客様、出演者の皆様
+ は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-07-17-1111/
+END:VEVENT
+END:VCALENDAR

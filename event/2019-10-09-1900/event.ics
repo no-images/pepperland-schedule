@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2g41f95l2mc3l5uh685e5v02vj@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191009T190000
+DTEND;TZID=Asia/Tokyo:20191009T193000
+SUMMARY:【JOHN・LENNON産まれて来てくれてありがとう〜The 
+ Beatles or Jhon Lennonをカバーする日】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\n河原龍峰／能勢慶子／
+ 室田夏海／トキコウジバンド／加治昇一郎／ヒラガキ
+ ヨシヤ／Rrose Selavy/Celine／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-10-09-1900/
+END:VEVENT
+END:VCALENDAR

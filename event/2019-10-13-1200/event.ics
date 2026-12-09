@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D7FCE35F-2CEE-4883-A0D4-BCE779932FFF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191013T120000
+DTEND;TZID=Asia/Tokyo:20191013T123000
+SUMMARY:【OLD WAVE in 2019】
+DESCRIPTION:TICKET: 無料(DRINK代別)\n\nSilver 49ers／行方不明／
+ 夕餉２/３／ピープル／マドンカちゃんに叱られる／BAT
+ Z／kazutaku／veronica／Ku-Do／船玉モダン／Terra／Masta Blasta
+ ／９
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-10-13-1200/
+END:VEVENT
+END:VCALENDAR

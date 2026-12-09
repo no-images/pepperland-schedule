@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FAD39D7B-271B-40B2-8CB4-26BE4789F510@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141214T130000
+DTEND;TZID=Asia/Tokyo:20141214T140000
+SUMMARY:【READ ME TONIGHT】
+DESCRIPTION:TICKET: ¥2000-（＋1Drink¥500-）\n\n闇色鍵盤(大阪)
+ ／チナツクレイジー(広島)／川原寝太郎(大阪)／たっき
+ ～／ホムラ／沖島二朗／Hiroshi†(Artificial Hallucination)／
+ 能勢慶子／中西亘／岩本文秀／Bizarre Lives／石川早苗／
+ 理事／U.M.／森下とと／土岐幸司／Rrose Selavy/Celine／カ
+ イワレ23号／ラッセル原田／遠藤裕紀／加治昇一郎／
+ 土井宣尚／カプセル横山／イブ／ジョン／谷許真奈美
+ ／中川まや／藍田進／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-12-14-1300/
+END:VEVENT
+END:VCALENDAR

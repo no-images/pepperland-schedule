@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C239A4C2-E08E-42E4-A18B-392C171FFC65@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190516T190001
+DTEND;TZID=Asia/Tokyo:20190516T193001
+SUMMARY:【GIGA MODULAR13】
+DESCRIPTION:TICKET: 2000／2500(DRINK代別)\n\nDORAVIDEO／Plugman／909
+ state／Masayoshi Sakaguchi／進入禁止／能勢遊神／Route09／Sof
+ t Harmonix Junky／和製 x N.M.S.Y.／disco容疑者(NiROKAM! + 本池
+ 雄一)\n\nGIGA NOISEを始めとして様々なGIGAシリーズを行う
+ ドラびでおの一楽氏の企画の好例企画【GIGA MODULAR】！
+ ！今回、岡山で三度目の開催となります。前回、好評
+ を博したモジュラー奏者全員で音を奏でるモジュケス
+ トラも行われます。今まで参加したアーティストに加
+ え、岡山初登場のアーティストも多数出演！！世界の
+ 名だたるアーティストが注目し、取り入れている最先
+ 端の楽器を体感しに来てください！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-05-16-1900/
+END:VEVENT
+END:VCALENDAR

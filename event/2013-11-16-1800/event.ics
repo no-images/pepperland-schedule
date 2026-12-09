@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DAD65B94-AA36-4EC5-A58C-7D2312EEA755@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131116T180000
+DTEND;TZID=Asia/Tokyo:20131116T183000
+SUMMARY:【エイリアンヘッドバンギング38】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nANTONIO THREE(四日
+ 市+神戸)／おどけもの(宮崎)／toreo(鳥取+岡山+東京)／DJ&
+ 出店 田口史人(高円寺円盤)／BOMB KETCH／MIRRORLAKES／ロン
+ リー／THE NOUP／駅前旅館／and more\n\n一年半ぶりに開催
+ となった異星人首振り大会！今回は、四日市が生んだ
+ 最高なバンドのひとつであるアントニオ・スリーがペ
+ パーに登場！熱気のこもったファンキーかつ重量のあ
+ るサウンドにノックアウトされて下さい！そして円盤
+ 田口氏推薦おどけものが、宮崎から来ます！ギター&ド
+ ラムの男女2人組！POPかつアバンギャルドな世界をブッ
+ かましてくれそうです！各地のレーベル主によるトレ
+ オは、今回ジャグズと合体！さらに初期駅前旅館メン
+ バーによる、黒田君と大島君！岡山バンドは、ボムケ
+ ッチ、ロンリー、ノープ、ミラーレイクスと充実！早
+ 目のスタート、ぜひチェックして濃密かつキテレツな
+ ジョインツをご堪能あれ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-11-16-1800/
+END:VEVENT
+END:VCALENDAR

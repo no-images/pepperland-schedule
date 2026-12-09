@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F39F6BC9-1821-4164-BA0C-9C62BC4E92FF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180623T180001
+DTEND;TZID=Asia/Tokyo:20180623T183001
+SUMMARY:【シンヤ(リハビリボウズ)企画vol.10『箱男』】
+DESCRIPTION:TICKET: ¥1500(DRINK代別)\n\nリハビリボウズ  ／渚
+ ☆／太田バンド／HITOLI／渦／yaafus／PLANTARIOT(愛媛)／yoro
+ meki／トキコウジバンド\n\nペパーランドにはいろいろ
+ な思い出があります。親友に彼女がいることを知らさ
+ れ、驚きと切なさのまま３人で行ったトモフスキー。
+ チケットは買ったけど何故か？１人で入る勇気が無く
+ 、入口で帰ったフィッシュマンズ。休職中に30才でハ
+ マったピーズを後追いで聴きまくり、復活ライヴに歓
+ 喜したり。自分でバンドを始めるようになっても常に
+ ペパーランドを意識しながら活動を続け、時には対抗
+ 心を燃やし、意地張ってローカルな県のさらにローカ
+ ルな地で頑張り抜いた。そんな自分が45になってよう
+ やくここで企画をやらせていただける事になりました
+ 。何なんでしょう？フッと肩の力が抜け、やっと人と
+ 面と向かって話せたりするようになったんです(笑)そ
+ んな、私がこの箱でやる『箱男』よろしかったら是非
+ ご来場下さい。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-06-23-1800/
+END:VEVENT
+END:VCALENDAR

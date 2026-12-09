@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AFD80192-3E79-4D8F-AB1F-7E81EB893386@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180428T180000
+DTEND;TZID=Asia/Tokyo:20180428T183000
+SUMMARY:【MUSICK SPACE】
+DESCRIPTION:TICKET: 1500 (DRINK代別)\n\nよろめき／GHOST & FLOWERS
+ （高知）／id（松江）／Altermap／三宅亮仁／little lampligh
+ t\n\n今回のmusick spaceは繊細かつダイナミックなサウン
+ ドを放つアーティストを揃えたイベントになりそうで
+ す。\n太平洋に面した高知からアンビエント感とサウ
+ ンドメイキングが魅力的なTHE GHOSTS & FLOWERS。\n日本海の
+ 神秘的な町、松江から八百万の神が清々しく音を奏で
+ る様なバンドid（イド）\nそして瀬戸内海の町、岡山勢
+ は。\n優しい歌声とエフェクターで加工したアコギの
+ 響きが混ざり合って心地いい三宅亮仁。DAW音源にエレ
+ キギターの繊細なプレイとエレピ、シンセを弾きなが
+ 歌う二人組、北欧のサウンドを感じるaltermap。\n轟音で
+ 繊細なメロディー、甘美とノイズのバランスが気持ち
+ 良いシューゲイザー、little lamplight\nそして、よろめき
+ がプレゼンターとして務めさせていただきます。\n\nメ
+ ンバー編成も変則的な出演が多く、1人でも2人でもア
+ イディア次第でこんな音作りが出来るんだと発見があ
+ るイベントだと思います。\nシューゲイザー、アンビ
+ エント、ドローン、ポストロック、DAW、\nこのワード
+ にピンときた人は是非来てほしい内容だと思います！
+ ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-04-28-1800/
+END:VEVENT
+END:VCALENDAR

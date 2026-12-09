@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E257198C-BD23-41CD-B6C0-2E3F5B0D4057@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141123T130000
+DTEND;TZID=Asia/Tokyo:20141123T133000
+SUMMARY:【PEPPERLAND40周年記念〜能勢慶子の友達と40年間を
+ 振り返る一日〜】
+DESCRIPTION:TICKET: ¥2500-／¥3000-（＋1Drink¥500-）\n\nパイナ
+ ップルフラシス(古典フラチーム)／マビキ団&能勢慶子
+ ／TUNE-UP twins(中武敬文+能勢慶子)／BananaMoon(綾野久美子+
+ 能勢慶子)／辻睦詞バンド(荒木ルイ+平見文生+松本従子
+ +辻睦詞)／ElectlicBananaMoon(村岡充+林大策+近藤良+能勢慶
+ 子)\n\n初めましての方も、いつもお会いしている方々
+ もこんにちは！さて、この秋でPEPPERLANDは丸40周年を迎
+ える節目の年になりました。同時に私もPEPPERLANDをスタ
+ ートさせた能勢伊勢雄と結婚してPEPPERLANDへ来て約40年
+ 間が経過しようとしています。学生時代はグリークラ
+ ブで大きい声だけが取柄だと先輩に言われつつも大ら
+ かに唄い、結婚してからも時代、時代の優しいミュー
+ ジシャンにサポートされて天然派と言われながら細々
+ 唄い続けて参りましたが、その過去を遡るチャレンジ
+ を計画しようと思い付きました。FOLKの時代、エレポッ
+ プの時代、ピアノと2人のチョイブルースな時代、そし
+ て等身大の歌詞を唄う現在のバンドで総まとめをしま
+ す。そして、懐かしい岡山出身のジャン・コクトーの
+ 作品名をバンド名に持つex.詩人の血のVo.辻睦詞くんの
+ 現在のバンドをゲストに迎えて華々しく開催させて頂
+ こうと思います。遠くの方も日帰り可能なように昼13:3
+ 0からのスタートです。日曜日お仕事の方はゴメンナサ
+ イ。いつでも能勢慶子はPEPPERLANDにて唄っておりますの
+ で会いに来て下さいね。じゃあ、11/23sun.勤労感謝の日
+ にPEPPERLANDでお待ちしております。m(._.)m
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-11-23-1300/
+END:VEVENT
+END:VCALENDAR

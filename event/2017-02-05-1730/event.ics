@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1B198F4D-BF6F-402B-BC1B-5006795FF5F7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170205T173000
+DTEND;TZID=Asia/Tokyo:20170205T180000
+SUMMARY:【忘れらんねぇよ『僕とあなたとあんたとお前
+ のごほうびワンマンツアー】
+DESCRIPTION:TICKET: ¥3500-（＋1Drink¥500-）\n\n忘れらんねえよ
+ \n\nプレイガイド一般発売11/26(土)10：00〜\n\n問い合わせ
+ 　ユニオン音楽事務所082-247-6111
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-02-05-1730/
+END:VEVENT
+END:VCALENDAR

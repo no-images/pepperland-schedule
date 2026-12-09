@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2f0uvdn8sr8n4qm04lkfv4dfg8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170627T193000
+DTEND;TZID=Asia/Tokyo:20170627T200000
+SUMMARY:【クリトリック・リス『HAGECORE』リリースパーテ
+ ィー】
+DESCRIPTION:TICKET: ¥1500-(+1Drink¥500-)\n\nクリトリック・リス
+ ／病気マサノリ／田邊雄樹／さんだるズ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-06-27-1930/
+END:VEVENT
+END:VCALENDAR

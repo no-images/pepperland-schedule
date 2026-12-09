@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C88BCCEB-8EA1-4D3A-B638-16B25F4FE2E3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240320T170000
+DTEND;TZID=Asia/Tokyo:20240320T173000
+SUMMARY:【ナノ20周年月間SP-5\n\n『MY PARTY TOUR OKAYAMA』】
+DESCRIPTION:TICKET: 2800/3300(DRINK代別) \n\ne+　https://eplus.jp/sf/d
+ etail/4017260001-P0030001\n\n超右腕／\n\n炙りなタウン／\n\nゆ
+ ～すほすてる／\n\nTHE FULL TEENZ／\n\nstrike three!／\n\nミノ
+ ウラヒロキ・マジックショー
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-03-20-1700/
+END:VEVENT
+END:VCALENDAR

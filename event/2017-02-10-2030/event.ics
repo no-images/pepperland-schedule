@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2C721835-BF01-425E-93AB-5A760DB9C5E1@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170210T203000
+DTEND;TZID=Asia/Tokyo:20170210T210000
+SUMMARY:【NOUP PARADE】
+DESCRIPTION:TICKET: ¥2000-/¥2300-（＋1Drink¥500-）\n\nTHE NOUP／gr
+ oup A(東京\,Berlin)／shirabe inoue／\n\n■group A\n\n’12年 シン
+ セとヴァイオリンのエクスペリメンタルデュオとして
+ 東京で活動開始。パフォーマンスアートや映像で空間
+ を演出するライブスタイルと、インダストリアルやミ
+ ニマルシンセ、ノイズといったジャンルを組み合わせ
+ たエクスペリメンタルサウンドが話題となり、セルフ
+ プロデュースによるアルバム３枚をリリース。’14年 
+ 六本木アートフェス、Art Book Fairに出演。’16年 ベルリ
+ ンに拠点を移し、ベルリン最大級の音楽＆メディアア
+ ートの祭典[CTM festival]や[Atonal Berin]他、EU数十都市に及
+ ぶフェスやアングラシーンでカルト的人気を誇るパー
+ ティーに多数出演。10月にはポーランドの名門MECANICAよ
+ りヴァイナルをリリース。’17年 オーストリアの[Donauf
+ estival]の出演及び、4回目となるEUツアーが決定してい
+ る。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-02-10-2030/
+END:VEVENT
+END:VCALENDAR

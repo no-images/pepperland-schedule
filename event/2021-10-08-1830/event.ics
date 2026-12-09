@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C975803B-B189-444A-B7FB-6C0853088EAF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20211008T183000
+DTEND;TZID=Asia/Tokyo:20211008T190000
+SUMMARY:【プピリットパロpresents 【タッカラプトゥナイ
+ ト岡山編】】
+DESCRIPTION:TICKET: 2500／3000(DRINK代別) 入場問診票\n\nプピリ
+ ットパロ／天体3349／トキコウジバンド／アストロノー
+ ツ\n\nチケット購入ページURL\n\n入場など、ライブハウ
+ スでのお客様の流れ\n\n入場するまでに時間がかかりま
+ すので予め読んでいただけるとスムーズになりますの
+ でご協力ください。\n\nhttp://www.pepperland.net/COVID.html\n上
+ 記URLのコロナウイルス対策を実施しております。\n来
+ 場されるお客様、出演者の皆様は予めご一読ください
+ 。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-10-08-1830/
+END:VEVENT
+END:VCALENDAR

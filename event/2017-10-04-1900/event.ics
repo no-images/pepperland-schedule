@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7F456D34-64CE-458E-A35A-FA603B3BDA36@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171004T190000
+DTEND;TZID=Asia/Tokyo:20171004T193000
+SUMMARY:【VISION !!!!!】
+DESCRIPTION:TICKET: 2300/2800(DRINK代別)\n\nドラ美保／imagenos／L
+ EONE／彼岸／Rrose Selavy/celine／human dogs／momo's paw／norimitsu
+  moriyama\n\n9月に新レーザーシステムとモジュラーシン
+ セで見るものを驚愕させたドラビデオ、一楽氏が10月
+ は若林美保氏と共演するドラ美保としてまたまたやっ
+ てきます！一楽氏が主宰する「GIGA NOISE」を始めとした
+ GIGAシリーズで様々な土地でアンダーグラウンドシーン
+ を始めとしたアーティストが参加。要注目のイベント
+ を主催する一楽氏の動向はライブともども目が離せま
+ せん！そしてAV・SM界の新女王こと若林美保氏と一緒に
+ 岡山にもやってきます！けたたましく輝くレーザーと
+ 美しく妖艶な身体が織りなす幻想的な空間に、飛び交
+ う轟音のライブは体験した者の記憶に残り、他では味
+ わえない体験です！岡山からドラ美保に所縁あるアー
+ ティストも参加するなか高校生、大学生と年齢も音楽
+ のジャンルも幅広いです！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-10-04-1900/
+END:VEVENT
+END:VCALENDAR

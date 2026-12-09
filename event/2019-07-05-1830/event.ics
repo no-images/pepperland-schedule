@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5AD2825D-3F10-4AF9-ADCA-8B05D39CDF19@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190705T183000
+DTEND;TZID=Asia/Tokyo:20190705T190000
+SUMMARY:【「ミニアルバムをリリースしたので可能
+ な限り全国を回るワンマンツアー」】
+DESCRIPTION:TICKET: 2500(DRINK代別600）\n\n超能力戦士ドリア
+ ン\n\n企画/制作：ATFIELD inc.\n\n小学生以上有料\n\n6/5 に
+ 初の全国流通盤ミニアルバム「超能力戦士ドリア
+ ンの楽曲が7つ入ったミニアルバム」がリリース
+ となる 超能力戦士ドリアンの初の全国ワンマンツア
+ ーの開催が決定!!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-07-05-1830/
+END:VEVENT
+END:VCALENDAR

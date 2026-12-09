@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A3B69ECE-1E55-48B8-BD1C-AF7575F233BF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260201T170000
+DTEND;TZID=Asia/Tokyo:20260201T173000
+SUMMARY:【LOVESONG2026】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\n出演者募集中〜\n\n🎶愛
+ や恋だけがlove songじゃないんだよ！\n\n地球環境破壊の
+ 歌もlove songだ！好きなブランド品をおススメしてもlove
+  songだ！\nだから！世界はlove songで満ちている！！\n\n
+ ⭐️出演者もお客さんも¥2100(D付)\n\n⭐️持ち時間10分
+ で新曲1曲必ず！\n\n⭐️短歌でも、詩朗読でも、表現
+ なんでも！\n\n申込みは、pepperland→086 253 9758まで
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-02-01-1700/
+END:VEVENT
+END:VCALENDAR

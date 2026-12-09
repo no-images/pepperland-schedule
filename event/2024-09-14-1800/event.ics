@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:jvm6um6tnro64fbia1hbk1psqo@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240914T180000
+DTEND;TZID=Asia/Tokyo:20240914T183000
+SUMMARY:【三つの残暑】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nテストパターン／\nロバ
+ Q／\nケッチ\n\n＜予約フォーム＞https://forms.gle/KRhwdcFD6TkJ
+ HUNx9\n\n＜問＞301thu@gmail.com\n\n＜出店＞状shit-u-ation況\n\n
+ ＜図案＞<軸原ヨウスケ（COCHAE）\n\n会場で状shit-u-ation
+ 況による\nオフィシャルブートTシャツ販売予定！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-09-14-1800/
+END:VEVENT
+END:VCALENDAR

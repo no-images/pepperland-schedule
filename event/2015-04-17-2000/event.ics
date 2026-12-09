@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AA442F32-E74A-4146-920F-5B2D9DA97F26@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150417T200000
+DTEND;TZID=Asia/Tokyo:20150417T203000
+SUMMARY:【NOUP PARADE～THE GUAYS 7inch record Party～】
+DESCRIPTION:TICKET: ¥1800-（＋1Drink¥500-）\n\nTHE GUAYS(東京)／D
+ ANCE MY DUNCE／folks／REVOLUTION FOR HER SMILE／THE NOUP\n\n東京よ
+ りTHE GUAYSがまたまたやってくる！昨年末のぺパーラン
+ ドでの爆裂なライブも記憶に新しいTHE GUAYSが今回は7inc
+ h レコード「GOO!CHOKI!PUNCH!」をひっさげレコ発ツアーで
+ 岡山へ！ストレートなガレージパンクサウンドを貫き
+ つつ、中にはメロディックパンクな要素を垣間見させ
+ る曲も収録されていて疾走感バツグンな好音源す！ジ
+ ャケットワークをオーストラリアパンクの雄「HARD-ONS
+ 」に直に依頼しているところもいいですね！岡山へは
+ ここ数年何度もツアーで来ているTHE GUAYS、またまた進
+ 化を遂げて爽快なステージをぶっかましてくれること
+ 間違い無しなので！NOUP PARADE!皆で遊びましょうー！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-04-17-2000/
+END:VEVENT
+END:VCALENDAR

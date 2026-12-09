@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AE20F889-EDF1-4E6F-AD63-79F70427FF53@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200328T160000
+DTEND;TZID=Asia/Tokyo:20200328T163000
+SUMMARY:公演中止:【goforwardkeep 2020】
+DESCRIPTION:TICKET: 2500／3000(DRINK代別)\n\nBURNING SIGN（京都）
+ ／CROW DRAGON TEA（大阪）DANCE MY DUNCE／EVOLNATAS（福岡）FACEC
+ ARZ （三重）／ilska／LIFE STYLE（鹿児島）SAIGAN TERROR（高
+ 円寺）／stained／TILL EWING\n\nDJ: TSUTOMU / GOOD(GOOD MOSH DAY)\n\n
+ info.\n\nrecordshopdigdig@gmail.com\n\nOkayama's Hardcore show.\n\n自分
+ で組んでいてなんですがこの面子を岡山PEPPERLANDにて見
+ れるとゆうことに震えています。東京、三重、京都、
+ 大阪、福岡、鹿児島と県外各地よりゲスト6バンド、岡
+ 山4バンドの全10バンドとゆうフルボリューム、この豪
+ 華面子と組み合わせはどこに住んでいようがなかなか
+ 見れないと思います。SAIGAN TERROR、FACECARZ、EVOLNATASのRele
+ ase show。\nHardcoreといっても様々なスタイルがあります
+ が"Hardcore"に少しでも興味があればこの日の出演バンド
+ の前知識無くとも確実に完全に楽しめると思いますし
+ 、Hardcoreを好きであれば更にその魅力に取り憑かれる
+ 一日になるでしょう、そしてまた新しい何かを発見し
+ 持ち帰ってもらえると思います。\n\n死角なしの完璧な
+ Hardcore showです。\n全国各地よりお待ちしております。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-03-28-1600/
+END:VEVENT
+END:VCALENDAR

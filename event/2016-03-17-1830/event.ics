@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F84AA229-E3D1-49A8-AC19-BBD40988CFC3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160317T183000
+DTEND;TZID=Asia/Tokyo:20160317T190000
+SUMMARY:【二弦の共鳴 ～tour 2016～\nfreeman a.k.a Kiyoshi×高木
+ フトシ】
+DESCRIPTION:TICKET: ￥3500-/￥4000-（＋1Drink¥500-）\n\nfreeman a.k
+ .a Kiyoshi×高木フトシ\n\nticketは、MAD STOREでのみ販売です
+ 。\n\nhttp://mad-star.info/store/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-03-17-1830/
+END:VEVENT
+END:VCALENDAR

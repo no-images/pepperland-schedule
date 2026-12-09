@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1634BD05-6EE8-4ADA-B0BE-459C40169E00@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140706T153000
+DTEND;TZID=Asia/Tokyo:20140706T160000
+SUMMARY:【ブラックメイル創業30周年祭 】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nDxDxD／ANNY／U’nd
+ erway／鶴＆the Boogie Meister／SHELBY／CONCRETE／HAKUCHI ボーイ
+ ズカンパニー／THE STRATS／CRIKEY CREW／DJ ARNY KING　 FOOD:ア
+ グロ厨房\n\n１９８４年、退屈な岡山の街に飛び膝蹴り
+ ！！オープンした岡山最古のロックショップ、ブラッ
+ クメイルの３０周年記念大集会。旬な活きのいい若い
+ バンドから、数十年第一線に立ち続ける大御所まで岡
+ 山のロックシーンを俯瞰できる貴重な一大イヴェント
+ です。おいしいフード、DJプレイもお楽しみいただけ
+ ます。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-07-06-1530/
+END:VEVENT
+END:VCALENDAR

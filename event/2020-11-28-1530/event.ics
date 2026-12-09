@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:cgdm17oubu4n1a7lgcbcho5aik@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20201128T153000
+DTEND;TZID=Asia/Tokyo:20201128T160000
+SUMMARY:【ハンブレッダーズの”ライブハウスで”見る
+ ラジオ" 夕方の部】
+DESCRIPTION:TICKET: SOLD OUT (DRINK別600)\n\nハンブレッダーズ\n\
+ nキャンディープロモーション岡山\n086-221-8151\n\n入場な
+ ど、ライブハウスでのお客様の流れ\n\n入場するまでに
+ 時間がかかりますので予め読んでいただけるとスムー
+ ズになりますのでご協力ください。\n\nhttp://www.pepperland
+ .net/COVID.html\n上記URLのコロナウイルス対策を実施して
+ おります。\n来場されるお客様、出演者の皆様は予め
+ ご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-11-28-1530/
+END:VEVENT
+END:VCALENDAR

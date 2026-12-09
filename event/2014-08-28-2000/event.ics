@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:182DB10C-7B67-493F-B423-983FD375C7F4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140828T200000
+DTEND;TZID=Asia/Tokyo:20140828T203000
+SUMMARY:【VISION! STREAM!】<font color="#ff0000">★出演者募集中!
+ !</font>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nいち／FLIGH／土
+ 岐幸司バンド／HELL BRAIN／and more\n\n動画再生ページ\n\nht
+ tps://www.youtube.com/watch?v=5Dm8VyQghrw\n\nPEPPERLAND STAFFの遊神が
+ 企画する「ViSiON!!!」の特別企画として2014年から月一で
+ 行われている「ViSiON STREAM!!」。この企画はYouTubeを使い
+ ライブ配信を行う企画です。遠方の方や家事、仕事で
+ 忙しくて会場に来れない方は是非御覧ください。アン
+ ダーグラウンドで活躍するアーティストや旬なバンド
+ など、どんなライブに出会えるかはその時次第！映像
+ を見て気になったらライブ会場に足を運んでみるも良
+ し！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-08-28-2000/
+END:VEVENT
+END:VCALENDAR

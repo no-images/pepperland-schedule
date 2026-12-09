@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:948A892C-EC45-4732-BC2D-3956746F3615@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150213T190000
+DTEND;TZID=Asia/Tokyo:20150213T193000
+SUMMARY:【NOUP PARADE & VISION!!! presents】
+DESCRIPTION:TICKET: ¥1800-/¥2300-（＋1Drink¥500-）\n\nBIRUSHANAH（
+ from 大阪）／MoE（from Norway）／Observatory（from Singapore）
+ ／NOUP／little lamplight／holeman\n\n2014年初頭の来日でも話
+ 題となったノルウェーよりの刺客「MoE」が岡山へ！ノ
+ イズ、アバンギャルド等を内包し轟音グランジロック
+ を発信するMoEのサウンドは、女性ボーカルの歌をフィ
+ ーチャーさせつつもどこか反復要素を取り入れた楽曲
+ で、サイケデリックな感覚のある独特な響きを作り出
+ しています！さらにこのMoEの盟友であるシンガポール
+ のオルタナロックバンド「observatory」、大阪よりメタ
+ ルパーカッショニスト佐野氏も在籍のハードコアバン
+ ド「BIRUSHANAH」も共に来岡！今回はimagenosによるVISIONとT
+ HE NOUPによるNOUP PARADE!の共同企画にてお送りします！\n
+ 皆様是非是非ご来場よろしくお願いします！！\n\n-MoE-\
+ n\nUNSANEやHELMETが持つグシャッとした軋轢音の狭間にShel
+ lac的な青白い冷めた感覚が漂う音像のなか紅一点ボー
+ カル＆ベースのGuro嬢のひたすらに闇に向かう情念とも
+ 狂気ともつかない歌声が果てしない緊張感を持つ数学
+ 的かつジャンクな轟音の中を漂うノルウェー産３ピー
+ スノイズロックバンド。2014年初頭の来日でも日本を震
+ 撼させたノイズもオルタナもハードコアもドゥームメ
+ タルも内包しそのどれでもない真にオリジナルでプロ
+ グレッシブでアヴァンギャルドな３者の演奏により紡
+ がれるマスインテリジェンスな崩壊音、簡単にジャン
+ ル分けできない曲の数々は超必見。\n\nMoE（youtube）\n\nh
+ ttps://www.youtube.com/watch?v=9tQkaRQMSyE&feature=youtu.be&list=PLYwFQQI
+ BOyOljhAbgYLIBHP6OWjHkvwuh\n\nObservatory\n\nhttp://theobservatory.com.sg
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-02-13-1900/
+END:VEVENT
+END:VCALENDAR

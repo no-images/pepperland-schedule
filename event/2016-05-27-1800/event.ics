@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CBB45D18-8F0A-4094-9804-32FEBB31EA72@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160527T180000
+DTEND;TZID=Asia/Tokyo:20160527T183000
+SUMMARY:【Madwink. PRESENTS\nグリーヴァ単独公演「Case of MAD[i
+ st]」】
+DESCRIPTION:TICKET: adv¥3500- door¥4000-(+1D別)[プレイガイド]e+\
+ n\nグリーヴァ\n\n【プレイガイド詳細】\nイープラス\n2
+ 月21日(日)10時よりチケット発売\n\n入場順:イープラス
+ →当日券\n\n主催:Ains\n企画/制作:Ains/MadWink.\nお問い合わ
+ せ:岡山ペパーランド　086-253-9758
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-05-27-1800/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:08482653-080B-4C99-AD1B-1EAA38D51354@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221211T170000
+DTEND;TZID=Asia/Tokyo:20221211T173000
+SUMMARY:【令和四年つしまみれの珍旅「LIVE IN GERMANY 2022」
+ レコ発】
+DESCRIPTION:TICKET: 2500/3000(DRINK代別) 入場問診票\n\nつしま
+ みれ／赤いくらげ／ペロペロしてやりたいわズ。\n\nhtt
+ p://www.pepperland.net/COVID.html\n上記URLのコロナウイルス対
+ 策を実施しております。\n来場されるお客様、出演者
+ の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-12-11-1700/
+END:VEVENT
+END:VCALENDAR

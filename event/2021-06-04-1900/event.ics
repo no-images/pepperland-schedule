@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FEFD04A0-9866-4CF7-8E95-A1AF427FB321@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210604T190000
+DTEND;TZID=Asia/Tokyo:20210604T193000
+SUMMARY:公演中止【exVISION】
+DESCRIPTION:TICKET: 1400(DRINK代別)\n\n𩸽／能勢遊神／木村匡
+ 孝\n\n入場など、ライブハウスでのお客様の流れ\n\n入
+ 場するまでに時間がかかりますので予め読んでいただ
+ けるとスムーズになりますのでご協力ください。\n\nhtt
+ p://www.pepperland.net/COVID.html\n上記URLのコロナウイルス対
+ 策を実施しております。\n来場されるお客様、出演者
+ の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-06-04-1900/
+END:VEVENT
+END:VCALENDAR

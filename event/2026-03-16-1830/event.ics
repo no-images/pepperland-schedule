@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:cdgm2p1gcorm2b9k6gqjgb9kchj30b9p70sj6b9i6dgmcc3260ojidph6k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260316T183000
+DTEND;TZID=Asia/Tokyo:20260316T190000
+SUMMARY:【「いのちの祭り」公式ドキュメンタリー映画 i
+ nochi
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nゲスト鼎談 / 谷崎テト
+ ラ　上野俊哉　PIKA☆  能勢伊勢雄　宮脇慎太郎\n\nアー
+ スアチューメントLiveパフォーマンス : 谷崎テトラ（サ
+ ウンドブリコラージュ）＋岩崎園子（声楽家）\n\n問い
+ 合わせ　Tel086-253-9758(PEPPERLAND)\n\n2026年/日本/104分/カラ
+ ー/16:9\n©SATRAZ Film
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-03-16-1830/
+END:VEVENT
+END:VCALENDAR

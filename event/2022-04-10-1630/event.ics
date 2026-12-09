@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:29902DD2-EC44-41A3-AF18-B09EAE9D01D1@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220410T163000
+DTEND;TZID=Asia/Tokyo:20220410T170000
+SUMMARY:【ExVISION - COPY or COVER or DIE】
+DESCRIPTION:TICKET: 1800(DRINK代別) 入場問診票\n\n磯崎(50/50's)
+ ／かたやま&Luck's／冷凍人間／イサオ&アホン$ズ／オオ
+ モリケイスケ／上園桂祐／and more\n\n入場など、ライブ
+ ハウスでのお客様の流れ\n\n入場するまでに時間がかか
+ りますので予め読んでいただけるとスムーズになりま
+ すのでご協力ください。\n\nhttp://www.pepperland.net/COVID.html
+ \n上記URLのコロナウイルス対策を実施しております。\n
+ 来場されるお客様、出演者の皆様は予めご一読くださ
+ い。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-04-10-1630/
+END:VEVENT
+END:VCALENDAR

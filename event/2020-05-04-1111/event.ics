@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:v3sdg5rm3dimltg73ip32422j8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200504T111100
+DTEND;TZID=Asia/Tokyo:20200504T113500
+SUMMARY:公演中止：【LETITBE】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\nELECTRIC MAMA／AGGS／EAST BE
+ LL／andmore\n\nもともと予定していたイベントは\n【GARL to
+ ur2020 OH! MY GARL part Ⅱ】でしたが、GARLがツアー中止のた
+ め変更いたしました。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-05-04-1111/
+END:VEVENT
+END:VCALENDAR

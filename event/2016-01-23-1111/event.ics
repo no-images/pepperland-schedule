@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B86322C7-C4ED-45F8-AEBE-D0A67C481C5B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160123T111100
+DTEND;TZID=Asia/Tokyo:20160123T111100
+SUMMARY:【the front field presents「Feed back (field) work vol.2」】
+DESCRIPTION:TICKET: ¥1500-(Drink代￥500−)\n\nThe Alternative Love／
+ little lamplight／えびまよ／篝火／the front field／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-01-23-1111/
+END:VEVENT
+END:VCALENDAR

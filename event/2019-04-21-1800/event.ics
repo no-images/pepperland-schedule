@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CA0C4071-23E0-4FD7-A6BD-87906BD73F71@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190421T180001
+DTEND;TZID=Asia/Tokyo:20190421T190001
+SUMMARY:【サイプレス上野とロベルト吉野『ドリーム銀
+ 座』リリース記念全国ツアー2019〜青春の決着〜】
+DESCRIPTION:TICKET: 「〜ドリーム銀座外伝〜 夢一座」サイ
+ ンCD付きチケット4850／一般発売3500(1DRINK600別)\n\nサイプ
+ レス上野とロベルト吉野\n\nopening act:FEIDA-WAN\n\n【サイ
+ ン付き最速CD付き先行チケット】 1/8（火）12:00～1/16（
+ 水）23:59 https://reco-ti.jp/l?dn=11000 Standing￥4\,850 (税込・入
+ 場時別途ドリンク代・整理番号付)\n(問)チッタワーク
+ ス 044-276-8841（平日12:00～19:00）\nメロディフェアモバイ
+ ル先行 1/22（火）12:00～1/27(日) 23:59 http://mfmobile.jp/ ※携
+ 帯電話（スマホ・ガラケー）からアクセス Standing￥3\,5
+ 00 (税込・入場時別途ドリンク代・整理番号付)\n\n・プ
+ レイガイド 一般発売\n2/2（土）10:00～\nイープラス http:
+ //eplus.jp/\nローソンチケット http://l-tike.com/\nStanding￥3\,5
+ 00 (税込・入場時別途ドリンク代・整理番号付)\n\n【主
+ 催・企画】Melody fair inc.\n【制作】CITTA’WORKS\n【協力】K
+ ING RECORDS/リコチケ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-04-21-1800/
+END:VEVENT
+END:VCALENDAR

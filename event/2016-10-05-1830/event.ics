@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1FC2C24E-2F38-4338-BB9A-9A8E5D24B555@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161005T183000
+DTEND;TZID=Asia/Tokyo:20161005T190000
+SUMMARY:【Gargoyle 『誑』 発売記念TOUR　混じり合う異なる
+ 血】
+DESCRIPTION:TICKET: ￥4000−／￥4500−(＋1Drink￥500−)　Lコー
+ ド：62267\n\nGargoyle\n\n1987年に大阪で誕生し、今年で結成
+ 29年目を迎えるGargoyle。メタル、ハードロック、ヴィジ
+ ュアル系として見られていますが行っている楽曲、活
+ 動は幅広くジャンルという言葉だけでは括れない。こ
+ れまで一度も休むことなく精力的に活動を続け、持ち
+ 曲は200曲近くありコンスタントにアルバムをリリース
+ しを続け、Vo.KIBA氏が自らで物販をデザインを手がけ、
+ 常に自分達で道を切り開きながら走り続けているモン
+ スターバンドです。今月は「VISUAL JAPAN SUMMIT 2016」とい
+ う日本の錚々たるヴィジュアル系バンドが集うイベン
+ トに参加決定！面白いものをみつけ、自らで創作しつ
+ づけ、2017年には結成30周年を迎え、走り続けるGargoyle
+ 。圧倒的なまでに描かれるライブを体感せよ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-10-05-1830/
+END:VEVENT
+END:VCALENDAR

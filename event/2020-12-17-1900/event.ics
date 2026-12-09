@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:rs1oaql3t4k0k6j127c42p0vjs@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20201217T190000
+DTEND;TZID=Asia/Tokyo:20201217T193000
+SUMMARY:【『世界の港町』\n【Acid Mothers Temple & The Melting Pa
+ raiso U.F.O. Western Japan Tour 2020】】
+DESCRIPTION:TICKET: 2000/2500(DRINK代別)\n\nACID MOTHERS TEMPLE & THE M
+ ELTING PARAISO U.F.O.／霊体／Ketch・HumanDogs\n\n例年なら一年
+ の多くを海外ツアーに明け暮れるはずの世界的サイケ
+ デリア・アシッドマザーズテンプルが西日本四都市を
+ 巡る今年世界で唯一のツアーを敢行！毎年恒例となっ
+ ている暮の国内ツアーを迎えられる悦びも今年は一層
+ 格別にして、世界屈指の爆音剛腕サイケが人生を変え
+ 得るとびきりの一夜になるはず！AMTが駆るスペースシ
+ ップ・ペパーランドに乗り込んで、暗黒と極彩色の銀
+ 河の果てまで！！\n\n入場など、ライブハウスでのお客
+ 様の流れ\n\n入場するまでに時間がかかりますので予め
+ 読んでいただけるとスムーズになりますのでご協力く
+ ださい。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロ
+ ナウイルス対策を実施しております。\n来場されるお
+ 客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-12-17-1900/
+END:VEVENT
+END:VCALENDAR

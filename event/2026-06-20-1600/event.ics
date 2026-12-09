@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5uidvscgv53gqko4k2pr0jmmd0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260620T160000
+DTEND;TZID=Asia/Tokyo:20260620T163000
+SUMMARY:【『港町の港町』\nLOVELOVE 30th+1 & BLONDnewHALF 20th Ann
+ iversary Celebration GIG】
+DESCRIPTION:TICKET: adv¥3000 door¥3500(DRINK代別)／ 学割¥1000引 
+ ※要学生証\n\nLOVELOVE + 村岡充(Test Pattern)／\nBLONDnewHALF／
+ \nタナカ／\n熊田央 + 武鑓隼太／\n駅前旅館／\n向こう
+ 岸／\nターコイズ／\nKETCH／\nO.A. 能勢慶子／\nDJ：状況
+ エレジー\, ヒトコト
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-06-20-1600/
+END:VEVENT
+END:VCALENDAR

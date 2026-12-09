@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5nfc7f1l45qr2svdjo417dt21g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200112T170000
+DTEND;TZID=Asia/Tokyo:20200112T173000
+SUMMARY:Do As Infinity ACOUSTIC TOUR 2019～2020 ～Close To You～
+DESCRIPTION:TICKET: 全席指定 ￥7\,000-（税込）(DRINK代別)\n\nD
+ o As Infinity\n\n※3歳以上有料／3歳未満はひざ上鑑賞のみ
+ 無料。(ただし、お席が必要な場合は有料となります。
+ )\n\n※開場／開演時間は変更になる可能性がございま
+ す。\n\n※入場時に別途ドリンク代が必要となります。
+ \n\n※いずれのチケットも転売は出来ません。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-01-12-1700/
+END:VEVENT
+END:VCALENDAR

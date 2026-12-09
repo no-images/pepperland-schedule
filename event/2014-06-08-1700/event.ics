@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D9E31F1B-BB4C-477D-8C20-A9C7D377A44D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140608T170000
+DTEND;TZID=Asia/Tokyo:20140608T173000
+SUMMARY:【鶴の「ALL TIME CLASSICS  vol.1」】
+DESCRIPTION:TICKET: ¥3000（＋1Drink¥500-）\n\n鶴\n\n"鶴として""
+ ALL TIME CLASSICS""という新しくイベント立ち上げの一発目
+ です。リリースツアーとかとは違い鶴のインディーか
+ らの全曲の中で自分たちがその日にやりたい曲やその
+ 日に伝えたい"曲を自由にセレクトしたセットリストで
+ 組むイベントです。新旧ごちゃ混ぜの面白い曲順にな
+ ると思います。\n\nチケット発売日：2014年4月12日(土)10:
+ 00～\n\n主催:キャンディー・プロモーション\n\n企画制
+ 作:Soul Mate Record\n\n問い合わせ：キャンディー・プロモ
+ ーション岡山\n\nTEL:086-221-8151｜http://candy-p.com/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-06-08-1700/
+END:VEVENT
+END:VCALENDAR

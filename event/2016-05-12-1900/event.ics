@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9DA2C7F0-9E65-4D69-803B-4E55550F2B46@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160512T190000
+DTEND;TZID=Asia/Tokyo:20160512T193000
+SUMMARY:そこに鳴る「YAMINABE」リリースツアー
+DESCRIPTION:TICKET: 前売 ¥2000-(+1Drink別¥500-)\n\nそこに鳴る
+ ／REDinBLUE(広島)／PennyBlack\n\n関西発！結成5年のヤング
+ ジェネレーション"そこに鳴る"が2ndEPをKOGArecordからリ
+ リースしペパーランドにやってくる！KOGAといえばkeytal
+ kやbemthamなど、飛ぶ鳥落とす勢いのある若きアーティ
+ ストを扱う名レーベル。大阪中心に活動する"そこに鳴
+ る"は、凛として時雨を思い浮かべるような重圧なサウ
+ ンドに男女の持つ独特な美しさが何重にも重なり、若
+ さとは反する圧倒的なエネルギーとパフォーマンスで
+ 幅広い支持を集めている。これから増々注目されるで
+ あろう"そこに鳴る"の今放たれるライブを見逃すわけ
+ にはいかないですよ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-05-12-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:31A381AD-8E69-48E0-8ED5-4388DCA3A70F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150528T193000
+DTEND;TZID=Asia/Tokyo:20150528T200000
+SUMMARY:【ViSiON! STREAM】<font color="#ff0000">★出演者募集中!!
+ </font>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nimagenos／河原龍
+ 峰／土井宜尚／妹尾和成／重野ミズキ\n\n動画視聴アド
+ レス\nhttps://www.youtube.com/watch?v=maNEOhzMAeQ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-05-28-1930/
+END:VEVENT
+END:VCALENDAR

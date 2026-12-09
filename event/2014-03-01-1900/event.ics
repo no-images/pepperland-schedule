@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E81BDBD2-23E3-4FEB-85ED-F3FBDF7BCC8D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140301T190000
+DTEND;TZID=Asia/Tokyo:20140301T193000
+SUMMARY:【ケッチ提供『フキダシくりだし』 】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（＋1Drink¥500-）\n\nSUNSONS (
+ 神戸)／ゑでぃまぁこん (姫路)／Dylan Dylan a.k.a NANA／The N
+ othingFace From Colombia／ケッチ／DJ MANOWAR (SUNSONS\, CH CARGO)／
+ DJ go!no! (DIG DIG，go forward keep)\n\n岡山ケッチによる名物
+ イベント、異種格闘ドンと来いな雑食型音楽の祭典『
+ フキダシくりだし』でございます！今回も僕たちが自
+ 信満々で大大大推薦するゲストを迎えて開催です。ま
+ ずは、神戸元町HELLUVA LOUNGEを根城に暗躍する通称”元
+ 町プレイボーイズ”こと、パンクでロックなおっさん
+ 達、否、アニキ達による珠玉のロックバンド《SUNSONS》
+ が久々の来岡です。シンプルかつタイトにドライブす
+ るバンドに乗り、独特の間合いで身体を捻り、揺さぶ
+ りながら繰り出されるジョウコウさんのボーカルには
+ 、全て持ってっちゃう力強さと抱擁力があります！ロ
+ ック力が半端じゃない！またこの日は、TAG RAG、ignition 
+ record、CH rec等でもお馴染みのドラマー・真野さんによ
+ るDJ《MANOWAR》もおねだり。ぶちかましていただきます
+ ！そして更に、同じく兵庫県は姫路が世界に誇る和製
+ アシッドフォークバンド《ゑでぃまぁこん》が、恐ら
+ く6〜7年振りにペパーランドの舞台に登場！伝説の女
+ 性ノイズデュオ”怖”でも知られるエディさんのガッ
+ トギターと歌、それに寄り添う元LSD-Marchのマコトさん
+ によるベース、この二人を中心に、花電車／グライン
+ ド・オーケストラ／V∞REDOMSに参加する楯川陽二郎氏の
+ ドラム、元OUTO〜Rise From the Deadの元山ツトム氏のペダル
+ スチール、奇才・水谷康久氏のサックスやフルート等
+ によって紡ぎ出される恐ろしいまでに美しく豊潤なア
+ ンサンブルに、我々はただ耳を傾け身体を預けるべし
+ 。これぞ極上！！！岡山からは、昨年の機材大破壊ラ
+ イブを経てバンジョーを用いたセットに移行すると共
+ に”七曲竜”から”Dylan Dylan”に変名した皆のアイド
+ ル・NANAさん。先日、高円寺の多目的ショップ”円盤”
+ から初の録音単独作となるカセットテープが発売され
+ たばかりの《The NothingFace From Colombia》。インディーレ
+ コード屋”DIG DIG”の店主で、岡山のパンク・ハードコ
+ ア界隈のキーマンである小野くんによるDJ《go!no!》。
+ そして、何時迄経ってもウダツのあがらない岡山の爆
+ 音三銃士こと我々《ケッチ》でお贈りします！(ケッチ
+  Gt.Vo.石原慧)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-03-01-1900/
+END:VEVENT
+END:VCALENDAR

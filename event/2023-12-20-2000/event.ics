@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:05B5A8C3-CCF1-4698-AA1C-1E025DAC3453@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20231220T200000
+DTEND;TZID=Asia/Tokyo:20231220T200000
+SUMMARY:【cafe Radio  PEPPERLAND at 喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\nゲスト:石原慧
+ (ケッチ/ボムケッチ)\n\nナビゲーター:重政淳志(駅前旅
+ 館/The NothingFace From Colombia)\n\n仕事帰りに「ふらッ！」
+ っと寄ってDJさんも、バンドマンも、詩人の方、何も
+ してない人でも、どんな方でも【雑談】ができる、サ
+ ロンとしてのペパーランドの喫茶営業を始めます。「c
+ afe Radio PEPPERLAND」の場合も喫茶営業をしており、どな
+ たでも入店でき、ラジオの参加が可能です。\n\n「cafe R
+ adio PEPPERLAND」とは\n\nRadioMOMOで放送中の「能勢伊勢雄 MU
+ SICK SPECTACLE」の 新しいアップデート・ブロードキャス
+ トとしてスタートします。25 年にわたり、毎週、能勢
+ 伊勢雄が進化し続ける尖端音楽をリスナーと共に楽し
+ んできましたが、番組を、新たな形にリニューアルい
+ たします。このアイデアは、世界的なバーテンダーで
+ あり、『THE BAR RADIO COCKTAIL BOOK』Treville 刊などの名著の
+ 著者で あった故・尾崎浩司氏が、東京・青山で始めた
+ 「BAR Radio」の精神を受け継ぎたいとい う願いから生ま
+ れました。その「BAR Radio」は、文化人たちが毎晩店内
+ で交わす会話 を放送し、全国に向けて発信されました
+ 。私たちはこの先進的な試みを岡山でも実現させたい
+ と考えました。 どなたでも自由に参加し、音楽に限ら
+ ず、自分の意見や感じたことを発表できる場とし てお
+ 楽しみいただければと思います。\n\n毎週水曜日20:00か
+ ら開店\n\nワンドリンクオーダー\n\n(水曜日にライブ等
+ イベントがあるときは喫茶営業休み)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-12-20-2000/
+END:VEVENT
+END:VCALENDAR

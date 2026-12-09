@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AD8BC5F2-1F7E-48C5-8645-0154B83093DA@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180912T200000
+DTEND;TZID=Asia/Tokyo:20180912T200000
+SUMMARY:【読書部】
+DESCRIPTION:TICKET: Drink代のみ\n\nPEPPERLAND部活動「読書部」
+ とは？\n\nライブの出演の楽しみは、演奏の他にもライ
+ ブの合間やライブ後の会話にもあります。\n\n音楽のみ
+ ならず映画や本等様々な会話が飛び交い、もっと話し
+ ていたいのに時間が持てない…。\n\nそんな時間をゆっ
+ くり持てるようにスタートさせたサークルです！\n\nバ
+ ンドマンのみならず、ライブのお客様も自由に参加で
+ き、みんなで好きな本やCD、映像作品等、なんでもオ
+ ススメし合あえるサークルです。\n\n自分のイベント宣
+ 伝にも是非お越しください！\n\n参加費１DRINKオーダー
+ ¥500\n\n宣伝役・問い合わせ：能勢慶子
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-09-12-2000/
+END:VEVENT
+END:VCALENDAR

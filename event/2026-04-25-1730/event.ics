@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:diknhos01ni91qahugcfpt4bqs@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260425T173000
+DTEND;TZID=Asia/Tokyo:20260425T180000
+SUMMARY:【FICUS LOT presents! FLAT\, PULSE + GO! 5】
+DESCRIPTION:TICKET: 前売¥2400-当日¥2900-(DRINK代別)\n\nいかめ
+ がねすーすー(大阪)／N-16(京都)／FICUS LOT／ソープラン
+ ド揉美山／Becoming a Speck／ターコイズ／上川周平とじゃ
+ がいもフィルハーモニー／能勢慶子(オープニングアク
+ ト)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-04-25-1730/
+END:VEVENT
+END:VCALENDAR

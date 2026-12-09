@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B40F2084-9D69-4C2C-8C08-88A62490D821@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160820T123000
+DTEND;TZID=Asia/Tokyo:20160820T130000
+SUMMARY:【かわなかのぶひろ映画上映会】
+DESCRIPTION:TICKET: ￥1500-／¥1800-(+1Drink¥500-)\n\n■プログラ
+ ム\n\n・第1部 13時～15時\n\n・第2部 15時半～17時\n\n・第3
+ 部(トーク/かわなかのぶひろ×能勢伊勢雄×岡田高史) 17
+ 時半～\n\n■上映作品\n\n・第1部\n\nSWITCH BACK(1979/9分)／
+ 映像書簡(1979/25分)\nBふたたび(1984/22分)／私小説(1987/8分
+ )／映像書簡9(2003/28分)\n\n・第2部\n\n断章ー寺山修司を
+ 揺り起こせ(2016/90分)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-08-20-1230/
+END:VEVENT
+END:VCALENDAR

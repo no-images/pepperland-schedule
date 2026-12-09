@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A6EE0586-8D26-455B-BCC0-A80B88E2C39B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190715T183000
+DTEND;TZID=Asia/Tokyo:20190715T190000
+SUMMARY:【VISION!!&LETITBE】
+DESCRIPTION:TICKET: 1700(DRINK代別)\n\nジュース(福山)／トキコ
+ ウジバンド／space puliharmonic／モジュララ\n\n福山のジュ
+ ースが新音源「STEP1」をリリース！ドラムとギター・
+ ボーカルというツインズで実験的かつストレートなロ
+ ックで曲を展開する。ドラマーRedは岡山のyoromekiのド
+ ラマーも務め、yoromekiのドラムとはまた違った表現をyo
+ romekiを見た方は是非御覧ください！岡山からはトキコ
+ ウジバンド、space puliharmonic、root、モジュララと様々な
+ ロック、オルタナティブ、アンビエントなど、様々な
+ 表現を見せるアーティスト揃い！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-07-15-1830/
+END:VEVENT
+END:VCALENDAR

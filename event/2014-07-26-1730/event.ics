@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9EB4C34B-2C6A-4741-9649-97BC0DE9A129@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140726T173000
+DTEND;TZID=Asia/Tokyo:20140726T180000
+SUMMARY:【少年ナイフ "Orverdrive" Japan Tour - Okayama -】
+DESCRIPTION:TICKET: ¥2500-（＋1Drink¥500-）Lコード:62922\n\n少
+ 年ナイフ／chocomates／ケッチ／aaps／MIRROR LAKES\n\n日本代
+ 表！世界一のガールズバンド 少年ナイフが新たなニュ
+ ーアルバム『嵐のオーバードライブ』をリリースし今
+ 年もペパーランドに帰ってきます！ヨーロッパ、北米
+ 、日本同時リリースした今作は、70'sハードロックを基
+ 調とした少し荒っぽさもあり尚且つ少年ナイフのあど
+ けなさも残したようなアルバムになっています！ギタ
+ ーのなおこさんのロックに対する情熱や、思いがこも
+ った新作と共にロックシーンを伝えるべくして行われ
+ る 【712 DAY PARTY 15周年 ANNIVERSARY】 の AFTER PARTYをペパー
+ ランドにて開催する事は、バンドシーンで活動してい
+ る老若男女全ての人が見逃す訳にはいかないのです！
+ そんな少年ナイフを迎え撃つ岡山バンドは、言わずと
+ しれたUKロック番長ケッチ、岡山ガールズMODS界の元祖c
+ hocomates、唯一無二岡山地下アイドルMIRRORLAKES、そしてaa
+ psの4組です！バンドとは何か？ロックとは？その日に
+ 答えが見つかるはずです！(aaps Dr.AYAKA)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-07-26-1730/
+END:VEVENT
+END:VCALENDAR

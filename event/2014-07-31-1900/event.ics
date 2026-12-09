@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:81537C28-2572-431F-9458-946E9AA9E6B9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140731T190000
+DTEND;TZID=Asia/Tokyo:20140731T193000
+SUMMARY:【BOMB KETCH presents.『世界の港町』】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（＋1Drink¥500-）\n\nSky Shine (
+ 河端一 from Acid Mothers Temple × liquidbiupil)／彼岸／Shirabe In
+ oue／THE NOUP／holeman／BOMB KETCH\n\n世界にその名を轟かせ
+ るサイケデリック軍団アシッドマザーズテンプル総帥
+ にして狂気のギタリスト・河端一による、極上のドロ
+ ーンギターソロと、現代では使い手が少なくなってし
+ まい、その美しさを直に見る事の出来る機会の少ない
+ オーバーヘッドプロジェクターによるリキッドライテ
+ ィングの魔術師・liquidbiupilによる、互いにとって鬼に
+ 金棒と言えるコラボユニット《Sky Shine》が来岡です！
+ 今年4月に城下公会堂で行われた公演も正に鳥肌級。極
+ 上のサイケデリックトリップをお約束！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-07-31-1900/
+END:VEVENT
+END:VCALENDAR

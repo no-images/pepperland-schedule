@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B672E244-AFEA-4080-BE4E-38E42FAA88D1@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250919T183000
+DTEND;TZID=Asia/Tokyo:20250919T190000
+SUMMARY:【相対して冥×無音の残響】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\nほうとう／矢野ゾミ／
+ 輝-yuuki-／生霊／calendula ／fun chat fanfare／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-09-19-1830/
+END:VEVENT
+END:VCALENDAR

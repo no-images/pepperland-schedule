@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:13511F3B-2FE7-473A-A3CC-D0408C0ACFB4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151007T193000
+DTEND;TZID=Asia/Tokyo:20151007T200000
+SUMMARY:【ザ・ブーン-飛入りDAY-喋るも良し歌うも良し】
+ 参加者大募集！<font color="#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: ¥1700-（＋1Drink¥500-）\n\nLIVEをしたいっ
+ ！曲を書いてるけど発表の場がないっ！友達とお笑い
+ コンビを結成したけど第三者から見てどうなのかわか
+ らないっ！とにかく人前に立ちたいっ！解って欲しい
+ っ！目立ちたいっ！この中のどれかに当てはまったあ
+ なたに朗報です！なんとチケット代￥1\,700で15分間ど
+ なたでもステージに立っていただけますよ！ボサッと
+ 立ってるそこの君っ！デビューのチャンスだっ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-10-07-1930/
+END:VEVENT
+END:VCALENDAR

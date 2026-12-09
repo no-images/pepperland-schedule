@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:cphmaor46di6ab9i68qjcb9kc5j68bb160pj6b9g61hm4p9m70q3ec1i6s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171210T153000
+DTEND;TZID=Asia/Tokyo:20171210T160000
+SUMMARY:【uniTONE「UNISON CIRCUIT」x ぐうたらマジック「STAY D
+ OPE」"Emu sickS 夜明け前のジーニアスリリースツアー】
+DESCRIPTION:TICKET: ￥1800/2300(DRINK代別)\n\nuniTONE／ぐうたら
+ マジック／藤山拓(奈良)／Emu sickS(大阪)／ロバQ／穴あ
+ な／THE JELLY SLONE／トキコウジバンド\n\n岡山のポップロ
+ ックモンスターことuniTONEと、ぐうたらマジックの共同
+ 企画｢UNISON CIRCUIT×STAY DOPE｣！普段なかなか一緒にする
+ 機会のない2バンドがこの度PEPPER LANDに県内外からイチ
+ オシの方々をお呼びしました！疾走感のある16ビート
+ とキラーフレーズ満載のアンサンブルとメロディにフ
+ ロアはダンスホールと化す、大阪の刺客Emu sickS！自分
+ と向き合った等身大の歌詞がグッとくる、関西を中心
+ に各地を巡る弾き語りの藤山拓！ぐるぐると渦を巻き
+ 舞い上がるサイケデリックな演奏と唯一無二の詩世界
+ で忘我の彼方へ連れ去ってくれるロック・トリオ、ロ
+ バQ！vo.gt田中の陰鬱な世界観をエッジの効いたバンド
+ サウンドでロックに昇華したTHE JELLYSLONE！計算され調
+ 和したアンサンブルと嫌味と毒にまみれたキュートな
+ 歌詞が病みつきになる根暗ポップバンド穴あな！スト
+ レートな詩とエイトビートで岡山バンドマンに多くの
+ ファンを持つトキコウジバンド！師走の寒さも吹き飛
+ ぶごった煮ちょっと早めの忘年会イベント！ぐうたら
+ マジックもガツンとやらせてもらいます！(ぐうたらマ
+ ジック風花)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-12-10-1530/
+END:VEVENT
+END:VCALENDAR

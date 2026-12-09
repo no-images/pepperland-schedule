@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:bhj3nn7lbdbbap6rappsqroiqk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241213T190000
+DTEND;TZID=Asia/Tokyo:20241213T193000
+SUMMARY:【XX-GENERATION LIVE TOUR 2024】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nXX-GENERATION\n\n錚々たるメ
+ ンバーのスピンアウト企画として、オリジナル曲やビ
+ ートルズ等のクラシックロックを演奏！\n\nTaisuke\n\n2023
+ 年 XX-Generation結成、マルチプレーヤー。\nThe Beatlesに影
+ 響されて12歳から曲作りを始める。\n様々なジャンルで
+ 活躍するアーティストとコラボ、自作曲の配信やライ
+ ブを行っている。今回のライブではオリジナルJ-ROCK、S
+ olo Piano曲等を提供。憑依的なヴォーカルスタイルにお
+ いても特異的な存在感を放っている。\n\n鈴木瑶子 　Yo
+ ko Suzuki    Piano\n\n国立音楽大学ジャズ専修を卒業後、バ
+ ークリー音楽大学に留学し、首席で卒業。 2020年、ジ
+ ャズ雑誌「DOWNBEAT」の43rd Annual Student Music Award、2021年に
+ はASCAP 主催のHerb Alpert Young Jazz Composer Awardを受賞。同年
+ 、小曽根真 Featuring No Name Horsesの公演「Tribute to Chick Core
+ a」にて、編曲者及び演奏者として出演。 日本各地で
+ の演奏活動を中心に、台湾で行われたIsland Torch Festival
+ 、チューバ四重奏ユニッ トTubassadorsに楽曲提供するな
+ ど、作編曲家としても国内外で活動中。\n\n小美濃悠太
+ 　 contrabass\, electric bass\n\n千葉大学文学部、一橋大学社
+ 会学研究科修了。大学在学中に演奏活動を開始し、日
+ 本を代表するミュージシャンの薫陶を受け、ツアーや
+ レコーディングにも多数参加。ジャズ以外にも、小野
+ リサ、東儀秀樹、古澤巌、Florin Niculescuなど、幅広いジ
+ ャンルのツアーに参加。ヨーロッパとの交流も深め、
+ ポーランド人ドラマーAlbert Karchとの共同プロジェクト
+ では、2018年にアルバム「Hare」をリリースし、コペン
+ ハーゲンジャズフェスティバルにも出演。2021年には待
+ 望の1stソロアルバム「Bright October 14th」を発売。静謐な
+ 緊張感と深い音楽性が評価を得ている。\n\n北沢大樹 
+ 　Hiroki Kitazawa\n\nジャズドラマー。University of North Texas
+ ジャズ学科を成績優秀者として卒業。University of Northern
+  Coloradoではジャズ学科修士課程を首席で修了。18歳で
+ 渡米し、主にカリフォルニア、テキサス、コロラドの
+ 音楽シーンで活躍。在学中から10年以上全米で活動し
+ 、共演したアーティストは、Vince Mendoza、 Greg Gisbert、Al
+ ex Sipiagin等。2020年、Wynton Marsalis率いるJazz At Lincoln Center
+ に招かれ、同ホールで演奏する。帰国後は国内の活動
+ だけではなく2023年には台湾で5回ツアーを行うなど、
+ アジアで顕著な存在として活動している。\n\n本庄Andy
+ 寛国\n\n早稲田大学卒業。6歳より合唱・和太鼓を始め
+ る。日本武道館、東京厚生年金会館、パルテノン多摩
+ 等で発表。歌劇団「二期会」に子役として出演。\nギ
+ ターは14歳より。東京・九段会館にて2000人の前でソロ
+ ギター演奏。The Beatlesフォロワーとして六本木AbbeyRoad
+ 他に出演。The BeatlesやQueenの使用で有名な楽器メーカー
+ 「VOX」デモンストレーター。いちかわアーティストバ
+ ンク登録アーティスト。ニッポン放送、TBSその他ネッ
+ トラジオに出演。読売新聞芸能欄に掲載。オリジナル
+ ミニアルバム「海風」発売。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-12-13-1900/
+END:VEVENT
+END:VCALENDAR

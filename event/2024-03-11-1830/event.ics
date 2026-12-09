@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:qqa68pqroiuh4jpr9jdhipf23o@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240311T183000
+DTEND;TZID=Asia/Tokyo:20240311T190000
+SUMMARY:【Moorworks & 『世界の港町』  presents\nPEPPERLAND 50th A
+ nniv Year Celebration Series Part 4ー Joe McLeod Japan Tour 2024 ー】
+DESCRIPTION:TICKET: 2000(DRINK代別) ※大学生以下は身分証提
+ 示で¥1\,500 + 1drink order\n\nJoe McLeod (Toronto Canada)／\nスピ
+ ーチバルーン／\nthe yonks／\nliminal／\nKETCH
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-03-11-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AF17E81D-72ED-47AD-808B-2B17C14C46F9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220826T183000
+DTEND;TZID=Asia/Tokyo:20220826T190000
+SUMMARY:【出張・丹後山、詩の朗読の夜 第十夜】
+DESCRIPTION:TICKET: DRINK代のみ 入場問診票\n\n参加自由\n\n入
+ 場など、ライブハウスでのお客様の流れ\n\n入場するま
+ でに時間がかかりますので予め読んでいただけるとス
+ ムーズになりますのでご協力ください。\n\nhttp://www.pepp
+ erland.net/COVID.html\n上記URLのコロナウイルス対策を実施
+ しております。\n来場されるお客様、出演者の皆様は
+ 予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-08-26-1830/
+END:VEVENT
+END:VCALENDAR

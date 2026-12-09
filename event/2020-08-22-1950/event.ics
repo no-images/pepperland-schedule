@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:u6rpfu0267dgr2ifqnnujk61ik@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200822T195000
+DTEND;TZID=Asia/Tokyo:20200822T200000
+SUMMARY:【yoromeki presents「MUSICK SPACE」 at BROADCAST [MUSICK INFLU
+ ENCER] 】
+DESCRIPTION:TICKET: 投げ銭\n\nyoromeki／ficus lot／Oz／little lampl
+ ight\n\nPEPEPRLAND YOUTUBE\n\nhttps://www.youtube.com/user/xxxpepperland1
+ 974
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-08-22-1950/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1AC9B7A7-56F1-49E3-865C-FFFC8C8DE112@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170317T180000
+DTEND;TZID=Asia/Tokyo:20170317T183000
+SUMMARY:【Madwink. PRESENTS グリーヴァ単独公演TOUR2017 全国
+ 自己存在提示命令「The Mission of the Existence proof」】
+DESCRIPTION:TICKET: ¥3500-／¥4000-（＋1Drink¥500-）\n\nグリー
+ ヴァ\n\n一般発売\n\n1月21日(土)10:00より発売\n\nお一人様
+  1IDにつき2枚まで\n\n※バンド予約無し\n\n主催:Ains\n企
+ 画/制作:Ains/MadWink.\nお問い合わせ:岡山ペパーランド(TEL
+ ：086-253-9758)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-03-17-1800/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4A9303F3-0BD1-4BDA-A5AB-406A03CB02E8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220723T124000
+DTEND;TZID=Asia/Tokyo:20220723T130000
+SUMMARY:【軽音ROCKEVENT】
+DESCRIPTION:TICKET: 未定(DRINK代別) 入場問診票\n\ncomingsoon\n\n
+ 入場など、ライブハウスでのお客様の流れ\n\n入場する
+ までに時間がかかりますので予め読んでいただけると
+ スムーズになりますのでご協力ください。\n\nhttp://www.p
+ epperland.net/COVID.html\n上記URLのコロナウイルス対策を実
+ 施しております。\n来場されるお客様、出演者の皆様
+ は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-07-23-1240/
+END:VEVENT
+END:VCALENDAR

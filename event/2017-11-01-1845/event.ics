@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6pj3aob26lhmab9kc8oj8b9kc4r3ib9ocgrjeb9j6hh38c9g6kr32e3668@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171101T184500
+DTEND;TZID=Asia/Tokyo:20171101T191500
+SUMMARY:【音楽室live】
+DESCRIPTION:TICKET: 未定 (DRINK代別)\n\nHANIWA／[Aminosanlaos]／ノ
+ クターナル／きゅん♡として時雨／鯵感無量世代／キ
+ ュウソコメカミ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-11-01-1845/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5FD81A50-8CE7-46FF-BC43-5A20DABC44B8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151010T233000
+DTEND;TZID=Asia/Tokyo:20151011T000000
+SUMMARY:【『劇場版 どついたるねんライブ』ミッドナイ
+ ト上映会＆スペシャルライブ！】
+DESCRIPTION:TICKET: ¥2000-（＋1Drink¥500-）\n\nOPEN/START は現在
+ 予定となっております。\n\n日本/2015年/R-18/75分/Dolby SR/H
+ DV\n\n監督：梁井一\n\n出演：どついたるねん、沢井亮、
+ 横山夏希\n\n企画・制作・著作・発売：有限会社 ハマ
+ ジム\n\nR-18*18歳未満の方は入場出来ません。\n\n当日、
+ 年齢確認が出来る身分証をお持ちください。\n\n8月末
+ に東京で先行公開され、連日満員＆急遽追加上映され
+ た話題の18禁ライブドキュメント\n『劇場版 どついた
+ るねんライブ』の上映と翌11日の岡山『STARS ON 15』に備
+ え岡山入りする\n本作の主役どついたるねんを招いて
+ のミッドナイト上映＆スペシャルライブが実現！\n勝
+ 手にSTARS ON前夜祭しちゃいます。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-10-10-2330/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:qk9ljfi5414t9p5fmjkrnpdtb8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200320T183000
+DTEND;TZID=Asia/Tokyo:20200320T190000
+SUMMARY:【ハイブリッド バトル ツアー2020】
+DESCRIPTION:TICKET: 2300／2800(DRINK代別)\n\nケリーマフ／武装
+ 衝突／トキコウジバンド／The7inch's／washless
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-03-20-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:t872qi046lh2ec0ngtlud5mc6g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170805T170000
+DTEND;TZID=Asia/Tokyo:20170805T173000
+SUMMARY:【THE JELLYSLONE presents "内向的は罪なのかvol.4"】
+DESCRIPTION:TICKET: ¥1\,700 (DRINK代別)※学生証提示で¥500オ
+ フ\n\nTHE JELLY SLONE／the camps(福岡)／オガサワラヒロユキ(
+ 大阪)／ベロニカ(大阪)／トキコウジバンド／Silver Lining
+ ／zoo
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-08-05-1700/
+END:VEVENT
+END:VCALENDAR

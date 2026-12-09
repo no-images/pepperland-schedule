@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CC9DC806-220A-47EF-93FE-D6FBB4D99036@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240717T200000
+DTEND;TZID=Asia/Tokyo:20240717T200000
+SUMMARY:【スナック・まみぞう - 喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\n仕事帰りに「
+ ふらッ！」っと寄ってDJさんも、バンドマンも、詩人
+ の方、何もしてない人でも、どんな方でも【雑談】が
+ できる、サロンとしてのペパーランドの喫茶営業にさ
+ んだるズ\,marmar\,possessionで活動するまみぞうがスナッ
+ ク営業となります。\n\n毎週水曜日20:00から開店\n\nワン
+ ドリンクオーダー・軽食(サンドイッチなど)あり\n\n(水
+ 曜日にライブ等イベントがあるときは喫茶営業休み)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-07-17-2000/
+END:VEVENT
+END:VCALENDAR

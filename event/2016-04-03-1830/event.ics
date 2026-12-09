@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BBC1AA7F-B262-4D97-AB44-F7D9999636E4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160403T183000
+DTEND;TZID=Asia/Tokyo:20160403T190000
+SUMMARY:【ZATSUON\n[~THIS IS DRUMONDAY~DVD Release Party]-TRIPPLE DRUMMI
+ NG TRIP SESSION-】
+DESCRIPTION:TICKET: ¥1500-／¥2000-(1drink¥500-)\n\n-Drummer-\n■チ
+ ン・ウィル(VVORLD)■ケンタロス(VACANT/MadTapesEraseGrpup)■
+ モックン(BIRUSHANAH/EX-C/SLEEPCITY)■武田 充貴(CRIKEY CREW/REAL 
+ REGGAE/THEUS)■山田 晋司(shuly to 104kz/OUTCAST)■KENZO(Think about
+ )■知春(ex DIPLEG)■AYAKA(aaps)■石原 祐太(Dance My Dunce/マビ
+ キ団)■山上 真弘(alligator 13 foot/Deserve to die)■KAZ(カケル
+ サン/human session/marco)■博田 竜太郎(ちんたらーず)■田
+ 邉 晃次(ZON/鶴&The BoogieMaister/The Ratchets)\n\n-FOOD-\n■COEXIST 
+ Hamburger
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-04-03-1830/
+END:VEVENT
+END:VCALENDAR

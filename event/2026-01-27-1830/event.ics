@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:bfmccc05ln3c875tiamdrmt7g4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260127T183000
+DTEND;TZID=Asia/Tokyo:20260127T190000
+SUMMARY:【ExVISION - Jonas engel JAPAN TOUR】
+DESCRIPTION:TICKET: ¥1900(DRINK別)\n\nJonas engel／Rrose Selavy / Celi
+ ne／Wednesday／Betts(JP)／能勢遊神
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-01-27-1830/
+END:VEVENT
+END:VCALENDAR

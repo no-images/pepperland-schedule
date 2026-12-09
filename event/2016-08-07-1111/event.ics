@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:47D0DFEA-1B27-4BE6-8EBA-68B825FE7DF2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160807T111100
+DTEND;TZID=Asia/Tokyo:20160807T111100
+SUMMARY:【Let it Be】<font color="#ff0000">★出演者募集中!!</fon
+ t>
+DESCRIPTION:TICKET: ￥未定\n\nドッグフード買い太郎(広島)
+ ／墓泥棒／ルル(姫路)／ミカカとアカノタニン(広島)／
+ andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-08-07-1111/
+END:VEVENT
+END:VCALENDAR

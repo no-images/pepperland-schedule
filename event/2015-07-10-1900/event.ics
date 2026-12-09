@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B8C9EE51-E5FE-490C-9396-05F71F8C774E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150710T190000
+DTEND;TZID=Asia/Tokyo:20150710T193000
+SUMMARY:【Harda Tider / CRUCIAL SECTION "Unleash the fucking fury" Japan
+  tour 2015】
+DESCRIPTION:TICKET: ¥2000-／¥2500-(1Drink¥500-)\n\nHARDATIDER／CRUCI
+ AL SECTION／TILL EWING／skizophrenia／DJ SHOKI／DANCE MY DUNCE\n\nこ
+ んにちは。マッサンです。TILL EWINGもレコーディングが
+ 終わりツアーに向けて準備を進めているところです。
+ もう夏も間近。さて、今年も海外から色々なハードコ
+ アバンドが来日しています。それだけ日本のハードコ
+ アパンクシーンが海外からも注目されている。日本中
+ でもシーンや人間が熱い場所はたくさんあると思いま
+ すが、その中でも岡山を選んで来てもらえることは、
+ 本当に嬉しいことです。\nこの日、津山のショウキとTI
+ LL EWINGの共同企画を開催します。\nUNLEASH THE FUCKING FURY JA
+ PAN TOUR 2015 in Okayama\n今年の年末で自主企画が100回目を
+ 迎え、その活動は日本を飛び越え海外へと益々勢いを
+ 増している東京Thrash Hard Core「Crucial Section」。スウェー
+ デンよりスウェディッシュハードコアとNYスタイルハ
+ ードコアを見事に融合させた極上レイジングハードコ
+ ア「Harda Tider」。6月下旬にCrew for lifeからディスコグラ
+ フィーも発売されるので、予習しておけばこの日がも
+ っと楽しめるはず。是非、暴れに来てください。（TILL
+ EWING／マッサン）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-07-10-1900/
+END:VEVENT
+END:VCALENDAR

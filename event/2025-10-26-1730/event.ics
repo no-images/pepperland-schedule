@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:cr2i2i3kfrc4s4k2pkkd9jaegk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251026T173000
+DTEND;TZID=Asia/Tokyo:20251026T180000
+SUMMARY:【神吉(ホッピー神山 and 吉田達也) JAPAN TOUR 2025】
+DESCRIPTION:TICKET: 3000/3500(DRINK代別)\n\n神吉(ホッピー神山 a
+ nd 吉田達也)／possession／Rrose Selavy/celine\n\nホッピー神山
+ と吉田達也の即興プログレデュオ「神吉」。２人とは
+ 思えない音数音圧で緊迫感あるプログレッシブジャズ
+ ロックを奏で、その上に２人による男声ソプラノの掛
+ け合いが乗る様はメカニックコマンド期のMAGMAを彷彿
+ とさせ、さらにMini Moogのヴィンテージサウンドが天空
+ を駆け巡る。新機軸のプログAORインプロというジャン
+ ルを開拓し新たなフェーズに突入したデュオが満を持
+ しての西日本ツアー。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-10-26-1730/
+END:VEVENT
+END:VCALENDAR

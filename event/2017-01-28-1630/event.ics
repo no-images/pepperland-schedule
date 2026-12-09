@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0D75E1FA-DB55-44A9-ABA9-2C33B58FC9A8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170128T163000
+DTEND;TZID=Asia/Tokyo:20170128T170000
+SUMMARY:【CARNIVAL VOL.2】
+DESCRIPTION:TICKET: ¥1000／¥1500（＋1Drink¥500-）\n\n響心Soundso
+ rChestrA(神戸)／LUCKY BLUEDOG(神戸)／I Saw You Yesterday(東京)／
+ Penny Black／NPC／おーたけ@じぇーむず\n\n第２回のべべ企
+ 画CARNIVAL。東京からインディーポップバンド｢I Saw You Y
+ esterday｣、神戸から3つの感情｢響心SoundsorChestrA｣、青
+ き闘犬こと｢LUCKY BLUEDOG｣ そして岡山から｢NPC｣｢Penny
+  Black｣｢おーたけ@じぇーむず｣のフレッシュな6バン
+ ドによる非常に濃い一夜になること間違いなしのイベ
+ ント。自由に楽しむことのできるバンドばっかりで、
+ 初めてライブハウスに来る人でも確実に楽しめます！
+ しかもチケットお手頃の1000円！ジャンルの異なるバン
+ ドたちがあなたの感性に襲いかかります。要チェック
+ なライブここにあり。マストカム！（CARNIVAL／べべ）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-01-28-1630/
+END:VEVENT
+END:VCALENDAR

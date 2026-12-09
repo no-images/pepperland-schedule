@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FB55CE95-8FF1-401D-8AFF-6139BCE2BE4F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171226T183000
+DTEND;TZID=Asia/Tokyo:20171226T183000
+SUMMARY:【43th Anniversary 2017 - 2018 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥500-）\n\n18:30 Spana Panda\n\n1
+ 9:00 古さん\n\n19:30 フラチーム\n\n20:00 おじまゆうさく當
+ 山広樹\n\n20:30 木村匡孝\n\n21:00 Mr. × KAZ\n\n21:30 モジュラ
+ ラ\n\n22:00 mojobeat\n\n22:30 PLUGMAN\n\n23:00 田淵祐喜\n\n23:30 壊
+ れたホテル\n\n0:00 44\n\n0:30 imagenos
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-12-26-1830/
+END:VEVENT
+END:VCALENDAR

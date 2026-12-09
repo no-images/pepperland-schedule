@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ldhghrh2p4utflnc69dejl17bs@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260223T170000
+DTEND;TZID=Asia/Tokyo:20260223T173000
+SUMMARY:【POPLIFE presents RADIO WAVE Vol.182 ✖︎ aaps presents "マ
+ ジカルアタック"】
+DESCRIPTION:TICKET: 前売 4\,500円 / 当日 5\,300円（1D別）  11/15
+ (土) 10時〜 e+　http://eplus.jp/poplife/ ぴあ　https://w.pia.jp/t/
+ poplife/ 　　　Pコード：313-707\n\nKeishi Tanaka (Band Set)\n\naap
+ s\n\nスピーチバルーン\n\nDJ LA CALIFORNIA
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-02-23-1700/
+END:VEVENT
+END:VCALENDAR

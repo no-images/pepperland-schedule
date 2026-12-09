@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6hi62db164o38bb56pij2b9k60oj4b9ochj64bb66cs64pj2cko6cdr270@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180123T111101
+DTEND;TZID=Asia/Tokyo:20180123T111101
+SUMMARY:【アヤカxマヤxチュウ presents!!】
+DESCRIPTION:TICKET: ￥1500-(DRINK代別途)\n\nホムラ／グッドナ
+ イト流星群／沙美海岸ボーイズ／U.M／藤井宙
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-01-23-1111/
+END:VEVENT
+END:VCALENDAR

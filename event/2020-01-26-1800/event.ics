@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:o5laujsv7knta31a4abk3m4img@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200126T180000
+DTEND;TZID=Asia/Tokyo:20200126T183000
+SUMMARY:【GOD SEND DEATH vol.91】
+DESCRIPTION:TICKET: 2500／3000(DRINK代別)\n\nalley(石川)／GxSxD／T
+ ILL EWING／dios del mal／or'／EuthanasiaN
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-01-26-1800/
+END:VEVENT
+END:VCALENDAR

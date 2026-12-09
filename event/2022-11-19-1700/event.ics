@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0384F2F7-2990-4517-9B7D-86FC9B5AC351@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221119T170000
+DTEND;TZID=Asia/Tokyo:20221119T173000
+SUMMARY:【フルカワユタカ　ファーストディケイド Tour】
+DESCRIPTION:TICKET: 4600(DRINK代別)\n\nフルカワユタカ\n\n主催
+ ・問い合わせ／夢番地\n\nhttp://www.pepperland.net/COVID.html\n
+ 上記URLのコロナウイルス対策を実施しております。\n
+ 来場されるお客様、出演者の皆様は予めご一読くださ
+ い。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-11-19-1700/
+END:VEVENT
+END:VCALENDAR

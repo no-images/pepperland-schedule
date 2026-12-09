@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:sr66inksmrbpu1d8vcu9d9a0r0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230721T183000
+DTEND;TZID=Asia/Tokyo:20230721T190000
+SUMMARY:【let it be】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nひなね（京都 / 犬人間
+ ニョンズ）／イサオ&アホン$ズ\n／トキコウジ／きんた
+ んめん／\no.a keiko☆sun
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-07-21-1830/
+END:VEVENT
+END:VCALENDAR

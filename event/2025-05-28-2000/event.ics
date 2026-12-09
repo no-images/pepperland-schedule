@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:u88tro4vb9uds9uruliurcu7mc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250528T200000
+DTEND;TZID=Asia/Tokyo:20250528T200500
+SUMMARY:【ボードゲーム遊戯会 in 喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\n仕事帰りに「
+ ふらッ！」っと寄ってDJさんも、バンドマンも、詩人
+ の方、何もしてない人でも、どんな方でも【雑談】が
+ できる、サロンとしてのペパーランドの喫茶営業を始
+ めます。\n\n音楽だけでなくボードゲームにも魅了され
+ 、kirinonaka、Ostro、霊体、Cielo Estrelladoなど、さまざまな
+ バンドで活動する前原佑亮が主催する【ボードゲーム
+ 遊戯会】2年目突入！誰でもお気軽にお越しください！
+ \n\n【喫茶ペパーランド】\n\nライブイベントが開催さ
+ れない水曜日にオープンするカフェ。バンドマンが音
+ 楽以外にも熱中するさまざまな文化を発表・体験でき
+ るイベントも開催しています。\n\n【ボードゲーム遊戯
+ 会】\n\n前原氏が持ち込む多彩なボードゲームに触れ、
+ 楽しさを発見できるイベント。喫茶ペパーランドで三
+ ヶ月に一度のペースで開催され、ボードゲームの魅力
+ を知るきっかけとして、多くの参加者を魅了していま
+ す。また、参加者自身がボードゲームを持ち込むこと
+ も可能です。\n\n毎週水曜日20:00から開店\n\nワンドリン
+ クオーダー・軽食(サンドイッチなど)あり\n\n(水曜日に
+ ライブ等イベントがあるときは喫茶営業休み)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-05-28-2000/
+END:VEVENT
+END:VCALENDAR

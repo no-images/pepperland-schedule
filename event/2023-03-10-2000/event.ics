@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:87D032D1-11AC-4129-AB42-2A43DF0227DB@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230310T200000
+DTEND;TZID=Asia/Tokyo:20230310T203000
+SUMMARY:【BELCH presents! YOUTH NEVER ENDS 4】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nFAAFAAZ(大阪)／BELCH／さん
+ だるズ／オッス！オラ和人！／Need For Speed\n\nhttp://www.pe
+ pperland.net/COVID.html\n上記URLのコロナウイルス対策を実施
+ しております。\n来場されるお客様、出演者の皆様は
+ 予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-03-10-2000/
+END:VEVENT
+END:VCALENDAR

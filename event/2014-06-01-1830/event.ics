@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C9FE6AD3-9D8B-46D8-820E-BB0651A213B0@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140601T183000
+DTEND;TZID=Asia/Tokyo:20140601T190000
+SUMMARY:【SOUND HOLI】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nodid∀n（高知）
+ ／パノラマジョーカー(高知)／ひみつ／aaps／なゆたの
+ つぶて／lake town old rookie／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-06-01-1830/
+END:VEVENT
+END:VCALENDAR

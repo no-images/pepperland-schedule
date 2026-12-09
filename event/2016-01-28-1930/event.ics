@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FBBA757D-8806-4275-8B1A-65B1BA1F22D3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160128T193000
+DTEND;TZID=Asia/Tokyo:20160128T200000
+SUMMARY:【中村達也  独り叩きTOUR at OKAYAMA】
+DESCRIPTION:TICKET: ￥3500-／¥4000-（＋1Drink¥500-）\n\n■中村
+ 達也（なかむら　たつや）ex. BLANKEY JET CITY\n\n稀代のド
+ ラマー。現在の活動はソロ演奏を筆頭に、斉藤和義(vo\
+ , g)との無頼派ユニット「MANNISH BOYS」や、チバユウスケ
+ (g)、イマイアキノブ(g)と結成したバンド「The Golden Wet F
+ ingers」。KenKen(b)とのバトル・ユニット「SPEEDER-X」。仲
+ 井戸麗市(g)、蔦谷好位置(key)らとの「the day」、アヴち
+ ゃん(女王蜂)、長岡亮介、KenKenとの「獄門島一家」の
+ 他、FRICTION\, TWIN TAIL、そして自身のプロジェクト「LOSAL
+ IOS」など。多くのバンドを担う傍らで、画家の黒田征
+ 太郎とのライブ・ペインティングや、舞踊家の田中泯
+ との創作ライブも精力的に行っている。俳優としても
+ 活躍しており『BULLET BALLET バレット・バレエ』(00年／
+ 塚本晋也監督)、『涙そうそう』（06年／土井裕秦監督)
+ に出演。 『蘇りの血』（09年／豊田利晃監督）では初
+ の主演を務め特異な存在感を漂わせた。'10年にはNHK大
+ 河ドラマ「龍馬伝」にも登場。最新の出演作として、
+ 映画『野火』（15年/塚本晋也監督）がある。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-01-28-1930/
+END:VEVENT
+END:VCALENDAR

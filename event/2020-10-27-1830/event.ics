@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:78l5bip9m23mna716rl860mn4s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20201027T183000
+DTEND;TZID=Asia/Tokyo:20201027T190000
+SUMMARY:【三上寛デビュー50周年「不惑・還暦・古稀」リ
+ リース記念ツアー】
+DESCRIPTION:TICKET: 2500(DRINK代別600)\n\n三上寛／水色赤／ぐ
+ うたらマジック／能勢慶子\n\n入場など、ライブハウス
+ でのお客様の流れ\n\n入場するまでに時間がかかります
+ ので予め読んでいただけるとスムーズになりますので
+ ご協力ください。\n\nhttp://www.pepperland.net/COVID.html\n上記U
+ RLのコロナウイルス対策を実施しております。\n来場さ
+ れるお客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-10-27-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3AFCD3E0-C89F-4930-9C93-F5CF83FFC946@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170824T190000
+DTEND;TZID=Asia/Tokyo:20170824T193000
+SUMMARY:【KONORI LegendLiveAction!!!】
+DESCRIPTION:TICKET: 2000／2300 (DRINK代別)\n\n鷹匠訓子（KONORI）
+ ／Keiko Nose (Electric Banana Moon) ／Takafumi Okada／Syuichi Isayama
+ ／Shinichi Ninomiya／Rrose Selavy/celine／かちゃ(イカロカロカ
+ ロ) ／Nobuyuki Ozaki(Ex.PrisonerNo.6 Bagyuba)\n【Talk Session】KONORI
+  & IseoNose Nobuyuki Ozaki & All Player\,Guest\,Audiens\n\n鷹匠訓子
+ （KONORI）さんは十代半ばより静岡の劇団（現・「水銀
+ 座」）に籍を置き、８０年代のポストアングラ演劇の
+ ムーブメントにたずさわった演劇人です。９０年代以
+ 降は、ナース・ウィズ・ウォーンド、カレント９３、
+ マジック・ランタン・サイクル、マジカル・パワー・
+ マコ等々いまや伝説化したバンドやミュージシャンの
+ メンバーとして、共演者として関わってきました。\n
+ ８０年代半ばより静岡市内の自宅で独自の「サロン」
+ を主宰し、ホワイトハウスのウィリアム・ベネット、
+ カレント９３のデビッド・チベットを筆頭に世界各国
+ の先鋭的なアーティストたちがプライベートに訪れ、
+ 彼女の住まいは静岡の若いアーティストたちと世界を
+ 結びつける文化交流の場となっていました。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-08-24-1900/
+END:VEVENT
+END:VCALENDAR

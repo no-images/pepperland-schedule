@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2137E0CE-2718-49D5-BBF1-722B75FAFE5B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171229T130000
+DTEND;TZID=Asia/Tokyo:20171229T133000
+SUMMARY:【43th Anniversary 2017 - 2018 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥500-）\n\n13:30 流行語大賞
+ バンド\n\n14:00 シオリーナch.(ソープランド揉美山)\n\n14:
+ 30 加治昇一郎\n\n15:00 とまとボーダー\n\n15:30 寿（こと
+ ぶき）\n\n16:00 三宅亮仁\n\n16:30 中山 貴司\n\n17:00 U.M.\n\n1
+ 7:30 神闘歌\n\n18:00 ほんだみさと\n\n18:30 aaps\n\n19:00 マナ
+ ブHenderson\n\n19:30 くつした\n\n20:00 日高舞\n\n20:30 AGGS\n\n21
+ :00 washless\n\n21:30 THE RATCHETS\n\n22:00 THE VOTTONES\n\n22:30 MILD ST
+ EP\n\n23:00 鶴&BOOGIE MEISTER\n\n23:30 3colorheads\n\n0:00 墓泥棒(は
+ かあらし)\n\n0:30 スタールーズ\n\n1:00 沙美海岸ボーイズ
+ \n\n1:30 トキコウジ&ハートブレーカーズ\n\n2:00 ホバーボ
+ ード\n\n2:30 1.40秒\n\n3:00 DJピロピロ\n\nFOOD : デザー
+ トタイムクラシキ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-12-29-1300/
+END:VEVENT
+END:VCALENDAR

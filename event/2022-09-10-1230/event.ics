@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8399845D-3B54-4DF2-B6E8-3C45ACB122D5@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220910T123000
+DTEND;TZID=Asia/Tokyo:20220910T130000
+SUMMARY:【SUMMER SLASH 2022 〜B玉2ndAlbum「ピース』レコ初岡
+ 山&Twilight Three(アシスタンツ.ガリザベン.Merry  Ghosts)岡
+ 山編〜】
+DESCRIPTION:TICKET: 1900/2400/学生証提示で1000(DRINK代別) 入場
+ 問診票\n\n【DJ 】黒毛和牛／MASAO／悪夜華\n\n【LIVE】B玉
+ （大阪）／アシスタンツ（大阪）／MerryGhosts（大阪）
+ ／ガリザベン（大阪）／ノラ一味（大阪）／FAKE DUB BAND
+ （神戸）／ティッシュティッシュボーイ（大阪）／能
+ 勢慶子／DANCE MY DUNCE／トキコウジバンド／やっほー／
+ 超右腕／マッシュ星川\nand more\n\n入場など、ライブハ
+ ウスでのお客様の流れ\n\n入場するまでに時間がかかり
+ ますので予め読んでいただけるとスムーズになります
+ のでご協力ください。\n\nhttp://www.pepperland.net/COVID.html\n
+ 上記URLのコロナウイルス対策を実施しております。\n
+ 来場されるお客様、出演者の皆様は予めご一読くださ
+ い。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-09-10-1230/
+END:VEVENT
+END:VCALENDAR

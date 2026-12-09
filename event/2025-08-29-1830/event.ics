@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:i7cfh1lk7r83m73lm9gan9ch38@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250829T183000
+DTEND;TZID=Asia/Tokyo:20250829T190000
+SUMMARY:【LET IT BE!!】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\nマビキ団／イサオ&ア
+ ホン$ズ／加治昇一郎／黒チーム／能勢慶子
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-08-29-1830/
+END:VEVENT
+END:VCALENDAR

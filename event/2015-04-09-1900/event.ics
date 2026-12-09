@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:99AC2583-DF61-44BC-B35B-1E14D4613C08@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150409T190000
+DTEND;TZID=Asia/Tokyo:20150409T193000
+SUMMARY:【CQ 1st LP「what a Wonderful World's End」Release Tour「Eli.
+ 」】
+DESCRIPTION:TICKET: ¥3000-/¥3500-（＋1Drink¥500-） Lコード：671
+ 84/e+\n\nCQ／THE MADCAP LAUGHS／cigarette in your bed／and more\n\n昨
+ 年ペパーランドに初めてやってきたCQが1st.LPをReleaseし
+ ツアーでやってきます！ササブチヒロシ氏（Creature Crea
+ ture、ex. Plastic Treeのドラマー）率いるシューゲイザー
+ 、ポストロックの域にとどまらない表現、楽曲は独自
+ の世界観をみせてくれます。その評価は日本のみなら
+ ず海外まで絶賛されているので要チェック！そしてツ
+ アーをサポートするのはdeadman・the studsのギタリストを
+ し、the god and death stars・highfashionparalyzeで活動するaie氏
+ 、ALvino・森重樹一・林田健司・LoVendoЯでベースを務め
+ 、「女子ベース界最強の漢」の異名を持つ」清氏、L'Ar
+ c-en-Ciel、ZIGZOのドラムを務めるsakura氏で結成されたTHE M
+ ADCAP LAUGHS！そして急遽決定したMy Bloody Valentineの曲名と
+ 同じバンド名をもち、音源のみならずライブがカッコ
+ イイと声が高いcigarette in your bed！最強の布陣で挑むCQ1s
+ t.LPリリースツアー！見逃す事なかれ！！\n\nCQ→  http://
+ cqband-jp.com//news.php?lang=1
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-04-09-1900/
+END:VEVENT
+END:VCALENDAR

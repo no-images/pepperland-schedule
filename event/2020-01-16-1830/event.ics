@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:45nhp7aeol4gdsdb4ngu1eob2r@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200116T183000
+DTEND;TZID=Asia/Tokyo:20200116T190000
+SUMMARY:【TENDOUJI TOUR PINEAPPLE 2019-2020 -ONEMAN2020-】
+DESCRIPTION:TICKET: 3300(DRINK代別)\n\nTENDOUJI\n\n【チケット】
+ 一般発売　10月26日（土）～\nチケットぴあ、ローソン
+ 、e+、LINEチケット\n【INFO】夢番地 岡山　086-231-3531　htt
+ ps://www.yumebanchi.jp/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-01-16-1830/
+END:VEVENT
+END:VCALENDAR

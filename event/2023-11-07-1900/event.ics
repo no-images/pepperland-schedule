@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BBBB05E9-0552-4289-805A-F2D72EABBAA0@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20231107T190000
+DTEND;TZID=Asia/Tokyo:20231107T193000
+SUMMARY:【『世界の港町』PEPPERLAND 50th Anniv Year Celebration Se
+ ries Part 1\nACUA Japan Tour 2023\n"Is There More Past Or More Future"】
+DESCRIPTION:TICKET: 2000/2500(DRINK代別)\n\nACUA (Germany)\n／possessi
+ on\n／中川翔太(スピーチバルーン) ／\nlittle lamplight ／\n
+ 清隆一 (exドヴィルカ\,exルージン) ／\nMIND's CRUISER
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-11-07-1900/
+END:VEVENT
+END:VCALENDAR

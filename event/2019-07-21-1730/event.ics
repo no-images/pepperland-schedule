@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D835D60A-6380-494E-B8F6-FF7D17D289C7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190721T173000
+DTEND;TZID=Asia/Tokyo:20190721T180000
+SUMMARY:【DYGL JAPAN TOUR 2019】
+DESCRIPTION:TICKET: 3500/4000(DRINK代別600)\n\nDYGL\n\nチケット一
+ 般販売6月15日(土)AM10:00〜販売開始\n\ne+(イープラス)https
+ ://eplus.jp/sf/word/0000064909\n\nローソンチケットhttps://l-tike.
+ com/search/?keyword=DYGL\n\nチケットぴあhttps://t.pia.jp/pia/search
+ _all.do?kw=DYGL
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-07-21-1730/
+END:VEVENT
+END:VCALENDAR

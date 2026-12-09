@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:455434B6-7572-43D9-957C-C831FE1C4F73@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131109T123000
+DTEND;TZID=Asia/Tokyo:20131109T130000
+SUMMARY:【TAMIYA 25th Birthday Event(b∀･)!!】
+DESCRIPTION:TICKET: ¥1500-（+1Drink¥500-）\n\n予約に関して\n\nh
+ ttp://www.nanairo-gumi.jp/event/index.php?c=event_view&pk=305\n\nイベ
+ ントに関するお問い合わせ\n\nテレビせとうち事業部\n\
+ nTel.086-803-7017\n\nmail. nijidoko@webtsc.com\n\n(平日9:00～18:00・
+ 土日祝はお休み)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-11-09-1230/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:99246B32-B516-4421-8F67-5396EF811EDF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221003T183000
+DTEND;TZID=Asia/Tokyo:20221003T190000
+SUMMARY:【Ex-VISION】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nスキッツォイドマン（
+ 地獄）／オッスオラ和人／陸蟲／AGGS／VANCO-HENDERSONS\n\nh
+ ttp://www.pepperland.net/COVID.html\n上記URLのコロナウイルス対
+ 策を実施しております。\n来場されるお客様、出演者
+ の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-10-03-1830/
+END:VEVENT
+END:VCALENDAR

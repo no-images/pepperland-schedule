@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F2ED618E-1167-4BA2-AD21-F452EEEFBBED@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220424T180000
+DTEND;TZID=Asia/Tokyo:20220424T183000
+SUMMARY:【JAPANESE NEW MUSIC FESTIVAL】
+DESCRIPTION:TICKET: 3000／3500(DRINK代別) 入場問診票\n\nRUINS ALO
+ NE（吉田） ／津山篤ソロ／河端一アコースティックギ
+ ターソロ／JAZZOFFY（津山・河端）／赤天（吉田・津山
+ ）／SHLIMP WARC（吉田・河端)／ZUBI ZUVA-X（吉田・津山・
+ 河端）／聖家族（吉田・津山・河端）\n\n入場など、ラ
+ イブハウスでのお客様の流れ\n\n入場するまでに時間が
+ かかりますので予め読んでいただけるとスムーズにな
+ りますのでご協力ください。\n\nhttp://www.pepperland.net/COVI
+ D.html\n上記URLのコロナウイルス対策を実施しておりま
+ す。\n来場されるお客様、出演者の皆様は予めご一読
+ ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-04-24-1800/
+END:VEVENT
+END:VCALENDAR

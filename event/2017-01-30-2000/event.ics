@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:sc9hkigt2iet04qs8cmieh4tc8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170130T200000
+DTEND;TZID=Asia/Tokyo:20170130T200000
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: ¥1500-/学生¥1000-(+1Drink¥500-)\n\n選曲者:xkz
+ mdx(津山K2)、chikaze(NESS WAS)\n\n普段はライブ主体のペパー
+ ランドをラウンジとして使用。岡山市内で活躍するDJ
+ やバンドマンがLoungeDJとして時に曲解説をしてもらい
+ ながらDJとして参加します！週末のド派手なイベント
+ も良いですがGoodMusicとペパーランドの種類の増えた美
+ 味しいお酒達、そして楽しい話に花を咲かせて新たな
+ 音楽の発見とブルーにならないハッピーな月曜日を送
+ りに来てください♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-01-30-2000/
+END:VEVENT
+END:VCALENDAR

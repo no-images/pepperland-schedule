@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:746E6BFC-F038-4BE5-BE19-3960DF93EDCC@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180630T180000
+DTEND;TZID=Asia/Tokyo:20180630T183000
+SUMMARY:【little lamplight pre.かいじゅうたちのいるところ P
+ 2】
+DESCRIPTION:TICKET: ¥2000 /2500(DRINK代別)\n\nlittle lamplight／atsui
+ so(京都)／SIRMOSTAD(京都)／Xanadu／エイムトランジスタ／
+ よろめき\n\nかいじゅうたちのいるところ、2ページ目
+ の今回はsirmostad W-Aside single「見慣れた街で/girl」リリ
+ ースツアー岡山編です。\n魂に触れる声と美しい浮遊
+ 感、幻想的な世界観が心を揺さぶるsirmostad、上質な3人
+ のアンサンブルとスリリングな展開のコントラストに
+ 圧倒されるatuisoの2組を京都よりお迎えし、\n岡山勢は
+ 先日のイベント「MUSICK SPACE」でのライブも素晴らしく
+ 、溶解していく残響が心地良いYOROMEKI、拡散し交差す
+ る音の壁Xanadu、実験的で刺激的、オルタナティブな音
+ 像のエイムトランジスタ、そして我々little lamplightによ
+ る全6組で美しい夜をお届けします。\n来てくださった
+ 方には、かいじゅうのしっぽブローチをプレゼント！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-06-30-1800/
+END:VEVENT
+END:VCALENDAR

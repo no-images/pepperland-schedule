@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:gcpo5gh2m1jaekiacr4qju3rus@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200923T205000
+DTEND;TZID=Asia/Tokyo:20200923T210000
+SUMMARY:【GIGAMODULAR at BROADCAST [MUSICK INFLUENCER]】
+DESCRIPTION:TICKET: 投げ銭\n\nDoravideo／阪口昌祥／plugman／能
+ 勢遊神／KitagawaKazumasa／田代啓希\n\nPEPEPRLAND YOUTUBE\n\nhttp
+ s://www.youtube.com/user/xxxpepperland1974
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-09-23-2050/
+END:VEVENT
+END:VCALENDAR

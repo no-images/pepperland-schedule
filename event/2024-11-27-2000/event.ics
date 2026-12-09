@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CED0D0B6-A50D-41D9-9FEE-3B78D1AF0F6C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241127T200000
+DTEND;TZID=Asia/Tokyo:20241127T200500
+SUMMARY:【ボードゲーム遊戯会 in 喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\n仕事帰りに「
+ ふらッ！」っと寄ってDJさんも、バンドマンも、詩人
+ の方、何もしてない人でも、どんな方でも【雑談】が
+ できる、サロンとしてのペパーランドの喫茶営業を始
+ めます。\n\nこの日はボードゲーム遊戯会！\n\n毎週水
+ 曜日20:00から開店\n\nワンドリンクオーダー・軽食(サン
+ ドイッチなど)あり\n\n(水曜日にライブ等イベントがあ
+ るときは喫茶営業休み)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-11-27-2000/
+END:VEVENT
+END:VCALENDAR

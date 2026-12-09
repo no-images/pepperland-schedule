@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:67A70E84-D911-4CF1-88B1-29F5397C9008@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160204T183001
+DTEND;TZID=Asia/Tokyo:20160204T190001
+SUMMARY:【LET IT BE】<font color="#ff0000">★出演者募集中!!</fon
+ t>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n道信太郎／森琢
+ 磨／たいぴー／おーたけ＠じぇーむず／いとまとあや
+ こ／トキコウジバンド
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-02-04-1830/
+END:VEVENT
+END:VCALENDAR

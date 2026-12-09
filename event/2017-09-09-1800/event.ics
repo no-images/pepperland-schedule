@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6os66db66kom2b9p74smcb9k6oo3gbb169gj0b9j6hh3gd1ic8p68pb26s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170909T180000
+DTEND;TZID=Asia/Tokyo:20170909T190000
+SUMMARY:【FREEDOM TACOS 6th Anniversary Live】
+DESCRIPTION:TICKET: 2300/2800 (DRINK代別)\n\nDISGUNDER (Tokyo)／TILL E
+ WING\n／ケダモノ (ex.GHOUL ex.日本脳炎)／DESERVE TO DIE／＋
+ １バンド（予定）\n\n【FOOD】FREEDOM TACOS(Taco Rice\, Tacos\, M
+ exican Beer\, Tequila)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-09-09-1800/
+END:VEVENT
+END:VCALENDAR

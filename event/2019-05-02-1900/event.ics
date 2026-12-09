@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D4B72FB0-B442-4161-AE3E-E99CDF46C155@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190502T190001
+DTEND;TZID=Asia/Tokyo:20190502T193001
+SUMMARY:【忌野清志郎産まれてきてくれてありがとう〜
+ 清志郎をカバーする日〜】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nハヤシポリタン／猫田
+ にこ♂(福山)／加治昇一郎／UP&DOWN's／トキコウジバン
+ ド／森琢磨&イシイケンタ／
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-05-02-1900/
+END:VEVENT
+END:VCALENDAR

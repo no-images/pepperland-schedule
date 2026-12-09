@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F42651A2-793F-4FB0-AAC3-440EC208A73E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191130T163000
+DTEND;TZID=Asia/Tokyo:20191130T170000
+SUMMARY:【リアクション ザ ブッタ Tour 2019】
+DESCRIPTION:TICKET: 3300(DRINK代別)\n\nリアクション ザ ブッタ
+ ／ザ・モアイズユー\n\n▶︎チケット一般発売 : 2019年9
+ 月28日(土)10:00〜\n\nCNプレイガイド　http://www.cnplayguide.co
+ m/rtb_cn/\nYahoo!チケット　http://r.y-tickets.jp/rtb1901\nチケッ
+ トぴあ　https://w.pia.jp/t/rtb-pr/\nイープラス　https://eplus.j
+ p/rtb/\nローソンチケット　https://l-tike.com/rtb19tt-lawson/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-11-30-1630/
+END:VEVENT
+END:VCALENDAR

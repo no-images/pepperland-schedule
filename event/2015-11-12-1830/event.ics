@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:331E553E-8EE6-43AE-BCC9-1CA627975D2B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151112T183000
+DTEND;TZID=Asia/Tokyo:20151112T190000
+SUMMARY:【森重樹一 SOLO DEBUT 20th TOUR】
+DESCRIPTION:TICKET: ¥5000-（＋1Drink¥500-）※18歳以下は身分
+ 証提示により2\,000円キャッシュバック。Lｺｰﾄﾞ:61595
+ ／Pｺｰﾄﾞ:272-733\n\n森重 樹一\n\nソロデビュー20周年
+ を迎えた、ZIGGYのリーダー＆ボーカリスト“森重樹一
+ ”の2015年秋ツアー。\n\n主催／問合せ:キャンディー・
+ プロモーション\n\n企画･制作:ROCKGUILD\n\n協力:PANIC DISORD
+ ER
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-11-12-1830/
+END:VEVENT
+END:VCALENDAR

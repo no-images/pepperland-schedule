@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:65jjncs31uk1ti7ltj0c4ihmpk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250125T170000
+DTEND;TZID=Asia/Tokyo:20250125T173000
+SUMMARY:【umbrella presents\n\n全国雨宿りツアー\n【傘巡り】
+ \n～Road to 15th Anniversary～】
+DESCRIPTION:TICKET: 4000/4500(DRINK代別)\n\numbrella
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-01-25-1700/
+END:VEVENT
+END:VCALENDAR

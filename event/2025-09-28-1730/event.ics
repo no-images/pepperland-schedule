@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:pm22je72h3mjkvplj4gauv5q64@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250928T173000
+DTEND;TZID=Asia/Tokyo:20250928T180000
+SUMMARY:【ヤサイpre. 『アドアストラvol.3』】
+DESCRIPTION:TICKET: 2900(DRINK代別)\n\n忘れてモーテルズ／ヤ
+ サイ／きのこ島／スタールーズ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-09-28-1730/
+END:VEVENT
+END:VCALENDAR

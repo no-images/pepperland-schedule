@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:dv7ta4n660s2pa3rlib7kfkqmk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260131T163000
+DTEND;TZID=Asia/Tokyo:20260131T170000
+SUMMARY:【ExVISION - ライブやったら色んなことに出会える
+ からやろーぜ】
+DESCRIPTION:TICKET: ¥1400(DRINK別)\n\nWashless／n-style／Vanco-Hender
+ sons／マビキ団／plant some life／KHACT BOMB CHOSS／dios del mal
+ ／ローガンズ／Drain Dust／渦／Schau-Essen／イサオ／and mor
+ e\n\nFOOD:Flower kitchen T&Y
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-01-31-1630/
+END:VEVENT
+END:VCALENDAR

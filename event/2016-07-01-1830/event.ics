@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4586CA88-82D6-46CC-AFC9-6F0CBB141DCA@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160701T183000
+DTEND;TZID=Asia/Tokyo:20160701T190000
+SUMMARY:【犬島しょんぼりー 2016】
+DESCRIPTION:TICKET: ¥2500-(＋1Drink￥500−)\n\n[BAND]\nLuzhin／\nThe
+  NothingFace From Colombia／\nI - MAN K.O.BAY／\n(BLEND. CROWN. KITCHEN
+  HOUSE. KB BROVAZ)／\n\n[DJ]\nWK／\nZEN(artribe.えん.six)／\nDJ ZEEK
+ (DT-Sound)／\nNOBEE(アウトオブバビロン)\n\n[LIVEPAINT]\nPaint /
+ dirty tropical sweets\n\n[DECO]\n聖紅／\nOLEO／\nはおにろ／\n\n[
+ 出店]\nロカビリー焼／\nFVK／\nBARふきだまり／\n居酒屋
+ つぼちゃん／\nスナック師匠\n\n[トークショー]\nゲスト
+  南波のぶき(trees/MARKERSTUDIO)／\nand more!\n\n[射的大会]\nFVK
+  &二朗\n\n[チケット]\nペパーランド    TEL 086 253 9758  info@
+ pepperland.net\n／ローソンチケット ／e+\n\n犬島xxxxTHE JAMBOR
+ EEのStagePAをやらせていただいてます。犬島しょんぼり
+ ー実行委員長マナゴと申します。ジャンボリーが今年
+ は無い！！じゃあ、犬島しょんぼりーやろうや！！ジ
+ ャンボリーからしたらだいぶ規模がしょんぼりするけ
+ ど、声を掛ければいつものメンツが集まり本家ジャン
+ ボリー代表南波氏のGOを貰い"犬島しょんぼりー2016"決
+ 行！！！！ジャンボリーに関わった全ての人、ジャン
+ ボリーに来たことが無い人、世界中の人！！いつも立
+ ち寄るお祭りにふらっと来る感覚で遊びに来てくださ
+ い。今年は犬島じゃなく、ペパーランドで待っていま
+ す！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-07-01-1830/
+END:VEVENT
+END:VCALENDAR

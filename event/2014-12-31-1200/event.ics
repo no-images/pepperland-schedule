@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C4AF695B-8975-4019-858F-AAE19A2E2D9D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141231T120000
+DTEND;TZID=Asia/Tokyo:20141231T123000
+SUMMARY:【40th Anniversary 2014 - 2015 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥500-）\n\nチンタラ～ズ／R
+ EVOLUTION FOR HER SMILE／加治昇一郎／冷凍人間／向こう岸
+ ／dios  del  mal／Akihiro Masaki／植田くん／ISAYAMA　／Big Echo
+  ／鰆山雑魚／MIRROR LAKES ／伊藤加奈子 ／ぽたぽた焼き
+ 〜ず／psychedelic@ ／土井宣尚／holeman／三好麻友 ／Shirabe
+ .I／簓／大島武士／short*short ／クリトリック・リス／NF
+ FC／彼岸／ザ・ルーディー／dayzero
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-12-31-1200/
+END:VEVENT
+END:VCALENDAR

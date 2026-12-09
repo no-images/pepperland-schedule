@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2682912F-880D-4138-90DE-1D378EE3DFD7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160223T193000
+DTEND;TZID=Asia/Tokyo:20160223T200000
+SUMMARY:【ViSiON STREAM!】<font color="#ff0000">★出演者募集中!!
+ </font>
+DESCRIPTION:TICKET: 1500-（＋1Drink¥500-）\n\nimagenos／SELECT／n-s
+ tyle／515\n\nPEPPERLAND STAFFの遊神が企画する「ViSiON!!!」の
+ 特別企画として\n2014年から月一で行われている「ViSiON 
+ STREAM!!」。この企画はYouTubeを使いライブ配信を行う企
+ 画。\n国境も関係なく配信され、閲覧可能なのでライ
+ ブに行きたいけど仕事や家事で行けれない、\n遠方だ
+ から見に行くことができない等あるけど、この機会に
+ 岡山で頑張るアーティストに触れてみてください。\n
+ 国内のみならず新たな繋がりを生むきっかけになるか
+ も？！ライブを小さな画面で見て知識として身に付け
+ るのもいいですが、\nライブの空気感はその場に居な
+ いと体験することができないので予定がない方は是非
+ 見に来てください！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-02-23-1930/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:gn44tcv7btskoal962ehakch94@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260319T203000
+DTEND;TZID=Asia/Tokyo:20260319T203500
+SUMMARY:【ExVISION - 音層衝突 Sound Layer Collision - 色んなア
+ ーティストに決め事ありでもなしでもいいので、セッ
+ ションをしてもらって改めて新たな出会いをしてもら
+ たり、重なる音と呼吸とともに新たな音が生まれて聴
+ いてる人だけでなく自分達も新たな気づきを得てもら
+ えるはず！】
+DESCRIPTION:TICKET: 1400(DRINK代別) 【クラブ・ミュージック
+ と雑誌の時代―『E』からM2、『MIX／remix』 へ】と共通
+ チケットとなります\n\nillIllIllill x 能勢遊神／木村匡孝
+  x 田中恵一
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-03-19-2030/
+END:VEVENT
+END:VCALENDAR

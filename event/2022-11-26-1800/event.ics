@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:105AD722-5D0D-460D-B65C-E2A9D44DD613@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221126T180000
+DTEND;TZID=Asia/Tokyo:20221126T183000
+SUMMARY:【yoromeki & PEPPERLAND presents [MUSICK SPACE]】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nK the music girl(広島)／Oz(
+ 福山)／yoromeki／能勢遊神／pablic domain(band set)／雨ノ傍
+ ラ\n\n入場など、ライブハウスでのお客様の流れ\n\n入
+ 場するまでに時間がかかりますので予め読んでいただ
+ けるとスムーズになりますのでご協力ください。\n\nhtt
+ p://www.pepperland.net/COVID.html\n上記URLのコロナウイルス対
+ 策を実施しております。\n来場されるお客様、出演者
+ の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-11-26-1800/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:20B413BE-BED3-4C55-B649-D997E6B50039@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140824T173000
+DTEND;TZID=Asia/Tokyo:20140824T180000
+SUMMARY:【10YEARS】
+DESCRIPTION:TICKET: ¥1500（＋1Drink¥500-）\n\nSIC／ホバーボー
+ ド／BULLET BALLET／SABRETOOTH／BOOCUSS\n\nBULLET BALLET、SICのド
+ ラマー世聖夫氏が主催する高齢となりつつあるイベン
+ ト。参加するバンドは活動し始めほぼ10年を超える地
+ 元バンドばかり。10年以上音楽活動を続けていると、
+ 就職し仕事が忙しかったり家庭を持つメンバーがいた
+ り、その他様々な要因で解散の危機があったりしたの
+ ではないでしょうか。この日集まるバンドはただ10年
+ 続けて来たのではなく、自分や家族の生活と向かい合
+ いながら己の表現を10年以上ずっと貫き通してきた人
+ 達です。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-08-24-1730/
+END:VEVENT
+END:VCALENDAR

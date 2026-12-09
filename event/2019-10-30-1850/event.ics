@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0p7ouv3g8n3d8ursiilhetegf0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191030T185000
+DTEND;TZID=Asia/Tokyo:20191030T190000
+SUMMARY:【音楽室学祭前前前夜祭】
+DESCRIPTION:TICKET: 無料(DRINK代別)\n\n音楽室サークルメンバ
+ ー多数
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-10-30-1850/
+END:VEVENT
+END:VCALENDAR

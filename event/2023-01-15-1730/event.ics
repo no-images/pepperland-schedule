@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:nbhb0659ret7ecotagj65nktes@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230115T173000
+DTEND;TZID=Asia/Tokyo:20230115T174000
+SUMMARY:【the front field presents 三十路】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nkirinonaka／Ostro／霊体／Ci
+ elo Estrellado(O.A)\n\nhttp://www.pepperland.net/COVID.html\n上記URLの
+ コロナウイルス対策を実施しております。\n来場され
+ るお客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-01-15-1730/
+END:VEVENT
+END:VCALENDAR

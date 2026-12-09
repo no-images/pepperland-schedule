@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:00D18B9D-70FF-4328-BFE7-005AB15B2777@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180415T173000
+DTEND;TZID=Asia/Tokyo:20180415T180000
+SUMMARY:【永原真夏 1st Full Album 「GREAT HUNGRY」リリースツ
+ アー「まなっちゃんのGREAT HUNGRY TOUR 2018」】
+DESCRIPTION:TICKET: 3000／3500 (DRINK代別) e+\n\n永原真夏＋SUPER 
+ GOOD BAND / チーナ / ペロペロしたやりたいわズ。 / ふち
+ なし（岡山）/ ゆきことなつみ\n\nex.SEBASTIAN Xのまなっ
+ ちゃんの歌うステージが帰ってくる！芯がある歌声と
+ ストレートな日常を切り取った詩が真夏ちゃん独特の
+ スタイルに確信した今。「みんなお待たせー！」と、
+ まなっちゃんの元気いっぱいな声が想像できる今日こ
+ の頃。天真爛漫、覚悟を決めた、まなっちゃんの姿は
+ 、春めいた4月にぴったりな予感！ペロペロしてやりた
+ いわズ、チーナ、ふちなしとゆきことなつみと元気い
+ っぱいガールズパワーを感じに来てください〜！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-04-15-1730/
+END:VEVENT
+END:VCALENDAR

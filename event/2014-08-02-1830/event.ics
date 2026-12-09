@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D493B6FB-FC5C-44D7-B3D0-01A815B31AB0@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140802T183000
+DTEND;TZID=Asia/Tokyo:20140802T190000
+SUMMARY:【「ガルガンチュワの耳元で vol.3」】
+DESCRIPTION:TICKET: ¥2000-（＋1Drink¥500-）\n\n頭士奈生樹／ゑ
+ でぃまぁこん／Test pattern\n\n頭士奈生樹のどこまでも深
+ く眩しいギターと、ゑでぃまぁこんの美しく幻想的な
+ 歌。\n\nテストパターンによる渾身の3マンライヴ。\n\n
+ 本当に本当に数少ないこの機会をお見逃し無く！！\n\n
+ 頭士奈生樹\n\n70年代後半から活動を始め、ソロ名義で
+ はこれまでに3枚のアルバムをリリース。\nまた、螺旋
+ 階段、非常階段、リラダン、ハレルヤズ、Idiot O'clock、
+ 渚にてなどの\nギタリストとしても活躍してきた人で
+ す。ここ数年はマイペースな活動ながら、\nその音世
+ 界は多くの人々を魅了し続けています。岡山での通常
+ ライヴは11年振り！\n\nゑでぃまぁこん\n\nゑでゐ鼓雨磨
+ (Gt\,Vo)、柔流まぁこん(Ba)、水谷ペルサモ康久(Sax\,etc)、
+ 楯川陽二郎(Dr)、\n元山ツトム(Steel Gt)、朝倉円香(Chorus)
+ 。自身のレーベルpong-kong recordsを始め、\n国内外から数
+ 多くのアルバムをリリース。\n\nhttp://eddiemarcon.com/\n\nテ
+ ストパターン\n\n村岡充(Gt\,Vo)、大森亮平(Ba)、谷澤和紀
+ (Dr)、林大策(Synth)。これまでにアルバム7枚を制作。\n
+ 小編成や大人数編成での変名ライヴも行っている。村
+ 岡はrev-node recordsを主宰し、各地の\n様々なユニットへ
+ も参加している。\n\nhttp://revnode.web.fc2.com/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-08-02-1830/
+END:VEVENT
+END:VCALENDAR

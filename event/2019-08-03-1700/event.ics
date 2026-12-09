@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6DC6E772-3ED6-4406-A746-C9BCB0C76915@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190803T170000
+DTEND;TZID=Asia/Tokyo:20190803T173000
+SUMMARY:【EastBell企画 Okayama Variety Vol.2】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nEastBell ／ Toshi ／ Janky ／
+ \nThroughMakers ／ 佳納子(from Tokyo) ／ momoco (fromTokyo) ／ andm
+ ore\n\n県北 真庭市を拠点に全国展開している「East Bell
+ 」の自主企画第2弾！\n\n前半はロックに、後半はポッ
+ プに二部構成でお送りします。\n今回は東京から、EastB
+ ellが渋谷で共演した、弾き語りの佳納子と「No.410(して
+ んのう)」のメンバーでDTMを用いたソロシンガーとして
+ も活動する momoco という二人のシンガーソングライタ
+ ーをお招きします。\n\n普段ライブハウスに馴染みの無
+ い方にも気軽に楽しんで頂ける空間をご用意してお待
+ ちしております。\n\n暑い夏の一日、夕涼みがてら来て
+ 下さい！\n\nEastBell 2ndAlbum「Scramble」発売中！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-08-03-1700/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:27EE9643-22C8-4F7D-B901-29E822B5B7FB@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150517T150000
+DTEND;TZID=Asia/Tokyo:20150517T153000
+SUMMARY:【let it bleed】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n日高&伊藤／littl
+ e lamplight／dios del mal／よろめき／神闘歌／イロヅカン
+ ／DANCE MY DUNCE／安部大貴／ficus lot／BELCH／VANCO-HENDERSONS
+ ／ぽたぽた焼き〜ず
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-05-17-1500/
+END:VEVENT
+END:VCALENDAR

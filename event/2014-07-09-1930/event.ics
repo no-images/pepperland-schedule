@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AAA8F1F1-D600-4D4A-A936-1AB78773B3E9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140709T193000
+DTEND;TZID=Asia/Tokyo:20140709T200000
+SUMMARY:【ちょっと待て 僕らはみんな生きている】<font c
+ olor="#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: ¥1200-（＋1Drink¥500-）\n\nSubways／short*short
+ ／石井智也／藤井宙／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-07-09-1930/
+END:VEVENT
+END:VCALENDAR

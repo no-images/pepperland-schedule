@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:i5btlfl1o36na2o6qhcmmqmcdc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20231016T183000
+DTEND;TZID=Asia/Tokyo:20231016T190000
+SUMMARY:【LET LT BE】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\n加藤卓雄(狛江)／the yonks
+ ／ウエゾノケイスケ／柏原健太／中川翔太／ファズモ
+ トヒロユキ／RYOJIROCK(東京)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-10-16-1830/
+END:VEVENT
+END:VCALENDAR

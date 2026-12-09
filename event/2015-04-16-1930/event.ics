@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:05D2E325-A624-433B-9727-CE0853D009E3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150416T193000
+DTEND;TZID=Asia/Tokyo:20150416T200000
+SUMMARY:【BOMB KETCH presents 世界の港町 Thulebasen Japan Tour 2015
+ 】
+DESCRIPTION:TICKET: ¥2000-/¥2500-(Drink別¥500-)（リピーター割
+ 引有り）\n\nThulebasen (デンマーク)／ロンリー／THE NOUP／
+ cats in a bowl／flesco／BOMB KETCH\n\nデンマーク・インディシ
+ ーンの要注目ロックバンド《Thulebasen》が来岡！昨年当
+ イベントで来岡したドラムドローンユニット”To\\To”
+ の素晴らしいステージが垣間見せてくれた様に、ユニ
+ ークに展開する現在のデンマーク・アンダーグラウン
+ ド／インディーロックシーンに於ける最重要バントの
+ 一つ《Thulebasen》がジャパンツアーを敢行し、何と岡山
+ にも登場！現地で共演している敢の”ドラびでお”こ
+ と一楽儀光氏も熱烈大推薦でツアーを手厚くバックア
+ ップ。従来のロックをビビッドな現代的感性によりコ
+ ラージュで彩ったかの様に、様々な要素をナチュラル
+ にしなやかに抱き込み、捻くれてもポップでカラフル
+ に、現在進行形の音にまとめ上げ展開しているサウン
+ ドは必聴。数々のフェスやプレスでも絶賛されている
+ 彼らだが、昨年来岡したDEERHOOFのGregも彼らとの共演を
+ 振り返り「最高だった！」と語る。こちら日本ではま
+ だまだ知られざる存在ではあるが、間違い無く要チェ
+ ックで刺激的な一夜になること請け合いである！お見
+ 逃し無く。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-04-16-1930/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:19856D7C-31DA-4E13-A89F-09EDC5BCA5CC@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150626T190000
+DTEND;TZID=Asia/Tokyo:20150626T193000
+SUMMARY:【石中ライブ vol.3 ～サブタイトルは本番でのお
+ 楽しみ～】
+DESCRIPTION:TICKET: ¥1000-（＋1Drink¥500-）\n\nmisoji／１年生フ
+ リータイム／人妻セレブ妻／the jelly slone／BLACK CAT
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-06-26-1900/
+END:VEVENT
+END:VCALENDAR

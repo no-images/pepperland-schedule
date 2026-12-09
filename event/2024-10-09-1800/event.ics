@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D1735DC6-87F8-4F32-AD9A-AAB26947DC7F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241009T180000
+DTEND;TZID=Asia/Tokyo:20241009T190000
+SUMMARY:【鼎談「山のシューレ」の10年間を振り返る】
+DESCRIPTION:TICKET: 2500(DRINK代別)\n\n【鼎談者】北山実優／
+ ハナムラチカヒロ／能勢伊勢雄\n\nアートビオトープ那
+ 須が主催する「山のシューレ」は、伊藤俊治先生を総
+ 監修に迎え、各分野の最高峰の識者が集まる特別なイ
+ ベントです。毎年、栃木県那須山麓横沢で開催されて
+ きました。PEPPERLANDの主宰者の能勢伊勢雄は2009年から 2
+ 019年まで毎年講師として招かれていました。\n今回のPE
+ PPERLANDS0周年イベントでは、この10年間を振り返り、主
+ 催者の北山実優氏と、「山のシューレ」2014年の登壇者
+ であるハナムラチカヒロ氏をお迎えします。\nスイス
+ のアスコーナにある聖なる山、「モンテ・ヴェリタ」
+ では、心理学者カール・ユングや作家へルマン・ヘッ
+ セなどが集まり、「近代」が生んだ矛盾を乗り越える
+ ために文化交流が行われました。その伝統は、オルガ
+ ・フレーベ・カプタインによって設立された「エラノ
+ ス会議」へと受け継がれ、世界中の叡智が集う場所と
+ なりました。\nこのような叡智の歴史的系譜を受け継
+ ぎ現代に蘇らせた「山のシューレ」は、日本版「エラ
+ ノス会議」ともいえる夏季オープンスクールです。そ
+ のArchaique Modernismの魅力と全貌をお伝えします。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-10-09-1800/
+END:VEVENT
+END:VCALENDAR

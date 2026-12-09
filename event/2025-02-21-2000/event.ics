@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8ujkla48k1bavtpj26qu5eht90@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250221T200000
+DTEND;TZID=Asia/Tokyo:20250221T200000
+SUMMARY:【HIPHOPトークライブ「放課後学習」 KBCのHIPHOPを
+ テーマにしたサブカル・文化系イベント】
+DESCRIPTION:TICKET: 要1ドリンクオーダー\n\n1時間目（20:00-21
+ :00）：歴史 or リリック講座（60分）\n\n◯歴史\n\n年代
+ ごとにスポットを当て、当時のトレンドやヒット曲を
+ 振り返ります。\n雑誌では語られることのない裏話も
+ 踏まえ、HIPHOPのトレンドの移り変わりを解説。\n\n◯リ
+ リックの書き方講座\n\n「ラップを始めてみたいけど、
+ 何から手をつければ…？」\nそんな悩みをお持ちの初
+ 心者さんから、\n「さらにリリックを磨きたい！」と
+ いう中級者さんまで、レベルに合わせた講座をご用意
+ 。\n\n初心者向け：\n今日から誰でも簡単にラップを始
+ められる、基礎の基礎から丁寧に解説します。\nリリ
+ ックの書き方、テーマの見つけ方、リズムに乗せるコ
+ ツなど。\n\n中級者向け：\nワンランク上のリリックを
+ 書くための、魅力的になる㊙テクニックを伝授。\n表
+ 現方法、言葉選び、比喩の使い方など、聴く人の心を
+ 惹きつけるギミックの入れ方など。\n\n2時間目（21:15-23
+ :15）：即興ラップセッション（120分）\n即興的にラッ
+ プを制作し、参加者みんなでマイクリレーに挑戦！初
+ 心者さんはもちろん、未経験者も大歓迎！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-02-21-2000/
+END:VEVENT
+END:VCALENDAR

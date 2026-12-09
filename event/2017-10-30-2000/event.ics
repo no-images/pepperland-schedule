@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0C24A624-0077-4DB0-9DB5-80AC1331C590@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171030T200000
+DTEND;TZID=Asia/Tokyo:20171030T200000
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: ¥1500-(D代別途)\n\n選曲者:フランケン(hot&
+ ice)／神宝昌平(BOOCUSS)\n\n普段はライブ主体のペパーラ
+ ンドをラウンジとして使用。岡山市内で活躍するDJや
+ バンドマンがLoungeDJとして時に曲解説をしてもらいな
+ がらディスクジョッキーとして参加します！週末のド
+ 派手なイベントも良いですがGoodMusicと美味しいお酒と
+ おつまみつまみながら、そして楽しい話に花を咲かせ
+ て新たな音楽の発見とブルーにならないハッピーな月
+ 曜日を送りに来てください♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-10-30-2000/
+END:VEVENT
+END:VCALENDAR

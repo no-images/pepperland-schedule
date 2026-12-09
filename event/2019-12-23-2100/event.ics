@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2ih9nipfv90f1t2sb9ore3vca3@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191223T210000
+DTEND;TZID=Asia/Tokyo:20191223T210000
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: 1000(DRINK込)\n\n選曲者:オエンクレービン
+ ／Masaaki Taniguihi from 108\n\n●普段はライブ主体のペパー
+ ランドをラウンジとして使用。岡山市内で活躍するDJ
+ やバンドマンがLoungeDJとして時に曲解説をしてもらい
+ ながらディスクジョッキーとして参加します！週末の
+ ド派手なイベントも良いですがGoodMusicと美味しいお酒
+ とおつまみつまみながら、そして楽しい話に花を咲か
+ せて新たな音楽の発見とブルーにならないハッピーな
+ 月曜日を送りに来てください♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-12-23-2100/
+END:VEVENT
+END:VCALENDAR

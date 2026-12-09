@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0gjtgrs652se8sst4jjv980dee@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200113T173000
+DTEND;TZID=Asia/Tokyo:20200113T180000
+SUMMARY:【SOUNDHOLI】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nTHE ZOO(広島)／Ostro／strike
+  three!／Human dogs／hanada／Doravideo／能勢遊神
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-01-13-1730/
+END:VEVENT
+END:VCALENDAR

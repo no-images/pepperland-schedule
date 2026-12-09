@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4D4B5703-3C08-49BF-830A-D670C5071825@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190826T200000
+DTEND;TZID=Asia/Tokyo:20190826T200000
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\n選曲者:masahii(日々の泡
+ 々)／タカシ(DETAILS)\n\n普段はライブ主体のペパーラン
+ ドをラウンジとして使用。岡山市内で活躍するDJやバ
+ ンドマンがLoungeDJとして時に曲解説をしてもらいなが
+ らディスクジョッキーとして参加します！週末のド派
+ 手なイベントも良いですがGoodMusicと美味しいお酒とお
+ つまみつまみながら、そして楽しい話に花を咲かせて
+ 新たな音楽の発見とブルーにならないハッピーな月曜
+ 日を送りに来てください♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-08-26-2000/
+END:VEVENT
+END:VCALENDAR

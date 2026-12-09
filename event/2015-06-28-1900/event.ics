@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F738EA8F-5830-4FE9-B1B3-AB089C3F3BF5@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150628T190000
+DTEND;TZID=Asia/Tokyo:20150628T193000
+SUMMARY:【refrain】
+DESCRIPTION:TICKET: ¥1500／¥1800（＋1Drink¥500-）\n\npechica(大
+ 阪)／オオハシ(大阪)／THREEQUARTER／alligator13foot／あいう
+ えお／uniTONE／cats in a bowl\n\n地元の音楽シーンを通じて
+ 何か自分なりに発信できることはないかと考えたのが
+ この企画です。学生時代に僕が初めて立ち寄ったのがP
+ EPPERLANDであり、その当時から今に至り関わりを持って
+ くれた敬愛するバンド、スタッフの方々に協力して頂
+ きました。今回の出演バンドに、大阪よりピアノ弾き
+ 語りながらその楽曲の世界観は壮大で美しい「pechica]
+ 、オルタナ～ポストロックを消化し、鮮やかで幻想的
+ な楽曲を生み出すスリーピースバンド「オオハシ」、
+ 地元からは同世代の「cats in a bowl」、「alligator 13 foot」
+ 、「あいうえお」、地元のバンドシーンを牽引する存
+ 在である「uniTONE」、「THREE QUARTER」に出演して頂きま
+ す。本当に素晴らしい方々に集まって貰いましたので
+ 、最初から最後まで是非、楽しい時間を共有して貰え
+ たらと思います！！(福島菖平）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-06-28-1900/
+END:VEVENT
+END:VCALENDAR

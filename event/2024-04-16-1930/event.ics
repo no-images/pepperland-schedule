@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:brmaufshiroavp3uinradshhl4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240416T193000
+DTEND;TZID=Asia/Tokyo:20240416T200000
+SUMMARY:【PEPPERLAND Talk event「DIYの変容とarchaïque modernism」
+ 】
+DESCRIPTION:TICKET: 1000 + 要1ドリンクオーダー\n\n池田義文(
+ ギブミーベジタブル/新亜細亜的超感覚) ／\n近藤英和(
+ 自然食コタン代表) ／\n能勢伊勢雄(PEPPERLAND 主宰)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-04-16-1930/
+END:VEVENT
+END:VCALENDAR

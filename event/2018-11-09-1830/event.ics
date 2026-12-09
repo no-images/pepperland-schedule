@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6B4DB115-5F8A-4810-9604-FD46762F8791@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181109T183001
+DTEND;TZID=Asia/Tokyo:20181109T190001
+SUMMARY:【SA  KEEP THE FLAG FLYING TOUR 2018】
+DESCRIPTION:TICKET: 3800／4300(DRINK代別) L-CODE:62557／e+\n\nSA／
+ ニュータウン御意見無用バンド\n\nチケット情報\n\ne+(
+ イープラス)ローソンチケット (L-CODE:62557)\n一般発売日:
+  2018.08.12\n\n◆年齢制限：通常対応（保護者１名につき3
+ 才以下1名まで無料、4才以上及び２名以上チケット必
+ 要）\n\nInfo: 岡山ペパーランド / 086-253-9758
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-11-09-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:asdfdb2e5f7llcgqmdbtnj9dag@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161215T193000
+DTEND;TZID=Asia/Tokyo:20161215T200000
+SUMMARY:THE NOUP presents 【NOUP PARADE!】
+DESCRIPTION:TICKET: ¥1500-/¥1800-(+1Drink¥500-)\n\nTHE GUAYS(東京)
+ ／THE BLACK DOLPHINS(大阪)／PITTY／CONFUSION／BIG CITY／THE NOUP\n
+ \n今回のNOUP PARADE!では「THE GUAYS」が新体制になり初の
+ 岡山へ！\n新ベーシストを迎えての全国への挨拶代わ
+ りともなる今回のツアー、今まで以上にバンドとして
+ の瑞々しさを増し、ガレージ～メロディックの要素を
+ 内包した砲撃さながらのパンクロックをぶちかまして
+ くれることでしょう！\n大阪よりの刺客「THE BLACK DOLPHIN
+ S」は90年代以降のインディーロックを彷彿とさせる音
+ を鳴らす4人組。前進バンドからメンバーチェンジを経
+ て、ガレージサイケの響きをより強めた音に変化！本
+ ツアーは「THE BLACK DOLPHINS」の1stアルバムリリースツア
+ ーとなっており、音源も要チェックです！\n岡山勢は
+ 「PITTY」「CONFUSION」「BIG CITY」に加え我々「THE NOUP」で
+ 迎えます！\n是非ご来場よろしくお願いします！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-12-15-1930/
+END:VEVENT
+END:VCALENDAR

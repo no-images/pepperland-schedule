@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:93i3rk9nudn86qo45hfvd6v3hs@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200830T190000
+DTEND;TZID=Asia/Tokyo:20200830T193000
+SUMMARY:【TILL EWING presents\n「FROM LUST TO ULTRA」】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nTILL EWING／NINJA vs AKUDAIKAN
+ ／やっほー\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコ
+ ロナウイルス対策を実施しております。\n来場される
+ お客様、出演者の皆様は予めご一読くださいませ。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-08-30-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6C81A6E4-4471-47F6-B705-519F1D958CF7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220702T173000
+DTEND;TZID=Asia/Tokyo:20220702T180000
+SUMMARY:【BAND FOR HAPPY Tour 2022】
+DESCRIPTION:TICKET: 4200/4700(DRINK代別)\n\nTOTAL FAT／AIR FLIP\n\n主
+ 催：YUMEBANCHI\n\n企画・制作：UKPM／Livemasters Inc.\n\nお問
+ い合わせ：YUMEBANCHI(岡山)\n\n086-231-3531 平日12:00～18:00(出
+ 雲・岡山公演)\n\nhttps://www.yumebanchi.jp/\n\n入場など、ラ
+ イブハウスでのお客様の流れ\n\n入場するまでに時間が
+ かかりますので予め読んでいただけるとスムーズにな
+ りますのでご協力ください。\n\nhttp://www.pepperland.net/COVI
+ D.html\n上記URLのコロナウイルス対策を実施しておりま
+ す。\n来場されるお客様、出演者の皆様は予めご一読
+ ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-07-02-1730/
+END:VEVENT
+END:VCALENDAR

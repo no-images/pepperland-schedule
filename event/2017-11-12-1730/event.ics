@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A0FF4CA3-CEFA-4A7F-9809-95424E38A0EE@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171112T173000
+DTEND;TZID=Asia/Tokyo:20171112T180000
+SUMMARY:【スタールーズ企画 "XERO FICTION 『I FEEL SATISFACTION
+ 』 release tour 岡山編"
+DESCRIPTION:TICKET: 2000/2500(DRINK代別)\n\nXERO FICTION／早朝ピス
+ トンズ／スタールーズ／ふちなし／Penny Black／スター
+ ルーズ\n\nPIZZA OF DEATH内レーベル"Jun Gray Records"の第3弾ア
+ ーティストとして、3月22日に2ndフル・アルバム『I Feel 
+ Satisfaction』をリリースしたXERO FICTIONのツアー岡山編！\
+ nなんと超高速エイトビート&スリーコードで岡山でも
+ 大人気！大和魂ラモーンパンクバンド早朝ピストンズ
+ と一緒に来岡して頂きます！\n岡山勢は、メンバーの
+ 雰囲気から想像出来ない世界観で人気急上昇中の3ピー
+ スガールズバンドふちなし！ステージでの立ち振る舞
+ いもバンドサウンドもそして顔も文句なしのイケメン
+ バンドPenny Black！いつも格好つけれてないで地元では
+ 有名なスタールーズpresentでお送りします！\nなんでス
+ タールーズが？って思う人が多いと思います。このツ
+ アー何箇所か遊びに行ったある日XERO FICTIONギターコウ
+ イチロウ氏に『お前バンドやってんだろ？行くよ！岡
+ 山に！』と言って頂けたからです。未だに信じられな
+ いけど音楽ってやっぱり夢があるなーと思いました。
+ 最高の夜を是非みなさんと一緒に作りたいと思ってま
+ す！岡山マラソンに負けねっぞ！（スタールーズ）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-11-12-1730/
+END:VEVENT
+END:VCALENDAR

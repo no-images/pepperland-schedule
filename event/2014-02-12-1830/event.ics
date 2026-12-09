@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B4B7369C-17D5-466F-9EB7-CF4715CC9553@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140212T183000
+DTEND;TZID=Asia/Tokyo:20140212T190000
+SUMMARY:【"Timeless Melody”リリース記念 change your mind！～
+ いつでも心にタイムレスメロディーを～】 
+DESCRIPTION:TICKET: ¥3300-／¥未定-（＋1Drink¥500-） Lコード
+ ：68524｜Pコード：214-490｜e+\n\nN'夙川BOYS\n\n主催：YUMEBANC
+ HI\n\n企画制作：SPEEDSTAR MUSIC\n\n協力：Victor Entertainment\n\n
+ 問い合わせ先：夢番地（岡山）\nTEL：086-231-3531\nURL：www
+ .yumebanchi.jp\n\nチケット一般発売日：1月11日(土)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-02-12-1830/
+END:VEVENT
+END:VCALENDAR

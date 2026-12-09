@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:61e1gu7chktie1fsipo52qnsbp@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181010T190000
+DTEND;TZID=Asia/Tokyo:20181010T193000
+SUMMARY:【EARACHE】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\n渚★／三宅亮仁／中嶋
+ 秀彰／FlyerShop/andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-10-10-1900/
+END:VEVENT
+END:VCALENDAR

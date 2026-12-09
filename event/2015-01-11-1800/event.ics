@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DCF5480D-0BD2-406C-B518-7A3F6AD9A128@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150111T180000
+DTEND;TZID=Asia/Tokyo:20150111T183000
+SUMMARY:【岡山サイコビリー狂會主催『PINK NIGHT vol.23』】
+DESCRIPTION:TICKET: ¥2000-/¥2500-（＋1Drink¥500-）\n\nBAND：THE PR
+ ISONER(東京)／SO-CHO PISTONS(広島)／ASPHALT(広島)／CRIKEY CREW
+ ／HELL BRAIN／ANNY\n\nDJ：Kawahara(LISTEN TO YOUR RADIO)／NEKO\n\n今
+ や毎年恒例になりつつある東京激情パンクロックバン
+ ド『THE PRISONER』と広島爆走8ビートパンクバンド『早朝
+ ピストンズ』の西日本ツアーが今年も決定！2014年に新
+ アルバム『REBEL TRAIN』を発売し、リリースツアーで各
+ 地ライブハウスで大盛況し新宿ロフトでのワンマンも
+ 大成功させたTHE PRISONER。同じく2014年に新アルバム『Pis
+ ton Bop Nite』を発売し各地ツアー、ワンマン、Euroツアー
+ も大成功させた早朝ピストンズ。共に新アルバムを発
+ 売し、ツアー、ワンマンを大成功させた2014年。その勢
+ いを更に加速し爆発する為に両バンドが選んだ2015年の
+ 初陣を飾る10日広島、11日岡山の西日本ツアー！広島と
+ 岡山、近いようで遠いこの二箇所で、両日同じメンツ
+ が顔を揃えるという今までになかった今回のツアー。
+ 岡山、広島で企画名はそれぞれ違うし、各バンド音楽
+ のジャンルも違う、しかし常に進化し続けカッコイイ
+ 音楽を追求し続ける。そんな気持ちで繋がるツアー両
+ 日をサポートする3バンドは、2014年10年ぶりとなる新作
+ 音源『WORLD NOISE SITUATION』をリリースした、広島重鎮ス
+ ラッシュ・ハードコア！『ASPHALT』！地元岡山からは常
+ にポリシーもキャリアも関係なくカッコ良いバンドと
+ ガチンコの緊張感溢れるライブをやり続け、25年のバ
+ ンド歴ながらも常に現在進行形で今なお全国各地で支
+ 持を増すばかりの岡山重鎮スキンヘッズ『CRIKEY CREW』
+ ！『PINK NIGHT』の主催者であり、岡山サイコビリーシー
+ ンを牽引し、ますます勢いに乗る岡山アタックサイコ
+ ビリー『ANNY』！この5バンドで西日本ツアーを盛り上
+ げる！11日岡山は、PSYCHO BILLYのみならず岡山アンダー
+ グラウンドシーンの最高峰イベント『PINK NIGHT』として
+ 開催します。オープニングアクトを飾るのは、自主企
+ 画『HELTER SKELTER』が大盛況だったハードロックバンド
+ 『HELL BRAIN』是非ともこの最高のメンツとその場所で、
+ なかなか味わえない最高の緊張感と興奮を味わって下
+ さい！最高のイベント『PINK NIGHT』で待ってるぜ！！！
+ (ANNY／ヤスヒロ)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-01-11-1800/
+END:VEVENT
+END:VCALENDAR

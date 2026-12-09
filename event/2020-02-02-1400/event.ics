@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:e3u3jir6qe50edikg893eabqh4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200202T140000
+DTEND;TZID=Asia/Tokyo:20200202T143000
+SUMMARY:【ラブソング大会】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nトキコウジ／ポポナッ
+ ツ／安田龍晟／濵本健児(京都)／沖島二朗／能勢慶子
+ ／マッシュ星川／白形風花／加治昇一郎／田中恵一／F
+ lyer Shop／小田上晃士／ミキヨウカ／デミタス一郎／森
+ 安健治／横田愛
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-02-02-1400/
+END:VEVENT
+END:VCALENDAR

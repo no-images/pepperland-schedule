@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:473D9F47-FDBF-442E-A975-0043FF1FB91D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170212T183000
+DTEND;TZID=Asia/Tokyo:20170212T190000
+SUMMARY:【PEPERLANDxRED BOX共同企画～PEPERLAND編～】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n～Redboxサイド～
+  グットナイト流星群／BEATRIO／microscope／センスレス少
+ 女\n\n～ペパーランドサイド～ マビキ団／冷凍人間／Th
+ eAlternativeLove\n\n倉敷REDBOXスタッフ安原杏樹と僕、藤井 
+ 宙で行うREDBOXとPEPPERLANDの交流イベントのPEPPERLAND編で
+ す！\n倉敷と岡山、近いようで中々互いのライブハウ
+ スによく出演しているバンドを知らなかったり、名前
+ は見たことがあるがライブを見たことがない等ある中
+ 、文化の違いや世代を越えて新たな発見や繋がりを見
+ 出せるイベントとなっております。また出演者だけで
+ なくお客さんも「いつも遊びに行くライブハウスで見
+ る好きなバンド」とは一風変わったライブを新鮮な気
+ 持ちで楽しめる事でしょう！\n更に、2/19には倉敷REDBOX
+ にて交流イベントREDBOX編も行われます。両日とも来て
+ くださった方には素敵な特典も予定しております！是
+ 非2/12PEPPERLAND編、2/19REDBOX編両日とも遊びに来てくださ
+ い！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-02-12-1830/
+END:VEVENT
+END:VCALENDAR

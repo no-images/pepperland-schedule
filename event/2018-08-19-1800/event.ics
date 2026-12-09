@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9B28F0BA-4ACF-49A5-84C0-CB08403C6066@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180819T180001
+DTEND;TZID=Asia/Tokyo:20180819T183001
+SUMMARY:【OLEDICKFOGGY / Gerato TOUR 2018】
+DESCRIPTION:TICKET: 3500／4000(DRINK代別) Lコード：62513／e+\n\nO
+ LEDICKFOGGY／bacho／THE RODEOS\n\n一般発売日　7月21日10:00～\n
+ ローソンチケット http://l-tike.com/\nイープラス http://eplus
+ .jp\n\nメール予約 oledickfoggy.ticket@gmail.com
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-08-19-1800/
+END:VEVENT
+END:VCALENDAR

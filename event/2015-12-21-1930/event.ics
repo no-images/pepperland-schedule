@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5C1D94C0-390F-41A1-9E6B-8CF1B8392DD8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151221T193000
+DTEND;TZID=Asia/Tokyo:20151221T200000
+SUMMARY:【flesco pre. SHIZUNE japan tour in Okayama】
+DESCRIPTION:TICKET: ￥2000-／¥2500-（＋1Drink¥500-）\n\nshizune (I
+ taly)／ilill (tokyo)／the noup／matou.／flesco
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-12-21-1930/
+END:VEVENT
+END:VCALENDAR

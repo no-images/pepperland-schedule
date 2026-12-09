@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4D35DEBB-7FC6-4566-8218-48AD33E8D672@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160124T123000
+DTEND;TZID=Asia/Tokyo:20160124T130000
+SUMMARY:【空き缶蹴飛ばすあの感じvol.15 2016年新年会スペ
+ シャル！！】
+DESCRIPTION:TICKET: ¥1500-(Drink代￥500−)\n\nsucre／Penny Black／S
+ ELECT／FUZE／サンキュッパ／冷凍人間／nameless／トキコ
+ ウジバンド／hansuu／THE JELLY SLONE／THE NOUP／マビキ団／
+ 向こう岸／森琢磨／VANCO-HENDERSONS／short * short／タニユ
+ ウキ&アブラヤバンド\n\nFOOD:黒豹
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-01-24-1230/
+END:VEVENT
+END:VCALENDAR

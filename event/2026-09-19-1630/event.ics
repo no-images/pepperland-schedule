@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D49BDDE2-6825-4244-B9E7-CEE22ACEF3A2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260919T163000
+DTEND;TZID=Asia/Tokyo:20260919T170000
+SUMMARY:【the Floppy-Pinkies "Bet It" Release Tour】
+DESCRIPTION:TICKET: ¥2400(DRINK代別)\n\nTheeﾉﾘﾉﾘｻｰﾌｧ
+ ｰ's\n\nthe Floppy Pinkies(東京)\n\nKick Ass(広島)\n\nJ-iN\n\n山陽
+ 座\n\nThe SPUNKY ROCKERS(倉敷/愛媛/大分)\n\nケチャップヘッ
+ ズ\n\nヒュー
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-09-19-1630/
+END:VEVENT
+END:VCALENDAR

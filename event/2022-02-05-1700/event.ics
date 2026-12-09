@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:12ekcbcn9glu4hfn9pfoohdtrf@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220205T170000
+DTEND;TZID=Asia/Tokyo:20220205T173000
+SUMMARY:【Boiler陸亀＆Myベストテープpre. スプリットツア
+ ー2022「少年よ、わさこらを抱け」】
+DESCRIPTION:TICKET: 2500/3000(DRINK代別) 入場問診票\n\nBoiler陸
+ 亀／Myベストテープ／ナカノイサオ／能勢慶子\n\n入場
+ など、ライブハウスでのお客様の流れ\n入場するまで
+ に時間がかかりますので予め読んでいただけるとスム
+ ーズになりますのでご協力ください。\n\nhttp://www.pepperl
+ and.net/COVID.html\n上記URLのコロナウイルス対策を実施し
+ ております。\n来場されるお客様、出演者の皆様は予
+ めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-02-05-1700/
+END:VEVENT
+END:VCALENDAR

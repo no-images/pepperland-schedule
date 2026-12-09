@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BCE4206B-4BC5-4A0D-A606-72FD4C0B4349@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140718T180000
+DTEND;TZID=Asia/Tokyo:20140718T183000
+SUMMARY:【大平暁 レコ発企画「マイソング ユアソング vo
+ l.3 ～ワンダフルでビューティフルな夜の巻～」】
+DESCRIPTION:TICKET: ¥2000-／¥2500（＋1Drink¥500-）\n\n大平暁(
+ バンド編成)／homme(島根)／ニワトリの唱(神戸)／mountain 
+ U sugar／THREE QUARTER／HISAYA／and more\n\n11月22日のPEPPERLANDで
+ のワンマンライブに向けて、7月18日に大平暁初のフル
+ アルバム「Wonderful & Beautiful」をリリースすることにな
+ りました！それに伴い発売当日にPEPPERLANDでレコ発自主
+ 企画ライブが決定！島根からhomme、神戸からは今回初
+ めて岡山でライブをしてくれるニワトリの唱が駆けつ
+ けてくれます。地元アーティストも素晴らしいメンツ
+ が集まってくれました。サポートメンバーにGt 田中圭
+ 介（ex rafty-rafty)、Ba 中村雄大(ex peppermint)、Dr 田邉勇樹
+ （ex コンビニマンションテクニカラー）を迎えてのバ
+ ンド編成でライブ活動をする中で、初めてレコーディ
+ ングした今回のアルバム。きっと聴いてくれた人に「
+ 当たり前」の生活の中には美しく、素晴らしいことが
+ 溢れていることをそっと教えてくれるアイテムになる
+ はずと俺自身確信しています。ぜひぜひ色んな人に聴
+ いて欲しいです！当日、PEPPERLANDで一緒に素敵な夜を素
+ 敵な歌とともに過ごしましょう！よろしくお願いしま
+ す！（大平暁）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-07-18-1800/
+END:VEVENT
+END:VCALENDAR

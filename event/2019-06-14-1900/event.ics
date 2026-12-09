@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8CE6B25C-5A0E-4CB1-BB82-B67A49628D43@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190614T190001
+DTEND;TZID=Asia/Tokyo:20190614T193001
+SUMMARY:【Flyershop企画】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nFlyershopとぐうたらマジ
+ ック／sour thought(福山)／strike three!／little lamplight／Ostro
+ ／Maelstrom／\n\n2019.06.14 Ink.によせて\n\n宅録のデモ音源
+ みたいなアルバムが出来た。一昨年作ったのと合わせ
+ たら二枚分あるけど、今回その二枚目のレコ発イベン
+ トを催すことになった。\n\nこの日はぐうたらマジック
+ との四人編成で初めてバンドセットでライブを行う。
+ 自分のソロの曲に人の手が加わって思いもよらないア
+ レンジに寄っていく面白さを久しぶりに体感出来てる
+ 。\n\nこの日ほかの人達とステージに立って演奏してみ
+ て、やっと作った曲がどんなものだったのか自分で気
+ づけるんじゃないかなと思いながら待ってる。\n\nずっ
+ と知ってた人達やこの歳になって出会った県外の同年
+ 代との交わり。たぶん近しいものを好きになりつつ、
+ 全く別の地方で過ごしていたところが合流する機会に
+ なる今回のイベント。\n\nひとりぼっちでもやれること
+ がある。\nひとりぼっちでも観にきて欲しい。\n\nこの6
+ 月14日はたしかな人の輪がホール内にあると思うんだ
+ けど、大勢の中でひとりポツンとライブを観ててもそ
+ れを許容してくれるような曲、そういう余白をくれる
+ 人達に集まったイベント。\n\nたとえ初めてライブハウ
+ スに来る人でも居心地がいい日にしたいと思ってます
+ 。\n\nそして、退屈はさせません！！\n\nFlyer Shop(ワダ)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-06-14-1900/
+END:VEVENT
+END:VCALENDAR

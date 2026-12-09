@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:50FA5C4A-443F-4AEC-9F62-98CC3CA734D4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240923T180000
+DTEND;TZID=Asia/Tokyo:20240923T183000
+SUMMARY:【ザ・ブーン！飛び入りDAY】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nPEPPERLANDで行われる月例
+ 企画の飛び入りDAY！ザ・ブーン！！！「LIVEをしたいっ
+ ！」「曲を書いてるけど発表の場がないっ！」「友達
+ とお笑いコンビを結成したけど第三者から見てどうな
+ のかわからないっ！」とにかく人前に立ちたいっ！解
+ って欲しいっ！目立ちたいっ！この中のどれかに当て
+ はまったあなたに朗報です！なんとチケット代￥1500で
+ 15分間どなたでもステージに立っていただけますよ！
+ ボサッと立ってるそこの君っ！デビューのチャンスだ
+ っ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-09-23-1800/
+END:VEVENT
+END:VCALENDAR

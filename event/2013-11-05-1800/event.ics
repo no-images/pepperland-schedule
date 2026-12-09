@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9reltrrhetk9lntc7cos0ga13c@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131105T180000
+DTEND;TZID=Asia/Tokyo:20131105T190000
+SUMMARY:【神聖かまってちゃんpresents『聖誕5周年!!熱血Hip
+ Hopツアー』】
+DESCRIPTION:TICKET: ¥3800-（＋1Drink¥500-）\n\n神聖かまってち
+ ゃん
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-11-05-1800/
+END:VEVENT
+END:VCALENDAR

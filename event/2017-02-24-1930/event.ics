@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ogmst9bm89km59aub149fupp0c@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170224T193000
+DTEND;TZID=Asia/Tokyo:20170224T200000
+SUMMARY:【LET IT BExいいとこ荘】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）／学生¥1000-（＋1Dr
+ ink¥500-）\n\nロバQ／クロシバ／ficus lot／駅前旅館／ethni
+ c image／Xanadu.
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-02-24-1930/
+END:VEVENT
+END:VCALENDAR

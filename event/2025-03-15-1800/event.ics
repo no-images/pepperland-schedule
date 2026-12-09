@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:l36nhflhctbrvqsorlv2aebpcc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250315T180000
+DTEND;TZID=Asia/Tokyo:20250315T183000
+SUMMARY:【T珠\n@Taijyu_juice\n \nfrom H@lon Zombie \n@Halon_snzkni\n pr
+ e.\n『 ACTION REPLAY 』】
+DESCRIPTION:TICKET: 2900/3400(DRINK代別)\n\nH@lon Zombie\n\nSTAINED\n\n
+ REVERSE BOYZ\n\nLADALES\n\nWARP AGE
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-03-15-1800/
+END:VEVENT
+END:VCALENDAR

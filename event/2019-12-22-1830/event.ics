@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ma5a4tuikldp75smrcbstbsqp4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191222T183000
+DTEND;TZID=Asia/Tokyo:20191222T190000
+SUMMARY:【私をワンマン地獄に連れてってツアー】
+DESCRIPTION:TICKET: 3000／未定(DRINK代別600) e+\n\nスキッツォ
+ イドマン\n\n2019年2月に行われ、全国の見るものすべて
+ を阿鼻叫喚の極楽地獄に変えたスキッツォイドマンの
+ ワンマンライブが師走のペパーランドにまたもや降臨
+ ！！2019年は何度も岡山にやってきたスキッツォイドマ
+ ン。見た目からはどんなサウンドが出てくるのかいう
+ と、ジャジーかつブルージーな曲もあれば、ロックに
+ ポップな曲もあり、一つの曲のなか、全体を通してみ
+ ても姿を変える変幻自在な曲たちは、まさに多種多様
+ な八大地獄！見るもの、聞くものに目と耳に忘れられ
+ ないインパクトを持ってトラウマのように、何度も何
+ 度もあの地獄を味わいたくなる。そんな中毒性をもっ
+ たスキッツォイドマンのワンマン！思わず口ずさんで
+ しまう彼らの名曲『わたしを地獄につれてって』から
+ 引用した今回のツアータイトル『私をワンマン地獄に
+ 連れてってツアー』を見逃すべからず！！！みんなで
+ 師走に地獄に堕ちて2020年も楽しんで逝くわよー！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-12-22-1830/
+END:VEVENT
+END:VCALENDAR

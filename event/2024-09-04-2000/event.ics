@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2pknhvlgcuo667sj4416j536v4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240904T200000
+DTEND;TZID=Asia/Tokyo:20240904T200500
+SUMMARY:機材メンテナンスの為【喫茶ペパーランド】は
+ お休み
+DESCRIPTION:TICKET: ワンドリンクオーダー
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-09-04-2000/
+END:VEVENT
+END:VCALENDAR

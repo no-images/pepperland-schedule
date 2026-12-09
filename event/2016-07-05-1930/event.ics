@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:59BE336A-F4EA-4B85-8007-BF1B19D80A5C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160705T193000
+DTEND;TZID=Asia/Tokyo:20160705T194000
+SUMMARY:【LET IT BE】<font color="#ff0000">★出演者募集中!!</fon
+ t>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n板野グロリア／
+ 能勢慶子(O.A)／道信太郎／中川友里佳／三宅亮仁／UM／
+ ジャミ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-07-05-1930/
+END:VEVENT
+END:VCALENDAR

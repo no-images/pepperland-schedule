@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:398B440D-3707-4C74-84EA-9EB34ED1A57B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161105T210000
+DTEND;TZID=Asia/Tokyo:20161105T213000
+SUMMARY:THE NOUP presents!!【NOUP PARADE】
+DESCRIPTION:TICKET: ¥2000-/¥2300-（＋1Drink¥500-）\n\nPANIC SMILE(
+ 福岡)／THE NOUP／ケッチ\n\n福岡Headache Sounds主宰の吉田肇
+ 氏率いるオルタナティブパンクバンド「PANICSMILE」が前
+ 回の岡山公演から10年以上の月日を経て岡山へやって
+ くる！\n「ZAZEN BOYS」などにも通ずる変拍子を交えた演
+ 奏に、USオルタナティブロックを思わせるメロディー
+ と歪んだギターサウンドを織り混ぜた、福岡産キテレ
+ ツパンクサウンド！\n東京を拠点とした活動時には石
+ 橋英子氏がドラムで在籍するなど様々なメンバー編成
+ を経た後、現メンバーは東京、愛知、福岡の遠距離バ
+ ンドとして日本各地で活動しており、「blood thirsty butch
+ ers」「eastern youth」など日本独自のオルタナティブロッ
+ クの影響を強く感じさせながら、ギターボーカル吉田
+ 氏を中心に新感覚音楽を生み出し続けている！\n今回
+ は「PANICSMILE」の広島、岡山2daysツアーの岡山編としてT
+ HE NOUP主宰「NOUP PARADE!」で開催させて頂き、広島編は前
+ 日11/4にJailbird Y企画で開催されることになっておりま
+ す！\n日本オルタナティブシーンの一時代を担ったと
+ 言っても過言ではない「PANICSMILE」の貴重な岡山GIGを見
+ 逃すな！！！！！！！！！！！！！！！！！！！！！
+ ！！！！！！！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-11-05-2100/
+END:VEVENT
+END:VCALENDAR

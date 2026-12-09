@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DAE24F10-D64F-4772-A714-4696C87B9700@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150813T111100
+DTEND;TZID=Asia/Tokyo:20150813T111100
+SUMMARY:【SOUNDHOLI】<font color="#ff0000">★出演者募集中!!</fon
+ t>
+DESCRIPTION:TICKET: ¥1500-(1Drink-¥500)\n\nPENNY BLACK/道信菜々子/
+ ぽたぽた焼き～ズ/板野グロリア/マリモスクリーム／
+ 石原祐太/andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-08-13-1111/
+END:VEVENT
+END:VCALENDAR

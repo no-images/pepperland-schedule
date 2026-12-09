@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:clj3ge1p6goj8b9gc9gj2b9kchgjcbb26thjeb9g70q3cc1j64rm2e1m70@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171115T200000
+DTEND;TZID=Asia/Tokyo:20171115T203000
+SUMMARY:【SOUND HOLI】<font color="#ff0000">★出演者募集中!!</fo
+ nt>
+DESCRIPTION:TICKET: ￥1500-(+1Drink別途)\n\nぽたぽた焼き〜ズ
+ ／mirrorlakes／道信菜々子／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-11-15-2000/
+END:VEVENT
+END:VCALENDAR

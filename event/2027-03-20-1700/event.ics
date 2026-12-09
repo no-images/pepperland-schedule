@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:irg5brg0a1viesqrp6r8s7sr8g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20270320T170000
+DTEND;TZID=Asia/Tokyo:20270320T173000
+SUMMARY:【BALZAC & HAT TRICKERS \n『DEADLY CIRCUS TOUR 2026-2027』】
+DESCRIPTION:TICKET: 3900/4400(DRINK代別)\n\n【出演】\nBALZAC\n\nHAT
+  TRICKERS\n\n【ゲストバンド】\nSABRETOOTH\n\nANNY\n\nDJ：モチ
+ ヅキマサル\n\n【BALZAC FC優先先行チケット販売】\n\n販
+ 売開始：10月31日（土）正午から～\n\nFC会員ホームペー
+ ジ https://balzac.ocnk.net\n\n【前売チケット】11月14日（土
+ ）発売開始\n\ne+ https://eplus.jp/sf/detail/4628310001-P0030001\n\nS
+ HOCKER・店頭 06-4390-8869\n\nSHOCKER・通販 https://shocker.ocnk.net
+ \n\n各バンド\n\n【BALZACメール予約】\n\n受付開始: 11月14
+ 日（土）正午より\n\ninfo@evilegend13.com\n\n公演日および公
+ 演会場名・お名前・枚数・お電話番号を記載の上、上
+ 記メールアドレスからお申し込みください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2027-03-20-1700/
+END:VEVENT
+END:VCALENDAR

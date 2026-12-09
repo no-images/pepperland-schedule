@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B5C9DD21-4133-4612-A93A-8E7850A9056D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150729T193000
+DTEND;TZID=Asia/Tokyo:20150729T200000
+SUMMARY:【ViSiON STREAM!】<font color="#ff0000">★出演者募集中!!
+ </font>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nおーたけ@じぇ
+ ーむす／森琢磨／じょんそん／sheepdog／妹尾和成\n\n＜
+ ライブ配信アドレス＞\n\nhttps://www.youtube.com/watch?v=Mq_AvCN
+ ugqw\n\nPEPPERLAND STAFFの遊神が企画する「ViSiON!!!」の特別
+ 企画として\n2014年から月一で行われている「ViSiON STREAM
+ !!」。この企画はYouTubeを使いライブ配信を行う企画。\
+ n国境も関係なく配信され、閲覧可能なのでライブに行
+ きたいけど仕事や家事で行けれない、\n遠方だから見
+ に行くことができない等あるけど、この機会に岡山で
+ 頑張るアーティストに触れてみてください。\n国内の
+ みならず新たな繋がりを生むきっかけになるかも？！
+ ライブを小さな画面で見て知識として身に付けるのも
+ いいですが、\nライブの空気感はその場に居ないと体
+ 験することができないので予定がない方は是非見に来
+ てください！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-07-29-1930/
+END:VEVENT
+END:VCALENDAR

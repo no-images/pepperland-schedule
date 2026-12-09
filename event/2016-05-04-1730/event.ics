@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F18F2E3D-6847-4894-9FC1-435309401B3F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160504T173000
+DTEND;TZID=Asia/Tokyo:20160504T180000
+SUMMARY:【Schroeder-Headzワンマンライブ「3rd ALBUM『特異点
+ 』リリース・ツアー」】
+DESCRIPTION:TICKET: ￥4\,000-／￥4\,500-（＋1Drink¥500-）\n\nSchro
+ eder-Headz\n\n数多くのミュージシャン(DE DE MOUSE等)のサポ
+ ートキーボーディストとして活躍している渡辺シュン
+ スケ氏によるソロプロジェクト。ピアノの美しさと繊
+ 細さをエレクトニックな新しい音と織り混ぜ、今まで
+ なかったような未来型の表現をし、そこに生のベース
+ とドラムを合わせSchroeder-Headsのサウンドのブラックホ
+ ールの奥の奥の方まで吸い込まれてしまうかのような
+ ライブが特徴的である。今回リリースされたアルバム
+ のタイトル同様"特異点"のように誰もが行ったことの
+ ない宇宙の果てのようなSchroeder-Headsの世界観まで連れ
+ てってくれるであろう。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-05-04-1730/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FA997D71-80C8-4B98-90E2-EAE3806F3918@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180311T093000
+DTEND;TZID=Asia/Tokyo:20180311T100000
+SUMMARY:【小中高生バンドフェス】
+DESCRIPTION:TICKET: 1000(DRINK代別)\n\nSKY／Escape／しゅわしゅ
+ わそーだ飴／菜緒／花売りのヤツら。／OVERbox／THE HELLO
+  WATER／夜明けのサボテンヘッド／スティーク／未定マ
+ ン／ALS TAKE／CHILD六区／No leaves your right／小指アワー\n\n
+ 小中高生バンドフェスとは、2011年に起きました東日本
+ 大震災がきっかけのイベントです。\n売り上げと募金
+ を被災地の保育園、幼稚園などに物資に変えて支援を
+ しています。\n前回の売り上げでは、保育園の夏祭り
+ の景品を贈りました。\n今回で第１１回目の開催にな
+ ります。\n出演してくれるバンドは、小中高生でまだ
+ まだ未熟で、ライブハウスが初めての子も多いです。\
+ n震災で亡くなった命に何もしてあげられない想いから
+ 、生かされている命をもっと輝かせてあげたい！\nと
+ いうものが主催の考えです。\n\n小中高生の若いキラキ
+ ラしたステージをぜひみに来てやってください！\n主
+ 催:ボランティア団体カラフル代表 山本昭恵
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-03-11-0930/
+END:VEVENT
+END:VCALENDAR

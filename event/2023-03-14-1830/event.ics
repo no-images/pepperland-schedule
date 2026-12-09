@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B88AD3A3-BEDF-4CE9-A372-83065F47B1DA@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230314T183000
+DTEND;TZID=Asia/Tokyo:20230314T190000
+SUMMARY:【betcover!!　4th Album”卵”Release Tour】
+DESCRIPTION:TICKET: 3000(DRINK代別)\n\nbetcover!!／加治昇一郎\n\n
+ http://www.pepperland.net/COVID.html\n上記URLのコロナウイルス
+ 対策を実施しております。\n来場されるお客様、出演
+ 者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-03-14-1830/
+END:VEVENT
+END:VCALENDAR

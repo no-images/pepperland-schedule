@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:72AE8382-2309-40CB-A596-BC15FF6E878C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190607T180000
+DTEND;TZID=Asia/Tokyo:20190607T180000
+SUMMARY:【桃太郎ボードゲーム会】
+DESCRIPTION:TICKET: 1500(DRINK込)　定員30人予定\n\nthe front field
+ 主催のボードゲーム会が、どういうわけかペパーラン
+ ド進出です！(ゆっさんありがとうございます。)ボー
+ ドゲームやらないバンドマンも、ライブハウスに来た
+ ことないボードゲーマーも全員お集まりください！！
+ ！！！(景品付きイベントもあるよ！)\n参加希望・お問
+ い合わせ:Twitter@yuskmehr_BG
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-06-07-1800/
+END:VEVENT
+END:VCALENDAR

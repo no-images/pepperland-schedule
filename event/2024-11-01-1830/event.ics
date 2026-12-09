@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7o5i8bt99fcrur7rjt8s7ovaq0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241101T183000
+DTEND;TZID=Asia/Tokyo:20241101T190000
+SUMMARY:【片平里菜　風の吹くまま【岡山編】】
+DESCRIPTION:TICKET: 3000(DRINK代別)／ e+→https://eplus.jp/sf/detail/
+ 4167860001-P0030001P021001?P1=1221\n\n片平里菜／Etranger／八塔理
+ 沙
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-11-01-1830/
+END:VEVENT
+END:VCALENDAR

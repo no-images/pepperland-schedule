@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:dutgo8dilqr5fqibo2f6tg0pq4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240317T183000
+DTEND;TZID=Asia/Tokyo:20240317T190000
+SUMMARY:【REPORT MEETING\nfor NEW ENERGY TOKYO 2024 ISEO NOSE\nTelepathy
+  Art】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\n-TALK-\n\n状SAHIT-U-ATION況x
+ 能勢伊勢雄\n\n-LIVE-\n\nThe 刺激eX(FLUXUsver)/村岡充\n\nアー
+ ト展示や市場、メディアが融合し、「PEPPERLAND」の50周
+ 年とも連動して、次なる未来を切り\n拓く一石を投じ
+ たクリエイティブの祭典「NEW ENERGY TOKYO2024」。このイ
+ ベントのリボート\nを、イベントのメインピジュアル
+ を手がけた「PEPPERLANDJ主宰・能勢伊勢雄と、「状況主
+ 義者の為の服」にて展示を行った「状SHIT-U-ATION況]主宰
+ ・中西亘とのトークセッション及び、The刺激ex、村岡
+ 充によるスペシャルライブと合わせて岡山ペパーラン
+ ドにて開催いたします。シチュアシオニスト的解釈〜
+ フルクサス表現的地平からのオルタナティブスペクタ
+ クル総括Debriefing session!!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-03-17-1830/
+END:VEVENT
+END:VCALENDAR

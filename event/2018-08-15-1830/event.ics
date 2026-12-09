@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4759391D-847B-4884-8E05-A8EC9B72F572@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180815T183000
+DTEND;TZID=Asia/Tokyo:20180815T190000
+SUMMARY:【GIGA MODULAR 岡山 vol.2】
+DESCRIPTION:TICKET: 1800／2300(DRINK代別)\n\nドラびでお(北朝鮮
+ )／遊神(岡山)／Plugman(岡山)／矢儀哲也(山口)／大山エ
+ イト(山口) ／無と有(神戸) ／polyshaft(大阪) ／Molecule Plan
+ e(京都)／909state(兵庫)／Masayoshi Sakaguchi(大阪)／ippen(香川
+ )\n\nGIGA NOISEを始めとして様々なGIGAシリーズを行うドラ
+ びでおの一楽氏の企画の好例企画【GIGA MODULAR】が岡山
+ で堂々2回目開催！！モジュラーシンセに卓越した各地
+ のアーティストが集い、様々な音を体験できモジュラ
+ ーシンセに関しても知識を得ることのできる貴重なイ
+ ベントとなっております！この機会を見逃すことなか
+ れ！！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-08-15-1830/
+END:VEVENT
+END:VCALENDAR

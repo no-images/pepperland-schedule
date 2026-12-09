@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C93EC6ED-0E2F-4FF6-8BE3-59F34E8B5A3F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210605T141000
+DTEND;TZID=Asia/Tokyo:20210605T144000
+SUMMARY:【ROCK DAY】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nスタールーズ／ケッチ
+ ／♂NuD♀／猫田にこ(福山)／THE I LOVE YOU 甲子園／閃光
+ 玉／イサオ&アホンズ／トキコウジバンド／AGGS\n\n入場
+ など、ライブハウスでのお客様の流れ\n\n入場するまで
+ に時間がかかりますので予め読んでいただけるとスム
+ ーズになりますのでご協力ください。\n\nhttp://www.pepperl
+ and.net/COVID.html\n上記URLのコロナウイルス対策を実施し
+ ております。\n来場されるお客様、出演者の皆様は予
+ めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-06-05-1410/
+END:VEVENT
+END:VCALENDAR

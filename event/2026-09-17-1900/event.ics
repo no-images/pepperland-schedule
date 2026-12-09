@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:46FF7D9E-BE3D-41D4-ABE1-51CA046AEFA3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260917T190000
+DTEND;TZID=Asia/Tokyo:20260917T193000
+SUMMARY:【Jake Morton&The Soviet Unicorn JAPAN tour2026】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nJake Morton +The Soviet Unicorn(
+ Australia)\n\nマサキックス\n\nCalendula\n\nN-style\n\nEigen
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-09-17-1900/
+END:VEVENT
+END:VCALENDAR

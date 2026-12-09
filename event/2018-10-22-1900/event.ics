@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:40ugmq29ukogbq1r4ltkrutkjp@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181022T190001
+DTEND;TZID=Asia/Tokyo:20181022T193001
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nあふりらんぽ／ロバQ／D
+ OPE BEAT ROCK END／Electric bananamoon／1.40秒／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-10-22-1900/
+END:VEVENT
+END:VCALENDAR

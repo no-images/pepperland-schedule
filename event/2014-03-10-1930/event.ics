@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:02044D4D-20EC-40DC-8D2E-1B42D5E9925F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140310T193000
+DTEND;TZID=Asia/Tokyo:20140310T200000
+SUMMARY:【めざせなんでもできる子】<font color="#ff0000">★
+ 出演者募集中!!</font>
+DESCRIPTION:TICKET: ¥1000-（＋1Drink¥500-）\n\nfolks／yukinro／sho
+ rt*short／土井宣尚／能勢慶子／ホムラ／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-03-10-1930/
+END:VEVENT
+END:VCALENDAR

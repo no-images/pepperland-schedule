@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A23AE0E9-AAC1-436E-AC52-D59B3512F614@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141230T133000
+DTEND;TZID=Asia/Tokyo:20141230T140000
+SUMMARY:【40th Anniversary 2014 - 2015 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥500-）\n\nナナ／どぜうご
+ っこ ／キングコンブ ／上田哲也 ／津和良典 ／OJK ／
+ 砂晩savan／THE GLEAMS ／坂田鏡子／Rrose Selavy/Celine+岡茂毅 
+ ／MILD STEP／水色赤／ミワカタツノリ・田原吉紀・OJK joi
+ nt 頭士奈生樹 ／BOOCUSS／SABRETOOTH／SIC／BULLET BALLET／海底
+ 二万マイルス ／ｅｍｉｋｏ／ちはやふる ／あいうえ
+ お ／水色赤未散ト坂田鏡子 ／ロンリー ／folks（フォ
+ ークス）／しーちきんず ／BROKEN HEARTS CLUB BAND／田淵祐
+ 喜／TAKAFUMI OKADA
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-12-30-1330/
+END:VEVENT
+END:VCALENDAR

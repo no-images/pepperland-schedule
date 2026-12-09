@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:74r30ohgcosjab9pccpj4b9kchhmabb169h68b9kc8r30dr36gsmcdj5cc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260524T150000
+DTEND;TZID=Asia/Tokyo:20260524T153000
+SUMMARY:【24years party people】\nThe NothingFace From Colombia結成24
+ 周年
+DESCRIPTION:TICKET: 1800(DRINK代別)\n\nDJ gowbshiit／\n\naaps／\nBROK
+ EN HAAAAZ／\nDORIAN／\nKHACT BOMB CHOSS／\n希望峰／\nルージン
+ マン／\nミヲトリオ／\nfolks／\n能勢慶子／\nsakisakihungry
+ ／\nZENGEN／\nThe NothingFace From Colombia／\nand more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-05-24-1500/
+END:VEVENT
+END:VCALENDAR

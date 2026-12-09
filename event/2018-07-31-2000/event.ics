@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:i3hpqspsd9i43icq35jf2ca5t0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180731T200000
+DTEND;TZID=Asia/Tokyo:20180731T200000
+SUMMARY:【MUSH星川定例会】<font color="#ff0000">★出演者募集
+ 中!!</font>
+DESCRIPTION:TICKET: 1200(+1DRINK代別)\n\nMUSH星川／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-07-31-2000/
+END:VEVENT
+END:VCALENDAR

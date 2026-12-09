@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:v3hudhf7dh4fa9sjt9e1fbps5k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230914T190000
+DTEND;TZID=Asia/Tokyo:20230914T193000
+SUMMARY:【exVISION】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nMomose Yasunaga／wednesday／
+ 武田充貴／能勢遊神／Plugman／能勢慶子
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-09-14-1900/
+END:VEVENT
+END:VCALENDAR

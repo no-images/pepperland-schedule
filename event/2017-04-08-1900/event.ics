@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:97125BEE-C4A0-4747-9E9C-43E00DA7C091@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170408T190000
+DTEND;TZID=Asia/Tokyo:20170408T193000
+SUMMARY:【VISION-SATOL TOUR 2017】
+DESCRIPTION:TICKET: 2500-／3000-（＋1Drink¥500-）\n\nSATOL／imageno
+ s／神闘歌／ethnic image／モジュララ／S.K.B（From周南米RA
+ ）／The Vochi／and more\n\nSATOL aka BeatLive [STRUCT/a匕to]\n\n元
+ 、関西のHARD COREメンバーだった異色経歴を持つ。その
+ 後ジャマイカとドイツに移住しドイツベルリンのレー
+ ベル [madberlin] から3枚のアルバムをリリースする。2013
+ 年 帰国後に国内1stアルバムをP-VINEからリリースし2014
+ 年 ミニアルバムをNEWTAKからリリース、それと同時にO.N
+ .O[THA BLUE HERB/STRUCT]が設立したレーベル"STRUCT"からO.N.O×S
+ ATOLでレーベル初のリリースを果たし結果STRUCTの第一人
+ 者となる。 2016年フルアルバム「Shadows」をリリース。
+ 前衛 / アバンギャルド / まだ名もない新しいジャンル
+ を提示し、EU園（特にイタリア・ロシア）にて絶大な
+ 人気を獲得。Liveしかやらない実力主義。現在、Hybrid/Av
+ antgardeにフォーカスをあてた前衛/気鋭/最新鋭アーティ
+ スト集団-AHITO[亜霊止]を主宰する。productionをロシアに
+ 見事移動させ1stカセット"sons of AHITO"をリリースする、
+ 更に2週間で完売。現在は年間70~100か所ものライブを決
+ 行し続けている。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-04-08-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2d63t873j250u0fmglegnc81as@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251014T190000
+DTEND;TZID=Asia/Tokyo:20251014T200000
+SUMMARY:【Alternative Tentacles Record. Artist Band. ULTRA BIDE】
+DESCRIPTION:TICKET: 投げ銭(Donation)(DRINK代別)\n\nULTRA BIDE (ワ
+ ンマン)\n\n"Ultra Bide\,久々の Pepper Land 岡山 Sub-Culture!\n全
+ 曲新曲、全ての楽器も新しいスペック!だが矢張り、音
+ は1977\nジェネレーション、パンク、テクノ、ノイズ、
+ ロックサウンド!これしか\n出来ない、関西ノーウェー
+ ブ・バンド。見に来て下さい!"\nHide. Ultra Bide. Kyoto Underg
+ round since 1978.
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-10-14-1900/
+END:VEVENT
+END:VCALENDAR

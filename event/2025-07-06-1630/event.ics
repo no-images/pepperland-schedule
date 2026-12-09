@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:kr2v39d5107vs4q8pifkdnlr80@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250706T163000
+DTEND;TZID=Asia/Tokyo:20250706T170000
+SUMMARY:【ときめきポメラニアン 1stEP『ドッグランを抜
+ けだして』レコ発】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nときめきポメラニアン
+ ／やっほー／トキコウジバンド／青木泰憲と点線の星
+ 座／strike three!／BELCH
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-07-06-1630/
+END:VEVENT
+END:VCALENDAR

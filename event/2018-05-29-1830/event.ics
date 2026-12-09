@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:93E72937-9485-4630-91AC-29816C2D6AC4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180529T183001
+DTEND;TZID=Asia/Tokyo:20180529T190001
+SUMMARY:【EARACHE】<font color="#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: 1500 (DRINK代別)\n\nまつだれみ／木村匡孝
+ ／bubble punpkins／日高舞／三宅亮仁／nighty night／岡茂毅
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-05-29-1830/
+END:VEVENT
+END:VCALENDAR

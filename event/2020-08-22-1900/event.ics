@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:vtdehgt5hi4v3aqqcbfiu6eick@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200822T190000
+DTEND;TZID=Asia/Tokyo:20200822T200000
+SUMMARY:【yoromeki presents「MUSICK SPACE」】
+DESCRIPTION:TICKET: 1500(DRINK代別600)\n\nyoromeki／ficus lot／Oz／l
+ ittle lamplight\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコ
+ ロナウイルス対策を実施しております。\n来場される
+ お客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-08-22-1900/
+END:VEVENT
+END:VCALENDAR

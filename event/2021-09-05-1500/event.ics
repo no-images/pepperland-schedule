@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6F6743F6-F93C-4242-BD83-8BAD3484E17C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210905T150000
+DTEND;TZID=Asia/Tokyo:20210905T153000
+SUMMARY:【SchauEssen Presents】
+DESCRIPTION:TICKET: 未定(DRINK代別) 入場問診票\n\nSchauEssen／M
+ aelstrom／イサオ&アホン$ズ／strike three!\n\nキャンセル情
+ 報:\n都合により、VANCO HENDERSONS、SEE EMILY PLAY、の2組が出
+ 演キャンセルとなりました。\n楽しみにして頂いてい
+ た皆さん申し訳ありません。\n\nfood&drink:キッチンカー/
+ へのへのもへじ(森本拉麺堂)\n\n※感染症対策の為その
+ 場での飲食を避ける為テイクアウトのみの提供に変更
+ なりました。\nご了承ください。\n\n日常COFFEE：(カシハ
+ ラケンタ)\n\nアイス珈琲&アイスカフェ・オ・レ\n\n入場
+ など、ライブハウスでのお客様の流れ\n\n入場するまで
+ に時間がかかりますので予め読んでいただけるとスム
+ ーズになりますのでご協力ください。\n\nhttp://www.pepperl
+ and.net/COVID.html\n上記URLのコロナウイルス対策を実施し
+ ております。\n来場されるお客様、出演者の皆様は予
+ めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-09-05-1500/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5A9C34B7-E735-4011-88FA-293A652B5CBD@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160710T193000
+DTEND;TZID=Asia/Tokyo:20160710T200000
+SUMMARY:【3colorheads お祭り企画〜ドカーンと騒ごう3ピー
+ ス祭〜】
+DESCRIPTION:TICKET: ¥1500-(+1Drink¥500-)\n\n3colorheads／subways／ト
+ キコウジ／ClasicalFistFuck／TGIF／andmore\n\n岡山を拠点に活
+ 動してかれこれ4年目になろうとしている3color headsです
+ ！自主企画としては2回目となる今回の【3colorheads お祭
+ り企画〜ドカーンと騒ごう3ピース祭〜】は、ペパーラ
+ ンドで幾度となく共演してきた、\nsubways、トキコウジ
+ 、TGIF、の3バンドに加え、香川からClasicalFistFuckを迎え
+ ての3ピースバンドばかりを集めたお祭り企画！個性抜
+ 群の彼らの決してブレるの事ないサウンドは一見の価
+ 値あり！間違いないメンツから繰り出される地元感抜
+ 群のライブを見逃がすな！(3colorheads)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-07-10-1930/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B107D2CE-C567-4746-BD0D-E1453BE574FE@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170930T180000
+DTEND;TZID=Asia/Tokyo:20170930T183000
+SUMMARY:【POPWAGONESQUE Vol.3】
+DESCRIPTION:TICKET: 3000/3500 (DRINK代別) e+\n\ntotos／The Velvet Teen
+  ／aaps ／nes wass／CRUB／strike three!\n\n■購入ページURL（
+ パソコン／スマートフォン／携帯共通） LINK\n\n先日高
+ 純度なギターポップ10インチをリリースした"日本のTeen
+ agefanclub"ことtotosが今年も岡山へ！なんと今回は、アメ
+ リカより叙情的エモロックバンドTHE VELVET TEENも一緒に
+ 来ます！\n迎え撃つ地元バンドは、全国的な評価の高
+ さももはや言うまでもないaaps、年齢とは裏腹な90〜ゼ
+ ロ年代な音を感じさせるオルタナインディポップNESS WA
+ S、同じく若手で結成間もないが中心人物は確かなキャ
+ リアを持つCRUB、そして今回主催するstrike three!\nそして
+ 以前THE VELVET TEENとも共演経験のあるDJ kawaharaが転換中
+ も盛り上げてくれます！\nクロスオーバーしたジャン
+ ルの音楽愛にぜひ浸りに来てください
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-09-30-1800/
+END:VEVENT
+END:VCALENDAR

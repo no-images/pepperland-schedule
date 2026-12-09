@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:117A1B72-38E3-4830-B7E1-30F94D679B5B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180629T190000
+DTEND;TZID=Asia/Tokyo:20180629T193000
+SUMMARY:【READ ME TONIGHT】
+DESCRIPTION:TICKET: ¥1500(DRINK代別)\n\n川原寝太郎(大阪) ／\nA
+ rtificial Hallucination ／\n渚☆ ／\n岩本文秀 ／\nBizarre Lives 
+ ／\nＵ.Ｍ. ／\nRrose Selavy/Celine ／\nMOLMO PLUG／\n朗読詩人
+ ホムラ\n\n言の葉、それは原初にして至高、初歩にして
+ 究極の表現技術。\nそんな「言葉」の表現に独自のこ
+ だわりを持つライブアーティストたちがここに集結！\
+ n西日本にその名を馳せる『朗読地獄大魔王』こと朗読
+ 詩人ホムラが仕掛ける、「観て聴いて読み解くライブ
+ イベント」、それが【READ ME TONIGHT】です！ 今夜、私を
+ 読みに来て!!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-06-29-1900/
+END:VEVENT
+END:VCALENDAR

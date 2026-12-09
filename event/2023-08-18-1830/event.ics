@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7ok2jek439ifk4icsregl14m64@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230818T183000
+DTEND;TZID=Asia/Tokyo:20230818T190000
+SUMMARY:【LinQ Qty Live House Tour 『えん♡そく』】
+DESCRIPTION:TICKET: ¥2\,000 (税込 / 一般チケット) ¥2\,000 (税
+ 込 / 学生チケット) ｜ ご新規様お試しチケット ¥500 / 
+ 各チケット別途1ドリンク｜¥4000(税込 / Qty応援チケッ
+ ト / 整理番号付 / 要1 DRINK ORDER)｜¥50\,000 (税込 / 全通チ
+ ケット / 整理番号付 / 要1 DRINK ORDER)\n\nLinQ Qty\n\n主催 IQ
+ プロジェクト\n\n企画:IQプロジェクト / 制作:グリーン
+ ミュージック
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-08-18-1830/
+END:VEVENT
+END:VCALENDAR

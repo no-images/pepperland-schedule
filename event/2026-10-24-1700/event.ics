@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:hitnna3irmbjct36d3kbumg66c@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20261024T170000
+DTEND;TZID=Asia/Tokyo:20261024T173000
+SUMMARY:【FICUS LOT presents FLAT PLUSE and GO! vol.6】
+DESCRIPTION:TICKET: Adv 2\,900 Door 3\,400(DRINK代別)\n\no’summer vac
+ ation （神戸）\n\n石頭地蔵（熊本）\n\nshort*short\n\nHuman Do
+ gs\n\n駅前旅館\n\nFICUS LOT\n\n……and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-10-24-1700/
+END:VEVENT
+END:VCALENDAR

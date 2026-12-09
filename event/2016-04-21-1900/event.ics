@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E1744716-E257-47BD-8DC1-22070644BDAC@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160421T190000
+DTEND;TZID=Asia/Tokyo:20160421T193000
+SUMMARY:【ちょっと待て、僕らはみんな生きている】<font
+  color="#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: ￥1500-（＋1Drink¥500-）\n\n相澤優斗／ソ
+ ーイブレッドと胚芽パン／ふるふる人間／マリモスク
+ リーム／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-04-21-1900/
+END:VEVENT
+END:VCALENDAR

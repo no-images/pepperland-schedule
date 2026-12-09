@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5BA660F5-13AA-4380-8261-D6341FE80700@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180723T190001
+DTEND;TZID=Asia/Tokyo:20180723T193001
+SUMMARY:【VISION!! - ドラ☆美保ツアー】
+DESCRIPTION:TICKET: 2000／2300(+1DRINK代別)\n\nドラ☆美保／遊
+ 神／彼岸／Plugman／Masayoshi Sakaguchi ／and more\n\n超高出力
+ な最新鋭のレーザービームと世界で話題沸騰のモジュ
+ ラーシンセを操り、音楽界隈のみならず世界のメディ
+ アアート界隈も震撼させている《ドラびでお》一楽儀
+ 光氏と、パフォーマーでストリッパーの若林美保氏に
+ よる、各地で大好評の美女と野獣コラボユニット《ド
+ ラ☆美保》が、第二弾DVDリリースに合わせ来岡！さら
+ に大阪からbariumというモジュラーシンセのユニットのM
+ asayoshi Sakaguchi氏も来岡！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-07-23-1900/
+END:VEVENT
+END:VCALENDAR

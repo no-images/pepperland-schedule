@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3D587496-948B-473A-87AD-CD329E3143E3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140410T183000
+DTEND;TZID=Asia/Tokyo:20140410T190000
+SUMMARY:【The DHDFD's v.s. KING BROTHERS Japan tour 2014\n～ニュー
+ ジーランドからの恐るべき刺客 VS 日本の爆裂ロッキン
+ ブルーズの大決闘～】
+DESCRIPTION:TICKET: ¥3300-／¥3800-（＋1Drink¥500-）高校生以下
+ 2300円(当日学生証提示で1000円キャッシュバック)\n\nThe D
+ HDFD's／KING BROTHERS／tricot／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-04-10-1830/
+END:VEVENT
+END:VCALENDAR

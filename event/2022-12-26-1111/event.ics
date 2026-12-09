@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3F0F9C72-7039-4065-9518-2410C21AAAF6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221226T111100
+DTEND;TZID=Asia/Tokyo:20221226T111100
+SUMMARY:【48th Anniversary 2022 - 2023 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\nタイムテーブル、出演
+ 者は専用ページ\n\nhttp://www.pepperland.net/2022final.html\n\nを
+ ご確認ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-12-26-1111/
+END:VEVENT
+END:VCALENDAR

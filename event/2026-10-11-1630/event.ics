@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:cmu6lt8jc4l2amcndj6e6c1mk0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20261011T163000
+DTEND;TZID=Asia/Tokyo:20261011T170000
+SUMMARY:【『世界の港町』 shonen bat japan tour 2026】
+DESCRIPTION:TICKET: ¥3\,000 + 1 drink ¥600 / 学割¥1\,000引 ※要
+ 学生証\n\nshonen bat (Málaga Spain)\n\nDo you still hate me? (福山)
+ \n\n山口ヒサシ (ASPHALT\, shsh\, Three / 広島)\n\n駅前旅館\n\n
+ あんこのみそしる\n\nhuman dogs\n\nDUNGUN\n\nシノノメロマン
+ ス\n\nKETCH\n\nスペインはピカソ生誕の美しい海辺の町・
+ マラガから、アンダルシアンエモトリオshonen batが再び
+ ！！地元で自らライブスペースも運営するDIY精神とパ
+ ンク精神に溢れたナイスガイズによる、ミッドウェス
+ トな儚さを伴うマスロック的アプローチの楽曲を綻び
+ やささくれもそのままにコマ割りからはみ出しまくっ
+ て迸るネーム原稿の様な熱いアンサンブルで鳴らす彼
+ らならではのライブは初見であってもきっとあなたの
+ 胸を射抜くハズ！福山からは、ライブベニュー明治館5
+ ¢の看板アイコさん、UKメロディックの雄Broccoliのドラ
+ マーでもあるグレアムさん、ねこまんまのユウちゃん
+ による全員でがっつりシンガロングする痛快爽快なパ
+ ンクバンドDo you still hate me?と、広島ハードコア/オルタ
+ ナティブシーンの大ベテランで現在もASPHALTやshsh等で
+ 活躍する名ギタリスト・山口ヒサシさんによるソロも
+ 寄港。地元からは、今回初めて港町に参加してくれる
+ ことになった岡山シーンのルーキー、シノノメロマン
+ スとDUNGUN、近頃絶好調のhuman dogs、SSWふかまちこんとケ
+ ッチ岡によるあんこのみそしる、そして岡山アンダー
+ グラウンドの至宝・駅前旅館と、年齢もジャンルも港
+ 町らしく総勢9組のワイドレンジなラインナップに揃っ
+ ていただきました。年に数回のレアな週末回でもあり
+ ますので、皆さま是非とも応答願いマス📡
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-10-11-1630/
+END:VEVENT
+END:VCALENDAR

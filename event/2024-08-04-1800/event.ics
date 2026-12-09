@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8475606023t8s7bu591s1ctdu4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240804T180000
+DTEND;TZID=Asia/Tokyo:20240804T183000
+SUMMARY:【 『世界の港町』PEPPERLAND 50th Anniv Year Celebration S
+ eries Part 9  【豊田道倫『大阪へおいでよ』発売記念ツ
+ アー岡山編】 】
+DESCRIPTION:TICKET: 3000(DRINK代別) ※大学生以下は身分証提
+ 示で¥2\,000 + 1drink order\n\n豊田道倫／\nKETCH
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-08-04-1800/
+END:VEVENT
+END:VCALENDAR

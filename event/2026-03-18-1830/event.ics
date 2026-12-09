@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4CC5ADBB-7B3F-4FBD-9E1E-03E5A04E432B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260318T183000
+DTEND;TZID=Asia/Tokyo:20260318T190000
+SUMMARY:【Nasuno Mitsuru×SPACEGRINDER Ambient-Core “recharge my noise
+ ” tour 2026】
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\nNasuno Mitsuru（electric bass /
+  device）and SPACEGRINDER(vocal / noise)／武田充貴&莉音／A Tribe
+  called noiZ／Fever／能勢遊神
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-03-18-1830/
+END:VEVENT
+END:VCALENDAR

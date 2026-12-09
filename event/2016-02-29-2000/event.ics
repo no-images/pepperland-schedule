@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A5D9A6D8-6898-42AD-AB43-C922C04BF8D9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160229T200000
+DTEND;TZID=Asia/Tokyo:20160229T200000
+SUMMARY:【 BLUEMONDAY 】
+DESCRIPTION:TICKET: ¥2000-（2Drink付き)\n\nDJ:山口頌平(Morning Er
+ ections)\,NafreeNatty\n\n普段はライブ主体のペパーランドを
+ ラウンジとして使用。岡山市内で活躍するDJやバンド
+ マンがLoungeDJとして時に曲解説をしてもらいながらDJと
+ して参加します！週末のド派手なイベントも良いです
+ がGoodMusicとペパーランドの種類の増えた美味しいお酒
+ 達、そして楽しい話に花を咲かせて新たな音楽の発見
+ とブルーにならないハッピーな月曜日を送りに来てく
+ ださい♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-02-29-2000/
+END:VEVENT
+END:VCALENDAR

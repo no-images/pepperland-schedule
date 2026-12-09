@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:EA7020CB-0D0B-49F9-BE43-944D6B545E93@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150918T180000
+DTEND;TZID=Asia/Tokyo:20150918T183000
+SUMMARY:【カプセルパーティー Vol.2 】
+DESCRIPTION:TICKET: ￥1500-（＋1Drink¥500-）\n\n土蜘蛛／Howl of 
+ underdogs／Memento Warｈol／nico(福山)／佐伯誠之助(宝塚)／
+ カプセル横山／人間コンセント\n\nジャンルの垣根を越
+ え、西は広島、東は兵庫から、各地のシーンでゆるぎ
+ ない個性を放つ音が大集合！\n独特の雰囲気を纏うカ
+ プセルワールドに一歩足を踏み入れればあなたも絵本
+ の中に迷い込んだような錯覚を起こすはずだ！\n仕事
+ や学校、恋にバイト、慌ただしい日々に追われ気味な
+ あなたにも、夏バテ気味のあなたにも、元気なあなた
+ にも超壮大なスケールの夢を与えるだろう。\n今回は
+ 特別ゲストとして、福山からアジアンテイストに包ま
+ れたワイルドミュージシャンnicoと、ジャパンエロシー
+ ンの最重鎮、佐伯誠之助も来岡！\nもちろん地元から
+ も大あんつくINAX率いる土蜘蛛やミスタークラッチェ率
+ いるHowl of underdogsを始めとする強力なメンツが参戦！\n
+ カプセル横山が髪型に一目惚れしたMementoWarholと、カプ
+ セル横山の学生時代からの戦友、人間コンセントもぶ
+ ちかましてくれるだろう！\nメタルからナードコア、
+ 民族音楽から青春パンクまで！\n何にもカテゴライズ
+ されない自由奔放なパーティだ！\n夏の終わりにカプ
+ セルパーティーで\n笑って泣いて踊って歌って！\n最高
+ の思い出を作ろう！\n9月18日！岡山ペパーランド！\n宿
+ 題が終わってなくても来ていいんだぜ！\nお母さんに
+ は内緒で遊びに行こう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-09-18-1800/
+END:VEVENT
+END:VCALENDAR

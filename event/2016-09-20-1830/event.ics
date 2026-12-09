@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:02690DB9-1B95-4C53-90FA-EEE1ADF744AA@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160920T183000
+DTEND;TZID=Asia/Tokyo:20160920T190000
+SUMMARY:【Broccoli Japan Tour】
+DESCRIPTION:TICKET: ¥2500（＋1Drink¥500-）\n\nBroccoli(from UK)／Di
+ skover（大阪）／HAIR MONEY KIDS／folks／BIG CITY／\n\n驚きの
+ 復活！90's UK哀愁メロディックパンクの最高峰Broccoliが
+ なんと再結成＆まさかの来日！湿り気あるギター、キ
+ ャッチーかつ泣きのメロディに乗っかるしゃがれ声、
+ 胸をえぐられ掻きむしられるような３ピースバンドで
+ 号泣しながらモッシュしろ！\n今回、そもそも岡山は
+ ツアーの日程には入っていなかったのを無理やり頼み
+ 込んで寄ってもらえることになりました。LeatherfaceやSn
+ uffと並び称される90's UKメロディック界伝説の至宝Brocco
+ li、お見逃しなきよう！\nサポートは岡山のHair Money Kids
+ 、BIG CITY、folks、大阪より女性ボーカルサッドメロディ
+ ックバンドDiskover！！\n90年代後半、当時Snuffy Smile周辺
+ のバンドを招いて主にペパーにてCherry Drop Clubと称しオ
+ ーガナイズされていた企画ライブ、その企画名は実はB
+ roccoliの曲名から取ったものであり、まさか20年後にそ
+ のCherry Drop ClubにBroccoliが出演してくれることになろう
+ とは！と企画者もビックリしておしっこちびってると
+ ころです。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-09-20-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0C2B6853-902B-4346-8150-337AF177658B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140822T190000
+DTEND;TZID=Asia/Tokyo:20140822T193000
+SUMMARY:【ViSiON! 】
+DESCRIPTION:TICKET: ¥1800-/¥2300-（＋1Drink¥500-）e+\n\n影山さ
+ ゆり(島根 ex.SUNCHAGO)／GITAA MONDO(Kacha+Tung-tah)／伊藤と矢
+ 谷／BLACK SHOWER／HOT TONIC／UM／高木りさ(香川)\n\n■購入
+ ページURL（パソコン／スマートフォン／携帯共通）\n\n
+ http://sort.eplus.jp/sys/T1U14P0010843P006001P002133806P0030001\n\nSUNCHA
+ GO というバンドでボーカルをしていた影山さゆりさん
+ がペパーランドにソロライブで帰ってきます！過去に
+ 幾度か訪れて力強くもしなやかな声で、ファンクかつ
+ ロックなライブは聞く人を惹きつけライブする度にリ
+ スナーが増えていきました。惜しくもバンドは解散し
+ ましたがCM楽曲、短編映画音楽、演劇音楽、ラジオの
+ パーソナリティも務めるなど、幅広く活動する傍らで
+ 久々のライブハウスでのライブとなると必見間違いな
+ し！\n\n影山さゆり・プロフィール\n\n山陰を拠点に活
+ 動するアーティスト。CM楽曲、短編映画音楽、演劇音
+ 楽など、幅広く製作している。現在、FM山陰『ガッツda
+ レディオ』ラジオパーソナリティも務める。元SUNCHAGO
+ ボーカル。\n\n高木りさプロフィール\n\n香川県。平成2
+ 年生まれ。\n今年4月に自主デモ音源をリリースし、そ
+ れを持って1年間で全国各地を回るツアーを遂行。\n夜
+ の海の深いところに浮遊する。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-08-22-1900/
+END:VEVENT
+END:VCALENDAR

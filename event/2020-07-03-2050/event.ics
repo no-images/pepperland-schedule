@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:dl4r7f59hmf0378lsl1qglbrb8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200703T205000
+DTEND;TZID=Asia/Tokyo:20200703T210000
+SUMMARY:【「夜明け前」\nフィッシュマンズcover day】BROADC
+ AST [MUSICK INFLUENCER] 
+DESCRIPTION:TICKET: 投げ銭 1200 yen\n\nぐうたらマジック／yaaf
+ us／どぜうごっこ（リモート出演）\n\nhttps://www.youtube.co
+ m/user/xxxpepperland1974
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-07-03-2050/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E966C031-2920-45DB-8988-1B54355BB4E4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140208T180000
+DTEND;TZID=Asia/Tokyo:20140208T183000
+SUMMARY:【MOJO BEAT vol.15 10th anniversary!!】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nNYLON(大阪)／THE F
+ LAMINGO CLUB(大阪)／THE SIXBULLITS(京都)／THE VINTAGE(広島)／AGG
+ S／YerBums／carburettors\n\n1960年代の音楽を基調としつつも
+ 、ジャンルを問わず素晴らしいバンドを岡山に！をコ
+ ンセプトとしてやってきたモジョビートですが、今年
+ で１０年目を迎えました！今回も１０周年に相応しい
+ ゲストバンドが岡山の夜を彩ります！色めき立つ全て
+ のキッズ、そしてボーイズ&ガールズに捧げます！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-02-08-1800/
+END:VEVENT
+END:VCALENDAR

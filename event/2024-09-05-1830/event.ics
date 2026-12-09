@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8BFA7B48-E1CE-48F0-AB04-CE7B678644EC@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240905T183000
+DTEND;TZID=Asia/Tokyo:20240905T190000
+SUMMARY:【山内桂コントラバスサックス中国ツアー】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\n山内桂／Electric banana moon
+ ／RroseSelavy/Celine／木村匡孝／FEVER\n\n1981年にデレク・ベ
+ イリー 、ミルフォード・グレイヴス、田中泯が共演し
+ た『MMDシンクロニシティ・コンサート』は、日本初の
+ 「即興」音楽と身体気象研の舞踏が融合した記念碑的
+ なイベントでした。その歴史的なイベントに関わったP
+ EPPERLANDが、2016年に大分県立美術館でプロデュースした
+ 『OPAM×能勢伊勢雄 シアター・イン・ミュージアム』展
+ で、インプロヴァイザー山内桂氏を招聘。そして今回
+ 、PEPPERLANDの音響ステージで彼の真髄を体験できるチャ
+ ンスです。\nさらに、岡山が誇る長いキャリアを持つEl
+ ectric banana moon(能勢慶子・村岡充・近藤良)、RroseSelavy/Ce
+ line(犬養佳子・田中恵一)、 木村匡孝(possession、liminal)
+ 、FEVER(草加諭志)、そして山内桂とのフリージャム・セ
+ ッションも予定されています。必聴のイベントです!!!!
+ \nPEPPERLANDでのイベントを聞き逃された方は翌日、実験
+ 音楽納屋（岡山市東区沼1457）にてバイオリンのクロミ
+ ツ氏との共演もあります。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-09-05-1830/
+END:VEVENT
+END:VCALENDAR

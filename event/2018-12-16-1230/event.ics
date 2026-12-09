@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E8D97875-4C76-4B2F-AA6D-A110F59A375D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181216T123000
+DTEND;TZID=Asia/Tokyo:20181216T130000
+SUMMARY:【やまがみpresents! "ripples"】
+DESCRIPTION:TICKET: 1500／2000(DRINK代別)\n\nzoo／kinderwalls(高松)
+ ／蜂とみずうみ／Gremlin(徳島)／bootleg verrolls(愛媛)／alli
+ gator 13 foot\n\n僕の3本目となる個人企画イベントです。
+ 四国から今かなり脂の乗っている3バンドを呼びました
+ 。香川からkinderwalls、愛媛からbootleg verrolls、徳島から
+ はGremlin。そして岡山勢は、zoo、蜂とみずうみ。心に突
+ き刺さる良い歌を歌い、良いライブをする方たちです
+ 。最後に、僕がドラムを務めるalligator 13 foot。このイ
+ ベントの音楽ジャンル、歌モノのギターロックが好き
+ な方はもちろん、オルタナ〜エモリバイバルが好きな
+ 方にもぶっ刺さるイベントだと思います。eastern youth、
+ syrup16g、bloodthirsty butchers、malegoat、Algernon Cadwallader等の
+ 色が濃く出ております。本当に本当に、岡山の方に観
+ ていただきたいバンドばかり。日曜日のお昼から始ま
+ り、夕方には終わりますので、良い週末を過ごしたい
+ 方は是非お越しください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-12-16-1230/
+END:VEVENT
+END:VCALENDAR

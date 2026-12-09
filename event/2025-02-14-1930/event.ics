@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0mh1pi8kgr0fc46na8d81ljrn0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250214T193000
+DTEND;TZID=Asia/Tokyo:20250214T200000
+SUMMARY:【Mawzy JAPAN TOUR 2025】
+DESCRIPTION:TICKET: 1400(DRINK代別)\n\nMawzy (from Canada)\n\nウエゾ
+ ノケイスケ\n\nMIND’s CRUISER\n\n大塚洋子\n\nand more\n\nMAWZY
+ は、カナダ・トロントを拠点とするシンガーソングラ
+ イター、プロデューサー、マルチインストゥルメンタ
+ リストのマシュー・クック（Matthew Cooke）による音楽プ
+ ロジェクトです。彼はニューファンドランド州セント
+ ジョンズ出身で、地元でバンド活動を行った後、2012年
+ にトロントへ移住しました。トロントでは、Fast Romantic
+ s、Jerry Leger、Lenny Bullなどのアーティストのサイドマン
+ として活動し、音楽シーンでの経験を積みました。\n20
+ 18年、MAWZY名義でデビューEP『Escapism』をリリースし、
+ ソロアーティストとしてのキャリアをスタートさせま
+ した。その後、2024年4月10日にデビューアルバム『Long V
+ iew』を発表し、このアルバムは彼のフォーク色の強い
+ ニューファンドランド時代からの脱却を示す作品とな
+ っています。\nJesse Northey Japan Tourにてキーボードとし
+ て来日経験あり。クリックして詳細を表示
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-02-14-1930/
+END:VEVENT
+END:VCALENDAR

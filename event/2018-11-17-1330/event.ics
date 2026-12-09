@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:239BCEF9-520E-42FD-900C-9B61BB36010B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181117T133001
+DTEND;TZID=Asia/Tokyo:20181117T140001
+SUMMARY:【OSAMU YOKOYAMA MEMORIAL PARTY　Vol.5】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nマビキ団withNAOMI／ロバQ
+ ／冷凍人間／向こう岸／ふーふーくう(山口)／トキコ
+ ウジバンド／田中恵一／神闘歌／NothingFaceFromColombia／OL
+ D FLAG／大倉真輔／タナカマサヒロ／コンセプト(香川)
+ ／VANCO-HENDERSONS／MolmoPlug／MACCOY／ナミダイシハラ組\n\n
+ 岡山を中心によこさんという超絶バンドマンがいた。
+ ギター、ウクレレのみならずドラムもベースもこなし
+ 、数々のバンドマンを楽器と人柄で魅了したよこさん
+ が亡くなってから5年が経ちました。バンド屋、モスキ
+ ートンズ、河原龍峰楽団、モストン、マビキ団、TESTPAT
+ ERN PROJECTION、モスバンド等々 で圧倒的なパフォーマン
+ スを披露し、その音を浴びることも出来ない。だがよ
+ こさんが残した音と、感銘を受けたバンドマンが一同
+ に集まり音を出す。横さんのことを知らないバンドマ
+ ンやお客さんも参加し、横さんの存在を間接的に知り
+ 広がっていく。年月が経つにつれ、色々思うことはあ
+ りますがこの日はしんみりしつつ騒ごうぜ!よこさーん
+ ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-11-17-1330/
+END:VEVENT
+END:VCALENDAR

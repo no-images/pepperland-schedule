@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8797AAE7-4BAB-4161-B4D8-B108EDE4E5E2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140124T183000
+DTEND;TZID=Asia/Tokyo:20140124T190000
+SUMMARY:【「ピアノと私」vol.2】
+DESCRIPTION:TICKET: ¥1500-／¥1700（＋1Drink¥500-）\n\nAYANO／日
+ 高舞／ふかまちこん／村岡ゆか／ぽたぽた焼きーず／o
+ .a能勢慶子\n\n東京で活動中のふかまちこんさんのアル
+ バムが遂に完成！小さな事も大きな事も一つ一つ誠実
+ に紡がれた歌とピアノ、ライブを見る度その力強さに
+ 目を覚まされる様な衝撃を受けます！これが本当の歌
+ だと感じる歌です。レコ発ではCDに参加されているベ
+ ース、村岡ゆかさんとの共演。ゆかさんのソロ、ベー
+ ス弾き語りも一瞬も目が離せなくなる様なライブ！生
+ 温さとは真逆の格好いいライブに呼吸を忘れそうにな
+ ります。ぽたぽた焼き～ずもバンドから2人編成になっ
+ て初の音源！女子2人で作り上げている楽しくてルール
+ 何て無いライブは見たら好きになっちゃいます。ピア
+ ノ弾き語りの私、日高舞も4年振りの音源でAAAレコ発と
+ なりました。「ピアノと私」ということで、ピアノ弾
+ き語りの素敵な方々集まっております！優しいだけじ
+ ゃない！色んな女性の姿が見られるライブ、是非お越
+ し下さい。(日高舞)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-01-24-1830/
+END:VEVENT
+END:VCALENDAR

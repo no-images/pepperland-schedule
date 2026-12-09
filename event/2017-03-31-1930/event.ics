@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AF73BC75-16A2-48A5-95A4-07AEF9266F8B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170331T193001
+DTEND;TZID=Asia/Tokyo:20170331T200001
+SUMMARY:【NOUP PARADE】
+DESCRIPTION:TICKET: 1800／2300（＋1Drink¥500-）\n\nMIKI YUI／STEFAN
+  SCHNEIDER／THE NOUP／imagenos／HAKANA／jugz\n\n■STEFAN SCHNEIDER
+ 　ステファン・シュナイダー\n\n独ポスト・ロック/エ
+ レクトロニカ・グループ「KREIDLER：クライトラー」「TO
+  ROCOCO ROT：トゥ・ロココ・ロット」の設立メンバーと
+ して90年代初頭から活動。1999年より「MAPSTATION：マップ
+ ステーション」名義でソロ・アルバムを制作。平行し
+ て、独エレクトロニクス/アンビエントの大御所ハンス
+ ・ヨアヒム・レデリウス（クラスター）、マヘル・シ
+ ャラル・ハシュ・バズとの共作で知られるスコットラ
+ ンドの才人ビル・ウェルズ、クーヘン\na.k.a.メリエル
+ ・バーハム（ペイル・セインツ、ラッシュ）、スヴェ
+ ン・カチレックとのデュオ・アルバムを発表。ジョン
+ ・マッケンタイア（トータス）、セイント・エチエン
+ ヌ、ハウシュカ、アート・リンゼイ、バーバラ・モル
+ ゲンシュテルンとの共演作もある。今回の来日公演が
+ ステファン・シュナイダー個人名義での初パフォーマ
+ ンスとなる。\n\nhttp://www.discogs.com/artist/110704-Stefan-Schneid
+ er\n\nhttp://www.discogs.com/artist/32883-Mapstation\n\n■MIKI YUI\n\n19
+ 95年に渡独、ケルン・メディア・アート・アカデミー
+ でアンソニー・ムーア（スラップ・ハッピー）に学ぶ
+ 。1998年より「スモール・サウンズ」をコンセプトに英
+ 欧、韓国、香港、日本でインスタレーション及びコン
+ サートを行う。サウンド・アートの故ロルフ・ユリウ
+ スとのコラボレーション作を伊e/staticからリリース。
+ 故クラウス・ディンガー（ノイ！）とは、公私に渡る
+ パートナーとして、Japandorf、La-Düsseldorf.deのアルバム
+ 制作に関わり、共同プロデュース作「Magina」を2010年に
+ Hörenからリリース。2011年の帰国公演では鈴木昭男との
+ 共演「Zwei：ふたり」を行う。2015年に5枚目のアルバム
+ 「Oscilla」を発表。現在、ドイチュランドラジオの依頼
+ で作家/映画/舞台監督のヴェルナー・フリッチと共に
+ 山頭火の俳句を 元にしたラジオ作品「Mein Herz ist leer」
+ を製作中。\n\nhttp://www.mikiyui.com
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-03-31-1930/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:sf161874t3508157kpbd18o5jo@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190113T183000
+DTEND;TZID=Asia/Tokyo:20190113T190000
+SUMMARY:【『フキダシくりだし』presents\nDMBQ "KEEENLY" Vinyl 2
+ LP Release Anniversary Tour 2019】
+DESCRIPTION:TICKET: 2000／2300(DRINK代600円別)\n\nDMBQ／jailbird Y
+ ／The Po-Boys／村岡ゆか (eastern youth，ex-手水)／ケッチ\n\n
+ 新たな地平を目指す日本オルタナティブ屈指の雄・DMBQ
+ 。今年13年ぶりに放った新作『KEEENLY』がアメリカの名
+ 門〈DRAG CITY〉内にTy Segallにより設立されたアナログ専
+ 門レーベル〈GOD?〉から2LP化されて発売されたことを記
+ 念し、ペパーランドに登場です！1989年結成からのオリ
+ ジナルメンバーであり、BOREDOMSにも参加する増子慎二
+ 、巨人ゆえにデカイや手の内嫁蔵でお馴染みの異能の
+ ドラマー・和田晋侍、元Water\nFaiで増子とはMoanでも活
+ 動を共にするベーシスト・Makiからなる現在のDMBQ。「
+ シンプルで、太く、大きく、ハードに。溢れるほどの
+ 生命力を漲らせ、人生の滑稽さも湛えつつ、非日常な
+ 禁断の領域を垣間見せる…。」増子本人がこの様に述
+ べる最新のDMBQを是非体験してください！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-01-13-1830/
+END:VEVENT
+END:VCALENDAR

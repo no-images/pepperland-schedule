@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:081948E5-BB44-46C1-8FA1-251DD44B76A5@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190318T190000
+DTEND;TZID=Asia/Tokyo:20190318T193000
+SUMMARY:【よりみち】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nメメタァ(東京)／加治昇
+ 一郎／Ostro／ハヤシポリタン／チアンナコルズ\n\n東京
+ 発4ピースバンド、メメタァ！昨年7月に新ドラマーサ
+ ンライズ太陽(ex.THE 抱きしめるズ)を迎え、初のリリー
+ スとなった「間違い探シンドローム」を引っさげPEPPERL
+ ANDにやってきます！ストレートな歌に背中を押され、P
+ OPでキャッチーなメロディに心と体が踊るキラーチュ
+ ーン揃いのメメタァ。楽しみにしています！あ、とこ
+ ろで、「メメタァ」って独特なネーミングのバンド名
+ ですけど、ジョジョのカエルのアレを思い出すんです
+ けど、バンド名の由来はやっぱりあの「メメタァ」な
+ のでしょうか？ 地元アーティストも別角度でポップな
+ 個性派ぞろい気になって18日が待ちきれない！！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-03-18-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BB6F6287-226F-47F1-9D0E-6A10FB573397@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131228T170000
+DTEND;TZID=Asia/Tokyo:20131228T173000
+SUMMARY:【2013 - 2014 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥300-）\n\n津軽崩壊　／少
+ 年初期衝動／妹尾 和成／エンドウユウキ／Blast Coven／
+ ぼんこ／センチメンタルクッキー／Understand Boy／Sound ed
+ gE／KK manga／studio m & g　／B玉／THE NOUP／大島武士／THE HI
+ PPOPOTAMUS／FIRST OF ALL／虚弱ラリアット／HELL BRAIN／short*sh
+ ort／グルパリ／しーちきんず／日高舞／FOUR LEAF CLOVER／
+ MACCOY／VAVA\n\nFOOD：デザートタイムクラシキ（18:30〜）\,
+ COTAN\,聖紅食堂\n（タイムテーブルは専用ページをご確
+ 認ください　http://www.pepperland.net/2013final.html）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-12-28-1700/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:halou9f3dhc334mhv1a9b9jhfk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200229T173000
+DTEND;TZID=Asia/Tokyo:20200229T180000
+SUMMARY:公演延期【アルカラ”NEW NEW NEW”レコ発全国ツア
+ ー「NOW NOW NOW」】
+DESCRIPTION:TICKET: 4200 / 4700(DRINK代別600)\n\n(公演中止) アル
+ カラ\n\n問い合わせ：キャンディープロモーション\n\n
+ 平素よりアルカラを応援していただき、誠にありがと
+ うございます。\n\n2020年2月29日（土）岡山 PEPPERLAND\n\n20
+ 20年3月01日（日）広島 SECOND CRUTCH\n\n2020年3月08日（日）
+ 長野 松本 Sound Hall a.C\n\n2020年3月14日（土）新潟 CLUB RIVE
+ RST\n\n2020年3月15日（日）石川 金沢 vanvan V4\n\nに予定し
+ ております『ア・ル・カ・ラ 10枚目"NEW NEW NEW"レコ発全
+ 国ツアー「NOW NOW NOW」』につきまして、\nこの度の新型
+ コロナウイルスの感染拡大の状況を踏まえ、開催を延
+ 期とさせていただく事となりました。\n\n苦渋の選択で
+ ございましたが、検討の結果、未だ収束時期の見通し
+ が立たない状況下においての公演の実施は難しいと判
+ 断させていただきました。\n\n楽しみに待っていて下さ
+ った来場者の皆様へこのようなご報告となってしまい
+ 誠に申し訳ございませんが、何卒ご理解の程宜しくお
+ 願い致します。\n\n尚、当公演は振替公演、及び、希望
+ 者への払い戻しを実施させていただきます。\n詳細に
+ 関しましては近日中にご案内させていただきます。\n\n
+ またその他の公演に関してましては、引き続き政府や
+ 関係諸機関等の発表を注視しながら、開催について検
+ 討し、追ってご案内させていただきます。\n\n引き続き
+ 、皆様のご理解とご協力の程宜しくお願い致します。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-02-29-1730/
+END:VEVENT
+END:VCALENDAR

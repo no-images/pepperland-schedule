@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4B0C4602-381E-4C7A-9474-FFAB9E199179@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141012T180000
+DTEND;TZID=Asia/Tokyo:20141012T183000
+SUMMARY:【COUNTER CULTURE】
+DESCRIPTION:TICKET: ¥1800-／¥2300-（＋1Drink¥500-）\n\n夕焼け
+ の丘(東京)／THE SPROUTS(東京)／STEP LIGHTLY(福岡)／STICKY BEAN
+ S(高松)／VANCO HENDERSONS／DANCE MY DUNCE／かちどきララバイ
+ ズ／FCFS!\n\n企画名である「COUNTER CULTURE」は、既成社会
+ の価値観を打ち壊すような若者文化を指します。それ
+ が伝わるような、一緒に壊していけるような企画にし
+ ていきたいと思っています。「夕焼けの丘」テンショ
+ ン高い楽曲とハイトーンボーカルと相まって最高！！
+ コーラスで右手が上がること間違いなし！！この度、2
+ 0周年アニバーサリーとして東京から岡山へと初上陸！
+ ！「THE SPROUTS」元PITTYの新井氏も所属する只今、東京を
+ 拠点に活動中ショートカットなHARDCOREPUNKの楽曲の中に
+ 、ROCKやPOPのセンスが光り輝くスリーピースバンド！！
+ 久々の岡山ライブ！！「Step Lightly」九州は博多の四人
+ 組スラッシュハードコアバンドthrash on life recordsよりリ
+ リースされた初7epのレコ発岡山編！レゲエ、ダブをも
+ 取り込んだ懐の広い痺れる楽曲は、ライブでモッシュ
+ ピットが起こること間違いなし！！「STICKYBEANS」最近
+ にリリースされた新作は、11曲8分という短さだが、練
+ りに練られた完成度の高い仕上がり！この日は高松か
+ ら岡山へ、どんなものを見せてくれるのでしょうか？
+ ローカルサイドもばっちりカッコイイ方々に揃って頂
+ きました皆様！この面子でのライブは、この先あるか
+ 分からない位のものです！是非お越しなって沢山のも
+ のを焼きつけてお帰りください宜しくお願いします！
+ （FCFS!）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-10-12-1800/
+END:VEVENT
+END:VCALENDAR

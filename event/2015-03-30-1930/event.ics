@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D1E62725-DC8C-4286-936E-9EF1D7CC56D4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150330T193000
+DTEND;TZID=Asia/Tokyo:20150330T200000
+SUMMARY:【SOUND HOLI】
+DESCRIPTION:TICKET: ¥2000-（＋1Drink¥500-）\n\nTHE TERRORSAURS(UK)
+ ／32×38／Deserve to die／THE RATCHETS／LORETTAand\n\nロカビリー
+ 、R&R界隈で有名な”WILD RECORD”からリリースした英国
+ の恐竜たち？！THE TERRORSAURS が日本ツアーを行いペパー
+ ランドにやってきます！サーフロックやロカビリーを
+ 基調とした60's感を漂わせるインストゥルメントチュー
+ ンばかり！見た目は、恐竜！と恐ろしさもありますが
+ ダンスナンバーで、思わず体がスウィンギンしてしま
+ います！岡山からももちろんTHE TERRORSAURSに負けないく
+ らいのR&Rぶりをかましてくれる、THE LORETTAや、津山サ
+ イコビリー代表32×38などなど月曜日からとても濃いで
+ す！日本で観れるのは、6〜7年ぶり。そして岡山ペパ
+ ーランドでは、初登場なのでとても貴重な一夜ですよ
+ 〜！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-03-30-1930/
+END:VEVENT
+END:VCALENDAR

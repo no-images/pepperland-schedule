@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:qs2qtc3tlumqlq4cstcleifqpk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240929T100000
+DTEND;TZID=Asia/Tokyo:20240929T103000
+SUMMARY:【BrandNewRock’n‘RollShow   ペパーランド50anniversary 
+ 鶴60anniversary】
+DESCRIPTION:TICKET: 3900円【drink別途必要】 学割1400円【drink
+ 別途必要】【学生証提示】 20歳～30歳割引2000円【drink
+ 別途必要】【免許証等提示】 【注 e+で購入した方は割
+ 引対象外になります】 当日4300円【drink別途必要】\n\nKI
+ NGBROTHERS／\nシュレディンガーの嘘【鹿児島】／\nエチ
+ ュバリア【大阪】／\n\n鶴&TheBoogieMeister ／\n\nThe one hundre
+ d fifty-six ／\n\nスタールーズ／\nローレライズ／\nDUNGUN
+ ／\nいさお&アホン$ズ／\nAGGS／\nThe lost Numbers【福山】
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-09-29-1000/
+END:VEVENT
+END:VCALENDAR

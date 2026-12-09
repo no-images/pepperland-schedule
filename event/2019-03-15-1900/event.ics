@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BCC92CB6-46A0-40CA-B13C-42F2A61FF7E5@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190315T190000
+DTEND;TZID=Asia/Tokyo:20190315T193000
+SUMMARY:【GIGANOISE岡山】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nドラ☆美保／マキノユ
+ キ／能勢遊神／plugman／彼岸／dios del mal／BELCH\n\nドラび
+ でおこと一楽氏が主催するGIGAシリーズのGIGA NOISEがや
+ ってきます！！今回のギガノイズは岡山、大阪、高松
+ の3箇所連日で行われます。今回は最早ペパーランドで
+ はおなじみといっても過言ではないドラ☆美保が出演
+ ！若林美保氏のエアリアルシルクの技と鍛え上げられ
+ た体にDoravideo一楽義光氏の超高速変幻自在レーザーが
+ 織りなす空間は唯一無二！！そしてモジュラー界隈で
+ は希少なモジュラー女子であるマキノユキさんが初登
+ 場！Powwowという音楽チャンネルに出演以降、活動が活
+ 発になっているように思います。バキバキのサウンド
+ をモジュラーで出している姿は男顔負け！地元岡山の
+ バンドもノイズのみならず様々な音が鳴り止まぬ一夜
+ です！音の嵐に飲み込まれろ！考えるな！感じるんだ
+ ！純粋な音とはそういうものだ！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-03-15-1900/
+END:VEVENT
+END:VCALENDAR

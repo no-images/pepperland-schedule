@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4E715547-76CD-445D-A175-591D3FACE3CE@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180930T183000
+DTEND;TZID=Asia/Tokyo:20180930T190000
+SUMMARY:【LET IT BE!】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\nFive Pound Pocket Universe(Swi
+ tzerland)／ロバQ／エイムトランジスタ／dios del mal／andmor
+ e\n\nFive Pound Pocket Universe（5PPU）は2016年に結成されたス
+ イスのジャズコアプロジェクト。作曲とドラム担当の
+ ミヒェル・バレンゴ（Michel Barengo）とテナーサックス
+ 、サンプル、エフェクト担当のアンディ・ビシック（A
+ ndi Bissig）そしてギター、プリペアードギター、エフェ
+ クト担当のバレンタン・バウムガートナー（Valentin Baum
+ gartner）の三名をメンバーとする。\n\nゲストミュージ
+ シャンも度々参加する彼らのパフォーマンスは、既存
+ のシークエンスをベースに、インプロビゼーションを
+ 織り交ぜ、テレビチャンネルをザッピングしているよ
+ うでありながら、楽曲から漂う緊張感により統一感を
+ 感じさせる。ジャズ、グラインドコア、メタル、ゲー
+ ム音楽等の要素を取り入 れた楽曲を展開する。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-09-30-1830/
+END:VEVENT
+END:VCALENDAR

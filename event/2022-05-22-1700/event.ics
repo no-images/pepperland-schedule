@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ec4oi9hn6rfk21iglj8ksnbanc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220522T170000
+DTEND;TZID=Asia/Tokyo:20220522T173000
+SUMMARY:【UNIMAGINABLE pre.\n『 SHANGRILA 』\n-Hue's 1st full album "H
+ z-adopt" release tour-】
+DESCRIPTION:TICKET: 2500/3000(DRINK代別)学生証提示で¥500OFF 入
+ 場問診票\n\nact : Hue's／Transit My Youth／Maelstrom／Super Back
+ ／MELTME／hanada／ミトン(O.A.)\n\nshop : TWENTIES MUSIC SHOP(CD/GOO
+ DS販売)\n\n入場など、ライブハウスでのお客様の流れ\n\
+ n入場するまでに時間がかかりますので予め読んでいた
+ だけるとスムーズになりますのでご協力ください。\n\n
+ http://www.pepperland.net/COVID.html\n上記URLのコロナウイルス
+ 対策を実施しております。\n来場されるお客様、出演
+ 者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-05-22-1700/
+END:VEVENT
+END:VCALENDAR

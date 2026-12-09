@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BE6AFCB4-A254-4AE4-948F-124DDA586CFC@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150502T190000
+DTEND;TZID=Asia/Tokyo:20150502T193000
+SUMMARY:【宇宙旅行／holeman企画・賢いユリシリーズレコ
+ 発】
+DESCRIPTION:TICKET: ¥1800-（＋1Drink¥500-） 学割−¥300\n\n賢い
+ ユリシリーズ(京都)／BLOND new HALF(神戸)／jugz／holeman／th
+ e nothing face from colombia／and more\n\n京都からの賢いユリシ
+ ーズは先日アルバムが完成しましてそのレコ発でもあ
+ ります。優しく耳に残るメロディ、時には激情的な轟
+ 音でサイケデリックな世界を聴かせてくれます。”括
+ 弧に収まる言葉を知る前に腰を下ろすな”のような知
+ 的で力強いものや、”僕は君のことを唄いたいが 僕は
+ 君という人を知らない”のような誰もが体験する情景
+ や心情をシンプルで印象的に表現した歌詞が素晴らし
+ く、ジャケを担当されている犬おわりさんの絵も含め
+ て是非アルバムを手にとってほしいです。神戸からのB
+ LONDnewHALFはニューウェイブの鈍く纏わりつくような重
+ さと、観ている側が置いてかれるようなスピードが同
+ 居した音、ジョニーさんのテンションの高い挙動にVo
+ がとても刺激的です。岡山勢は、あまり見る事のない
+ 古かったりチープな玩具のような機材でポップでロッ
+ クで何処と無く変でノイズでと掴み所がなくそれでい
+ てすぐにそれとわかる世界を有するjugz。喋る方が伝え
+ たいことが伝わると豪語するジロウさんとMUSH☆星川さ
+ んによるピコピコ腹筋崩壊ユニット nothing face from colomb
+ ia。小説のページをバラバラにしてループさせたよう
+ な音に揺られる岡山のアンダーグランドの一角 遠藤祐
+ 紀さんです。おもしろい方々しか呼んでないのでたく
+ さん遊びに来てほしいです。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-05-02-1900/
+END:VEVENT
+END:VCALENDAR

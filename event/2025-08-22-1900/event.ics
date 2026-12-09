@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:80l108jg8m5sn0ld2m1m1k3r94@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250822T190000
+DTEND;TZID=Asia/Tokyo:20250822T193000
+SUMMARY:【サエキけんぞう\n｢ムーンラダーズを歌う夜」
+ \nwith 架空楽団】
+DESCRIPTION:TICKET: 3500/4000(DRINK代別)\n\n出演：\nサエキけん
+ ぞう／\n架空楽団（\n山田雅義vo\,video/石原真b/黒瀬尚彦
+ ｇ/矢島俊輔サンプラー/シバvo/赤田晃一sax/岩本象一dr
+ ）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-08-22-1900/
+END:VEVENT
+END:VCALENDAR

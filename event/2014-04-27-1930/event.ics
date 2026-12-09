@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:23F9E46D-74C0-4116-8428-300002B77310@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140427T193000
+DTEND;TZID=Asia/Tokyo:20140427T200000
+SUMMARY:【汽車公サイファー&倉敷サイファー】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n-出演-\n\n[汽車
+ 公サイファー SIDE]\n\n・VAVA (グループ)\n\n・TACT (MC)\n\n・
+ M.S.K (MC)\n\n・TERU (MC)\n\n他にビートボクサーなどが仮予
+ 定しています。\n\n[倉敷サイファー SIDE]\n\n・EARTH 決定(
+ レゲエDeeJay)\n\n・DAICHI (MC)\n\n・RYUSUKE (MC)\n\n・HIBIKI (MC)\n
+ \n他に仮予定有り\n\n「汽車公サイファー&倉敷サイファ
+ ー」\n\n岡山/汽車公園と、倉敷/駅周辺にて週一でラッ
+ パー達が集まって互いの力量を披露する路上ライブが2
+ チームまとめてライブハウスにて体験できます！\n\n・
+ 一組LIVE時間10～20分\n\n・お客さんも出演者も一人1500円
+ +ドリンク代500円\n\n・LIVE後、オープンマイク&ペパー内
+ でサイファーあり
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-04-27-1930/
+END:VEVENT
+END:VCALENDAR

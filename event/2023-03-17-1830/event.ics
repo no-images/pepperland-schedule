@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5l8rhqpubpg3946oevj2nbr6ho@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230317T183000
+DTEND;TZID=Asia/Tokyo:20230317T190000
+SUMMARY:【Ex-VISION スキッツォイドマンTour】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nスキッツォイドマン(地
+ 獄)／AGGS／オッス！オラ和人！／泥沼／ミトン\n\nhttp://
+ www.pepperland.net/COVID.html\n上記URLのコロナウイルス対策を
+ 実施しております。\n来場されるお客様、出演者の皆
+ 様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-03-17-1830/
+END:VEVENT
+END:VCALENDAR

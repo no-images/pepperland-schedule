@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CD089896-5591-476C-90A8-4090F7F99768@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230305T153000
+DTEND;TZID=Asia/Tokyo:20230305T160000
+SUMMARY:【ウクライナ支援チャリティーイベント「OVERCOME
+  SADNESS」】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nOvercome Sadness／yoromeki／Fi
+ cus Lot／マッシュ星川／トキコウジバンド\n\nhttp://www.pep
+ perland.net/COVID.html\n上記URLのコロナウイルス対策を実施
+ しております。\n来場されるお客様、出演者の皆様は
+ 予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-03-05-1530/
+END:VEVENT
+END:VCALENDAR

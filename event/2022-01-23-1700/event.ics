@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5jbp29tfu0s6pc25l2a0i498u0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220123T170000
+DTEND;TZID=Asia/Tokyo:20220123T173000
+SUMMARY:【LET IT BE + HATORISA】
+DESCRIPTION:TICKET: 1500(DRINK代別) 入場問診票\n\nスタールー
+ ズ／陸蟲／トキコウジバンド／モジュララ／strike three!
+ ／能勢慶子／possession\n\n入場など、ライブハウスでの
+ お客様の流れ\n\n入場するまでに時間がかかりますので
+ 予め読んでいただけるとスムーズになりますのでご協
+ 力ください。\n\nhttp://www.pepperland.net/COVID.html\n上記URLの
+ コロナウイルス対策を実施しております。\n来場され
+ るお客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-01-23-1700/
+END:VEVENT
+END:VCALENDAR

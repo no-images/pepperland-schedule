@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E88DEC0D-9ED2-4BF8-8250-5273101C63E1@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150703T183000
+DTEND;TZID=Asia/Tokyo:20150703T190000
+SUMMARY:【Rise from HELL Tour ～ジョーカーアイウォンチュー
+ ～】
+DESCRIPTION:TICKET: ¥3500/¥4000-（＋1Drink¥500-） Lコード:67551
+ ／Pコード:258-451／e+\n\nMO'SOME TONEBENDER\n\nFUJI ROCK、ROCK IN J
+ APANなどの大型フェスに参加しているMO'SOME TONEBENDERが来
+ 岡！ガレージパンク、ロックンロールのみならずダン
+ スチューンで踊れるサウンドもあり！アメリカツアー
+ を行い、日本では経験できない刺激を多大に受けもは
+ や日本の枠には収まりきらないライブを見せてくれま
+ す。そのMO'SOME TONEBENDERがなんと4人編成となりやってき
+ ます！中国地方でのライブは岡山ペパーランドのみ！
+ 熱いライブになること間違いなし！この機会を逃さぬ
+ ようこぞってお越し下さい！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-07-03-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A1377473-DD79-421D-841B-04B61BA56B12@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140504T163000
+DTEND;TZID=Asia/Tokyo:20140504T170000
+SUMMARY:【LET IT BE】<font color="#ff0000">★出演者募集中!!</fon
+ t>
+DESCRIPTION:TICKET: ¥1500（＋1Drink¥500-）\n\n冷凍人間／OGI／f
+ lowcloud／Ｈisa／DanceMyDunce／NothingFaceＦromColombia／BLK／and 
+ more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-05-04-1630/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:v9qovindt1tqhf0qcsptik351c@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260630T183000
+DTEND;TZID=Asia/Tokyo:20260630T190000
+SUMMARY:【世界の港町〜Tim Dahl\nJapan Tour 2026〜】
+DESCRIPTION:TICKET: ¥2500/¥3000 学生割¥1000引(DRINK代別)\n\nTim 
+ Dahl from NY\n(Lydia Lunch\, Child Abuse\, Yusef Lateef)\n\n河端一(Aci
+ d Mothers Temple)\n\n砂十島NANI(BOGULTA\, Acid Mothers Temple)／\n5cm
+  ASSHOLES\nfrom 香川／\n增間／\n胡蝶の夢／\nMANISDRON／\nDJ K
+ odai／\nMIND's CRUISER
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-06-30-1830/
+END:VEVENT
+END:VCALENDAR

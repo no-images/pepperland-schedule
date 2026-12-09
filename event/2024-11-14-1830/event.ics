@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:dgvo36denor3be9nt55uh3v21k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241114T183000
+DTEND;TZID=Asia/Tokyo:20241114T190000
+SUMMARY:【LET IT BE!! - Laryssa Birdseye Japan Tour】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nLaryssa Birdseye(ﾎﾟｰﾄﾗ
+ ﾝﾄﾞ)／\nTheeﾉﾘﾉﾘｻｰﾌｧｰ's／\n池／\npossession
+ ／\nChill  Actor／\n八塔理沙／NANA
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-11-14-1830/
+END:VEVENT
+END:VCALENDAR

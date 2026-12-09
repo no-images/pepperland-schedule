@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0gsse0vjh2hcj17ltdansug3hs@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260410T190000
+DTEND;TZID=Asia/Tokyo:20260410T193000
+SUMMARY:【KHACT BOMB CHOSS presents!  HIPHOP放課後学習】
+DESCRIPTION:TICKET: DRINK代のみ\n\nHIPHOP放課後学習\n\n今回の
+ 放課後学習のテーマは「1996年の出来事」です。\n2Pacの
+ 死、Death RowとBADBOY、さんピンCAMPなどに触れます。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-04-10-1900/
+END:VEVENT
+END:VCALENDAR

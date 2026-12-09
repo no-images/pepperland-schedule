@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8AC340DF-3EA6-474C-B283-BEAB264A7ABF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131110T133000
+DTEND;TZID=Asia/Tokyo:20131110T140000
+SUMMARY:【THE GLEAMSワンマン『Lyrick Junkey』】
+DESCRIPTION:TICKET: ¥1000-／¥1500-（＋1Drink¥500-）※小学生¥5
+ 00+1Drink。幼児Drinkのみ。\n\nTHE GLEAMS\n\n結成から、一年
+ 足らずで、夢の大舞台へ‼︎無茶振りから始まった（
+ 笑）このワンマンやけど、無茶するのがTHE GLEAMS‼︎っ
+ てことで、当日も、とことんまでやり尽くします。メ
+ ンバーそれぞれ、別バンド含め、10数年音楽をやって
+ きた集大成として、今まで以上に、最高に明るく楽し
+ いROCK SHOWをお届けするので、ぜひ、みんな遊びに来て
+ ください‼︎絶対損はさせへんで〜。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-11-10-1330/
+END:VEVENT
+END:VCALENDAR

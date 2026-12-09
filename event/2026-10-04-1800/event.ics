@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:eblvoujdjkeq9m8vdp98eg1sno@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20261004T180000
+DTEND;TZID=Asia/Tokyo:20261004T183000
+SUMMARY:【25 U SING \n"SMASH!! GLOOM!!!!!"\nRelease Tour 2026 】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\n25 U SING(大阪)\n\nDUNGUN\n\
+ nBADASSROAR\n\nThe 7inch’s\n\nandmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-10-04-1800/
+END:VEVENT
+END:VCALENDAR

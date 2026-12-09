@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:00010A6F-9DDB-4F00-B7A6-B149C6EB05F1@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180320T173000
+DTEND;TZID=Asia/Tokyo:20180320T180000
+SUMMARY:【なつみちゃんpresents!『音楽と、大人と、これ
+ からと』】
+DESCRIPTION:TICKET: 1500 (DRINK代別)\n\nTHE二つ隣りズ(松江)／
+ 山口穂乃香(兵庫)／室田夏海／エイムトランジスタ／bu
+ bblepumpkins／海月／\n\nこのたびPEPPER LANDさんで『音楽と
+ 、大人と、これからと、』という企画をさせていただ
+ くことになりました！！私が、3月末に20歳になるので
+ 、10代のうちに何かしたい！！&成人式で地元に帰って
+ なんだかみんな頑張ってるなぁと触発され、今回のこ
+ の企画を思い立ちました。出演者は、なんと、みんな
+ 同学年、つまり２０歳であるのでございます！出演者
+ 、お客さん！互いに何かを思うきっかけになればと思
+ います。弾き語り、バンド、スタイルは様々ですが、
+ 私たちの表現する『音楽』を見に来てほしいです！！
+ ぜひぜひぜひ〜〜〜！！！3月20日(火)お待ちしており
+ まーーす！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-03-20-1730/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:40A02905-5152-45F6-B939-76DD0DD3F889@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221120T173000
+DTEND;TZID=Asia/Tokyo:20221120T180000
+SUMMARY:【LIPHLICH ONEMAN TOUR 2022 「？？？」】
+DESCRIPTION:TICKET: 5000/5500(DRINK代別)\n\nLIPHLICH\n\n■一般発売
+ \n\n2022年9月17日(日) 12:00～　イープラス/ローソンチケ
+ ット/チケットぴあ\n\n■各受付URL(最速先行/二次先行/
+ 一般共通)\n\nイープラス受付URL：https://eplus.jp/liphlich/\n\
+ nローソンチケット受付URL：https://l-tike.com/liphlich/\n\nチ
+ ケットぴあ受付URL：https://w.pia.jp/t/liphlich-22/\n\n※1申し
+ 込みにつき4枚まで\n\n(主催/制作) 株式会社ロッキート
+ ーキー\n\n(協力/後援) 株式会社ライベント\n\n(チケット
+ お問い合わせ) 株式会社ライベント / info@livent-co.com\n\n(
+ 会場お問い合わせ) 岡山ペパーランド / 086-253-9758\n\nhttp
+ ://www.pepperland.net/COVID.html\n上記URLのコロナウイルス対策
+ を実施しております。\n来場されるお客様、出演者の
+ 皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-11-20-1730/
+END:VEVENT
+END:VCALENDAR

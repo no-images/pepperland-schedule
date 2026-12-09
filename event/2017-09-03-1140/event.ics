@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:25AFEDFA-D1E7-45FA-B7F8-804092D4ECB2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170903T114000
+DTEND;TZID=Asia/Tokyo:20170903T120000
+SUMMARY:【岡山アニカラ祭り】
+DESCRIPTION:TICKET: 1000(DRINK代別)\n\nステージ経験のある方
+ から、ステージで歌うのが初めての方までいろんな方
+ がアニソン、ゲームソング、特撮ソング、ボカロから\
+ n岡山でパフォーマンス。\n\nみんなで一緒にアニソン
+ 、ゲームソング、特撮ソング、ボカロを楽しもう！\n\n
+ 予約は以下のツイプラに参加表明、DMまたは各出演者
+ 様まで\n\nhttp://twipla.jp/events/263191
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-09-03-1140/
+END:VEVENT
+END:VCALENDAR

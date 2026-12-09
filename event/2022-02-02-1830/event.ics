@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:aa2del0k5nqf8r61oup9r03ha4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220202T183000
+DTEND;TZID=Asia/Tokyo:20220202T190000
+SUMMARY:【勃殺戒洞TheBossatsukaido\n中村達也x中尾憲太郎\n
+ ドラムとベースを\n死に物狂いで弾きまくる\n暗黒即狂
+ 闘奏会】
+DESCRIPTION:TICKET: 3500/4000(DRINK代別) 入場問診票\n\n勃殺戒
+ 洞TheBossatsukaido（中村達也x中尾憲太郎）\n\n1/26よりe+に
+ て販売開始\n\n入場など、ライブハウスでのお客様の流
+ れ\n入場するまでに時間がかかりますので予め読んで
+ いただけるとスムーズになりますのでご協力ください
+ 。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウイ
+ ルス対策を実施しております。\n来場されるお客様、
+ 出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-02-02-1830/
+END:VEVENT
+END:VCALENDAR

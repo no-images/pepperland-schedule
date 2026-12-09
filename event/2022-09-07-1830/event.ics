@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A95DE7E8-5B25-4A51-AE1D-4691875D60D4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220907T183000
+DTEND;TZID=Asia/Tokyo:20220907T190000
+SUMMARY:【POWER OF SONG】
+DESCRIPTION:TICKET: 1900/2400(DRINK代別) 入場問診票\n\n佐藤達
+ 夫(東京)／ファズモトヒロユキ／上園桂祐／八塔理沙
+ ／能勢慶子\n\n入場など、ライブハウスでのお客様の流
+ れ\n\n入場するまでに時間がかかりますので予め読んで
+ いただけるとスムーズになりますのでご協力ください
+ 。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウイ
+ ルス対策を実施しております。\n来場されるお客様、
+ 出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-09-07-1830/
+END:VEVENT
+END:VCALENDAR

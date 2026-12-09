@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4EEC139D-898E-43D4-B6FF-4C34699E76CE@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140202T170000
+DTEND;TZID=Asia/Tokyo:20140202T173000
+SUMMARY:【hoshioto presents「GRIKO”超想都市”リリースツア
+ ー」】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（+1Drink¥500-）\n\nGRIKO(大阪)
+ ／homme(島根)／レトロカラーコレクション(香川)／the Baa
+ music／穴あな／the ER!C／Rough Doors
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-02-02-1700/
+END:VEVENT
+END:VCALENDAR

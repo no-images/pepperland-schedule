@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6318F3D3-87AD-46AE-8741-8250B036789B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160328T200000
+DTEND;TZID=Asia/Tokyo:20160328T200000
+SUMMARY:【 BLUEMONDAY 】
+DESCRIPTION:TICKET: ¥1500-（2Drink付き)\n\n選曲 k1y0t0\,Shirabe Ino
+ ue\n\n普段はライブ主体のペパーランドをラウンジとし
+ て使用。岡山市内で活躍するDJやバンドマンがLoungeDJと
+ して時に曲解説をしてもらいながらDJとして参加しま
+ す！週末のド派手なイベントも良いですがGoodMusicとペ
+ パーランドの種類の増えた美味しいお酒達、そして楽
+ しい話に花を咲かせて新たな音楽の発見とブルーにな
+ らないハッピーな月曜日を送りに来てください♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-03-28-2000/
+END:VEVENT
+END:VCALENDAR

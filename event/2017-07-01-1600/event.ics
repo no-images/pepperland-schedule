@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8p85sli89slgd5k69hm7jts8a8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170701T160000
+DTEND;TZID=Asia/Tokyo:20170701T163000
+SUMMARY:【LOU NAKAMURA Group live】
+DESCRIPTION:TICKET: ¥2500-/学生¥1500-(+1Drink¥500-)\n\nLOU NAKAMURA 
+ Group(Vo./Gu.ルー中村\,Key.三浦すえた\,Ts.登 敬三\,Gu.Kohno Y
+ asuharu\,Ba.森扇背\,Dr.藤井茂樹)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-07-01-1600/
+END:VEVENT
+END:VCALENDAR

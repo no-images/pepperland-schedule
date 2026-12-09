@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C34445FE-473E-4789-8C80-E1756E813211@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150116T220000
+DTEND;TZID=Asia/Tokyo:20150116T220000
+SUMMARY:【夢の浮き橋】
+DESCRIPTION:TICKET: ¥1500（＋1Drink¥500-）\n\nimagenos／nensow／
+ 田淵祐喜／カイワレ23号／遠藤裕紀\n\n前回評判と噂を
+ 呼びに呼びまくったイベント第3回目！平日22:00スター
+ トですがイベントの内容は「出演者が心地よい空間を
+ 作り、みんなで寝る」という趣旨の企画です！フロア
+ に茣蓙と布団を敷いてみんなで寝て朝仕事へ向かう。\
+ nそんなイベントです！マイ枕、布団、寝袋など持ち込
+ み可！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-01-16-2200/
+END:VEVENT
+END:VCALENDAR

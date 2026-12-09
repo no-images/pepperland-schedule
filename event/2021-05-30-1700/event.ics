@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8A476435-CFC1-4B12-89B1-A2986033672B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210530T170000
+DTEND;TZID=Asia/Tokyo:20210530T173000
+SUMMARY:【Helsinki Lambda Club「Eleven plus two / Twelve plus one」rel
+ ease "おかわり" tour \n〜皆さん、お変わりないですか？
+ 〜】
+DESCRIPTION:TICKET: 3800/4300 (DRINK代別)\n\nHelsinki Lambda Club\n\n
+ 【受付詳細】\n\n◎受付名称：◎Helsinki Lambda Club　オフ
+ ィシャル先行\n\n◎URL：https://w.pia.jp/t/hlc-okawari/\n\n◎受
+ 付期間：2021/02/16(火) 12:00～\n2021/02/28(日) 23:59\n\n◎抽選
+ 日：2021/03/01(月)\n\n◎当落結果発表日時：2021/03/02(火) 18
+ :00\n\n◎支払期限：2021/03/03(水) 23:59\n\n◎確定日：2021/03/
+ 05(金)\n\n◎発券発送開始日：各公演の一般発売日合わ
+ せ\n\n◎受付席種：前売：3800円＋D別\n\n◎受付公演：全
+ 公演\n\n◎枚数制限：お1人様２枚まで\n\n◎決済方法：
+ クレジットカード\,イーコンテクスト\,セブン-イレブ
+ ン\,ファミリーマート\n\n◎引取方法：セブン-イレブン
+ \,ファミリーマート\,ぴあ店舗\n\n◎希望順エントリー
+ 数：12\n\n◎複数当選：あり⇒最大２公演まで当選可能\
+ n\n入場など、ライブハウスでのお客様の流れ\n\n入場す
+ るまでに時間がかかりますので予め読んでいただける
+ とスムーズになりますのでご協力ください。\n\nhttp://ww
+ w.pepperland.net/COVID.html\n上記URLのコロナウイルス対策を
+ 実施しております。\n来場されるお客様、出演者の皆
+ 様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-05-30-1700/
+END:VEVENT
+END:VCALENDAR

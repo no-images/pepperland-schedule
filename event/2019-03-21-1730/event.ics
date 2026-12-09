@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:65F896C9-E0E0-4FF9-8CAC-C329915340CB@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190321T173001
+DTEND;TZID=Asia/Tokyo:20190321T180001
+SUMMARY:【神聖かまってちゃん"33才の夏休みツアーファ
+ イナル！DVD発売記念！"『幽霊少女しにてー』ツアー】
+DESCRIPTION:TICKET: 4300(DRINK代別)\n\n神聖かまってちゃん\n\n
+ 受付期間 2018/12/28 12:00 ～ 2019/1/8(火) 23:59\n\n受付URL：http
+ ://w.pia.jp/t/kamattechan/\n\nお1人様4枚まで申し込み可\n\n学
+ 割あり\n※学割は高校生以下を対象。\n\n当日顔写真つ
+ き学生証の提示で、¥500キャッシュバック （当日のみ
+ 有効となります）\n\n問い合わせ：夢番地岡山 086-231-353
+ 1
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-03-21-1730/
+END:VEVENT
+END:VCALENDAR

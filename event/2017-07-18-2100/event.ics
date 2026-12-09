@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AD1DC082-E182-45C1-854A-58C6A573DD2D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170718T210000
+DTEND;TZID=Asia/Tokyo:20170718T210000
+SUMMARY:【DTM講座 SP-2 「オーディオインターフェースの
+ 違いを体験する」】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n今回のDTM講座は
+ 番外編のSpecial-1「シンセサイザー体験会」に引き続きS
+ pecial-2として「オーディオインターフェースの違いを
+ 体験する」というオーディオインタフェースによる音
+ の聴き比べ会を行います。ギタリスト、ベーシスト、
+ オーディオにこだわってる方なら誰しもが体験するケ
+ ーブルを交換するだけで体感する音の違い。些細な変
+ 更でも音に個性を付けることができ、デジタル、DTMの
+ 世界でも同様にアウトプット、インプットする以上は
+ 必ず起きる音の違い。DTMで音の出入り口になるオーデ
+ ィオインタフェースを集め、同じ音源を再生し各社の
+ 違いを耳と体で体感する。という貴重かつギークな回
+ です。オーディオインタフェースで何を購入していい
+ のかわからない、自分のオーディオインタフェースを
+ 他社のものと聴き比べてみたい、ライブで出力される
+ 自分の音をグレードアップさせたい。など色んな悩み
+ の解決できるはず。宅録、ライブなどDTMを行うかたは
+ この機会をお見逃しなく！\n\n講師：森山倫充／能勢遊
+ 神\n\n森山倫充\n\n2004年頃からDJとして音楽活動を始めDU
+ BSTEP/DRUM'N BASS//DUB/REGGAE等のバックグラウンドを現在のMa
+ chine Liveに反映する。東日本大震災義援金プロジェクト
+ DIY HEARTSに女性ラッパーRUMIのリミックスを提供。日本
+ 人初の日本人のみで作られたGRUZのDUBSTEPコンピレーシ
+ ョンアルバム1st Ascensionへ参加。イタリアの次世代ミニ
+ マルテクノレーベルSonntag Morgenから作品を発表する。\n
+ \n能勢遊神\n\n岡山ペパーランドで長年音響を務め、レ
+ コーディングも行う。個人ではimagenosという名義で活
+ 動し、Macで環境音などを組み合わせフィードバック、
+ ループを用い、ドローン、アンビエント、ノイズ等の
+ 音楽を展開する。ソロの他にYES WE ARE ALL MEN、The Last Supp
+ erでも活動。ノンビートの中に感じれるリズムを求め
+ 、反乱する音の中から音を紡ぎ組み立てる。2017年3月
+ にデモ音源として「no_image #1」を発表。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-07-18-2100/
+END:VEVENT
+END:VCALENDAR

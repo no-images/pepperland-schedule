@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3A9AC37B-018E-45A8-8986-19E70A6BB5CF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150130T193000
+DTEND;TZID=Asia/Tokyo:20150130T200000
+SUMMARY:【SOUND HOLI】<font color="#ff0000">★出演者募集中!!</fo
+ nt>
+DESCRIPTION:TICKET: ¥2000-/¥2500-（＋1Drink¥500-）\n\nアップル
+ 斎藤と愉快なヘラクレスたち／ザ・ルーディー／おー
+ たけ@じぇーむず／MORNING ERECTIONS／vanco-hendersons／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-01-30-1930/
+END:VEVENT
+END:VCALENDAR

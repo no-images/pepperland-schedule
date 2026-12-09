@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:138F4CB7-7C2C-4853-B9C1-9145E5C2FB06@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260215T153000
+DTEND;TZID=Asia/Tokyo:20260215T160000
+SUMMARY:【フラワーカンパニーズ ワンマンツアー「フラ
+ カンのチョイナチョイナ’25/’26】
+DESCRIPTION:TICKET: チケット料金：¥5\,200(税込/整理番号付/
+ ドリンク代別途要) ※全公演、高校生以下は当日¥2\,000
+  キャッシュバック(当日年齢を証明できるもの(学生証
+ 、保険証など)のご提示が必要となります)\n\nフラワー
+ カンパニーズ\n\nチケット発売日：2025/10/18
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-02-15-1530/
+END:VEVENT
+END:VCALENDAR

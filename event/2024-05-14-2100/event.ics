@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B28CF063-1259-4BA1-BE86-9AE729DEC7C2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240514T210000
+DTEND;TZID=Asia/Tokyo:20240514T210000
+SUMMARY:【電子音楽研究会】
+DESCRIPTION:TICKET: 1drink order必要\n\nモジュラーシンセなど
+ 色々な機材を体験、研究するイベント。マシンライブ
+ を行っている人に限らず、シンセやキーボードなどが
+ 気になっている人、造詣を深めたい方にもオススメの
+ イベント！自作、既製品に限らず機材やパソコンなど
+ 持ち込み大歓迎！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-05-14-2100/
+END:VEVENT
+END:VCALENDAR

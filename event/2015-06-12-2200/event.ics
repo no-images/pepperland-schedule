@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6AAC6947-C51A-45DE-90DE-0A2CDBBE1EE7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150612T220000
+DTEND;TZID=Asia/Tokyo:20150612T220000
+SUMMARY:【夢の浮き橋】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nimagenos／nensow／
+ 田淵祐喜／岡茂毅\n\nマッサージ：ゆめみるマッサージ
+ \n\n毎回評判と噂を呼びに呼びまくっているイベント第
+ 4回目！\n平日22:00スタートですがイベントの内容は「
+ 出演者が心地よい空間を作り、みんなで寝る」という
+ 趣旨の企画です！\nライブに来て音が気持ちよくて眠
+ たくなるけど寝たら失礼に思ってしまうこともあると
+ 思いますが、そこを完全に肯定し、出演者も眠りを意
+ 識したサウンドを提供し主催者もより良い眠りを提供
+ します。\nフロアに茣蓙と布団を敷いてみんなで寝て
+ 朝仕事へ向かう。そんなイベントです！マイ枕、布団
+ 、寝袋など持ち込み可能です！\nそして今回はマッサ
+ ージが別料金でついてきます！\n料金はワンコインか
+ ら始まり、物足りなければ自分の症状に合わせ追加で
+ 満足いくまでマッサージしてもらえます。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-06-12-2200/
+END:VEVENT
+END:VCALENDAR

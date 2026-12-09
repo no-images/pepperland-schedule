@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:68o6cdb66oo66b9gcoo66b9k71hj6bb2c9j38b9i64ojeeb4coq62db36c@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260404T163000
+DTEND;TZID=Asia/Tokyo:20260404T170000
+SUMMARY:【pass away like dew vol.1】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nBaruU／プリプリコピー／
+ nakamotoMizuki／CHELSEA／WOLVERINE／池／クッキーPカンナッツ
+ ／VANCO-HENDERSONS／diplegコピー
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-04-04-1630/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8eh7pjh196312nd7lr52pbrveg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230414T183000
+DTEND;TZID=Asia/Tokyo:20230414T190000
+SUMMARY:【今成哲夫トキメキコンサート】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n今成哲夫／RroseSelavy/Celin
+ e／possession／吉田省吾／能勢慶子(O･A)\n\nhttp://www.pepperl
+ and.net/COVID.html\n上記URLのコロナウイルス対策を実施し
+ ております。\n来場されるお客様、出演者の皆様は予
+ めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-04-14-1830/
+END:VEVENT
+END:VCALENDAR

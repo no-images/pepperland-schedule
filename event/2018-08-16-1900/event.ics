@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:EB54B3AA-955D-49A1-A19D-E8A946A1B983@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180816T190000
+DTEND;TZID=Asia/Tokyo:20180816T193000
+SUMMARY:【VISION!!! - VenusMountains Japan Tour】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nVenusMountains(From Italia)／
+ 遊神／GxSxD／dios del mal／トキコウジバンド／human dogs
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-08-16-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FC5FEE21-AF5C-4C1A-9A97-AF3325766CF3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180705T190001
+DTEND;TZID=Asia/Tokyo:20180705T193001
+SUMMARY:【ザ・ブーン-飛入りDAY-喋るも良し歌うも良し】
+ 参加者大募集！<font color="#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: 1500(+1DRINK代別)\n\nPEPPERLANDで行われる月
+ 例企画の飛び入りDAY！ザ・ブーン！！！「LIVEをしたい
+ っ！」「曲を書いてるけど発表の場がないっ！」「友
+ 達とお笑いコンビを結成したけど第三者から見てどう
+ なのかわからないっ！」とにかく人前に立ちたいっ！
+ 解って欲しいっ！目立ちたいっ！この中のどれかに当
+ てはまったあなたに朗報です！なんとチケット代￥1500
+ で15分間どなたでもステージに立っていただけますよ
+ ！ボサッと立ってるそこの君っ！デビューのチャンス
+ だっ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-07-05-1900/
+END:VEVENT
+END:VCALENDAR

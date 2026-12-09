@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0462E745-9D2C-439A-A336-13FF5F269E2B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250608T123000
+DTEND;TZID=Asia/Tokyo:20250608T130000
+SUMMARY:【TOKI KOJI presents ROCK DAY 2025】DAY2
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n能勢慶子 / スタールー
+ ズ / アシタリ / ザ・ルーディー(東京) / 陸蟲 / モンキ
+ ービジネス(広島) / 渦 / MACCOY&FEVER / 8-bit fanclub / dins(福
+ 山) / CITYe SCAPE / オレオ / イギータ / VANCO-HENDERSONS / 林バ
+ ンド / TOKIKOJI BAND
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-06-08-1230/
+END:VEVENT
+END:VCALENDAR

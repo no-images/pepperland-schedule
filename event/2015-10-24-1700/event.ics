@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AF2E51C0-2BB8-40DF-A132-7D9D3DD03267@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151024T170000
+DTEND;TZID=Asia/Tokyo:20151024T173000
+SUMMARY:【face to ace Autumn Tour 2015『ARRIVE！２』】
+DESCRIPTION:TICKET: ¥4500-／¥5000-（＋1Drink¥500-）※未就学児
+ 童のご入場はできません。Ｌコード：61621／Ｐコード
+ ：273-133／e+\n\nface to ace\n\n◎公演に関するお問合せ：\n
+ 夢番地（岡山）\n\nTEL：086-231-3531\n\n（平日11:00～19:00）\
+ n\nwww.yumebanchi.jp
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-10-24-1700/
+END:VEVENT
+END:VCALENDAR

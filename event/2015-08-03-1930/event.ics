@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:93BC1852-1DEE-46FC-AD72-B64C14555F1C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150803T193000
+DTEND;TZID=Asia/Tokyo:20150803T200000
+SUMMARY:【TAKAFUMI OKADA presents 「RAPID DISPLAY」】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n湿った犬(北海
+ 道)／jugz(+村岡充)／田淵祐喜／Shirabe Inoue／TAKAFUMI OKADA+
+ 能勢伊勢雄(VIDEO)\n\n8月3日(月)ぺパーランドにて、北海
+ 道のエレクトロニクス・デュオ『湿った犬』を招き、
+ オカダの個人企画によるイベントを開催します。\n大
+ 阪のカセット専門レーベル「birdfriend」から音源をリリ
+ ースしており、ハード機器を使いフィードバックを駆
+ 使した独特な音作りによりインダストリアル～エレク
+ トロニクスまで様々な音を響かせる『湿った犬』が岡
+ 山へ！一筋縄ではいかないユニークなダンスミュージ
+ ックを聴かせてくれることでしょう！\nまたこの日オ
+ カダはぺパーランドオーナー『能勢伊勢雄』氏の映像
+ とのコラボレーションで出演します。\n1991年に開催さ
+ れた「備前アートイベント」の際に能勢伊勢雄氏が撮
+ 影されたの映像作品をバックに演奏させて頂きます。\
+ n岡山の人も殆ど見たことがない作品だろうということ
+ ですので、是非この機会をお見逃しなく！\n皆様のご
+ 来場お待ちしております。\n皆様のご来場お待ちして
+ おります。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-08-03-1930/
+END:VEVENT
+END:VCALENDAR

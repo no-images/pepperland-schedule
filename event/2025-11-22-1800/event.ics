@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9vu22raml8anolsm79ri67lgts@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251122T180000
+DTEND;TZID=Asia/Tokyo:20251122T183000
+SUMMARY:【ilska presents #3 VIOLENCIA JAPAN TOUR 2025】
+DESCRIPTION:TICKET: ADV ¥3500/DOOR ¥4000 ／U-20 ¥1000 + 1 DRINK ¥600
+   ／11/22\,23 通しチケット(11/23はTill Ewing FROM LUST TO ULTRA )
+ ¥6\,000+各日1D ／U-20 ¥1\,500+各日1D\n\nVIOLENCIA(Mexico)／Termin
+ ation(Osaka)／Sugar(Hiroshima)／Till Ewing／AGONAL GASP／ilska
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-11-22-1800/
+END:VEVENT
+END:VCALENDAR

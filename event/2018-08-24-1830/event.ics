@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C884B92B-D7CD-40A4-85C4-2D925CA15AA0@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180824T183001
+DTEND;TZID=Asia/Tokyo:20180824T190001
+SUMMARY:【三宅亮仁presents! 『YUUSUI』】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\n三宅亮仁／KEEWO(京都)／
+ 蜂とみずうみ／よろめき／日高舞／中條竜奨\n\n《YUUSUI
+ 》とは、「わきみず」や「流れ出した水がたまる」と
+ いうことの意です。\nそれぞれのわきでた音楽が鳴っ
+ ている、きれいな水たまりになればとの気持ちを込め
+ て、この企画名にしました。\n今回は京都から、透明
+ に響き渡るギターと声と歌、馬詰広康によるソロプロ
+ ジェクト”KEEWO”が+ピアノ+カホンの3人体制で、東京
+ から、魅惑的な声とメロディーで文学的な詞を歌うspac
+ e end\,armchair theoryのgt/vo中條竜奨(george)がソロで、\n岡山
+ からは、幻想的で儚くも優しく暖かい音楽 far east friend
+ 、瑞々しい水の流れのような歌とピアノ 日高舞、内省
+ 的かつ力強く耳と心を捉える言葉とメロディーを歌う
+ 田中雄大の新バンド蜂とみずうみ、美しい轟音と生々
+ しさが混ざり合う快楽的な音空間のシューゲイザーバ
+ ンド よろめき、そして三宅亮仁が出演します。\n沢山
+ の方々とこの場所と時間の共有ができて、良いYUUSUIが
+ 作れればと思います！\n是非ご来場くださいませ！\n(
+ 三宅 亮仁)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-08-24-1830/
+END:VEVENT
+END:VCALENDAR

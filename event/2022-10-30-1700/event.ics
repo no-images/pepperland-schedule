@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:99F2DA83-E07E-42BB-B892-E6B22A70C34A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221030T170000
+DTEND;TZID=Asia/Tokyo:20221030T173000
+SUMMARY:【Live House Tour 2022 "為せば鳴る"】
+DESCRIPTION:TICKET: 3500(DRINK代別)\n\nザ・モアイズユー\n\n10/8
+  12:00〜チケット一般発売\n\nhttps://eplus.jp/moaisyou/\n\nhttp:/
+ /www.pepperland.net/COVID.html\n上記URLのコロナウイルス対策
+ を実施しております。\n来場されるお客様、出演者の
+ 皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-10-30-1700/
+END:VEVENT
+END:VCALENDAR

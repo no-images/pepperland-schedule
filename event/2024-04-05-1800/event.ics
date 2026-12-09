@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:pml0ta5g0cdhai05hcb8kassps@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240405T180000
+DTEND;TZID=Asia/Tokyo:20240405T180000
+SUMMARY:【KETCH + FICUS LOT pre. 『世界の港町』】
+DESCRIPTION:TICKET: 3000(DRINK代別)\n\nAcid Mother’s Temple &\nMeltin
+ g Paraiso U.F.O.／\n花園distance／\nレザニモヲ／\nKETCH／\nFIC
+ US LOT／\n\nDJ:\n識／\n状況エレジー
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-04-05-1800/
+END:VEVENT
+END:VCALENDAR

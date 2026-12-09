@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:i1ilc87tocneiv55j71efdd8bs@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170427T203000
+DTEND;TZID=Asia/Tokyo:20170427T210000
+SUMMARY:【マッシュ星川定例会】
+DESCRIPTION:TICKET: ¥1200-(+1Drink¥500-)\n\nマッシュ星川／蛹／
+ MIRROR LAKES／タケヒゴ\n\nThe NothingFaceColombia、駅前旅館の
+ ベーシストとして活躍する重政氏のソロ「MUSH★川」の
+ 主催するペパーランドの毎月定例イベント「MUSH★川定
+ 例会」。様々なアーティストを紹介しつつ、イベント
+ 来場者に配布される手書きのフリーペーパー「月刊カ
+ ス」はファンを増やしながら中毒者を拡大中！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-04-27-2030/
+END:VEVENT
+END:VCALENDAR

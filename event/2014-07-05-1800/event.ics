@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D65C4055-7B03-41D6-A5F8-08E0C76AA48B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140705T180000
+DTEND;TZID=Asia/Tokyo:20140705T183000
+SUMMARY:【Cloistered Ruler presents「The Reward Falls Sometime」 】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（＋1Drink¥500-）\n\nCloistered 
+ Ruler／GxSxD／蓮獄／Nameless／Slavewage／MAD black unfall／Phylil
+ oia／popular
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-07-05-1800/
+END:VEVENT
+END:VCALENDAR

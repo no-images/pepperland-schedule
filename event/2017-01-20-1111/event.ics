@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:d9ph6j51vav3otbcik6snhv6go@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170120T111100
+DTEND;TZID=Asia/Tokyo:20170120T111100
+SUMMARY:【おーたけ@じぇーむず企画】
+DESCRIPTION:TICKET: ¥未定\n\nおーたけ@じぇーむず／ハラソ
+ ウ／THE HELLO WATER／paprika／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-01-20-1111/
+END:VEVENT
+END:VCALENDAR

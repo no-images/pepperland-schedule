@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F55BC3A0-DDF0-4811-8012-5E498C54D4EA@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190818T170000
+DTEND;TZID=Asia/Tokyo:20190818T173000
+SUMMARY:【タニユウキ&アブラヤバンドとaaps企画!"ハウス
+ パーティー"】
+DESCRIPTION:TICKET: 2000／2500(DRINK代別)\n\nタニユウキ&アブラ
+ ヤバンド／aaps／赤ちゃん婆ちゃん(滋賀)／M.S.K／DJ yoshi
+ ki／DJ ZEEKx田中祥太(じゃじゃ漏れ騒動)／DJ ari-chang／nobe
+ e\n\n「久々に重い腰を上げて企画やろっか〜。」「や
+ ろ〜や〜。」から「面白い事しようぜ！」で決定！サ
+ イゼリアミーティングパーティーから生まれたaapsとタ
+ ニユウキ&アブラヤバンドが今、見たい！聴きたい！ア
+ ーティスト『赤ちゃん婆ちゃんfrom滋賀』と『DJ  ZEEKx田
+ 中祥太』を招いて、いつものホームPEPPERLANDで【ハウス
+ パーティー】と題しパーティーを開催します！ゲスト
+ の赤ちゃん婆ちゃんは、68歳のMCでこ八さんとその孫の
+ 15歳のMC玄武君からなるヒップホップユニット。見た目
+ だけで判断するべからず。ラッパーSEEDA氏が主宰する
+ ニートTOKYOで同じくラッパーの晋平太氏がオススメし
+ 大注目するほどラッパーに負けず劣らずの楽曲達。そ
+ して岡山からDJ  ZEEKとじゃじゃ漏れ騒動:田中祥太が出
+ したCD『imagine』もストリート界隈に大反響を呼ぶ2人。
+ ヒップホップアーティストとして着実に進んでいって
+ るM.S.KとDJ YOSHIKI。福山のPOPLIFEでDJをしインディーズシ
+ ーンに必要なお姉さんari-chang。レゲエヒップホップス
+ トリートnobee！そして、正しいことは知らない、楽し
+ いことは知っているでお馴染みのタニユウキ&アブラヤ
+ バンドとaapsでお送りします！遊ぼー！！！！遊んでく
+ ださい！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-08-18-1700/
+END:VEVENT
+END:VCALENDAR

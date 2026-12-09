@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9bjhdj23tveaqe8vecn5ujng0k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210626T173000
+DTEND;TZID=Asia/Tokyo:20210626T180000
+SUMMARY:【ソーシャルディスタンスを取りつつがんばる
+ 柴田ワンマンツアー】
+DESCRIPTION:TICKET: 3200(DRINK代別)\n\nがんばる柴田ワンマン\n
+ \n※2020年6月27日(土)に予定していた「がんばる柴田ツ
+ アー」岡山ペパーランド公演のチケットをご購入され
+ た方は、お持ちのチケットをそのままお使いいただけ
+ ます。\n\n入場など、ライブハウスでのお客様の流れ\n\
+ n入場するまでに時間がかかりますので予め読んでいた
+ だけるとスムーズになりますのでご協力ください。\n\n
+ http://www.pepperland.net/COVID.html\n上記URLのコロナウイルス
+ 対策を実施しております。\n来場されるお客様、出演
+ 者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-06-26-1730/
+END:VEVENT
+END:VCALENDAR

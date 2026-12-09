@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:otca7nuki6hh9bao426969igag@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240426T183000
+DTEND;TZID=Asia/Tokyo:20240426T190000
+SUMMARY:【exVISION】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nスキッツォイドマン(地
+ 獄)／the Hz／AGGS／ローレライズ／オッス！オラ和人／Th
+ roughMakers／エントロピー
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-04-26-1830/
+END:VEVENT
+END:VCALENDAR

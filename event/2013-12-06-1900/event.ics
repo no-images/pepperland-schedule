@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:933CAE39-FDE4-43E6-859E-2A66D8254C6F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131206T190000
+DTEND;TZID=Asia/Tokyo:20131206T193000
+SUMMARY:【NOUP PARADE!　"THE GUAYS'砲撃'&犬風'受胎'Wレコ発ツ
+ アー"】
+DESCRIPTION:TICKET: ¥1500（＋1Drink¥500-）\n\nTHE NOUP／THE GUAYS(
+ 東京)／犬風(大阪)／SKIZOPHRENIA!／Test Pattern Trill／holeman\n
+ \n2013年最後のNOUP PARADE!は、先日リリースした1stアルバ
+ ム"砲撃"を引っ提げて現在爆裂日本ツアー敢行中のド
+ 直球パンクロッカー集団「THE GUAYS」と、このTHE GUAYSと
+ 共にツアーで日本を走り回っていて、こちらも音源"受
+ 胎"をリリースした大阪アンダーグラウンドの誇る孤高
+ のシンガー「犬風」を迎えてのダブルレコ発イベント
+ ！今年8月にも僕らの企画で岡山にやってきていた「THE
+  GUAYS」は、音源リリースに合わせて活動拠点を大阪か
+ ら東京に移しましたが場所をどこに移そうが関係なし
+ に、8月の岡山ライブで見せたような、いやそれ以上に
+ ツアーを経ることで培われた確固とした彼らの真芯の
+ スタンスをぶつけてくれることでしょう！四の五の言
+ わずにGO!RUN!GUN!そんなTHE GUAYSとツアーを共にする「犬
+ 風」は、前日PEPPERLANDで行われた高円寺円盤のイベント
+ でもギターと声のみで、誰もそこに踏み入れることの
+ できないような彼ならではのロックンロールを吐き出
+ していました。身を削って絞り出すようなその歌声や
+ 様には心を震わされます。リリースした音源"受胎"も
+ 期待大！さらに岡山サイド津山パンクシーンの雄「SKIZ
+ OPHRENIA!」のVo.ユウ氏主宰のレーベル"VOX POPULI"からリリ
+ ースされた津山パンクオムニバスも激濃厚な内容なの
+ で要チェック！出演バンドは言うまでもなく全組強者
+ くせ者揃いの間違いない超強力メンツ！皆様のご来場
+ お待ちしております！(THE NOUP Dr.Vo.岡田高史)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-12-06-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:nh8fq7ch1t8k3l9q1c62dvr9hc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230429T180000
+DTEND;TZID=Asia/Tokyo:20230429T183000
+SUMMARY:【ZZZ vol.3】
+DESCRIPTION:TICKET: 3500/4000(DRINK代別)\n\n和音(THE ZOO)／釜中 
+ 健伍(DENIMS)／森 良太／田中裕貴(the Hz)\n\n■購入ページU
+ RL\n\nhttps://eplus.jp/sf/detail/3829440001-P0030001\n\nhttp://www.pepper
+ land.net/COVID.html\n\n上記URLのコロナウイルス対策を実施
+ しております。\n来場されるお客様、出演者の皆様は
+ 予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-04-29-1800/
+END:VEVENT
+END:VCALENDAR

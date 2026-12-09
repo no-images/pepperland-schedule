@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CD2BE9E9-6DFA-4339-A773-D8B7A60C2277@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161103T170000
+DTEND;TZID=Asia/Tokyo:20161103T173000
+SUMMARY:【LEGO BIG MORL 10th anniversary tour 『Lovers\, Best Music』
+ 】
+DESCRIPTION:TICKET: ¥3500-（＋1Drink¥500-）\n\nLEGO BIG MORL／Ivy t
+ o Fraudulent Game\n\n一般発売日：2016年9月10日(土）10：00 〜
+ \n販売制限：3歳以上はチケットが必要／入場に関する
+ 年齢制限なし／お一人様１公演日毎に最大4枚までの販
+ 売\n\n注意事項：客席を含む会場内の映像・写真が公開
+ されることがありますので予めご了承下さい。\n\n先行
+ 予約 : LBA会員抽選先行受付:2016年7月10日(日)18:00 ～ 7月1
+ 8日(月)23:59
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-11-03-1700/
+END:VEVENT
+END:VCALENDAR

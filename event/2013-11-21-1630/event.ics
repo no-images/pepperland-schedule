@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8E2668FE-DE92-43CA-9EAC-B3562B3A6B96@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131121T163000
+DTEND;TZID=Asia/Tokyo:20131121T170000
+SUMMARY:【Ains PRESENTSグリーヴァ VS DEZERT カップリングツ
+ アー「死×闘 地獄絵図-全国編-】
+DESCRIPTION:TICKET: ¥3000-／¥3500（＋1Drink¥500-）e+\n\nグリー
+ ヴァ／DEZERT／D.I.D／Sel’m.／アルルカン\n\n主催:Ains\n\n
+ 企画/制作:Ains/MadWink.\n\nお問い合わせ:岡山ペパーラン
+ ド(TEL:086-253-9758)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-11-21-1630/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B1FE66F5-A3F7-446D-9AE3-85484932C72F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160826T190000
+DTEND;TZID=Asia/Tokyo:20160826T193000
+SUMMARY:【ケッチPRESENTS!「フキダシくりだし」】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（＋1Drink¥500-）\n\nケバブ
+ ジョンソン／ツインドラムケッチ／aaps／増間／The Nothi
+ ngFace From Colombia／駅前旅館\n\n時代を越えた様々なポピ
+ ュラーミュージックから吸い上げ現代東京の片隅で精
+ 製した最高純度の脳内麻薬を素知らぬ顔でそっと僕ら
+ の耳から混入させ日常を痺れさせ続ける孤高の奇術集
+ 団・ケバブジョンソンが、昨年末のフキダシくりだし1
+ 0周年祭振りに来岡！重症中毒者を続出させるそのライ
+ ブは必聴です！地元からは、ケバブジョンソンが共演
+ を希望する岡山オールスターズ的ラインナップで迎撃
+ 。aapsは現在不定期参加となっているオリジナルメンバ
+ ーのパンダ嬢(Ba.Vo.)が久々に登場。我々ケッチは、昨
+ 年末に初めて試みたケッチとボムケッチが合体しての
+ ツインドラム編成にて臨む予定です。どなた様もお見
+ 逃し無く！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-08-26-1900/
+END:VEVENT
+END:VCALENDAR

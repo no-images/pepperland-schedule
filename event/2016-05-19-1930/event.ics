@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6cp36c1hcgr66bb5c4p36b9kcosj6bb16di62bb16oo34p1n61i3ad9i68@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160519T193000
+DTEND;TZID=Asia/Tokyo:20160519T200000
+SUMMARY:【Nicolas letman-Burtinovic&KenYa Kawaguchi  japan tour 2016】
+DESCRIPTION:TICKET: ¥1800-(+1Drink¥500-)\n\nNicolas letman-Burtinovic
+ ／ＫnYa Ｋawaguchi／ElectricBananamoon／MANISDRON(from THE NOUP)／A
+ TEOTOsolo／犬養佳子／田中恵一／HAMNIMORO
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-05-19-1930/
+END:VEVENT
+END:VCALENDAR

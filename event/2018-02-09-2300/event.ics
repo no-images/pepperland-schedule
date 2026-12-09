@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:68r68opmcdj3ebb461j30b9k61hm2bb275gjabb6cop30d1m6tj6cd9l6o@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180209T230000
+DTEND;TZID=Asia/Tokyo:20180209T230000
+SUMMARY:【MOTHER FUCKER上映会】
+DESCRIPTION:TICKET: 未定 (DRINK代別)\n\n〈大石規湖 初監督作
+ 品〉MOTHER FUCKER\n\n※2/7\,9に映画を観賞された方は、2/10
+ 当日に半券持参で受付にて申告していただければ¥500
+ 割引！\n\n1992年にスタートし、25年にわたりアンダーグ
+ ラウンドで活動を続ける音楽レーベル「Less Than TV」を
+ 追ったドキュメンタリー。自身もバンドマンで、現在
+ はフォークシンガー「FUCKER」として活動する谷ぐち順
+ が1992年に立ち上げた「Less Than TV」は、これまでに「blo
+ odthirsty butchers」「ギターウルフ」「DMBQ」「BEYONDS」「
+ ロマンポルシェ。」など、さまざまなジャンルのアー
+ ティストを紹介してきた世界的にも特異な音楽レーベ
+ ルとして知られる。本作では、レーベル運営、谷ぐち
+ の妻で、バンドマンであるYUKARIとの子育て、谷ぐちの
+ 日常である障がい者の介助、息子の共鳴が弱冠8歳にし
+ て結成したハードコアバンド「チーターズマニア」の
+ デビューライブなど、谷ぐちと彼の家族、そして仲間
+ たちの現在が描かれる。監督は数々のライブビデオや
+ ミュージックビデオを手がけ、本作が映画監督デビュ
+ ーとなる大石規湖。\n\nhttp://mf-p.net
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-02-09-2300/
+END:VEVENT
+END:VCALENDAR

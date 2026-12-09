@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:511A4F62-A0C2-47A0-A167-3CDA532761AF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131004T190000
+DTEND;TZID=Asia/Tokyo:20131004T193000
+SUMMARY:【SOUND HOLI　〜 ハナ!ト!ユメ! アルバム発売記念
+ 〜 山下マサルソロツアー 〜】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n山下マサル (東
+ 京／ハナ!ト!ユメ!)／村岡ゆか／青木泰憲／aaps／石原
+ 慧／folks／よいどれくらげ\n\n5年程前に尾道でほんの短
+ 期間活動していた奇跡的うたものオルタナロックバン
+ ド"ペイルアイネイション"の中心人物・山下が、その
+ 後上京して新たに結成したバンド"ハナ!ト!ユメ"の初の
+ アルバム作品が完成し、それに合わせて、リーダーでG
+ t.Vo.の山下が単身弾語りツアーでやって来ます！現在
+ 福山を中心に活動している"シタマチマンドリル"のリ
+ ーダー・藤本や、広島のギターロック少女・武田千恵
+ 子等もメンバーだったペイルアイネイション時代から
+ 光る作曲力やアレンジのセンス、歌詞の文学性にます
+ ます磨きをかけている山下くん。今回はバンドセット
+ でのツアーではありませんが、彼の、彼らのかっこよ
+ さや奥行きは、弾語り形態でも存分に感じてもらえる
+ ものと思います。大推薦！！！(ケッチ石原)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-10-04-1900/
+END:VEVENT
+END:VCALENDAR

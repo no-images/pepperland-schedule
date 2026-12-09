@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:33ru2chqu75kcfmqgq4cqcmj3i@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191122T190000
+DTEND;TZID=Asia/Tokyo:20191122T193000
+SUMMARY:【エクストラやっほーのだいじょうぶだぁ "DJ後
+ 藤まりことアグレッシブミュージシャンズ"】
+DESCRIPTION:TICKET: 2500／3000(DRINK代別)\n\nGUEST:DJ後藤まりこ\n
+ aggressive musicans:やっほー／能勢慶子／space grinder／黒船
+ バイオリズム／AD再騰二三夫／猫の角／オッス！オラ
+ 和人！／漁礁／遠藤葉月／朝日謡／SHUYA／ぐうたらマ
+ ジック／カケミズカケオ／NINJAvsAKUDAIKAN／ナナちゃんリ
+ ジー／ファモピルチー／トクラタクロウ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-11-22-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BC67A35D-0450-4CF7-8C87-0D0E3DD75694@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190510T180001
+DTEND;TZID=Asia/Tokyo:20190510T183001
+SUMMARY:【LETITBE】参加者大募集！<font color="#ff0000">★出演
+ 者募集中!!</font>
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nScottish Squalls(RJB)／安田
+ 龍晟／hull／舞原義人／西山玲央奈／YANO／木村匡孝／
+ 三宅倫太朗／清隆一
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-05-10-1800/
+END:VEVENT
+END:VCALENDAR

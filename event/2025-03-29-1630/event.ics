@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4gv6pfid37stuptu3rbn194qp8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250329T163000
+DTEND;TZID=Asia/Tokyo:20250329T170000
+SUMMARY:【GO TO HEAVEN 2025- 1st. CD Release Tour】
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\nダダコネル(山口)\n\nTHE S
+ MOKERS(鳥取)\n\nクラゲカヒトカ(山口)\n\nBEAT THE WAKE(愛媛)\
+ n\nALONES\n\nThee ノリノリサーファー's\n\nThe 7inch’s\n\nDRAIN
+  DUST
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-03-29-1630/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:vhapi28e320ts6vs14rroonicg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200301T143000
+DTEND;TZID=Asia/Tokyo:20200301T150000
+SUMMARY:【まきしまむざおーらるvsノクターナル〜狂乱HEY
+ アボガドの乱〜】
+DESCRIPTION:TICKET: DRINK代のみ\n\nおのまなみょん／敬具、
+ 俺たち／九谷エリ／イケナイたくと／ノクターナル／
+ まきしまむざおーらる
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-03-01-1430/
+END:VEVENT
+END:VCALENDAR

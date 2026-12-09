@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8mjr7027lvak2vjt9nsedef3lc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20201115T170000
+DTEND;TZID=Asia/Tokyo:20201115T173000
+SUMMARY:【"FNH 4P4 RELEASE GIGS"】
+DESCRIPTION:TICKET: 2000 (DRINK別600)\n\nostro／sixteencoins (大阪)
+ ／kirinonaka／Gotta Neal Experiment (大阪)／Human Dogs／FIFTHNEWHEA
+ VY\n\n入場など、ライブハウスでのお客様の流れ\n\n入場
+ するまでに時間がかかりますので予め読んでいただけ
+ るとスムーズになりますのでご協力ください。\n\nhttp:/
+ /www.pepperland.net/COVID.html\n上記URLのコロナウイルス対策
+ を実施しております。\n来場されるお客様、出演者の
+ 皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-11-15-1700/
+END:VEVENT
+END:VCALENDAR

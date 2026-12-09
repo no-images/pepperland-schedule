@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:f9o2jhmmpb29n13p09ttj8ldbk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20201003T180000
+DTEND;TZID=Asia/Tokyo:20201003T182000
+SUMMARY:【EastBell企画「疫病退散!」】
+DESCRIPTION:TICKET: 1500(DRINK代別600)\n\nEastBell ／ Strike three！
+ ／ Toshi ／ Maa\n\n入場など、ライブハウスでのお客様の
+ 流れ\n\n入場するまでに時間がかかりますので予め読ん
+ でいただけるとスムーズになりますのでご協力くださ
+ い。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウ
+ イルス対策を実施しております。\n来場されるお客様
+ 、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-10-03-1800/
+END:VEVENT
+END:VCALENDAR

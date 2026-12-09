@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:a2mt9971cscmti369s5i7d4llg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260730T180000
+DTEND;TZID=Asia/Tokyo:20260730T183000
+SUMMARY:【ゴトウイズミ「純喫茶ブルマーシャンの秘
+ 密」岡山公演】
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\nゴトウイズミ(ヲルガン
+ 座)\nイサオ&アホン$ズ\nFICUS LOT\nRroseSelavy/Celine\nじょん\n
+ 黒瀬尚彦とスプリングカムカム\n能勢慶子
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-07-30-1800/
+END:VEVENT
+END:VCALENDAR

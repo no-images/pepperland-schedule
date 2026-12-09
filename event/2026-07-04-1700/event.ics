@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:70p30e9n74r6cb9o6cojgb9k6or34b9oc8pj0b9gcgq3aor2c4s3cp3460@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260704T170000
+DTEND;TZID=Asia/Tokyo:20260704T173000
+SUMMARY:【チリヌルヲワカ「チリヌルヲワカ脳Tour2026」】
+DESCRIPTION:TICKET: ¥4500(DRINK代別) 【 学割あり・公演当日
+ 、学生書提示でワンコイン(500円)キャッシュバック】\n
+ \nチリヌルヲワカ\n\n《プレイガイド》\n\nイープラス\n\
+ nローソンチケット\n\nチケットぴあ\n\n（問）YUMEBANCHI(
+ 岡山) 086-231-3531　平日12:00～17:00
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-07-04-1700/
+END:VEVENT
+END:VCALENDAR

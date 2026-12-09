@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7d8o5q5230nmr9b2ivbjinuot4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220915T183000
+DTEND;TZID=Asia/Tokyo:20220915T190000
+SUMMARY:【ザ・ルーディー「とにかくでかい音で」リリ
+ ースツアー2022】
+DESCRIPTION:TICKET: 1900(DRINK代別) 学割¥500引き入場問診票\n\
+ nザ•ルーディ／ロンリークレイジーゆういち／トキコ
+ ウジバンド／ファズモトヒロユキ(strike three ! )／WULFU\n\
+ n入場など、ライブハウスでのお客様の流れ\n\n入場す
+ るまでに時間がかかりますので予め読んでいただける
+ とスムーズになりますのでご協力ください。\n\nhttp://ww
+ w.pepperland.net/COVID.html\n上記URLのコロナウイルス対策を
+ 実施しております。\n来場されるお客様、出演者の皆
+ 様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-09-15-1830/
+END:VEVENT
+END:VCALENDAR

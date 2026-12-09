@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:cgsj4cr4cgrj6b9kcgrj2b9k6sr3abb26gs38b9o64q3ie1icks6adj26g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180303T190001
+DTEND;TZID=Asia/Tokyo:20180303T193001
+SUMMARY:【SOUNDHOLI-shrapnel japan tour in PEPPERLAND】
+DESCRIPTION:TICKET: ￥2000 (DRINK代別)\n\nshrapnel(AUS)／STRIKE THREE
+ !／cats in a bowl／ケッチ／向こう岸／さんだるズ\n\n今夜
+ のSOUND HOLIはシドニー出身のオルタナバンド、shrapnel の
+ 日本ツアー最終日！ポップでロックなギターと轟音フ
+ ァズサウンドをオーストラリアからお届けします。約
+ 二年前、彼らの前身のバンドDay Ravies\, Mope Cityは日本ツ
+ アーを敢行。日本にオージーロックの旋風を起こした
+ 。その彼らの新たなバンドshrapnel (シュラプネル)が新
+ しい音楽、出会いを求めて行う今回のツアー。最終日
+ のここペパーランドで、向こう岸、strike three!、ケッチ
+ といった岡山の音楽シーンを盛り上げている立役者た
+ ちと一緒にライブを作り上げます。メンバーがこのツ
+ アーをもって海外から帰国するcats in a bowl、さんだる
+ ズは凱旋ライブと呈してより一層楽しみなものになる
+ と思います。ぜひ、オーストラリアの音楽を聴いてみ
+ ませんか？
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-03-03-1900/
+END:VEVENT
+END:VCALENDAR

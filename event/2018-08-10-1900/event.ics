@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9D2FF8AF-DF87-471F-A163-30230544C982@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180810T190001
+DTEND;TZID=Asia/Tokyo:20180810T190001
+SUMMARY:【『トニー・コンラッド:完全なる今』+『The Flick
+ er』上映会】
+DESCRIPTION:TICKET: 1800(DRINK代別)\n\n上映作品\n\n『トニー・
+ コンラッド：完全なる今』(2016年制作、95分)\n\n監督：
+ タイラー・ハビー\n\n『The Flicker』(1965年制作、30分)\n監
+ 督:トニー・コンラッド\n\n作品案内\n\n作曲家、映像作
+ 家、大学講師など様々な顔を持つアメリカのアーティ
+ スト、トニー・コンラッドの生涯を追ったドキュメン
+ タリー映画。\n1960年代、ラ・モンテ・ヤングらと共に
+ 結成されたTheater Of Eternal Musicによるドローンミュージ
+ ックの先駆的な実践に始まり、光の明滅(フリッカー)
+ のみによる視覚的知覚作用の拡大を試みた実験映像『T
+ he Flicker』の制作、クラウトロックバンドFaustとの共作
+ 『Outside The Dream Syndicate』など重要な作品を世に残し現
+ 在も後世に多大なる影響を与え続けるトニー・コンラ
+ ッドが、晩年の闘病生活の末2016年に逝去しました。\n
+ 追悼の念を捧げ制作された本ドキュメンタリー作品を
+ 、岡山PEPPERLANDにて上映します。\n今回の会場となるPEPP
+ ERLANDはかつて1998年6月の来日ツアーの際、トニー・コ
+ ンラッドが実際にそのステージで演奏をした歴史もあ
+ り、オーナーである能勢伊勢雄さんが行った貴重なイ
+ ンタビューも文献として残っています。\nまた、ドキ
+ ュメンタリー作品の上映後にはトニー・コンラッド制
+ 作の映像作品『The Flicker』を連続上映します。\n両作品
+ とも是非お見逃しなきよう、ご来場お待ちしておりま
+ す。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-08-10-1900/
+END:VEVENT
+END:VCALENDAR

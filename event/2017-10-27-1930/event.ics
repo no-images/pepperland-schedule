@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6gq3gchj69h3eb9h6kp3eb9k6gqjebb16kqjebb46pij0dj3cphjcpb374@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171027T193000
+DTEND;TZID=Asia/Tokyo:20171027T200000
+SUMMARY:【耳を澄ます】
+DESCRIPTION:TICKET: 2000/2500　(DRINK代別)\n\nChihei Hatakeyama／Rros
+ e Selavy/celine with岩本象一／田淵祐喜／壊れたホテル／
+ 岡茂毅
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-10-27-1930/
+END:VEVENT
+END:VCALENDAR

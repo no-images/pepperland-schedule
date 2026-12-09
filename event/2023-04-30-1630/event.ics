@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:35C65AB0-661C-4326-AF1F-C7FD5B1E49A9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230430T163000
+DTEND;TZID=Asia/Tokyo:20230430T170000
+SUMMARY:【ZURITO (UK)\n#STDRUMS (TOKYO)\n\nRICH FOREVER JAPAN TOUR 2023
+ 】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nZURITO (UK)／#STDRUMS (TOKYO)
+ ／武田充貴xモックン／dios del mal／Becoming a Speck／possessi
+ on／A tribe Called NoiZ\n\nhttp://www.pepperland.net/COVID.html\n上記U
+ RLのコロナウイルス対策を実施しております。\n来場さ
+ れるお客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-04-30-1630/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:64B75C39-2A86-497F-B07A-C727385730C9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161128T200001
+DTEND;TZID=Asia/Tokyo:20161128T200001
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n選曲者:U.M\,waki\n
+ \n普段はライブ主体のペパーランドをラウンジとして
+ 使用。岡山市内で活躍するDJやバンドマンがLoungeDJとし
+ て時に曲解説をしてもらいながらDJとして参加します
+ ！週末のド派手なイベントも良いですがGoodMusicとペパ
+ ーランドの種類の増えた美味しいお酒達、そして楽し
+ い話に花を咲かせて新たな音楽の発見とブルーになら
+ ないハッピーな月曜日を送りに来てください♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-11-28-2000/
+END:VEVENT
+END:VCALENDAR

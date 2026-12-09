@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:31BB5C31-6D47-4D6A-8BD8-8DF72DAA5165@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180502T183000
+DTEND;TZID=Asia/Tokyo:20180502T190000
+SUMMARY:【SA "GRACE UNDER PRESSURE TOUR 2018"】
+DESCRIPTION:TICKET: 3800/4300 (DRINK代別¥600) L-code:68195 ぴあ:105-
+ 148\n\nSA\n\n【HP先行受付】\n\n受付対象公演：4/12～6/9 全1
+ 6公演\n\nエントリー受付期間：2018/1/5(金)18:00～2018/1/14(
+ 日)23:00\n\n今回のお申込方法は、イープラスによる抽選
+ 制インターネット受付となります。\n下記事項を良く
+ お読みの上、ご予約下さい。\n※受付期間内に、受付UR
+ Lへアクセスし、エントリーを行ってください。お申し
+ 込みにはイープラスの会員登録(無料)が必要になりま
+ す。\n\n※本先行は先着順ではなく抽選でチケットを確
+ 保する受付ですので、受付期間内であればいつでもお
+ 申し込みができます。\n\n※チケット代金の他に、各種
+ 手数料が加算されます。支払・受取方法も含め、詳細
+ は受付ページにてご確認ください。\n\n※システムメン
+ テナンスの為、第1・第3木曜日AM2：00～8：00は申込み・
+ 支払手続きができません。\n\n※その他、エントリーの
+ 当落確認、チケット引換え方法等は受付時にご確認を
+ お願いします。\n\nInfo: 夢番地(岡山) / 086-231-3531
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-05-02-1830/
+END:VEVENT
+END:VCALENDAR

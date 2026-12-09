@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B0320414-3B12-4C60-84B6-190B30159F14@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170812T180000
+DTEND;TZID=Asia/Tokyo:20170812T183000
+SUMMARY:【hoshioto presents "oto note vol.24" セプテンバー
+ ミー1st ep「世界と して生きる君へと想う.ep」リリース
+ 】
+DESCRIPTION:TICKET: 2500／3000(DRINK代別)／e+／Lコード:62435\n\n
+ セプテンバーミー /さしすせそズ／the twenties／Cö s
+ hu Nie\n\n主催：hoshioto実行委員会\n\n企画/制作：hoshioto実
+ 行委員会\n\n協力／問合せ・岡山PEPPERLAND\n・hoshioto : HP:h
+ ttp://hoshioto.net MAIL :hoshioto.fes@gmail.com
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-08-12-1800/
+END:VEVENT
+END:VCALENDAR

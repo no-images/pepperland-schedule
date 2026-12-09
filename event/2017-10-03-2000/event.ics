@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:33500186-EA35-45BB-AE76-12A7C0DBB682@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171003T200000
+DTEND;TZID=Asia/Tokyo:20171003T200000
+SUMMARY:【バンドマンの為のフライヤー作り講座 ① - ソ
+ フトやアプリなど作る為の足がかりを知る】
+DESCRIPTION:TICKET: 1000(DRINK代別)\n\n「フライヤー(チラシ、
+ 印刷物)を作りたいけどどうしたらいいのかわからない
+ ！」「パソコンはあるけどどうしたらいいのかわから
+ ない！」なんて悩みを解決するための講座！フライヤ
+ ーを作る方法を学び、自分のバンド、ライブ活動をよ
+ り広げて楽しくする為の講座です！パソコンがあって
+ も無くても大丈夫！無料ソフトやスマートフォンのア
+ プリなど、色んな方法でフライヤーを作ることができ
+ る時代です。まずはライブ、イベントのチラシを気軽
+ に作れるようになってみませんか？シリーズ化してい
+ けるようなら最終目標はCDジャケットの製作を目指し
+ ます！お気軽に参加ください！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-10-03-2000/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:p43g6gqi1k5mul22ti7qkbm4h8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250216T133000
+DTEND;TZID=Asia/Tokyo:20250216T140000
+SUMMARY:【READ ME TONIGHT x LOVESONG大会】
+DESCRIPTION:TICKET: ¥1500(DRINK代別)\n\n詩人の方は恋愛詩を一
+ 篇、ご披露ください。\n\n歌う人、短歌、俳句の方は書
+ き下ろしを一曲、一首、一句、お願いします。\n\n申し
+ 込みはPEPPERLANDまたは司会のホムラ、マッシュ星川まで
+ ！\n\n当日エントリーもOK!!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-02-16-1330/
+END:VEVENT
+END:VCALENDAR

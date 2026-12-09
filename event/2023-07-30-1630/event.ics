@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:g1aqp8k7rd1m7vtog14d6rd6hs@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230730T163000
+DTEND;TZID=Asia/Tokyo:20230730T170000
+SUMMARY:【let it be】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nThrough Makers／\n水色赤／\
+ nyoromeki／\nモジュララ／\nTHEE  ﾉﾘﾉﾘｻｰﾌｧｰ's／\
+ nエントロピー(一1)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-07-30-1630/
+END:VEVENT
+END:VCALENDAR

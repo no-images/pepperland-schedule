@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:tt2vkkhrf69qc108993h005ln4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210722T183000
+DTEND;TZID=Asia/Tokyo:20210722T190000
+SUMMARY:【Ex-VISION】
+DESCRIPTION:TICKET: 1400(DRINK代別)\n\n能勢遊神／dios del mal／
+ 木村匡孝／Atoms Lost In Space／熊本年孝 from 壊れたホテル
+ \n\n入場など、ライブハウスでのお客様の流れ\n\n入場
+ するまでに時間がかかりますので予め読んでいただけ
+ るとスムーズになりますのでご協力ください。\n\nhttp:/
+ /www.pepperland.net/COVID.html\n上記URLのコロナウイルス対策
+ を実施しております。\n来場されるお客様、出演者の
+ 皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-07-22-1830/
+END:VEVENT
+END:VCALENDAR

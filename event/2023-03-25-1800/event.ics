@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9qgc1r745pfqfs1umnigmk4bgc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230325T180000
+DTEND;TZID=Asia/Tokyo:20230325T183000
+SUMMARY:【let it be ! ＆BrandNewRock’n‘RollShow 】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nハレルヤ(大阪)／鶴&TheBo
+ ogieMeister／狩野幸子(丸亀)／CALL CLAPMAN／トキコウジバン
+ ド／渡邊太一／ぐうたらマジック／ファズモトヒロユ
+ キ(bandset)\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロ
+ ナウイルス対策を実施しております。\n来場されるお
+ 客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-03-25-1800/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:oej375t816s8528ejc6a4m5gjs@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240813T153000
+DTEND;TZID=Asia/Tokyo:20240813T160000
+SUMMARY:【YAMAMOTO SONIC 2024】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n閃光玉／\n老爆／\nトキ
+ コウジバンド／\nSchau-Essen／\n老人バックドロップ／\n
+ 渦／\nDrainDust／\nB-sty／\nSUFK／\nDJ-AYAKA／\n霊体／
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-08-13-1530/
+END:VEVENT
+END:VCALENDAR

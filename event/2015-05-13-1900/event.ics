@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C8F29159-1C9C-4EB1-A50B-9531C85AFD6D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150513T190000
+DTEND;TZID=Asia/Tokyo:20150513T193000
+SUMMARY:【横道坊主TOUR 2015 「JOINT」】
+DESCRIPTION:TICKET: ¥4000-/¥4500-（＋1Drink¥500-）Lコード：6836
+ 2\n\n横道坊主\n\n春のツアー西ロード編として、横道坊
+ 主がペパーランドに帰ってきます！直球ロックをかき
+ 鳴らし貫き31年！横道坊主の名の由来である”悪ガキ
+ ”さは、月日が経てど変わることなく信念もぶれる事
+ のないステージングで、貫禄ある渋さと色気を交え老
+ 若男女問わずファンが病みつきになっていく横道坊主
+ 。去年よりも今年を、昨日よりも今日を！と常にさら
+ なる進化を目指す横道坊主、全ロッカーのみならず全
+ バンドマンたちに見に来てもらいたい！「バンドとは
+ 、、」というものを体現して見せてくれる。それが横
+ 道坊主のロックなんです！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-05-13-1900/
+END:VEVENT
+END:VCALENDAR

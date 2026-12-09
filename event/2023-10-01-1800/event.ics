@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:kccg8no0o18n0m4ulog2upr5ro@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20231001T180000
+DTEND;TZID=Asia/Tokyo:20231001T183000
+SUMMARY:【BULLSHIT DISASTER】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nCONCRE (広島)／DIEAUDE (岡
+ 崎) ／\nPiCNiC (岡崎)／\nSPEED!! NOISE!! HELL!!（地獄）／\nnum-
+ hum（香川）／\nNeed For Speed（岡山）／\nGRINNING（岡山）
+ ／\ndios del mal（岡山）／\nオッス！オラ和人！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-10-01-1800/
+END:VEVENT
+END:VCALENDAR

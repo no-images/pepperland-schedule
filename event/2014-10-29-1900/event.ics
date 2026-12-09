@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FF78BB80-AFC7-4199-9E25-681846A2AAA4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141029T190000
+DTEND;TZID=Asia/Tokyo:20141029T193000
+SUMMARY:【ちょっと待て 僕らはみんな生きている】<font c
+ olor="#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: ¥1200-（＋1Drink¥500-）\n\nおーたけ＠じぇ
+ ーむず／よよよ_ゐ／沖島二朗／bananamoon／藤井宙／and m
+ ore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-10-29-1900/
+END:VEVENT
+END:VCALENDAR

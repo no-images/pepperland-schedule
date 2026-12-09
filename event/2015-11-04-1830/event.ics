@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1DC44954-1B1A-4B89-92BF-247B95E6F1D4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151104T183000
+DTEND;TZID=Asia/Tokyo:20151104T190000
+SUMMARY:【山本精一・能勢慶子2マンライブ】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（＋1Drink¥500-）\n\n山本精
+ 一／能勢慶子\n\n山本精一さんがペパーランドにやって
+ 来る！！ヤァ、ヤァ、ヤァだ！何故、ヤァ、ヤァ、ヤ
+ ァなのか？直感に突き動かされるgu.も弾くが歌も唄っ
+ て歌詞も凄いからヤァ、ヤァ、ヤァなのだ。見識も広
+ く深く、人柄が真面目で！かなり個性派な「非常階段
+ 」のJOJO廣重氏に相当変人と呼ばれてもいる。そんなミ
+ ュージシャンはナカナカ居ない。http://youtu.be/Q9DpEE8lQGs
+ これは、連ドラ「あまちゃん」の作曲担当:大友良英氏
+ や「非常階段」のJOJO廣重さんとギター弾いてる山本精
+ 一さんが見れますが、こんなギターも弾くけどスタン
+ ダードな歌も唄うギタリスト。何たって、ちっとも有
+ 名でもない地方のvo.の主婦の私を2マン相手に指名して
+ くれた！というのが凄い人だというコトなんです！次
+ に岡山で聴けるのは、いつになるか分かりませんよ〜
+ 是非〜〜(^_^)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-11-04-1830/
+END:VEVENT
+END:VCALENDAR

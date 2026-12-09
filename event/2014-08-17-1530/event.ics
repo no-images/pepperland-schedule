@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C08B3B10-1333-4CC6-BFB7-56EA4FEDEE4D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140817T153000
+DTEND;TZID=Asia/Tokyo:20140817T160000
+SUMMARY:【AvelCain音源『夏の終』発売記念 \n全国9大都市10
+ 箇所 主催イベント『鎮魂の唄-輪廻-』】
+DESCRIPTION:TICKET: ¥3500-／¥4000-（＋1Drink¥500-）Lコード:6371
+ 3 e＋\n\nAvelCain／SAVAGE／シビレバシル／RevleZ／inc.RIBON／a
+ nd more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-08-17-1530/
+END:VEVENT
+END:VCALENDAR

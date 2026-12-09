@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5D7E44FD-90FA-4D68-9A76-58D7448AC27C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161107T183000
+DTEND;TZID=Asia/Tokyo:20161107T190000
+SUMMARY:【Kidori Kidori "OUTSIDE" Release Tour】
+DESCRIPTION:TICKET: ¥2500／当日未定（＋1Drink¥500-）／Lコー
+ ド：63693／Pコード： 310-261／e+\n\nKidori Kidori\n\n久しぶり
+ ！にペパーランドにkidorikidoriがやってきます！メンバ
+ ー脱退を経てリリースされた3rd album「outside」のツアー
+ 岡山編。\n\nどこにもいる3ピースロックバンドのただ
+ 明るいだけ。という表現とは何か違う陰の部分がちら
+ つくVo.マッシュさんの心の奥の秘密が溢れだした歌詞
+ 観と、メンバー失踪、脱退を繰り返して苦難も共に乗
+ り越えてきたDr.川元さんとのグルーヴ感。\n\n紆余曲折
+ して作り上げた今回のアルバムは、余計な事を考えま
+ くったって答えは、ただ僕らはロックバンドとして世
+ 間に魅せたかったんだ！と言わんばかりの作品に仕上
+ がっている気がします。\n\n自分がもし「人とは違うん
+ じゃないかな？」という"outside"感を持っているならネ
+ ガティブにならなくても大丈夫。\n\nkidorikidoriやそれを
+ 共感してくれる沢山の人たちがいます！\n\n色々な事を
+ 経て続けていくのを止めなかったkidorikidoriの今を説明
+ できるのは、当日ライブを目撃するあなたたちだけな
+ んです！\n\noutsideを聞いてからでも良し、聞かずにそ
+ のまま来るのも良し。\n考えを捨ててkidorikidoriを見に
+ 来てください！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-11-07-1830/
+END:VEVENT
+END:VCALENDAR

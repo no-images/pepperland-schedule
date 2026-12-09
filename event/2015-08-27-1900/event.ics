@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:27BA5667-4429-4691-96C5-322F67B5DE8A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150827T190000
+DTEND;TZID=Asia/Tokyo:20150827T193000
+SUMMARY:【「俺の声を響かすツアー」セックスマシーン
+ 企画『明日への活力！』～ガチンコ2マン6】　
+DESCRIPTION:TICKET: ¥2500-／¥3000-（＋1Drink¥500-）Lコード：69
+ 677／e+\n\nセックスマシーン VS ガガガSP\n\nセックスマシ
+ ーンがペパーランドにやってくる！やぁ！やぁ！やぁ
+ ！ 4thアルバムをリリースし全国をかけまわっている中
+ の岡山ライブは、ガガガSPとのガチンコ2マン60分勝負
+ ！6月にも汗と涙の男気ライブを見せてくれたガガガSP
+ となので、両者ともに暑い夜にしてくれるに違いない
+ と思います！新しいアルバム「"響けよ我が声、と俺は
+ 言った”」の中にあるタイトルと同名の"響けよ我が声
+ "という曲は、今、世話しなく生きる現代人に向けてや
+ ってやろうぜ！と、応援歌のような気持ちにさせてく
+ れます。是非とも生のライブで味わって、拳を上げて
+ スッキリする１日にしましょうー！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-08-27-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B9B473BD-8D54-4A7E-8143-F50DAA309E37@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210920T153000
+DTEND;TZID=Asia/Tokyo:20210920T160000
+SUMMARY:【YSK presents BAAAD!! vol.1】
+DESCRIPTION:TICKET: ¥2000／2500DRINK代別) 入場問診票\n\nSHADY GL
+ IMPSE(静岡)／トキコウジバンド／MANISDRON／dios del mal／str
+ ike three!／HELL BRAIN／vivivi ntrm\n\n※出演を予定していたRO
+ SALIND(岩手)は諸事情によりキャンセルとなりました。
+ 予めご了承ください。\n\n入場など、ライブハウスでの
+ お客様の流れ\n\n入場するまでに時間がかかりますので
+ 予め読んでいただけるとスムーズになりますのでご協
+ 力ください。\n\nhttp://www.pepperland.net/COVID.html\n上記URLの
+ コロナウイルス対策を実施しております。\n来場され
+ るお客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-09-20-1530/
+END:VEVENT
+END:VCALENDAR

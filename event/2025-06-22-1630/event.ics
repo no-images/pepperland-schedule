@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:p0c5vs6gip70o1rhkpq0ak7384@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250622T163000
+DTEND;TZID=Asia/Tokyo:20250622T170000
+SUMMARY:【ロックンロールでできている】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\no.a　スージーRollshowwm\n
+ ／ See Emily Play\n／ド・猫心太オ♥\n／トキコウジ\n／冷
+ 凍人間\n／能勢慶子\n／白鳥沢芋子／アンキモード
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-06-22-1630/
+END:VEVENT
+END:VCALENDAR

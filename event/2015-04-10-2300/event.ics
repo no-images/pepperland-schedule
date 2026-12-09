@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1A313DC9-5D6C-4579-8E7C-7A9F4A969030@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150410T230000
+DTEND;TZID=Asia/Tokyo:20150410T230000
+SUMMARY:【SOUND night night HOLI - AFTERHOURS Japan Tour】
+DESCRIPTION:TICKET: ¥2000-（＋1Drink¥500-）\n\nAFTERHOURS／Shirabe 
+ Inoue／OKADA TAKAFUMI／FlyingJukebox／SOW／Kondo Daisuke\n\n毎月平
+ 日、土日問わず行なっているペパーランドアヤカの『S
+ OUND HOLI』を、今回special allnight partyとして開催します！
+ LAから”notnotfun”のAFTERHOURSが来日します！西海岸独特
+ なアンビエント感とハウスフィーリングが溶け合ったS
+ F的世界観とどこか路上の哀愁を感じさせるpure phychedeli
+ c music。地元勢は、今年”antinote”から12inchをリリース
+ したオールラウンドプレイヤー井上調、ドラム+シンセ
+ の洪水のような反復に呪術的なボイスが狂おしい岡田
+ 貴史のライブに、肩書きもプレイも”house gang”なhip小
+ 悪魔SOW、ド天然ブンブンベースの魔術師daiske kondo、そ
+ して岡山クラブシーンを大切にし日本中いや世界中に
+ 発信し続けている”TRIBE THEORY”のnishi hiroshi&LEESOKから
+ なるB2B play groundなDJ陣で、濃厚かつ間違いないサウン
+ ドで朝までパーティーしましょう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-04-10-2300/
+END:VEVENT
+END:VCALENDAR

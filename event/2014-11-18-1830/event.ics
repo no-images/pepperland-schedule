@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4FED7106-BE1D-4639-9720-32DB048062F7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141118T183000
+DTEND;TZID=Asia/Tokyo:20141118T190000
+SUMMARY:振替公演【DOES TOUR 2014「D.O.E.S」】
+DESCRIPTION:TICKET: ¥3300／3800-（＋1Drink¥500-）\n\nDOES\n\n【DOE
+ S TOUR2014「D.O.E.S.」岡山公演　延期のお知らせ】\n\n10月1
+ 3日（月・祝）岡山PEPPER LANDにて開催を予定しておりま
+ した、\nDOES TOUR2014「D.O.E.S.」公演は、台風19号による交
+ 通機関への影響とお客様の安全を考慮し、本公演を中
+ 止/延期とさせて頂きました。\n公演を楽しみにしてい
+ た皆様には大変ご迷惑をお掛けいたしますが\n何卒ご
+ 理解頂けます様お願い申し上げます。\n尚、本公演は
+ 以下の日程に延期とさせて頂きます。\n\n2014年 10月13日
+ （月・祝）岡山PEPPER LAND\n\n↓\n\n2014年 11月18日（火）岡
+ 山PEPPER LAND　開場18:30/開演19:00\n\nお手持ちのチケット
+ はそのまま有効となりますので、延期公演開催まで大
+ 切に保管して下さい。\n\n尚、延期公演にご都合が悪く
+ 、ご来場頂けない方への払戻しに関しましては、後日
+ 、ホームページ等でお知らせいたします。\n\nお客様に
+ は多大なるご迷惑とご心配をお掛け致しますこと、\n
+ 詫び申し上げますと共に、ご理解、ご了承頂けますよ
+ うお願い申し上げます。\n\n＜お問合せ＞\n\n夢番地（
+ 岡山） 086-231-3531（平日11:00-19:00）\n\nhttp://www.yumebanchi.jp
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-11-18-1830/
+END:VEVENT
+END:VCALENDAR

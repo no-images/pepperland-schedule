@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:43EEB68D-5141-4B91-8556-2A3E60E46961@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20211023T183000
+DTEND;TZID=Asia/Tokyo:20211023T190000
+SUMMARY:【スキッツォイドマンTOUR】
+DESCRIPTION:TICKET: 2000(DRINK代別) 入場問診票\n\nスキッツォ
+ イドマン（地獄）／strike three!／オッス！オラ和人／雨
+ ノ傍ラ／陸蟲\n\n入場など、ライブハウスでのお客様の
+ 流れ\n\n入場するまでに時間がかかりますので予め読ん
+ でいただけるとスムーズになりますのでご協力くださ
+ い。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウ
+ イルス対策を実施しております。\n来場されるお客様
+ 、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-10-23-1830/
+END:VEVENT
+END:VCALENDAR

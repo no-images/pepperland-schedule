@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D6189727-C9D7-4971-8244-9B9A757449F0@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150412T173000
+DTEND;TZID=Asia/Tokyo:20150412T180000
+SUMMARY:【FREEDOM TACOS 3rd Annivesary】
+DESCRIPTION:TICKET: ¥2\,500-/¥2\,900-（＋1Drink¥500-）\n\nSLIGHT SL
+ APPERS／DISGUNDER／TILL EWING／ロンリー／MOLD／SEX4eva／BELCH\n
+ \n324というグラインドコアバンドをやっていた山本さ
+ んが、東京から岡山に帰ってきて始めたお店FREEDOM TACOS
+ (通称フリタコ)がめでたく3周年を迎えました！おめで
+ とうございます！そしてこれを記念して行われる今回
+ のイベントはゲストに、最早説明不要でしょう！ハー
+ ドコアパンクを愛する人なら絶対に聴いておくべきバ
+ ンド！未聴の人は今すぐ駅前のrecord shop DIGDIGへダッシ
+ ュだ！(もちろんその後はフリタコへ！)結成20年を越え
+ た今も進化を止めないTOKYO POWER VIOLENLE KING ”SLIGHT SLAPPER
+ S”。そしてex.324/RAPES/Less Haze/coltar of the deepers/GO-ZENとい
+ う見る人が見れば卒倒するであろう凄まじい布陣に、
+ 女性ボーカルを加えたDARKNESS GRIND CRUST HARDCORE ”DISGUNDER
+ ”という2組が大決定！こりゃあもう岡山ハードコアパ
+ ンクの歴史に新たな1ページが刻まれる事は確実でしょ
+ う！！ローカルチームもフリタコを、そして山本さん
+ を愛してやまないイカしてイカれた奴等が大集合！ご
+ 安心ください！この日の主役フリタコの出店もモチの
+ ロンでございますよ〜！！最高の音楽と最高のご飯を
+ 用意して、皆さんのお越しをお待ちしておりますので
+ 、是非ともご来場ください〜！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-04-12-1730/
+END:VEVENT
+END:VCALENDAR

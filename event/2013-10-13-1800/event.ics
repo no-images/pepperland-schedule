@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8B041D31-D32D-4E34-8889-78C3755D9D36@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131013T180000
+DTEND;TZID=Asia/Tokyo:20131013T183000
+SUMMARY:【DxDxD企画『DEATH恋 VOL.1】
+DESCRIPTION:TICKET: ¥1000-（＋1Drink¥500-）\n\nBAND:ABDORA THE BUPPA
+ ／ANNY／DxDxD／HELL BRAIN／ケッチ／hole man／SABRETOOTH／U'nder
+ way\n\nDJ:TAKESHI JET\n\nSHOP:Blackmail／Scarface Company\n\nDxDxDじゃ
+ ーかかってこいやー！ってことでねー、説明不要の最
+ 強豪華８人の侍ですよ！音に身を委ね、命を削り、本
+ 能を開放した時、命あるモノの終焉を司る死神でさえ
+ 、音楽に恋をしてしまう。イベントタイトルにはそん
+ な甘酸っぱくて切ないストーリーが詰め込められてい
+ るらしいです。当日は転換ＤＪ、フード、ショップさ
+ んも出陣頂きます。頭ふって、踊って、飛んで、暴れ
+ て、いっぱい笑って、音楽にはルールなんか無ぇぜ！
+ 楽しんだやつの勝ちだろ！10月13日ぺパーランドを揺ら
+ しましょう。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-10-13-1800/
+END:VEVENT
+END:VCALENDAR

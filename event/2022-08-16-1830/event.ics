@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C8232F0E-82B5-4E5E-B380-2E31CE2B67BD@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220816T183000
+DTEND;TZID=Asia/Tokyo:20220816T190000
+SUMMARY:【南無阿部陀仏 全国TOUR2022夏「Let's go to 極楽浄
+ 土～ハジケ大作戦ツアー！！！～」】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\n南無阿部陀仏／板歯目
+ ／アルステイク／ミトン／炙りなタウン／能勢慶子\n\n
+ 入場など、ライブハウスでのお客様の流れ\n\n入場する
+ までに時間がかかりますので予め読んでいただけると
+ スムーズになりますのでご協力ください。\n\nhttp://www.p
+ epperland.net/COVID.html\n上記URLのコロナウイルス対策を実
+ 施しております。\n来場されるお客様、出演者の皆様
+ は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-08-16-1830/
+END:VEVENT
+END:VCALENDAR

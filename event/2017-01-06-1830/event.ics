@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FBA93DC9-4DBD-4BE8-80BD-15D2154C87B6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170106T183000
+DTEND;TZID=Asia/Tokyo:20170106T190000
+SUMMARY:【Let it be!+ホムラ presents】
+DESCRIPTION:TICKET: ￥2000−(＋1Drink￥500−)\n\n田村鉄火(那須
+ 塩原)／ホムラ／マビキ団／土岐幸司バンド／大倉研究
+ 室／神闘歌 feat.Mayu Miyoshi／岩村文秀／BizarreLives／Q守
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-01-06-1830/
+END:VEVENT
+END:VCALENDAR

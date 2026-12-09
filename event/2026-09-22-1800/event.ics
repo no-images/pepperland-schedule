@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:39fjqf6g1p1fieu43uoojj2tus@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260922T180000
+DTEND;TZID=Asia/Tokyo:20260922T183000
+SUMMARY:【LET IT BE! ねこねこさきちゃん「画面の向こう側
+ でおや死ゅみつあー」】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\nねこねこさきちゃん(
+ 札幌)\n\nトキコウジバンド\n\nイサオ&アホン$ズ女子部\n
+ \nNO LIMIT\n\nandmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-09-22-1800/
+END:VEVENT
+END:VCALENDAR

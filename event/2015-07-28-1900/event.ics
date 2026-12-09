@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8C10984F-25F2-44F3-BABD-A92EAB0C7C56@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150728T190000
+DTEND;TZID=Asia/Tokyo:20150728T193000
+SUMMARY:【ちょっと待て僕らはみんな生きている】<font co
+ lor="#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: ¥1200-（＋1Drink¥500-）\n\nsubways／上田哲
+ 也／柏原健太／おーたけ＠じぇーむず／PENNY BLACK／andmo
+ re
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-07-28-1900/
+END:VEVENT
+END:VCALENDAR

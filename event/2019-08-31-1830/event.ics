@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:05488F6D-A872-4548-8932-051A5C86A140@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190831T183000
+DTEND;TZID=Asia/Tokyo:20190831T190000
+SUMMARY:【LETITBE】
+DESCRIPTION:TICKET: 1700/2000(DRINK代別)\n\nEYESCREAM JET SET(広島)
+ ／Kazehito Seki／能勢遊神／THE RATCHETS／Y-kiss／オペラ\n\nKa
+ zehito Seki - Bio\nアンプリファイドボイス（エレキボイス
+ 、フィードボイス）アーティスト、ノイズミュージシ
+ ャン、他。Self Toxicationと題されたソロプロジェクトは
+ 、常識離れしたノイズボイステクニック、そのアンプ
+ リフィケーション、そしてリアンプによるフィードバ
+ ック、によるノイズミュージック（既存の「音楽」の
+ 文脈／語法を俯瞰した新たな音楽）の可能性を探る。
+ レディメイドのエフェクトを用いない独特の有機的な
+ ノイズは、肉体性の際立つ生々しいダイナミクスと唯
+ 一無二のグルーヴを生み出す。\n\nまた世界のあらゆる
+ ステージを探検することも人生を通じたプロジェクト
+ としており、Self Toxicationだけでなくオムニコアデュオ
+ バンドBNSU他にて、これまで欧州広域、日本広域、東南
+ アジア、東アメリカを踏破している。出演歴一部：Ende
+  Tymes (2019\, 2017 / NYC)\, TOPH X TUSK FRINGE (2018 / Newcastle)\, Hluk
+ ová mystéria (2018 / Ostrava)\, allEars (2018 / Oslo)\, Multiversal (20
+ 16~ / 欧州広域\, Hausmania\, OCCII\, Rxxxxhaus)\, FRIV Festival (2016
+  / Poznań)\, MultiMadeira (2015 / Madeira)\, (LUFF - Lausanne Undergroun
+ d Film&Music Festival 2016\, 15)\, トイレ（2015 / オシャレなレ
+ ストラン / ウィーン）、無人洞窟（2017 / アイルランド
+ ）、新宿駅前（2018）\n音源作品はBrain Pussyfication (Multive
+ rse)\, DBY Records (Pilsen)\, Deathwave Industries (Massachusetts)\, Ideo
+ pathic Records (NYC)\, Larch Records (Łódź)\, Mapawi Records (Montreal
+ )\, OOOSOUND (東京)\, Oxen Records (LA)\, 他のレーベルより発
+ 表している。\n\nhttps://youtu.be/lkLZQP5Y5EI\n\nhttps://vimeo.com/2
+ 89317467\n\nhttps://soundcloud.com/unkodaisuki
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-08-31-1830/
+END:VEVENT
+END:VCALENDAR

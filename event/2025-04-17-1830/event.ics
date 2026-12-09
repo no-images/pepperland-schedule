@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:oif6hkfe6hvh4fjd40eijsuqpc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250417T183000
+DTEND;TZID=Asia/Tokyo:20250417T190000
+SUMMARY:【Laryssa Birdseye Japan Tour 2025】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nLaryssa Birdseye(from Portland) 
+ https://youtu.be/Lp9m-K61rFs／Chill Actor ／sakisakihungry／神田彩
+ 子／o.a能勢慶子／八塔理沙
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-04-17-1830/
+END:VEVENT
+END:VCALENDAR

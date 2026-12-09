@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6lgj2eb56srm2b9n70pjeb9k75i3ib9o6ti62b9l61i6cp1hc8rj8or1c4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260726T143000
+DTEND;TZID=Asia/Tokyo:20260726T150000
+SUMMARY:【73Hz ナナサンヘルツ】
+DESCRIPTION:TICKET: ¥1500(DRINK代別)\n\nニコルソニック\nアシ
+ タリ\nイサオ&アホン$ズ\nクッキーPカンナッツ\nSR6611\nDr
+ ain Dust\nSweet★Chicken\nPLATINUM BULLET\nBULLBARREL\nSchau-Essen
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-07-26-1430/
+END:VEVENT
+END:VCALENDAR

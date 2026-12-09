@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F113972D-2191-46DB-8A0F-959EEB41F475@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140925T190000
+DTEND;TZID=Asia/Tokyo:20140925T193000
+SUMMARY:【VISION! STREAM!】<font color="#ff0000">★出演者募集中!
+ !</font>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nimagenos／Angel halo
+ ／n-style\n\nPEPPERLAND STAFFの遊神が企画する「ViSiON!!!」の
+ 特別企画として2014年から月一で行われている「ViSiON ST
+ REAM!!」。この企画はYouTubeを使いライブ配信を行う企画
+ です。遠方の方や家事、仕事で忙しくて会場に来れな
+ い方は是非御覧ください。アンダーグラウンドで活躍
+ するアーティストや旬なバンドなど、どんなライブに
+ 出会えるかはその時次第！映像を見て気になったらラ
+ イブ会場に足を運んでみるも良し！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-09-25-1900/
+END:VEVENT
+END:VCALENDAR

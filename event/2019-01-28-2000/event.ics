@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7B5746B0-5EBD-47F4-AB1D-20774CBE5400@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190128T200001
+DTEND;TZID=Asia/Tokyo:20190128T200001
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: 1500(DRINK別)\n\n選曲者:LuvKiyoshi、あさひ\n\
+ n普段はライブ主体のペパーランドをラウンジとして使
+ 用。岡山市内で活躍するDJやバンドマンがLoungeDJとして
+ 時に曲解説をしてもらいながらディスクジョッキーと
+ して参加します！週末のド派手なイベントも良いです
+ がGoodMusicと美味しいお酒とおつまみつまみながら、そ
+ して楽しい話に花を咲かせて新たな音楽の発見とブル
+ ーにならないハッピーな月曜日を送りに来てください
+ ♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-01-28-2000/
+END:VEVENT
+END:VCALENDAR

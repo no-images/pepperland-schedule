@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CAEA2B30-1FC5-47E5-B7E5-C22DBC83458E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210508T183000
+DTEND;TZID=Asia/Tokyo:20210508T184500
+SUMMARY:【PEPPERLANDpresents."LET IT BE！“strike three！“THEY MIGH
+ T BEER GIANT“〜Release party !!! 〜】18
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nstrike three!／umu & the pankyj
+ ive3／能勢慶子／中嶋ブブン／向こう岸／and more\n\n入場
+ など、ライブハウスでのお客様の流れ\n\n入場するまで
+ に時間がかかりますので予め読んでいただけるとスム
+ ーズになりますのでご協力ください。\n\nhttp://www.pepperl
+ and.net/COVID.html\n上記URLのコロナウイルス対策を実施し
+ ております。\n来場されるお客様、出演者の皆様は予
+ めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-05-08-1830/
+END:VEVENT
+END:VCALENDAR

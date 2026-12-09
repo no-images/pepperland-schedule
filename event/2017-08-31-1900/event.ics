@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DABE8E65-FF2A-4569-A0F3-CB8A4F1323F0@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170831T190000
+DTEND;TZID=Asia/Tokyo:20170831T193000
+SUMMARY:【COPY or Cover or DIE!!】<font color="#ff0000">★出演者募
+ 集中!!</font>
+DESCRIPTION:TICKET: 1500 (DRINK代別)\n\nRyota（HELL BRAIN）／どぜ
+ うごっこ（渦／心神太）／TRASH（THE GLEAMS）／imagenos／
+ 藤原崇弘（3color heads）／能勢慶子（Electric Bananamoon）／
+ 藤井宙（水色赤）／安田直人（Subways／TGIF）／岡田コ
+ ウヘイ（OSTRO）／あかまつちはる（omoteura）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-08-31-1900/
+END:VEVENT
+END:VCALENDAR

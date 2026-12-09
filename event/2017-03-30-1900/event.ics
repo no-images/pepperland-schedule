@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B88C2341-58E5-4271-9877-8D77A3E6CAB1@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170330T190000
+DTEND;TZID=Asia/Tokyo:20170330T193000
+SUMMARY:【マッシュ星川定例会】
+DESCRIPTION:TICKET: ¥1500-(+1Drink¥500-)\n\nMIRROR LAKES／Mrノープ
+ ラン（ホムラさん）／山口頌平／マッシュ星川\n\nThe No
+ thingFaceColombia、駅前旅館のベーシストとして活躍する
+ 重政氏のソロ「MUSH★川」の主催するペパーランドの毎
+ 月定例イベント「MUSH★川定例会」。様々なアーティス
+ トを紹介しつつ、イベント来場者に配布される手書き
+ のフリーペーパー「月刊カス」はファンを増やしなが
+ ら中毒者を拡大中！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-03-30-1900/
+END:VEVENT
+END:VCALENDAR

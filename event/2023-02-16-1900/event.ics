@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:i0necd67451ub6cl9qdpo7at4k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230216T190000
+DTEND;TZID=Asia/Tokyo:20230216T193000
+SUMMARY:【歌も唄う映画監督がやって来ます‼️「下本
+ 地崇の岡山ゴールデンアワー激情編」】
+DESCRIPTION:TICKET: 1400(DRINK代別)\n\n下本地崇\n\n下本地崇の
+ ゴールデンアワー\n\n『ミュージシャンで映画監督の下
+ 本地崇が贈る\n短編映像だったりトークだったりライ
+ ブだったりする夜』\n詩作品を短編映像化したものか
+ ら役者を使ったおふざけ映像まで、\nトークを挟みな
+ がらゆっくり鑑賞。\nまた弾き語り演奏では、普段や
+ らない詞の解説付きでより多面的に楽しんでいただき
+ ます。\n\n下本地崇監督をご紹介⬇️⬇️⬇️\n\n映画
+ 「6600V」⬇️\n\nhttps://youtu.be/YaF2ao2-f0M\n\n雲旅⬇️\n\n「
+ 壮絶な生き様！だけど暗くも重くもなく心にズシっと
+ 刺さる」雲旅 みきぴーさんの映画レビュー（感想・評
+ 価） - 映画.com
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-02-16-1900/
+END:VEVENT
+END:VCALENDAR

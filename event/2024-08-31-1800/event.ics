@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:r205d64osgf49qjk2c3sstl4e8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240831T180000
+DTEND;TZID=Asia/Tokyo:20240831T183000
+SUMMARY:中止：【『エイリアンヘッドバンギング vol.39』
+ × 『世界の港町』】→変更：【『planetary campfire』】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n台風10号の影響によりイ
+ ベントの内容を変更して下記の出演者で開催すること
+ になりました。\n\nタナカ＋ミワカタツノリ＋村岡充／
+ \nyoromeki／\npossession／\nThe NothingFace From Colombia／\nKETCH\n\n
+ 台風10号の影響により下記のバンドが出演中止となり
+ ました。\n\n駅前旅館／\n佐藤幸雄とわたしたち（佐藤
+ 幸雄＋玉川裕高）／\nトレオ (田口史人+タナカ+村岡充+
+ 坂田律子+ボルゾイ+ミワカタツノリ)／\nつるんづバン
+ ド／\n宇宙三輪車／\nOPPAI CATS／\n\n問い合わせ：ketch.ishi
+ hara@gmail.com
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-08-31-1800/
+END:VEVENT
+END:VCALENDAR

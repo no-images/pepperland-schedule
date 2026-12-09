@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:368DF836-9D37-414A-8732-1FCC6E86A8A4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140823T170000
+DTEND;TZID=Asia/Tokyo:20140823T173000
+SUMMARY:【OLEDICKFOGGY TOUR 新世界 2014】 
+DESCRIPTION:TICKET: ¥2500／¥3000（＋1Drink¥500-）\n\nOLEDICKFOGGY
+ ／柳家睦＆THE RAT BONES／CRACKS／ANNY／32x38\n\nTICKET購入ペ
+ ージURL（パソコン／スマートフォン／携帯共通）\n\nhtt
+ p://sort.eplus.jp/sys/T1U14P0010843P006001P002132529P0030001\n\n2年5ヶ
+ 月ぶりにOLEDICKFOGYのアルバム「新世界」をリリースツ
+ アーが決定！！独自の詞の世界と、温かみと哀愁が同
+ 居し、心にじんじん染み入ってくるメロディ。音楽を
+ 愛するリスナーのみならず、様々なバンドがリスペク
+ トしているというOLEDICKFOGYのライブは、音源や映像で
+ は体験できない何かがあるはず。そしてサイコビリー
+ ・バンド、BATTLE OF NINJAMANZ のヴォーカルである柳家睦
+ の別プロジェクト柳家睦&THE RAT BONESに加え、東京サイ
+ コビリー・ゾンビことCRACKSもやってきます！地元バン
+ ドはもはや岡山代表と言っても過言ではないサイコビ
+ リーバンドのANNYと32X38！見る側も気合いの入る一日で
+ す！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-08-23-1700/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:39C75466-541B-4A64-8493-49DA7E295A6C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151113T173000
+DTEND;TZID=Asia/Tokyo:20151113T180000
+SUMMARY:【TOUR 2015 "今日と明日" 】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（＋1Drink¥500-）／e+にて発
+ 売中\n\nthe quiet room／mol-74／メメタァ／カナタ\n\nVINTAGE R
+ OCKが注目するバンドを集め、ツアーを開催!タイ
+ トルは”今日と明日”。 とりあえず今日を楽しみ、
+ 明日を迎える。この繰り返しが、つまりは充実した
+ 毎日に?! そのヒントになるようなイベント。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-11-13-1730/
+END:VEVENT
+END:VCALENDAR

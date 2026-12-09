@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B4BE3B01-F5EF-45D6-BD45-856734B249AE@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151031T190000
+DTEND;TZID=Asia/Tokyo:20151031T193000
+SUMMARY:【TILL EWING HIGHEST BASH IN THE FUCKIN BABYLON Release BASH!!!
+ 】
+DESCRIPTION:TICKET: ￥2500-（＋1Drink¥500-）／学生 ¥1500 （＋1
+ Drink¥500-）\n\nU SPAN D (福岡)／COMPLETED EXPOSITION (大阪)／VVO
+ RLD (東京)／LAST／MOLD／DANCE MY DUNCE／TILL EWING\n\nFood-\nspice 
+ curry & dessert：SATISFACTION\n\nHIGHEST BASH IN THE FUCKIN BABYLONリ
+ リースライヴの日程とゲストバンドを発表します。\n
+ 今回この記念ライヴを開催するにあたり、我々と付き
+ 会いが長くオリジナルな世界観をもつ国内や海外で勢
+ 力的に激動しているバンド、個人個人でも各シーンで
+ 最前線に立ち素晴らしい動きをしている面子に集まっ
+ て頂きました。\nフードは、最高のスパイスカレーと
+ デザートを用意してお待ちしております。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-10-31-1900/
+END:VEVENT
+END:VCALENDAR

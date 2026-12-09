@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:48fibbaupd5ce5jl525vegl38o@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200505T111100
+DTEND;TZID=Asia/Tokyo:20200505T111100
+SUMMARY:延期【福山ミュージックファクトリーvs岡山ペパ
+ ーランド】
+DESCRIPTION:TICKET: 1700(DRINK代別)\n\nShort stairs／CITYeSCAPE／岡
+ 田耕平(Ostro)／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-05-05-1111/
+END:VEVENT
+END:VCALENDAR

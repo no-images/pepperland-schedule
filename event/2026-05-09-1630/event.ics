@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6tj3cchk6co38b9p6com4b9k6kojibb2c8sm2b9i64r3id32c8r3ee1ick@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260509T163000
+DTEND;TZID=Asia/Tokyo:20260509T170000
+SUMMARY:【BELCH presents!\nYOUTH NEVER ENDS 8】
+DESCRIPTION:TICKET: ¥3000(DRINK代別)\n\nNUILL (広島)／メシアと
+ 人人 (京都)／SIBAFÜ (名古屋)／KETCH／やっほー／SHIT BLIZZ
+ ARD\n／BELCH／DJ ONO (record shop DIG DIG)／DJ黒毛和牛／マイド
+ ーム堺／パーマネントギャラガー\n\n出店 : いぶのカレ
+ ー屋
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-05-09-1630/
+END:VEVENT
+END:VCALENDAR

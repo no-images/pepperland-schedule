@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:e1kacnr5up0ardpp8qhhf7kg30@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260421T180000
+DTEND;TZID=Asia/Tokyo:20260421T183000
+SUMMARY:『世界の港町』\nActe bonté & OD Bongo JAPAN TOUR 2026 SPR
+ ING
+DESCRIPTION:TICKET: door ¥2\,400 + 1 drink ¥600 ※ 学割1000円OFF!! 
+ (要学生証)\n\nActe bonté (France)／OD Bongo (France)／田淵祐喜
+ ／possessio／plant some life／Blue Flash Drivers (能勢遊神\, Minam
+ iguchi Eri\, Wednesday\, and more)／MIND's CRUISER\n\nボンテ姉妹に
+ よるローファイなシンセとボーカルが浮遊し控えめな
+ リズムが鼓動する幻想的なエレクトロポップデュオActe
+  bontéと、フロアの真ん中に置かれた大きなテーブルで
+ 複数のドラムマシンを駆動させテクノ/ダブ/ノイズ/イ
+ ンダストリアルなどのジャンルがブレンドされた独自
+ のダンス空間を繰り広げる男性デュオOD Bongo、フラン
+ スから二組のデュオを迎えての『世界の港町』！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-04-21-1800/
+END:VEVENT
+END:VCALENDAR

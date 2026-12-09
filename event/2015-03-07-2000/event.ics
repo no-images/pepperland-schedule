@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CF3DDB8E-6CA1-4D22-8249-952671805801@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150307T200000
+DTEND;TZID=Asia/Tokyo:20150307T203000
+SUMMARY:【THE RATCHETS CD Release ONE MAN LIVE】
+DESCRIPTION:TICKET: 1500-（＋1Drink¥500-）\n\nTHE RATCHETS\n\nビー
+ トルズがレコーディングした場所としても有名なアビ
+ ーロード・スタジオ。その設計者が設計した児島下津
+ 井にあるSOUND BOUNDは十数年閉めていたが最近復活し、
+ この日発売となるTHE RATCHETSの音源「Le Fou」はレコーデ
+ ィングされました。ミックスに関してはTHE RATCHETSが最
+ も尊敬と信頼している人に依頼し、ジミヘンのエンジ
+ ニアのエディーが作った有名なプラグインであるEddieKr
+ amerを使用。マスタリングではミックスエンジニアとSOU
+ NDBOUNDのエンジニアとTHE RATCHETSとで、デジタル録音した
+ ものをアナログにして音源のマスターが作られたそう
+ です。皆が待望するTHE RATCHETSの音源は自分達の音楽の
+ ルーツ、ロックの軌跡を基に、録音する場所から関係
+ する人々、録音に使用されるツールだけでなく細部に
+ 渡る一つ一つにまでこだわり抜いたTHE RATCHETSの形が珠
+ 玉の4曲となりファーストアルバムとして3/7にリリース
+ ！！そしてレコ発リリース・ワンマンライブをするこ
+ ととなりました。どれだけこだわりぬいても彼らを100%
+ 納得させる物になってはいないだろうけど、今後のラ
+ イブもよりFUNKにROCKに盛り上がっていくこと間違いな
+ し！そしてこの音源発売記念ワンマンライブ、盛り上
+ がることも間違いない！新たなロックの歴史が始まる
+ 序章となるか！？
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-03-07-2000/
+END:VEVENT
+END:VCALENDAR

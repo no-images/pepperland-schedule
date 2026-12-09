@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CA9E54F0-871A-4920-8AA3-2088224FCC56@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140905T210000
+DTEND;TZID=Asia/Tokyo:20140905T210000
+SUMMARY:【切る優 vol.1】
+DESCRIPTION:TICKET: ¥3000-／¥3500（＋1Drink¥500-）\n\nO.N.O aka Ma
+ chineLive （札幌）／CRZKNY（広島）／神闘歌／DJ FLASH PISTON
+ ／DJ voidphrenia／能勢伊勢雄\n\nチケット購入ページ\n\nhtt
+ p://eplus.jp/sys/T1U89P0101P006001P0050001P002134329P0030001P0006\n\nO.N.
+ O aka MachineLive\n\n道無き道を切り開くが如く突進する猛
+ 獣のようなドラム達を世に放ち、他の追随を全く寄せ
+ 付けない完全オリジナルなビート職人。現在までに"THA
+  BLUE HERB"とソロプロジェクト、合わせて10枚のアルバム
+ を発表し、シーンの中枢を鋭く抉る独自の楽曲群を生
+ み出し続けている。あらゆる音楽と現場を通過し選び
+ 抜かれたインスピレーションは、その感性とマシンを
+ 経て"O.N.Oビーツ"へと昇華され、MachineLiveと名付けられ
+ た、機材と肉体との有機的な合奏によるライブパフォ
+ ーマンスに結実し、全国各地のフロアでビートジャン
+ キー達に絶叫と熱狂を巻き起こし続けている。2014年6
+ 月4日に3枚目となるスタジオアルバム"Ougenblick"を発表
+ する。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-09-05-2100/
+END:VEVENT
+END:VCALENDAR

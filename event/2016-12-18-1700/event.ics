@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:381DE167-F22D-482E-A6C6-977904200089@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161218T170000
+DTEND;TZID=Asia/Tokyo:20161218T173000
+SUMMARY:よろめきpresents!【MUSICK SPACE】
+DESCRIPTION:TICKET: ¥1700−/学生1500−（＋1Drink¥500-）\n\nよ
+ ろめき／speaker gain teardrop(広島)／Side Slow／little lamplight
+ ／holeman／ジュース／NESS WAS\n\nメンバーが変わり新しく
+ なったよろめきとしての初企画【MUSICK SPACE】が行われ
+ ます！広島より美しくも儚く繊細な旋律を奏でるスリ
+ ーピース・ポストロック・シューゲイザーバンドspeaker
+  gain teardropがやってきます。岡山からもspeaker gain teardro
+ pに負けず劣らずメロディーや轟音で勝負できるバンド
+ ばかり！時として音は魔法のように人を魅了するMUSICK
+ を体験できる一夜になるでしょう！必見！必聴！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-12-18-1700/
+END:VEVENT
+END:VCALENDAR

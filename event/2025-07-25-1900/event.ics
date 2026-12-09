@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:boahcvbl3bo5t394tkus3uqrtk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250725T190000
+DTEND;TZID=Asia/Tokyo:20250725T193000
+SUMMARY:【Brightside Booking presents.\nGAG JAPAN TOUR 2025\nZETTON pre 
+ Organized Konfusion vol.4】
+DESCRIPTION:TICKET: 2500/3000(DRINK代別)\n\n-BAND-\nGAG ／\nSKIZOPHREN
+ IA ／\nCloag／\nZETTON\n\n-DJ-\nCOTTON／\nJO\n\n-FOOD-\n\nRONI RONI
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-07-25-1900/
+END:VEVENT
+END:VCALENDAR

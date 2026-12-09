@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:09C67163-26FB-416A-BAC6-4056367B2104@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150814T190000
+DTEND;TZID=Asia/Tokyo:20150814T193000
+SUMMARY:【ちょっと待て僕らはみんな生きている】<font co
+ lor="#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: ￥1500−(1Drink\\500-)\n\nカプセル横山／藤
+ 井宙／S/T／imagenos／森琢磨／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-08-14-1900/
+END:VEVENT
+END:VCALENDAR

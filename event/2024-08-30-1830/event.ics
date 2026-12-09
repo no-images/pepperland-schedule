@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5r4tqo30h2h0sj6p6dnjn1lrp4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240830T183000
+DTEND;TZID=Asia/Tokyo:20240830T190000
+SUMMARY:【公演延期:Enfants Tour [TIMEOUT]】
+DESCRIPTION:TICKET: 一般：¥4\,500/(DRINK代別) \n学生：¥3\,000/(
+ DRINK代別) \nカメラマン：¥4\,500 (1drink付)*\n\n台風10号に
+ 伴う8月30日(金）岡山公演延期のお知らせ\n\n＜岡山公
+ 演振替公演決定のお知らせ＞\n\n台風10号の影響により
+ 公演延期とさせていただいた8/30(金）岡山公演の追加
+ 公演日程が決定しました。\n\n岡山 PEPPERLAND振替公演\n\n
+ 11月13日(水)18:30 Open / 19:00 Start\n\n8/30(金)のチケットをお
+ 持ちの方はそのままご利用いただけます。\n\n＜名古屋
+ ・岡山公演チケット払い戻しのお知らせ＞\n\n岡山の振
+ 替公演へのご来場が叶わないお客様、また8/29(木)の名
+ 古屋公演にご来場が叶わなかったお客様につきまして
+ は、以下の通りチケットの払い戻しを行います。\n\n【
+ 払戻期間】9/4(水)10:00 ～ 9/10(火)23:59\n\n払い戻し方法は
+ イープラスのサイト内でご確認ください。\n\nイープラ
+ スアプリ内「スマチケ」より払戻しの申請をお願いい
+ たします。\n\n必ず所定の払戻期間内に画面上の【払戻
+ 申請】ボタンよりお手続きください。\n\n※払戻し(返
+ 金)には、必ずお客様からの払戻しの申請が必要です。
+ \n\n※払い戻し受付期間を過ぎますと、払い戻しは出来
+ なくなりますのでご注意下さい。\n\nイベントページ：
+ https://enfants-timeout.studio.site/\n-----
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-08-30-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:EEB4EE25-0C8D-4E48-9A32-F6A5D6228370@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180213T170001
+DTEND;TZID=Asia/Tokyo:20180213T170001
+SUMMARY:【ヴィヴィアン佐藤のヘッドドレスワークショ
+ ップ】
+DESCRIPTION:TICKET: 1500/5000\n\n岡山近隣では、鞆の浦美術館
+ での展覧会やレクチャーで有名なドラック・クイーン
+ ：ヴィヴィアン佐藤氏のレクチャー＆ワークショップ
+ のイベントでが開催されます。建てない建築家として
+ ヴァールブルク研究で有名な田中純氏や松岡正剛氏と
+ も交流の深いヴィヴィアン佐藤氏からどのようなお話
+ が出てくるのか彼のレクチャーも聞き逃せれません。\
+ n\n17:00~\n\n(制作に５時間程かかります。)\n\n参加費\n①
+ ヘッドドレス作成コース¥5000-(材料費＋紅茶、お菓子
+ 付)\n\n②制作鑑賞、レクチャー見学のみ¥1\,500-(紅茶付)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-02-13-1700/
+END:VEVENT
+END:VCALENDAR

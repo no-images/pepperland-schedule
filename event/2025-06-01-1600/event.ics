@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BF82E063-8E73-4A27-A317-AFD7D6FB516F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250601T160000
+DTEND;TZID=Asia/Tokyo:20250601T163000
+SUMMARY:カノエラナ アニバーサリーツアー2025「こいがあ
+ たしの10年ばいっっ!!!!」
+DESCRIPTION:TICKET: 前売り 全自由￥4\,950 (DRINK代別)\n\nカノ
+ エラナ\n\nオフィシャル先行\nhttps://eplus.jp/kanoerana/\n受
+ 付期間：4月16日(水)12:00〜5月6日(火)23:59まで\n\n【公演
+ に関するお問い合わせ】\nYUMEBANCHI(岡山)  TEL 082-249-3571\n
+ \n＊別途１ドリンク代を頂戴いたします。\n＊転売チケ
+ ット入場不可。\n＊未就学児入場不可。12歳以下は保護
+ 者同伴の上、チケット購入の上入場可。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-06-01-1600/
+END:VEVENT
+END:VCALENDAR

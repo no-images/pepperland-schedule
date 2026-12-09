@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4FA62A99-7AFC-441C-8353-4E82FA606DEF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161012T190000
+DTEND;TZID=Asia/Tokyo:20161012T193000
+SUMMARY:【VISION - プピリットパロ Tour 2016】
+DESCRIPTION:TICKET: ¥1800-（＋1Drink¥500-）\n\nプピリットパロ
+ （東京）／石原裕太／TGIF／山口頌平／1.40秒／and more\n\
+ n2010年より東京にて前身バンド「Theチーズ」として結
+ 成　。3人編成の男女ツインボーカルバンド。年間100本
+ 以上のライブ展開し2015年11月のワンマンを経て、2016年
+ 1月バンド名を「プピリットパロ」に改名し心機一転大
+ 始動。ROCK/PUNKが根底にありながらも、ラウド/ファンク
+ /カントリー/スカ/歌謡曲/童謡等、ジャンル問わず様々
+ な音楽ルーツを絶妙に取り込むアレンジ、遊び心満載
+ の現代的な歌詞とメロディに男女混声のコーラスワー
+ クを刻み、スリーピース体現の限界を越えた新感覚ダ
+ ンスミュージック、踊り狂い化けロック！プピリット
+ パロ！どこかで聞いたことのあるような気にさせる楽
+ 曲は哀愁を感じさせたり、手を挙げ一緒に歌いたくな
+ るような楽曲もあります。初見だからといって手を挙
+ げれないなんて言わせない！地元バンドも様々な音楽
+ の形を見せるジャンルを問わない対バンとなっており
+ ます！プピリットパロ http://www.pupirittoparock.com
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-10-12-1900/
+END:VEVENT
+END:VCALENDAR

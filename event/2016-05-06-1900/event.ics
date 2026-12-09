@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ch5ju2ljcgo1qr34ns22e11jqg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160506T190001
+DTEND;TZID=Asia/Tokyo:20160506T193001
+SUMMARY:【Read Me Tonight】<font color="#ff0000">★出演者募集中!
+ !</font>
+DESCRIPTION:TICKET: ¥1500-(+1drink¥500-)\n\n大島武士／沖島二朗
+ ／安福奈津子／dodoko(広島)／岩本文秀／U.M.／Bizarre Lives
+ ／OLDFLAG
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-05-06-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:uu78641o4h68o97dj6e20doprk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230714T190000
+DTEND;TZID=Asia/Tokyo:20230714T193000
+SUMMARY:【『世界の港町』Matt Robidoux and Joni Void Japan Tour 20
+ 23】
+DESCRIPTION:TICKET: 2000/2500(DRINK代別)\n\nMATT ROBIDOUX (San Francisc
+ o USA)\n／JONI VOID (Montreal Canada)／殺して38 (加古川)／\nThe 
+ NothingFace From Colombia／\nMACCOY／\nさんだるズ／\nMIND's CRUIS
+ ER
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-07-14-1900/
+END:VEVENT
+END:VCALENDAR

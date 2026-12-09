@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8027F46A-529C-4D0A-AB70-4D80977B69B6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221022T153000
+DTEND;TZID=Asia/Tokyo:20221022T160000
+SUMMARY:【ギンピ presents 「小幻想」】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nSACOYANS／積みわら／Quyulu
+ .／超右腕／possession／cold's／hanada／ギンピ\n\nhttp://www.pe
+ pperland.net/COVID.html\n上記URLのコロナウイルス対策を実施
+ しております。\n来場されるお客様、出演者の皆様は
+ 予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-10-22-1530/
+END:VEVENT
+END:VCALENDAR

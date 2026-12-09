@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:68qm2e9pcphmab9l6ti30b9k69i32b9o70q38b9o6pj3ge1j6dj3copp74@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180219T200000
+DTEND;TZID=Asia/Tokyo:20180219T200000
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: 1500 (DRINK代別)\n\n選曲者:waki、guaco(南国
+ 気分)\n\n普段はライブ主体のペパーランドをラウンジ
+ として使用。岡山市内で活躍するDJやバンドマンがLoung
+ eDJとして時に曲解説をしてもらいながらディスクジョ
+ ッキーとして参加します！週末のド派手なイベントも
+ 良いですがGoodMusicと美味しいお酒とおつまみつまみな
+ がら、そして楽しい話に花を咲かせて新たな音楽の発
+ 見とブルーにならないハッピーな月曜日を送りに来て
+ ください♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-02-19-2000/
+END:VEVENT
+END:VCALENDAR

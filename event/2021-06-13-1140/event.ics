@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DAED385C-67CA-49F1-A4D5-91BA644B5469@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210613T114000
+DTEND;TZID=Asia/Tokyo:20210613T121000
+SUMMARY:【ROCK DAY】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\n青木泰憲と点線の星座
+ ／Human Dogs／Strike three!／陸蟲／マビキ団／トキコウジ
+ バンド／Siberia／and more\n\n入場など、ライブハウスでの
+ お客様の流れ\n\n入場するまでに時間がかかりますので
+ 予め読んでいただけるとスムーズになりますのでご協
+ 力ください。\n\nhttp://www.pepperland.net/COVID.html\n上記URLの
+ コロナウイルス対策を実施しております。\n来場され
+ るお客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-06-13-1140/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F30F8DB1-1F28-4B69-8125-367F9612BEFB@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171227T170000
+DTEND;TZID=Asia/Tokyo:20171227T173000
+SUMMARY:【43th Anniversary 2017 - 2018 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥500-）\n\n17:30 ポポナッツ\
+ n\n18:00 大島武士\n\n18:30 エイムトランジスタ\n\n19:00 ホ
+ ムラ@ミスターノープラン\n\n19:30 泡沫 UTAKATA\n\n20:00 黒
+ 瀬尚彦\n\n20:30 Electric Banana Moon\n\n21:00 岡茂毅\n\n21:30 NESS 
+ WAS\n\n22:00 MOLMO PLUG\n\n22:30 BRUTAL SPRINGSTEEN&E-street garage band\
+ n\n23:00 MACCOY\n\n23:30 藤井 宙\n\n0:00 TGIF\n\nFOOD : アグロ
+ 厨房 - アグロキッチン
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-12-27-1700/
+END:VEVENT
+END:VCALENDAR

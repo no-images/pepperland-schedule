@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C62F13DE-BED5-42E3-9481-9503A13C478D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221113T163000
+DTEND;TZID=Asia/Tokyo:20221113T170000
+SUMMARY:【let it be ! + 冥界渡船」 〜能勢慶子と鉄座布団
+ の初企画〜  京都からの2バンドwelcome！ダブルレコ発お
+ めでとう㊗️企画  Sound Design Works  2nd mini album "Lights" リ
+ リースツアー "Lights go out tour" 中国地方編  心の何処か
+ に、アーバンダディ 1st mini album "I miss you" リリースツ
+ アー】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n鉄座布団／DrainDust／エ
+ ントロピー／HOLE WHITE／ジュース／Sound Design Works／心の
+ 何処かに、アーバンダディ\n\nhttp://www.pepperland.net/COVID.h
+ tml\n上記URLのコロナウイルス対策を実施しております
+ 。\n来場されるお客様、出演者の皆様は予めご一読く
+ ださい。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-11-13-1630/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A8F6D7F2-E541-414E-9A00-4936E173F0B6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170814T183000
+DTEND;TZID=Asia/Tokyo:20170814T190000
+SUMMARY:【踊ってばかりの国 & GEZAN『of Emerald』August 2017 to
+ urs】
+DESCRIPTION:TICKET: 2800/3300 (DRINK代別) e+\n\n踊ってばかりの
+ 国／GEZAN／holeman\n\n真夏の暑さも日に日に増してく8月
+ 。\n更に燃えるような暑さで、新体制になり加速して
+ いるGEZAN。\n暑さにやられてめまいが起きるかのような
+ 浮遊感たっぷりなサウンドの踊ってばかりの国。\nこ
+ の二組が合わさってペパーランドの温度が何倍にも増
+ して、音の波にクラクラしてしまいそうな夜。\nご存
+ 知の方も多いと思いますが、GEZANのドラム石原ロスカ
+ ルは、岡山の地で沢山のバンドに揉まれまくりその経
+ 験をぶつけにGEZANという地に辿り着いた岡山育ちの男
+ だ。学南町エリアで育った彼のソウルをペパーランド
+ で目撃せよ！と少しだけ特別な感情は別として今、自
+ 由に表現するのが制限されつつある日本で何も包み隠
+ さず自分達のスタイルで音で表現している2組のステー
+ ジを見逃してほしくない。\n\n【WEB SITE】\n\n●チケット
+ 予約フォームURL\n\nhttps://goo.gl/forms/MVfQJV8YsR8Ti5k93\n\n●イ
+ ベント特設Tumblr\n\nhttps://ofemerald2017.tumblr.com\n\n●イベン
+ ト公式twitter\n\nhttps://twitter.com/of_Emerald_2017\n\n●踊って
+ ばかりの国 official web\n\nhttp://odottebakarinokuni.com\n\n●GEZAN
+  official web\n\nhttp://gezan.net
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-08-14-1830/
+END:VEVENT
+END:VCALENDAR

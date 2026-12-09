@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5r3eu2dd622olhdh4n1r0okjks@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241208T160000
+DTEND;TZID=Asia/Tokyo:20241208T163000
+SUMMARY:【Agrace 1st Anniversary 〜Baby Step〜】
+DESCRIPTION:TICKET: 優先 3\,000円／一般 1\,000円／一般当日 1\
+ ,500円(DRINK代別)\n\n【1部】HUGPRO定期公演\n\n【2部】Agrace 
+ 1st Anniversary 〜Baby Step〜\n\nSugarPLUM／ feelNEO\n／ Agrace
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-12-08-1600/
+END:VEVENT
+END:VCALENDAR

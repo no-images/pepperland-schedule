@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:54579931-E1EB-42E5-AE5E-43FEDF369A07@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131231T130000
+DTEND;TZID=Asia/Tokyo:20131231T133000
+SUMMARY:【2013 - 2014 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥300-）\n\nチンタラ～ズ／
+ 冷凍人間／houselivegroup／DIOS DEL MAL／岡崎 隼／ユウダイR
+ .O.Y.／ぽたぽた焼き〜ず／REVOLUTION FOR HER SMILE　／ISAYAMA
+ ／DAWNING　BLUE／轟音☆一族／さむすぎるサムシング／ps
+ ychedelic@／土井宣尚　／THE LORETTA／まな蕪村／武田充貴
+ ／norimitsu moriyama／かちどきララバイズ／簓／クリトリ
+ ック・リス／THE NOTHINGFACE FROM COLOMBIA／dayzero／MIRROR LAKES
+ ／彼岸／マッシュ星川／オッス！オラ和人！BAND！\n\nFO
+ OD：男うどん（18:00〜）\,COTAN\,聖紅食堂\n（タイムテー
+ ブルは専用ページをご確認ください　http://www.pepperland.
+ net/2013final.html）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-12-31-1300/
+END:VEVENT
+END:VCALENDAR

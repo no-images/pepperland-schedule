@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:16CE54D7-9092-46D7-9A00-BB05CCA31802@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150907T183000
+DTEND;TZID=Asia/Tokyo:20150907T190000
+SUMMARY:【KiNGONS『CAN I RIDE ON YOUR FUCKIN' CAR TONIGHT TOUR』】
+DESCRIPTION:TICKET: ¥2000-/¥2500-（＋1Drink¥500-）\n\nTHE 抱きし
+ めるズ(東京)／KiNGONS／the lost numbers／謳歌／PENNY BLACK\n\n
+ 栃木発！大暴れハチャメチャポップパンク”KiNGONS”が
+ 久しぶりにペパーランドを襲撃に来る！\n\nステージン
+ グもパワフルかつギターのグッドメロディーに、一度
+ 見たら病みつきな中毒性ありなKiNGONS。\n\nそして、む
+ さ苦しい男４人組汗まみれな初期衝動爆発的なパフォ
+ ーマンスと\n\n純情謳歌で男も女も思わず笑顔で拳突き
+ 上げてしまう、そんな東京発ドタバタロックンロールT
+ HE 抱きしめるズも登場！\n\nこうなると岡山産ロックン
+ ロールバンドもジッとしてられないでしょう！\n\n『CAN
+  I RIDE ON YOUR FUCKIN’ CAR TONIGHT 』tourで、Let’s ride Rock’n
+ ’Roll And Fuckin’ Go !!!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-09-07-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C5F16399-BE67-4540-91F7-338E5AA09CA5@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181207T183000
+DTEND;TZID=Asia/Tokyo:20181207T190000
+SUMMARY:【Yap!!! Bichrome & Monochrome Release Tour ～Everyone Let’s 
+ Dance～」】
+DESCRIPTION:TICKET: 3000(DRINK代別600)\n\nYap!!／Czecho No Republic\n\
+ nthe telephonesやlovefilmの石毛輝のNEWバンド、Yap!!!がペパ
+ ーランドにやってきます！マナ&カナ(CHAI)、菅原卓郎(9m
+ m Parabellum Bullet)×小出祐介(Base Ball Bear)、Koji Nakamura、MONJ
+ OE(DATS/yahyel)×Ryohu(KANDYTOWN)らとの豪華すぎるメンツとの
+ コラボレーションep「Bichrome」、そして対となる作品と
+ してYap!!!3人によるエレクトロニカ&ダンサブルな楽曲
+ を収録した2nd mini album「Monochrome」同時リリース、おめ
+ でとうございます！石毛ワールド炸裂されたyap!!!そし
+ てGUESTバンドに、ロックでポップでどこかノスタルジ
+ ーな気持ちになる4ピースバンド、Czecho No Republic！2組
+ の熱いライブを見逃すな！ライブ終演後にはAfter Party
+ として岡山YEBISU YA PROにて石毛輝(Yap!!!)と武井優心(Czecho
+  No Republic)がDJ出演します。眠れない刺激的な夜になる
+ 予感です！\n\n↓チケットはこちらから\ne+ / チケット
+ ぴあ / ローソンチケット
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-12-07-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7rvl9qjqup0ujvfedd5jr9s39g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20201205T160000
+DTEND;TZID=Asia/Tokyo:20201205T163000
+SUMMARY:【MASTER VIBRATION】
+DESCRIPTION:TICKET: 2500 (DRINK別600)\n\nFIVE NO RISK／KiM／BLONDnewHA
+ LF／B-SIDE APPROACH／TILL EWING／HAIR MONEY KIDS／BELCH／HUMAN DOGS
+ ／ZETTON／LIVE CLEAN STAY YOUNG\n\n入場など、ライブハウスで
+ のお客様の流れ\n\n入場するまでに時間がかかりますの
+ で予め読んでいただけるとスムーズになりますのでご
+ 協力ください。\n\nhttp://www.pepperland.net/COVID.html\n上記URL
+ のコロナウイルス対策を実施しております。\n来場さ
+ れるお客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-12-05-1600/
+END:VEVENT
+END:VCALENDAR

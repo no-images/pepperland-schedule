@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ojenv6alt30vj70pafc5l59g8s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260208T170000
+DTEND;TZID=Asia/Tokyo:20260208T173000
+SUMMARY:【ほうとう 第弐EP 発売祭 "道連レ中" ペパー編】
+DESCRIPTION:TICKET: 前売 ¥2\,000 / 当日 ¥2\,500(チャージ¥600) 
+  学生証提示で￥500割引\n\nKenner(小倉)／KETCHUP HEADS／ト
+ キコウジバンド／strike three!／DUNGUN\n／「矢野 ゾミ／ほ
+ うとう
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-02-08-1700/
+END:VEVENT
+END:VCALENDAR

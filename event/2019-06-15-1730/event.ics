@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1216A17C-0A46-4B19-9661-778911F52707@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190615T173001
+DTEND;TZID=Asia/Tokyo:20190615T180001
+SUMMARY:【チリヌルヲワカDuring The Night Tour 2019】
+DESCRIPTION:TICKET: 3500／4000(DRINK代別)\n\nチリヌルヲワカ\n\n
+ 【問】夢番地岡山 086-231-3531\n\n【プレイガイド】\n\n●
+ 会場\n\n●ローソンチケット　Lコード:62402\n\n●e＋（イ
+ ープラス）\n\n●チケットぴあPコード:147-016\n\n●ぎん
+ ざや
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-06-15-1730/
+END:VEVENT
+END:VCALENDAR

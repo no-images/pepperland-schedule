@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D220CD36-90B7-449C-8CD0-CCCF55A48254@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180520T180000
+DTEND;TZID=Asia/Tokyo:20180520T183000
+SUMMARY:【Who the Bitch presents Live Unlimited Tour 2018】
+DESCRIPTION:TICKET: 2\,500／3\,000(DRINK代別) Ｌコード：62761／e
+ +\n\nWho the Bitch／アシュラシンドローム／絶叫する60度
+ ／Boiler陸亀／虎の子ラミー\n\n主催：Who the Bitch\n\n企画
+ ・制作：SWOON records\n\n協力・問い合わせ：岡山PEPPERLAND\
+ n\n■購入ページURL（パソコン／スマートフォン／携帯
+ 共通）\n\nhttp://sort.eplus.jp/sys/T1U14P0010843P006001P002252062P0030
+ 001\n\n年齢制限有3才以上チケット必要、3才未満は保護
+ 者1名に付き1名は観賞可能
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-05-20-1800/
+END:VEVENT
+END:VCALENDAR

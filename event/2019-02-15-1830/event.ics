@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D06BD6AF-39DD-4FD6-97E7-640CE0440732@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190215T183001
+DTEND;TZID=Asia/Tokyo:20190215T190001
+SUMMARY:【LETITBE】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nTRASH／朗読詩人ホムラ／
+ 河原龍峰&能勢慶子／マナブ・ヘンダーソン／岡田耕平
+ ／木村匡孝／森安健治／ゲイ太郎シータyuuta／茶柱涼
+ 太朗夫妻／としんライブ／マッシュ星川
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-02-15-1830/
+END:VEVENT
+END:VCALENDAR

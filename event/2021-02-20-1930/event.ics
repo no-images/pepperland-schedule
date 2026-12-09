@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6nrh5ro28j3qegq5esodma7pio@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210220T193000
+DTEND;TZID=Asia/Tokyo:20210220T200000
+SUMMARY:【照井利幸/中村達也 SESSION LIVE】
+DESCRIPTION:TICKET: 6000(DRINK代別)\n\n照井利幸・中村達也\n\n
+ 入場など、ライブハウスでのお客様の流れ\n\n入場する
+ までに時間がかかりますので予め読んでいただけると
+ スムーズになりますのでご協力ください。\n\nhttp://www.p
+ epperland.net/COVID.html\n上記URLのコロナウイルス対策を実
+ 施しております。\n来場されるお客様、出演者の皆様
+ は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-02-20-1930/
+END:VEVENT
+END:VCALENDAR

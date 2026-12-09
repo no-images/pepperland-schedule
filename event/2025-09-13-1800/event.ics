@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:a8npqjbef7s68teb190mrepau4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250913T180000
+DTEND;TZID=Asia/Tokyo:20250913T183000
+SUMMARY:【nil tour2025】
+DESCRIPTION:TICKET: 5000/5500(DRINK代別)\n\nnil\n\n＊FC先行受付あ
+ り\n\nhttps://afro-skull.com/main/\n\n●FC先行一次受付期間(抽
+ 選)\n\n2025年2月28日(金)12:00 ～ 2025年3月6日(木) 22:00\n\n●
+ 結果発表予定日　3月7日(金）予定\n\n●二次受付期間\n\
+ n2025年3月7日(金）10:00～ 公演日前日まで\n\n●一般受付
+ 期間\n\n2025年3月7日(金）10:00～ 公演日前日まで\n\nhttps:/
+ /t.livepocket.jp/e/okayama0913
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-09-13-1800/
+END:VEVENT
+END:VCALENDAR

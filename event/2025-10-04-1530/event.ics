@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5m8b6t1anpdomt58usej16re2c@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251004T153000
+DTEND;TZID=Asia/Tokyo:20251004T160000
+SUMMARY:【ラブ&ビートpresents ｢爆發1秒前 Vol.1｣】
+DESCRIPTION:TICKET: ¥2000(DRINK代別)\n\nネムレス(大阪)／五臓
+ 六腑(大阪)\n／すまし(大阪)／CONCRE(広島)／Theeノリノリ
+ サーファー's／トキコウジバンド／The 7inch's／DJ ティッ
+ ク／O-chang
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-10-04-1530/
+END:VEVENT
+END:VCALENDAR

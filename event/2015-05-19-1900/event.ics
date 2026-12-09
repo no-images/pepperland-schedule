@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F9D8E811-2DEC-42DE-8F92-D6EE75A4DED6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150519T190000
+DTEND;TZID=Asia/Tokyo:20150519T193000
+SUMMARY:【『龍の棲家』JAPANツアー第二弾 ムーン♀ママ
+ 】
+DESCRIPTION:TICKET: ￥2000/¥2300（＋1Drink¥500-）\n\nPIKA☆+坂本
+ 弘道／武田充貴／OKADA TAKAFUMI／and more\n\n昨年アルバムPI
+ KA☆の初アルバム『龍の棲家』をリリースしてのツア
+ ー第二弾！PIKA☆がムーン♀ママでやってきます！\nあ
+ ふりらんぽでドラムを始め、YOKO ONO PLASTIC ONO BAND のパ
+ ーカッションを担当するなど、「satori.」「モンモン♀
+ トゥナイト」「光宙☆魔呼斗」など、国内外数々のミ
+ ュージシャンとの即興演奏、ノイズ演奏、ユニット等
+ のみならず、２０１１年の東日本大震災を受けてエネ
+ ルギーを考える祭つくりプロジェクトTAIYO33OSAKAを発起
+ し「太陽大感謝祭」を地元大阪で開催するなど、活動
+ は形式にとらわれず様々。好きなこと、気になる事柄
+ にはまっすぐ向い楽しみながら進んでいくPIKA☆さんの
+ エネルギーを体感しにきてください。前日18日にはド
+ ラムワークショップも行われます！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-05-19-1900/
+END:VEVENT
+END:VCALENDAR

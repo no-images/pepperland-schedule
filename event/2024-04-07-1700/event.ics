@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1d9lfssm2vfvjl2284jru54svg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240407T170000
+DTEND;TZID=Asia/Tokyo:20240407T173000
+SUMMARY:【MAGICAL CHEMICAL MIRACLE TOUR】
+DESCRIPTION:TICKET: 3500(DRINK代別)\n\n愛はズボーン / ナード
+ マグネット / つきみ\n\nチケット：オフィシャル2次先
+ 行　 〜2/11(日)23:59\n\nhttps://w.pia.jp/t/i-was-born/\n\n◎引取
+ 方法：Cloak（MOALAチケット）\n\n問い合わせ：ATFIELD inc 03
+ -5712-5227 info@atfield.net
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-04-07-1700/
+END:VEVENT
+END:VCALENDAR

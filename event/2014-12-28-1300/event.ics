@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B3DDF5D1-31B7-4A8E-8C8F-B77958D86D2C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141228T130000
+DTEND;TZID=Asia/Tokyo:20141228T133000
+SUMMARY:【40th Anniversary 2014 - 2015 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥500-）\n\nシャンディ唇遊
+ む／ツジファブリック／朗読詩人ホムラ ／電脳音楽朗
+ 読ユニットOLDFLAG ／Toys' Panic ／逆走ランニング ／ヨキ
+ コトキク／AGGS(Asai Go to Graves)／32X38／VANCO-HENDERSONS／虚
+ 弱ラリアット／monorig ／HELLBRAIN／マビキ団 ／鶴 & THE Boo
+ gie Meister／神闘歌 ／駅前旅館／subways ／Nameless　／MIRC 
+ ／パプリコッタ ／大木裕之 ／thee machine gun etiquette／nen
+ sow ／little lamplight
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-12-28-1300/
+END:VEVENT
+END:VCALENDAR

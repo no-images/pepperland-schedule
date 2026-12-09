@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B470090B-8516-4306-B4B5-F2805FF4486B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160925T170000
+DTEND;TZID=Asia/Tokyo:20160925T173000
+SUMMARY:【鶴TOUR2016「ニューカマー 〜選ばれし者達〜 」
+ 岡山県公演　※ワンマン】
+DESCRIPTION:TICKET: 前売り￥3500−（＋1Drink¥500-）\n\nチケッ
+ ト一般発売：7月16日(土)　10:00〜\n\n【ローソンチケッ
+ ト】　0570-084-006(Lコード:未定)\n【チケットぴあ】  0570-
+ 02-9999 (Pコード:未定)\n【e＋】  http://eplus.jp(パソコン・
+ 携帯)\nお問い合わせ：キャンディー・プロモーション
+ 岡山 086-221-8151  http://candy-p.com/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-09-25-1700/
+END:VEVENT
+END:VCALENDAR

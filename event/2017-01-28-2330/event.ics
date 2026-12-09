@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:43621C4A-2B81-45DD-917B-D9F6B57A40EF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170128T233000
+DTEND;TZID=Asia/Tokyo:20170128T233000
+SUMMARY:岡山遊会
+DESCRIPTION:TICKET: 参加無料\n\n月1回のペースでもう30年に
+ わたり継続されている月例会。ミュージシャンの為の
+ みならず、表現活動に携わる総ての人にひらかれてい
+ る概念のバトルロイヤル。編集内容の先進性が今日で
+ も伝説的に語られるobject magazine『遊』を手がけた松岡
+ 正剛氏が中心的コンセプトとして"遊学"を提唱した。
+ このジャンルを問わぬ"概念の横超"を実践する場とし
+ て『岡山遊会』が誕生し今日に至っている。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-01-28-2330/
+END:VEVENT
+END:VCALENDAR

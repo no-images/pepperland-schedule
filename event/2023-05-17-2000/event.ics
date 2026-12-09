@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:89C921F2-B271-4B21-BAC9-89404342BA72@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230517T200000
+DTEND;TZID=Asia/Tokyo:20230517T200000
+SUMMARY:【喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\n仕事帰りに「
+ ふらッ！」っと寄ってDJさんも、バンドマンも、詩人
+ の方、何もしてない人でも、どんな方でも【雑談】が
+ できる、サロンとしてのペパーランドの喫茶営業を始
+ めます。\n\n毎週水曜日20:00から開店\n\nワンドリンクオ
+ ーダー・軽食(サンドイッチなど)あり\n\n(水曜日にライ
+ ブ等イベントがあるときは喫茶営業休み)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-05-17-2000/
+END:VEVENT
+END:VCALENDAR

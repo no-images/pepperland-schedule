@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2i8jcvrmno9d4qd9isu1fod9v4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260728T180000
+DTEND;TZID=Asia/Tokyo:20260728T180000
+SUMMARY:【ほうとう企画「おい！やるぞ！」】
+DESCRIPTION:TICKET: 投げ銭(DRINK代別)\n\nほうとう\nMIND's CRUISE
+ R\nみどり＆ゆいな\nDJ AYAKA\n音生\nアコースロウリー\nBEL
+ CH\nFever&クラタカナデ\n\n7/28、ほうとうのライブ予定が
+ 急遽なくなり、どうしても何かしてやりたいので、突
+ 発的に企画します！出られないなら、ステージがない
+ なら、自分達で作る次第です！この激感情先行型突発
+ ライブに一緒に同乗してくれる仲間が集いました！！
+ 「とにかくライブしたいのに…」とやるせない気持ち
+ で日々を過ごしている俺達と、貴方とで、この夜を埋
+ め尽くしたいです！もう、未来の事なんて本当に分か
+ らなくて、正解なんかないですが、俺達は7/28(火)にペ
+ パーランドで鳴る音の事しか考えられません！なんに
+ も根拠がないのに、どうも胸を踊らせてしまうのです
+ ！純粋に音を愛する時間にできるなら、これ以上嬉し
+ い気持ちはないです！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-07-28-1800/
+END:VEVENT
+END:VCALENDAR

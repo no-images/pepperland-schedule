@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ghpnh1fj68p41hs0deo4gnh4sk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251124T160000
+DTEND;TZID=Asia/Tokyo:20251124T163000
+SUMMARY:【ka-yu THE ACOUSTIC LIVE 2025】
+DESCRIPTION:TICKET: S~Bチケット(DRINK代別)\n\nサポートミュー
+ ジシャン\nGu:原田喧太\n\nSチケット：¥16\,969（座席あり
+ ・前方1-3列目予定）\n\nAチケット：¥6\,969（座席あり・
+ S席後方/前方エリア指定席）\n\nBチケット：¥5\,000（座
+ 席なし・後方スタンディング）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-11-24-1600/
+END:VEVENT
+END:VCALENDAR

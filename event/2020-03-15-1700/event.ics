@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0qk9168ksd59vao44s9j925q04@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200315T170000
+DTEND;TZID=Asia/Tokyo:20200315T173000
+SUMMARY:【東京初期衝動の全国逆ナンツアー】
+DESCRIPTION:TICKET: 2500(DRINK代別600)\n\n東京初期衝動／クリ
+ トリック・リス\n\n問い合わせ  エイティーフィールド0
+ 3-5712-5227\n\nチケット発売日\n\n3/8〜4/11公演   発売中！
+ ！\n\n5/1 公演   2/29（土） 発売\n\n東京初期衝動\n\nボー
+ カルギター 椎名ちゃん　 ギターまれ　ベース　かほ
+ 　ドラム　なお　。2018年4月　銀杏BOYZ 好きの集まって
+ 結成！！7月なおの電撃加入によりライブ活動本格始動
+ 。結成、1年目にして、正式音源初CD音源「ヴァージン
+ ・スーサイズ」を4/29より会場、通販、タワーレコード
+ 渋谷店・名古屋パルコ店・梅田NU茶屋町店タワクルコ
+ ーナーにて発売し、2000名以上のセールスを記録し、SNS
+ 等で話題沸騰中！！　全国リリースとして11/6 に初の
+ アルバム「SWEET 17 MONSTERS」をリリースする。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-03-15-1700/
+END:VEVENT
+END:VCALENDAR

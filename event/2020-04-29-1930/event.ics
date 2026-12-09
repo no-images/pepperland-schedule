@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:hlbj6brt6ro14n08slhp8q6i5o@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200429T193000
+DTEND;TZID=Asia/Tokyo:20200429T200000
+SUMMARY:【SOUNDHOLI】 at BROADCAST [MUSICK INFLUENCER] #3
+DESCRIPTION:TICKET: 投げ銭（現在は銀行振込のみ対応）\n\n
+ ぐうたらマジック／くさかとまみぞう／strike three!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-04-29-1930/
+END:VEVENT
+END:VCALENDAR

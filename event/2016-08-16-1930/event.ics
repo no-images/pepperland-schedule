@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:285DAC51-710D-41D5-ADDB-EE71FBD046D1@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160816T193000
+DTEND;TZID=Asia/Tokyo:20160816T200000
+SUMMARY:【ザ・ブーン-飛入りDAY-喋るも良し歌うも良し】
+ 参加者大募集！<font color="#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nPEPPERLANDで行わ
+ れる月例企画の飛び入りDAY！ザ・ブーン！！！「LIVEを
+ したいっ！」「曲を書いてるけど発表の場がないっ！
+ 」「友達とお笑いコンビを結成したけど第三者から見
+ てどうなのかわからないっ！」とにかく人前に立ちた
+ いっ！解って欲しいっ！目立ちたいっ！この中のどれ
+ かに当てはまったあなたに朗報です！なんとチケット
+ 代￥1500で15分間どなたでもステージに立っていただけ
+ ますよ！ボサッと立ってるそこの君っ！デビューのチ
+ ャンスだっ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-08-16-1930/
+END:VEVENT
+END:VCALENDAR

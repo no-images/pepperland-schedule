@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2CEBFEEC-3272-459A-A20A-461C49C98C69@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230623T190000
+DTEND;TZID=Asia/Tokyo:20230623T193000
+SUMMARY:【JesseNorthey Japan Tour】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nJesseNorthey／possession／Abby
+  Ryder(舞踏) with 田中恵一／MIND's CRUISER／能勢遊神／little
+  lamplight
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-06-23-1900/
+END:VEVENT
+END:VCALENDAR

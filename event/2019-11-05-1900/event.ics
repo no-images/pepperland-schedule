@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1c8o1qkr24hk6h52k4bsurkpjm@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191105T190000
+DTEND;TZID=Asia/Tokyo:20191105T193000
+SUMMARY:【LETITBE】
+DESCRIPTION:TICKET: 1700(DRINK代別)\n\ntelesonic9000(Germany)／グル
+ パリ／DVJ-MY／ムスキ・アルバボ・リー／藤井宙／オハ
+ ラケンジ／kirinonaka／ワキ毛も食べます
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-11-05-1900/
+END:VEVENT
+END:VCALENDAR

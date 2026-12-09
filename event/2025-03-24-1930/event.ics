@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5udui9a37ka7h2bcadreso3j5o@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250324T193000
+DTEND;TZID=Asia/Tokyo:20250324T200000
+SUMMARY:【MOE+Ikuro Takahashi JAPAN TOUR】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nMOE+Ikuro Takahashi\n\nbad blood
+ \n\ndios del mal\n\n木村匡孝+能勢遊神\n\nand more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-03-24-1930/
+END:VEVENT
+END:VCALENDAR

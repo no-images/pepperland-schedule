@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6krj6e9l70r36b9kckq32b9k64p66bb2clhm6bb5c9hjap366som2c1k6k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180328T200001
+DTEND;TZID=Asia/Tokyo:20180328T200001
+SUMMARY:【MUSH星川定例会】<font color="#ff0000">★出演者募集
+ 中!!</font>
+DESCRIPTION:TICKET: 1200 (DRINK代別)\n\nマッシュ星川／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-03-28-2000/
+END:VEVENT
+END:VCALENDAR

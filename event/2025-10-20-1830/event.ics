@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F4CBD88F-C9E1-47F7-BC69-F8F614C4FFD2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251020T183000
+DTEND;TZID=Asia/Tokyo:20251020T190000
+SUMMARY:【「Wakka」岡山特別上映】
+DESCRIPTION:TICKET: ¥1000(「Wakka」パンフレット付き)+1DRINK¥6
+ 00\n\n「Wakka」岡山特別上映\n\nトーク:中島洋監督(映像
+ 作家・シアターキノ代表）、松山聖央さん（岡山県立
+ 大学准教授）\n\nPEPPERLAND主宰の能勢伊勢雄は、1960年代
+ 後半より実験映画作家として活動を始め、表現メディ
+ アとしての映像に早くから取り組んできた。その代表
+ 作『共同性の地平を求めて』が完成した同時期、北海
+ 道では中島洋監督の『赤い花なら地平線』が完成。互
+ いの作品を岡山と北海道でバーター上映したことが、
+ 両者の交流の始まりである。この出会いが、今日に至
+ る長きにわたる関係の出発点となった。\nその後、中
+ 島監督は1986年に札幌で「イメージ・ガレリオ」を設立
+ し、現在の「シアターキノ」の礎を築いた。このよう
+ な歴史的背景のもと、今回、最新作『Wakka』（https://www
+ .wakka-movie.com）の上映とともに、中島監督自身と、岡山
+ 県立大学の松山聖央准教授を迎え「岡山映画祭」の後
+ 援でトークイベントの開催が実現した。本企画は、映
+ 像表現を通じて築かれた人的ネットワークと地域文化
+ の連携を再確認する場でもある。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-10-20-1830/
+END:VEVENT
+END:VCALENDAR

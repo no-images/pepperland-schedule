@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E1244321-4030-4F50-972D-ADC5BDD62202@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140723T190000
+DTEND;TZID=Asia/Tokyo:20140723T193000
+SUMMARY:【ちょっと待て 僕らはみんな生きている】<font c
+ olor="#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: ¥1200-（＋1Drink¥500-）\n\n岡本和洋／橋本
+ 和樹／藤井宙／さとうもか／ゆきんろー／HOT TONIC
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-07-23-1900/
+END:VEVENT
+END:VCALENDAR

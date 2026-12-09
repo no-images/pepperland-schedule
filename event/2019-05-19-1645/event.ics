@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DC3269DB-751E-41A3-B74F-AC7D92DAE471@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190519T164501
+DTEND;TZID=Asia/Tokyo:20190519T164501
+SUMMARY:【Brand New Rock'nRoll Show&PEPPERLAND presents!】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nケリーマフ(東京)／トキ
+ コウジバンド／strike three!／The7inch's／Mint Condition／ナカ
+ ノイサオ／鶴&TheBoogieMeisterソロ／能勢慶子\n\n東京より
+ 叫び続ける\nTrash Beat Band『ケリーマフThee Kelly Muff』\n３
+ 度目の来岡、３枚の音源、絶賛発売中！\n２年前に発
+ 表されたケリーマフの代表曲\n「ニュートラッシュ」Yo
+ uTubeでは1.6万回再生！！静かに徐々にファンを増やし
+ ていっている姿は\n《アローミサイルハニー》静かに
+ 潜航潜水艦みたいに。いつの間にやらロックオンされ
+ るはず。そして、５月MAD3\nリリースツアー新松戸【千
+ 葉】のライブに\n抜擢！ケリーマフ独特のロックンロ
+ ールと\nボーカル&ギターの瑞樹の声と叫び殺られる人
+ 多いと思うよ。俺も、その１人やけどね！一度YouTube見
+ てライブに来て良かったら音源買ってあげて。ケリー
+ マフは、【Band Rock'n'Roll Show】激推しバンドです。地元
+ 勢は愚直に転がり続けるロックンローラー、トキコウ
+ ジバンド。地元イベントに限らず東京、大阪、四国等
+ ビッグイベントにも呼ばれている岡山パワーポップお
+ じさん(失礼m(_ _)m)こちらも、トキコウジバンドに劣ら
+ ないライブ本数をこなすstrike three！遅いデビューしか
+ し、遅咲きパンク遅咲きロックンローラーを目指し日
+ 々地元ライブを重ねるベースの長尾君率いる7inch's。そ
+ して、この日の目玉バンドと言えるでしょうギターネ
+ オロカビリーシェルビー荒井君、ザッパーやカラカラ
+ のノブちゃん、永遠のロックンローラードラマー、Jロ
+ ジャーのマサ君をバックにロカビリーピンナップガー
+ ルズみたいな絵描き五月雨薫嬢がボーカルMint Condition
+ 。そして、OA３組リハビリボウズ・ナカノイサオ、岡
+ 山ロックシーンの母ペパーランド能勢慶子、そして、
+ ブランニュー主催者:鶴&The BoogieMeisterソロにゲストギタ
+ リスト速水つむぎでお贈りするブッキングライブにし
+ ては豪華な感じになります‼️＼(^^)／ちなみに、もう
+ 一組シークレットゲストあり...！！！(鶴&The BoogieMeister
+ ソロ)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-05-19-1645/
+END:VEVENT
+END:VCALENDAR

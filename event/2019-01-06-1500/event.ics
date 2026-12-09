@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F036F901-3960-45D5-92CA-C9B20A17F2E8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190106T150001
+DTEND;TZID=Asia/Tokyo:20190106T153001
+SUMMARY:【今夜はトゥナイト〜ビンゴ大会〜】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nタニユウキ&アブラヤバ
+ ンド／チキチキボーンズ／トキコウジバンド／オッス
+ ！オラ和人／K-SHOW／TheNothingFaceFromColombia／FOOD：黒豹
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-01-06-1500/
+END:VEVENT
+END:VCALENDAR

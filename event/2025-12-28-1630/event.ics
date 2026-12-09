@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:69tce8h5cobkfga1aco58jbvl4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251228T163000
+DTEND;TZID=Asia/Tokyo:20251228T170000
+SUMMARY:【51th Anniversary 2025 - 2026 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n岡山を拠点に頑張って
+ いるバンドの為のイベントですが県内外問わず、初ラ
+ イブ、一回限りのバンド、どんなアーティストでも参
+ 加できます。社会人になってブランクがある方、コピ
+ ーバンドで出演したい方も気軽に出演していただきた
+ いです。今年1年の総決算、新年度へのステップとして
+ 奮ってご参加下さい。 http://www.pepperland.net/final.html\n\n
+ 【現在の出演予定（アーティストの出演予定の日にち
+ が移動や変更などあるかもしれません）】\n\n17:00森山
+ 大知\n\n17:30Electric banana moon\n\n18:00どぜうごっこ\n\n18:30
+ ヒュー（色相）\n\n19:00快適フィットマスク\n\n19:3047frogs
+ (よんななふろっぐす)\n\n20:00桜八重龍\n\n20:30The NothingFac
+ e From Colombia\n\n21:00ZENGEN\n\n21:30KHACT BOMB CHOSS\n\n22:00マッシ
+ ュ星川\n\n22:30神闘歌
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-12-28-1630/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7rmoo9jtjla14so5vv1hvd60ck@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200119T150000
+DTEND;TZID=Asia/Tokyo:20200119T153000
+SUMMARY:【空き缶蹴飛ばすあの感じvol.23】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nmanchester school≡／オータ
+ ムス／orff／Siberia／向こう岸／ぐうたらマジック ／ダ
+ イバーキリン ／THE BROWN BUCKS／
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-01-19-1500/
+END:VEVENT
+END:VCALENDAR

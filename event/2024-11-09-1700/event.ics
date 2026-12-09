@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:m0r8iii80si2gt0tlh73h7osbo@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241109T170000
+DTEND;TZID=Asia/Tokyo:20241109T173000
+SUMMARY:【蓮獄25周年企画～岡山編～】
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\nCHOKE（佐賀）／\n511（北
+ 九州）／\nカスピカ（福山）／\n神闘歌／\nSABRETOOTH／\nW
+ OLVERINE／\n蓮獄
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-11-09-1700/
+END:VEVENT
+END:VCALENDAR

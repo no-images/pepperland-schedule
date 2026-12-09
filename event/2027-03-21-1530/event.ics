@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:iq1ienokrksqs9nqp18a16jqvs@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20270321T153000
+DTEND;TZID=Asia/Tokyo:20270321T190000
+SUMMARY:【Bray me TOUR 2027\n"Remember my town" 】
+DESCRIPTION:TICKET: SOLD OUT!! (DRINK代別)\n\nBray me
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2027-03-21-1530/
+END:VEVENT
+END:VCALENDAR

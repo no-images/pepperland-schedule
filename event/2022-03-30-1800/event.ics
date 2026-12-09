@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:khk548re641als0g04n40ncak0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220330T180000
+DTEND;TZID=Asia/Tokyo:20220330T183000
+SUMMARY:【本当に最後のHyaku-G Tour Vol.2 2022 Spring】
+DESCRIPTION:TICKET: 4000/4500(DRINK代別) 入場問診票\n\nSEXX GEROGE
+ ／EastBell\n\n【チケット予約】1/30(日)0:00〜\n\nお一人様2
+ 枚まで‼️またご予約は公演毎にメールで‼️\n\n[予
+ 約先]\n\n①sexxgeorge@icloud.com\n\n②EastBell予約\n\n③お店予
+ 約\n\n【入場順】\n\n開場時に並ばれてる①②③の整理
+ 番号順並列入場\n\n入場など、ライブハウスでのお客様
+ の流れ\n\n入場するまでに時間がかかりますので予め読
+ んでいただけるとスムーズになりますのでご協力くだ
+ さい。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナ
+ ウイルス対策を実施しております。\n来場されるお客
+ 様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-03-30-1800/
+END:VEVENT
+END:VCALENDAR

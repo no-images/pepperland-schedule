@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0ABDC4A2-9AE8-4E73-BF44-0DBD75AF4268@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170204T190000
+DTEND;TZID=Asia/Tokyo:20170204T193000
+SUMMARY:【マッシュ星川定例会】
+DESCRIPTION:TICKET: ¥1500-(+1Drink¥500-)\n\nマッシュ星川／マビ
+ キ団／トキコウジband／朗読詩人ホムラ／石原慧（ソロ
+ ）\n\nThe NothingFaceColombia、駅前旅館のベーシストとして
+ 活躍する重政氏のソロ「MUSH★川」の主催するペパーラ
+ ンドの毎月定例イベント「MUSH★川定例会」。様々なア
+ ーティストを紹介しつつ、イベント来場者に配布され
+ る手書きのフリーペーパー「月刊カス」はファンを増
+ やしながら中毒者を拡大中！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-02-04-1900/
+END:VEVENT
+END:VCALENDAR

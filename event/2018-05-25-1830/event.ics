@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2AA6EEAA-53CB-45E1-AA8B-38A6F92EE2E7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180525T183001
+DTEND;TZID=Asia/Tokyo:20180525T190001
+SUMMARY:【ちょっと待て！let it be〜girls!girls!girls!】
+DESCRIPTION:TICKET: 1500 (DRINK代別)\n\n白形風花／矢谷と伊藤
+ ／能勢慶子／どぜうごっこ／しば／ぽたぽた焼き〜ズ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-05-25-1830/
+END:VEVENT
+END:VCALENDAR

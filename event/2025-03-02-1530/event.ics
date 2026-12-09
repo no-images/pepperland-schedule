@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:rh4ae4914ts4ikejakmql6ia3s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250302T153000
+DTEND;TZID=Asia/Tokyo:20250302T160000
+SUMMARY:【岡山ペパーランド50周年記念＋山本家PRESENTS「
+ 明るい家族化計画」】
+DESCRIPTION:TICKET: 2000／2500(DRINK代別) ※大学生以下は身分
+ 証提示で¥1\,000 + 1drink ／チケット予約＆問い合わせ : k
+ etch.ishihara@gmail.com\n\nDEATH KILL FIRE\n良口病\n駅前旅館\nSEE 
+ EMILY PLAY\nロバQ\n山本家\nソープランド揉美山
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-03-02-1530/
+END:VEVENT
+END:VCALENDAR

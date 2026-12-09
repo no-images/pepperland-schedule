@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2talo8vrcohu9apbejvatj9lo4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230701T180000
+DTEND;TZID=Asia/Tokyo:20230701T183000
+SUMMARY:【let it be !】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\no.a能勢慶子／とおぼえ
+ ／マビキ団／FICUS LOT／群／yoromeki／ロバＱ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-07-01-1800/
+END:VEVENT
+END:VCALENDAR

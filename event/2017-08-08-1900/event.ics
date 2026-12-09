@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C91949DA-C047-41C9-8857-B700EFB0DE81@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170808T190000
+DTEND;TZID=Asia/Tokyo:20170808T193000
+SUMMARY:【BOLLOND'OR "PSYCHO ICE CANDY TOUR"】
+DESCRIPTION:TICKET: ¥2000-/¥2500- (DRINK代別)\n\nBOLLOND'OR／スタ
+ ールーズ／さんだるズ／HumanDogs／みやまバンド\n\n下北
+ 沢発！\nノイジーパンクロックバンド"BallonD'Or"が夜の"
+ 本気ダンス"や"0.8秒と衝撃"などと同じレーベルactwiseか
+ らニューアルバム「MIRROR MIND」をリリースし初めて岡
+ 山に来ます！東京の耳早なリスナーに爆裂的人気があ
+ るBallonD'Or。アルバムのジャケット、曲、ステージ、MV
+ 全て「破壊」という言葉がぴったりなBallonD'Or。岡山の
+ ライブは一筋縄ではいかなそうだ。そんな彼らと共に
+ 出演する岡山バンドも全国各地でライブしている4組が
+ サポート。東京で活動している彼らが岡山ペパーラン
+ ドでどう戦ってくれるのか。わたしたちが思う破壊を
+ 更に上回って破滅させてくれるのを期待している！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-08-08-1900/
+END:VEVENT
+END:VCALENDAR

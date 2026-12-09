@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9cj090is5t97pgmmevs74edmc8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251011T180000
+DTEND;TZID=Asia/Tokyo:20251011T183000
+SUMMARY:【他力本願フェスティバル＆let it be ! 】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n能勢慶子／\nアシタリ／
+ \nThee ノリノリサーファー's／\nsee emily play／\nSR6611／\n
+ アホン$ズ女子部
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-10-11-1800/
+END:VEVENT
+END:VCALENDAR

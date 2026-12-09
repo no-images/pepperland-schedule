@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:c38r7i6qu0tcinloj6lnkb6t3s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250223T163000
+DTEND;TZID=Asia/Tokyo:20250223T170000
+SUMMARY:【椿屋四重奏2025 “椿屋酔夢譚”開催記念前夜祭
+  IN 岡山 ”ちんの恩返し”】
+DESCRIPTION:TICKET: 6600(DRINK代別)\n\n中田裕二(Vocal & Guitar)、
+ 小寺良太(Drums)、隅倉弘至(Bass)\n\n2/24(月祝)大阪からス
+ タートする「椿屋四重奏2025」によるツアー “椿屋酔
+ 夢譚”の開催と、\nメンバー・小寺良太さんの故郷・
+ 岡山の老舗ライブハウス「ペパーランド」の50周年を
+ 記念するライブイベントの開催が決定しました。\n\n主
+ 催・お問合せ\n\nYUMEBANCHI(岡山) 086-231-3531
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-02-23-1630/
+END:VEVENT
+END:VCALENDAR

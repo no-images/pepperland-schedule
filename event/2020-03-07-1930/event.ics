@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:qsaune5to42aouadodrfkpcs9g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200307T193000
+DTEND;TZID=Asia/Tokyo:20200307T200000
+SUMMARY:公演延期 - 【NEWGLORY 2020】
+DESCRIPTION:TICKET: 2500(DRINK代別)\n\nCRIKEY CREW／GRUESOME(OSAKA)／
+ SUTU(TOKYO)\n\nこの度、3月7日のNEW GLORY 2020は新型肺炎(コ
+ ロナウイルス)感染の可能性が無いとは言えず、延期す
+ ることとなりました。日程などは未定ですが終息する
+ ことを祈り、年内を目処にこの３バンド+DJ ISAOでNEW GLOR
+ Y 2020 が出来れば幸いです。\n\nご理解のほどを宜しく
+ お願いします。\n\nCrikey crew／Gruesome／Sutu
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-03-07-1930/
+END:VEVENT
+END:VCALENDAR

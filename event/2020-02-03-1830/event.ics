@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:o6cd6ke812ld3mlih6of2d6cqs@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200203T183000
+DTEND;TZID=Asia/Tokyo:20200203T190000
+SUMMARY:【堺ファンダンゴ/怪獣大百科ツアー】
+DESCRIPTION:TICKET: 2000 / 2300(DRINK代別)\n\nクリトリック・リ
+ ス / USGKZ&The equipments / ハレルヤ / BELCH  / ローレルズ／Hu
+ man dogs／o.a能勢慶子\n\n【堺ファンダンゴ/怪獣大百科ツ
+ アー】\n昨年、大阪十三から堺に移転した事も記憶に
+ 新しい大阪のライブハウスfandangoからPEPPER LANDに送り込
+ まれる怪獣達！何故ハゲた裸のおっさんに我々は感動
+ させられてしまうのか…そうか！出産か！ドゥルンド
+ ゥルン汗まみれの裸ん坊を見て、皆赤子を連想してる
+ んだ！初めて岡山に呼んだのペパーランドだったのに
+ …寝返ったな！立会い出産級の感動をあなたにお届け
+ ！クリトリック・リス！。Idol Punch/LARGE4000/SK8NIKSでギタ
+ ーを弾く大阪hardcore punk界のスーパー酔いどれギタリス
+ ト上杉耕造のソロプロジェクト！ギター、ドラム、ベ
+ ース、ボーカル何でも出来るマルチプレイヤーの1人バ
+ ンド！ファンダンゴから送り込まれて来るけど、住ん
+ でるのはべアーズの真上！住所特定！晒していく！USGK
+ Z&The equipments！。\nペパー初登場！と思いきやイヌガヨ
+ のベース岡部くんがいるのか！メンバーそれぞれ別バ
+ ンドや弾語りと活動していて、大阪をブイブイいわし
+ 上げているようですが、このメンツで一緒に来るとい
+ う事は、ほぼ確で酒クズ！初登場！ハレルヤ！。対す
+ るPEPPER LANDからは、fastcore/powerviolenceを基調に好きな物
+ をごった煮にした岡山hardcore punk！岡山の巨神兵ユウダ
+ イ率いるBELCH！。ガールズバンド良産地岡山から今新
+ たなバンドが躍進しだす！可愛い！好き！愛してる！
+ むしろ俺が怪獣から守る！ローレルズ！。90’sオルタ
+ ナティブロックを軸に、持ち前の吸収力でメキメキと
+ 力を付けている若手の期待株！怪獣達から生気を吸い
+ 取れ！Human dogs！\nそしてPEPPER LANDが誇る大怪獣！PEPPER L
+ AND歴44年！能勢慶子！でお送りします！みんな遊びに
+ きてね！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-02-03-1830/
+END:VEVENT
+END:VCALENDAR

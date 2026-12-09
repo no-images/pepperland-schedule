@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:82223AC9-970D-4B7D-8817-C0795585927A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260113T190000
+DTEND;TZID=Asia/Tokyo:20260113T193000
+SUMMARY:【pokettoプレゼンツ　新春ポケ初め ～お年玉の行
+ 方ツアー2026～』】
+DESCRIPTION:TICKET: 前売￥3.500 / 当日￥4.000 / U22 \\2.000 (共に
+ 1drink order)\n\npoketto／Rrose Selavy/Celine ／増間／
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-01-13-1900/
+END:VEVENT
+END:VCALENDAR

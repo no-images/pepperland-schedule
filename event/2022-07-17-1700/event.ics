@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:90440549-B82C-4BEE-B13A-2FFF65723DEE@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220717T170000
+DTEND;TZID=Asia/Tokyo:20220717T173000
+SUMMARY:【水曜日のカンパネラ 対バンツアー2022 ～Neo Poem
+ ～】
+DESCRIPTION:TICKET: 3800/4000(DRINK代別)\n\n水曜日のカンパネラ
+ ／SennaRin\n\n主催 ：水曜日のカンパネラ\n企画制作 :つ
+ ばさレコーズ /ATFIELD Inc.\n後援:ワーナーミュージック
+ ・ジャパン\n\n入場など、ライブハウスでのお客様の流
+ れ\n\n入場するまでに時間がかかりますので予め読んで
+ いただけるとスムーズになりますのでご協力ください
+ 。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウイ
+ ルス対策を実施しております。\n来場されるお客様、
+ 出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-07-17-1700/
+END:VEVENT
+END:VCALENDAR

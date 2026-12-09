@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:uj52pl1hpdtdd6fddk6amg8nj4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200308T170000
+DTEND;TZID=Asia/Tokyo:20200308T173000
+SUMMARY:公演延期【GOD SEND DEATH vol.93】
+DESCRIPTION:TICKET: 2500／3000(DRINK代別)\n\nPORNO STATE (東京)／HE
+ LL DUMP (茨城)／MOLSTED HATE／ホバーボード／Scream of Stupid
+ ／HELL BRAIN／EuthanasiaN／GxSxD\n\n平素よりGxSxDを応援して
+ 頂き、誠にありがとうございます。\n\n3月8日(日)に開
+ 催を予定しておりました、GxSxD presents [GOD SEND DEATH vol.93
+ ] 岡山PEPPERLAND公演は、新型コロナウイルス感染拡大の
+ 影響を踏まえ、慎重に協議、検討させて頂きました結
+ 果、お客様の安全性を考慮し、延期する事と致しまし
+ た。\n\n現段階におきましては開催日程等の調整をして
+ おります、詳細は決定次第GxSxD公式SNSにてお知らせ致
+ します。\n当日の開催を楽しみにして下さった皆様、
+ 誠に申し訳ございません。\n\nまた、公演間近のご案内
+ となりました事をお詫び申し上げますと共に、ご理解
+ 賜ります様、お願い申し上げます。\n\nGxSxD一同
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-03-08-1700/
+END:VEVENT
+END:VCALENDAR

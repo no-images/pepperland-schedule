@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9604463C-4158-472F-B74E-C0F9CCAC4F43@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160713T193000
+DTEND;TZID=Asia/Tokyo:20160713T200000
+SUMMARY:【MANISDRON presents\n「RAPID DISPLAY」- YPY&Don't DJ スプ
+ リット７inchリリースツアーin岡山編】
+DESCRIPTION:TICKET: ¥2000-/¥2300-（＋1Drink¥500-）\n\nYPY(大阪)
+ ／Don't DJ(Ger)／黒田秀徳／Shirabe Inoue／MANIDSDRONE\n\n大阪
+ の誇るオルタナティブバンドgoatやbonanzasで活動する日
+ 野浩志郎氏のソロ名義「YPY」と、ベルリンよりTHE DURIAN
+  BROTHERSのメンバーのソロプロジェクト「Don't DJ」が、
+ 両者のsplit 7inchリリースツアーにより岡山へやって来
+ ます。\n無機質な電子音からなる多数のリズムを複合
+ 的にレイヤーし、ミニマルミュージックのアプローチ
+ を基調としながら空間的揺れを打ち出すYPY。オーソド
+ ックスにダンスビートというよりもむしろ、様々な独
+ 立したリズムが絡まることによって、１つのビートが
+ 立ち現れてくる様な独特な音の繋ぎ方が印象的。ベル
+ リンのテクノレーベル「Nous」からも12inchをリリースし
+ ており、またYPY主宰のカセット専門レーベル「birdfriend
+ 」からも自身を含め様々なアーティストの作品をリリ
+ ースしています。\n対するDon't DJは、エスニックな音の
+ 粒をドローン～アンビエントの響きに落とし込み、ビ
+ ートを全面に出さずチルに近い音像で、聴く者を幻想
+ 的サイケデリックへ誘い込む。THE DURIAN BROTHERSでのハウ
+ ス直系のサウンドとは変わり、より浮遊感の漂うアシ
+ ッドな音を鳴らしているユニークなアーティスト。\n
+ 岡山からは黒田秀徳氏、Inoue Shirabe氏、MANISDRONで迎えま
+ す！\n皆さんのご来場お待ちしています。\n\nYPY/Shadows\n
+ \nhttps://www.youtube.com/watch?v=UsJ7oOQSTVM&feature=youtube_gdata_playe
+ r\n\nDon't DJ/Hexentrix(Berceuse Heroique)\n\nhttps://www.youtube.com/wat
+ ch?v=rjpknbtPIXQ\n\nチケット問合せ\n\nthenoup@gmail.com
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-07-13-1930/
+END:VEVENT
+END:VCALENDAR

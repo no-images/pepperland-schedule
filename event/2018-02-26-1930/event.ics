@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DBE7724B-C65E-45EA-8E52-CB24133E813A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180226T193000
+DTEND;TZID=Asia/Tokyo:20180226T200000
+SUMMARY:【MUGAMICHIRU Birds Tour 2018】
+DESCRIPTION:TICKET: 3500／4000／学生 2500 (DRINK代別) e+\n\nMUGAMIC
+ HIRU - ナスノミツル （是巨人）/ 中村達也（ex. BLANKEY JET
+  CITY） / ナカコー（Koji Nakamura ex.スーパーカー）\n\n新
+ 結成！アンビエントロックトリオ“MUGAMICHIRU”。メン
+ バーは昨年新プロジェクトを初め、ソロとしてペパー
+ ランドにやってきた元スーパーカーの『ナカコー』氏
+ 、元BLANKY JET CITY、映画俳優としても存在感を発揮する
+ 『中村達也』氏、即興演奏家であり是巨人の『ナスノ
+ ミツル』氏、3人の音楽家によるダークロックアンビエ
+ ントバンド！『もはや言葉は失われ、雷鳴だけが漆黒
+ の空に融けていく。達也、ナカコー、ナスノ 3人が紡
+ ぎ出すのはアンビエント要素を散りばめた最深のダー
+ クロック。その極点をあなたのサードアイが目撃する
+ 。ようこそムガミチルの真実へ。』見逃すべからず！
+ ！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-02-26-1930/
+END:VEVENT
+END:VCALENDAR

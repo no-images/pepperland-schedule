@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D6A2E7AB-B462-4A94-B1BA-2A04F5D4A98E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150817T183000
+DTEND;TZID=Asia/Tokyo:20150817T190000
+SUMMARY:【ワディpresents vol.01「稀有なMEN編」】
+DESCRIPTION:TICKET: ¥1500-/¥2000（＋1Drink¥500-）\n\nmatou／Xanadu
+ ／　Black Shower／THE JELLY SLONE／mahola／フナコシスミレ／
+ おかのゆきこ(ライブペイント)\n\n何年かぶりにペパー
+ ランドで企画をやらせてもらうことになり、これはも
+ う今見たい人を好きなだけ集めてやるしかないぞと勝
+ 手に思い立ったところこんな企画が成立してしまいま
+ した！（嬉）vol.1/稀有なMEN編は一筋縄ではいかないよ
+ うな稀有な面々にお集まりいただきました。お客さん
+ にも出演者さんにもいい音楽や人との出会いになるイ
+ ベントになるんじゃないかと思っております。地元シ
+ ーンで新しい発見を求めている方にはもってこいな企
+ 画になってますので是非とも8/17月曜日はペパーランド
+ へ!! （企画者：ワディ（the Yodel Dawn））
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-08-17-1830/
+END:VEVENT
+END:VCALENDAR

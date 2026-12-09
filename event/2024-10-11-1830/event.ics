@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4305E6B1-B8AD-4E32-B283-106C1FE902EA@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241011T183000
+DTEND;TZID=Asia/Tokyo:20241011T190000
+SUMMARY:【PEPPERLAND 50周年＋NOMART35周年記念合同企画　SPARK
+ \nArchaïque Modernism】
+DESCRIPTION:TICKET: 3000(DRINK代別)\n\nLIVE:山本精ー guitar & sara
+ （.es） piano， perc.／増間（近藤良 VC.\,青木哲也t.sax，
+ 村岡充e.gt， 岩本象ーdr，他）\n\nTALK:\n林聡（ギャラリ
+ ーノマルディレクター）＋山本精ー＋sara（.es）+村岡
+ 充（増間）+\n）能勢伊勢雄\n\n2024年、50周年の岡山のペ
+ パーランド、35周年の大阪のノマル。それぞれの代表
+ 、能勢と林は出会うべくして出会った創造者であり、
+ お互いを寿ぐ合同企画を開催！！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-10-11-1830/
+END:VEVENT
+END:VCALENDAR

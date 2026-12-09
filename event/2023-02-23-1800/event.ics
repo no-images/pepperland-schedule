@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:56seneggn666bior8edtr91ugc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230223T180000
+DTEND;TZID=Asia/Tokyo:20230223T183000
+SUMMARY:【宙 and 遊神 presents - COPY OR COVER OR DIE!!!】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nBAM⭐︎BOOキャスタケ／
+ 斎藤雄紀(スタールーズ)／SHAKU(Drain Dust)／正躰 宙(くる
+ ぐる\,The 7inch's)／石井智也(墓泥棒)／田邊雄樹(THE WILD DU
+ CKS)\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウイ
+ ルス対策を実施しております。\n来場されるお客様、
+ 出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-02-23-1800/
+END:VEVENT
+END:VCALENDAR

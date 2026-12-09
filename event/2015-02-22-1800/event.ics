@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B36D931D-A073-4B78-910C-26ADEA7C746D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150222T180000
+DTEND;TZID=Asia/Tokyo:20150222T183000
+SUMMARY:【まーくん&あべPresents「この世の終わりで待ち
+ 合わせ vol.3 ”余命百年”レコ発」】
+DESCRIPTION:TICKET: ¥1800-/¥2300-（＋1Drink¥500-）(学生証提示
+ で1\,500/2\,000)\n\n余命百年(東京)／くつした(京都)／THE NO
+ UP／aaps／cats in a bowl／REVOLUTION FOR HER SMILE\n\n岡山の最底
+ 辺若造REVOLUTION FOR HER SMILE高山とfat/cats in a bowl安部でく
+ りだす『この世の終わりでまちあわせ』３回目の今回
+ は東京にて暗黒サイケと瑞々しいポップを往来する「
+ 余命百年」と、京都にて最高のロックンロールを奏で
+ る女子×2、男子×1「くつした」のCDリリースパーティ
+ ー！地元岡山からはジャーマンサイケをベースに持続
+ 的ハードコアパンクで日本地図をどす黒く塗り潰し続
+ ける「THE NOUP」無農薬のシンプルな演奏に馴染みやす
+ い五穀米フレーズがみんな大好き爆ゆるチュッスシー
+ ンの秘蔵っ娘「aaps」大分出身湯上りローカルのぼせイ
+ ンディーロック「cats in a bowl」離れててもゥチらズッ
+ 友だょ…「REVOLUTION FOR HER SMILE」が出演します！みんな
+ 来て！（REVOLUTION FOR HER SMILE）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-02-22-1800/
+END:VEVENT
+END:VCALENDAR

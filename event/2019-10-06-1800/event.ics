@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7E3C0F27-B93B-4068-8F8F-A53D846E23ED@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191006T180000
+DTEND;TZID=Asia/Tokyo:20191006T183000
+SUMMARY:【Who the Bitch presents Catch my Letter Tour 2019】
+DESCRIPTION:TICKET: 2800／3300 (DRINK代別) Lコード62354／e+\n\nWho
+  the Bitch／Vanityyy／トキコウジ\n\n3才以上チケット必要
+ 、3才未満は保護者1名に付き1名は観賞可能
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-10-06-1800/
+END:VEVENT
+END:VCALENDAR

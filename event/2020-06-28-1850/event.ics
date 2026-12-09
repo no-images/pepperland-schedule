@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:icgt16unhmtajbfjktlii516bg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200628T185000
+DTEND;TZID=Asia/Tokyo:20200628T190000
+SUMMARY:BROADCAST [MUSICK INFLUENCER] 
+DESCRIPTION:TICKET: 投げ銭\n\n炙りなタウン（ワンマン）\n\n
+ https://www.youtube.com/user/xxxpepperland1974
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-06-28-1850/
+END:VEVENT
+END:VCALENDAR

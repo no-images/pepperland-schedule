@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A30D521D-34C4-43CB-829B-39E38B79E5C5@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150818T183000
+DTEND;TZID=Asia/Tokyo:20150818T190000
+SUMMARY:【ブリセリンセレブパーティー vol.1】
+DESCRIPTION:TICKET: 未定（＋1Drink¥500-）\n\nブリセリンセレ
+ ブ妻／Howl of underdogs／はまでぃ／谷はー／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-08-18-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:76D9791C-EB52-4581-953F-1C8EA98D4B1F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181218T183001
+DTEND;TZID=Asia/Tokyo:20181218T190001
+SUMMARY:【GIGA MODULAR岡山 Vol.3】
+DESCRIPTION:TICKET: 1800／2300(DRINK代別)\n\nモジュラー・キラ
+ ーズ【ドラびでお x 能勢遊神(岡山)】／\nポジキとプー
+ さん【Plugman(岡山) x Polyshaft(大阪) 】／\nBreeders Beef Metal 
+ Udon【矢儀哲也(山口) x 大山エイト(山口) x Ipppen(香川)】
+ ／\n臭い飯【Molecule Plane(京都) x 909state(兵庫) x Masayoshi Sa
+ kaguchi(大阪)】／NiROKAM!(広島)／\nSoft Harmonix Junky(岡山)／\
+ nMARU303(福岡)／モジュケストラ（出演者全員でのモジュ
+ ラーオーケストラ）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-12-18-1830/
+END:VEVENT
+END:VCALENDAR

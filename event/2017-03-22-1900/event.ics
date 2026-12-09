@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1AB8B5C9-C5BA-4E35-ACFF-B425B74B976D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170322T190000
+DTEND;TZID=Asia/Tokyo:20170322T193000
+SUMMARY:【Jelly paper japan tour 2017】
+DESCRIPTION:TICKET: ¥2000-（＋1Drink¥500-）\n\nJelly paper (NY)／ca
+ ts in a bowl／E.bananamoon／ぽたぽた焼き～ズ／holeman\n\nJerry
+  Paperは、LA拠点に活動するLucas W. Nathanによるプロジェ
+ クト。“Lucasがグルーヴィーになっている時に現れる
+ 存在”で、謎に包まれたジャジー・バンドEasy Feelings Un
+ limitedを引き連れている。\n\n2012年にDigitals Limitedからフ
+ ァースト・アルバム「Vol. 1」をリリースし、それ以降O
+ range Milk RecordsやBayonet Records（元Captured Tracksのスタッフ
+ による新興レーベル）等から順調にリリースを続けて
+ いる。\n\n日本では、goatやYPYなどのプロジェクトで知
+ られる日野浩志郎の主催レーベルbirdFriendより「Big Pop T
+ raveler’s Delight」を2014年にカセットでリリースした。
+ また、2016 年6月に最新アルバム「Toon Time Raw!」をJerry Pa
+ per & Easy Feelings Unlimited名義でリリース。ソロ・プロジ
+ ェクト時代の風変わりな異次元ポップ・ワールドを軸
+ に残しつつも、遂にその実体を表した謎のバックバン
+ ド、Easy Feelings Unlimitedのジャジー&グルーヴィーなテイ
+ ストでサウンドに大きな変化をもたらし、Jerry Paper独
+ 自の世界観により深みを持たせた。\n\n過去に2度の来
+ 日ツアーを経験しており、これまで謎に包まれていた
+ バックバンドEasyFeelings Unlimitedの実体を引き連れての来
+ 日は今回が初となる。要注目のバックバンドには、Dent
+  MayやPains of Being Pure at Heart、また元Mild High Clubのメンバ
+ ーが名を連ねている。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-03-22-1900/
+END:VEVENT
+END:VCALENDAR

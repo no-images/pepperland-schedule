@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:eu943goh4h8fq69gvmho728sd0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240823T183000
+DTEND;TZID=Asia/Tokyo:20240823T190000
+SUMMARY:【PEPPERLAND50周年イベント 鼎談「京都国際映画祭
+ の10年を振り返る」＋映画『Telepathy Art』（16 分）】
+DESCRIPTION:TICKET: 2500(DRINK代別)\n\nおかけんた＋松村圭一
+ 郎＋能勢伊勢雄\n\n「京都国際映画祭」にPEPPERLANDの主
+ 催者:能勢伊勢雄が毎年招かれていたことは、\n意外と
+ 岡山では知られていません。彼は映画祭のアートプラ
+ ンナーであるおかけんた氏と共\nに、自身の映画の上
+ 映やアート･レクチャーを行ってきました。毎年現地
+ に足を運び、コロナ禍以\n降はリモートで参加してお
+ り、その様子は「京都国際映画祭」の公式サイトで公
+ 開されています。\n昨年、映画祭が閉幕したのを機に
+ 、おかけんた氏と文化人類学者の松村圭一郎氏を招い
+ て、「京\n都国際映画祭の10年を振り返る」イベントを
+ 開催します。松村氏は「東京ドキュメンタリー映画\n
+ 祭」にも招かれ、映画作家としても活躍しています。\
+ nあわせて「京都国際映画祭2018」の会場で、テレパシ
+ ーによって完成させた映画『Telepathy\nArt』の岡山での
+ 初お披露目もさせていただきます。\nこのイベントを
+ 通じて、「京都国際映画祭」の歴史と活動についてよ
+ り多くの人に知ってもらいた\nいと思います。\n\nProgram
+ \n\n①映画『Telepathy Art(gallery Nomart\, Ver.)』上映。演奏:
+ 村岡充、近藤良 16分\n\n②鼎談「京都国際映画祭の10年
+ を振り返る」おかけんた＋松村圭一郎＋能勢伊勢雄
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-08-23-1830/
+END:VEVENT
+END:VCALENDAR

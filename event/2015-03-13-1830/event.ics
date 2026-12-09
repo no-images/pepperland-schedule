@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:262C68D8-AE8F-446E-B3D1-BD9DACEE140D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150313T183000
+DTEND;TZID=Asia/Tokyo:20150313T190000
+SUMMARY:【PEPPERLAND presents「Let it be！で行こうじゃないか
+ ！！」】
+DESCRIPTION:TICKET: ¥2800-/¥3300-（＋1Drink¥500-）Lコード：6718
+ 3／e+\n\nSEBASTIAN X／オワリカラ／THEラブ人間\n\n私の中で
+ の注目バンドがまとめてやって来る。まずオワリカラ
+ は、東京のバンドでありながら年に3回は西の方へツア
+ ーするというまるで泳ぐのを止めたら死ぬサメみたい
+ な特質を持つバンドだ。という印象です。彼らのアル
+ バムタイトルや曲名には聴く人を試すかのような上等
+ な音楽の仕掛けがある。「ドアたち」なんて...(>_<)   
+ 鈍い私は気づかなかったよ。THEラブ人間の金田康平く
+ んはコーヒーが美味しい店(東京小平市の西国分寺駅か
+ ら乗り換えて2駅の鷹の台駅)で音楽を聴かせてくれる
+ 音楽喫茶店に居る。心を落ち着けて丁寧に豆を挽いて
+ 、音楽を聴いて起きることや眠ることや歩くことや止
+ まることと同じようにうたえますように！と金田康平
+ は言っている。セバスチャンＸのＰＶ「金のたてがみ
+ 」を見て以来セバスチャンに魅入られた私だ。活動休
+ 止らしいですが音楽は辞めないとVo.真夏ちゃんは話し
+ ていたから、信じる。いろいろな背景を抱えてやって
+ 来る3 バンド、正座して待ってる気分の今日、この頃
+ だ。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-03-13-1830/
+END:VEVENT
+END:VCALENDAR

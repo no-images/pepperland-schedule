@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3405FD53-8936-414A-AF11-7E461E50C4B8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140425T183000
+DTEND;TZID=Asia/Tokyo:20140425T190000
+SUMMARY:【ピエール中野 47都道府県ドラムを叩いてまわ
+ るツアー 2014】
+DESCRIPTION:TICKET: ¥2800-／¥3300-（＋1Drink¥500-）\n\nピエー
+ ル中野／それでも、愛してるズ／あいうえお／DAWNING BL
+ UE\n\n【オフィシャルHPチケット特別販売】\n\n受付期間
+ ：2014年2月22日(土)13:00～\n\n受付URL：ローソンチケット
+ 　http://l-tike.com/nakanohpticket2014\n\n【注意事項】\n\n※お
+ 一人さま4枚まで購入可。予定枚数になり次第販売終了
+ \n\n※先着販売予定(期間中にキャンセルが出た際は、
+ 再度、販売の可能性もございます。)\n\n※こちらの販
+ 売は必ずしも良席を確保するものではございません。
+ 予めご了承ください。\n\n※本公演はワンマン公演では
+ ございません。出演者に関するお問い合わせは、各会
+ 場様へお願い致します。\n\n【オフィシャルHP特別販売
+ 受付に関するお問い合せ】\n\nローソンチケットインフ
+ ォメーション\n0570-000-777（営業時間：10:00～20:00)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-04-25-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:cgp3ac9oc8r3cbb46hgjab9kcgsj4b9p64q36b9g6orm8eb571h3ie9gc4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171031T183000
+DTEND;TZID=Asia/Tokyo:20171031T190000
+SUMMARY:【LET IT BE】<font color="#ff0000">★出演者募集中!!</fon
+ t>
+DESCRIPTION:TICKET: ￥2000-(D代別途)\n\nJON(犬)／yaafus／足袋猫
+ (高知)／ぽたぽた焼き〜ず／ぐ〜たらマジック／imagenos
+ ／U.M／ElectricBananaMoon
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-10-31-1830/
+END:VEVENT
+END:VCALENDAR

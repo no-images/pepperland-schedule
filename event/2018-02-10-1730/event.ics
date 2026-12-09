@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:60o66dpj6krj4b9n6lgjgb9k6gs68bb1corjeb9mchh3goj2cgrjieb6c8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180210T173000
+DTEND;TZID=Asia/Tokyo:20180210T180000
+SUMMARY:【heidi. Live Tour2018「一線と一閃」】
+DESCRIPTION:TICKET: 4200／4700 (DRINK代別)\n\nheidi.
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-02-10-1730/
+END:VEVENT
+END:VCALENDAR

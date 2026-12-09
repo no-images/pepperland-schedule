@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B7C6A229-24A1-47D4-84F5-BFBE8FBC2794@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20261007T183000
+DTEND;TZID=Asia/Tokyo:20261007T190000
+SUMMARY:【Flea market vol.05】
+DESCRIPTION:TICKET: DRINK代のみ\n\nウシュナヤー\n\nごちゃご
+ ちゃ乙女★と帽子屋さん\n\nsakisakilaboratory\n\nAKUMA RADERS\n
+ \nflyer shop\n\nKATAIMO/used clothing & goods\n\nand more...\n\nLIVE:saki
+ sakihungry
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-10-07-1830/
+END:VEVENT
+END:VCALENDAR

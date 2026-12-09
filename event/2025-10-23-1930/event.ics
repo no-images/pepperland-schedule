@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:nb272i96ot98sbf4vuk4qi88lk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251023T193000
+DTEND;TZID=Asia/Tokyo:20251023T200000
+SUMMARY:【[noche de destruccion extremadamente\npesada] EZEL Japan tour 
+ 岡山編】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\nEZEL(from France)／KETCH／At
+ oms Lost In Space／THE 刺激ex.／dios del mal
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-10-23-1930/
+END:VEVENT
+END:VCALENDAR

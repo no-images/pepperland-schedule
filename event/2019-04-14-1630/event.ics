@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:sh18hlukohumqs9b8eqoqkmcu4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190414T163000
+DTEND;TZID=Asia/Tokyo:20190414T170000
+SUMMARY:【Schau-Essen企画\n[METAL JIHAD〜HEY SEI to THE END〜]】
+DESCRIPTION:TICKET: 2000／2500(DRINK代別\\600)\n\nSchau-Essen／DEATH 
+ KILL FIRE／GxSxD／SLAVE BANKER／懺鉄／alchemy／platinum bullet\n\n
+ 岡山発ドイツ風メタルバンドSchau-Essenが平成の長きに
+ 渡り同志達と歩んだ日々、地元バンドの皆と共に刻む
+ 想い。PEPPERLANDに一同集結！\n一夜限りの復活を遂げるD
+ EATH KILL FIRE、岡山メタル界の誇りGxSxD、岡山のサムライ
+ SLAVE BANKER、ALBUMリリースされたばかりのBLACKMETALバンド
+ 懺鉄、新編成となったPLATINUM BULLET、独自の世界観が溢
+ れるalchemy。\nこれまで関わってくれた地元バンドさん
+ 全てに感謝しつつ、当日は7バンドの饗宴です。\n拳を
+ あげる準備は出来ているか！？\n\n平成最期の自主企画
+ 。\n素晴らしい仲間と音楽を。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-04-14-1630/
+END:VEVENT
+END:VCALENDAR

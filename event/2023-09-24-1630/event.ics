@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:lond7jno1q4tpo9nc8k93iutj0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230924T163000
+DTEND;TZID=Asia/Tokyo:20230924T170000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 1400(DRINK代別)\n\nひもがらみ(高松)／MACCOY
+ ／能勢遊神／田窪嫌一／能勢慶子／百枝月のん
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-09-24-1630/
+END:VEVENT
+END:VCALENDAR

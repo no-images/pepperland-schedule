@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2dosertb3nfvi6u1ldd03ls6us@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200401T183000
+DTEND;TZID=Asia/Tokyo:20200401T190000
+SUMMARY:公演中止【Bentham  - D.N.D. TOUR 2020】
+DESCRIPTION:TICKET: 3300(DRINK代別)\n\nBentham\n\n【Bentham「D.N.D.TO
+ UR 2020」 岡山・名古屋・大阪・新潟 公演延期に関する
+ お知らせ】\n\n平素よりBenthamを応援頂きまして、誠に
+ ありがとうございます。\n\nこの度の新型コロナウイル
+ ス感染拡⼤の状況を考慮しまして、\nBentham「D.N.D. TOUR 2
+ 020」以下4公演を【延期】する事と致しました。\n\n＝
+ ＝＝＝＝＝＝＝＝＝＝＝＝＝\n\n4/1(水)岡山PEPPERLAND\n\n4/
+ 3(金)名古屋CLUB UPSET\n\n4/4(土)大阪 Music Club JANUS\n\n4/11(土)
+ 新潟CLUB RIVERST\n\n＝＝＝＝＝＝＝＝＝＝＝＝＝＝\n\n楽
+ しみにして下さっていた皆様には、\nご迷惑をおかけ
+ しますことを心よりお詫び申し上げます。\n\n振替公演
+ ・チケットの払い戻し対応等の詳細につきましては、
+ 後日発表とさせていただきます。\n\nこれら4公演のチ
+ ケットにつきましては、払い戻しの詳細が出るまで大
+ 事に保管をお願い申し上げます。\n何卒ご理解賜りま
+ すようお願い申し上げます。\n\n4/18(土)渋谷CLUB QUATTRO公
+ 演以降に関しましては、\n現時点では開催を予定して
+ おりますが、\n今後も常に最新の状況を踏まえながら
+ 開催の可否を判断し、決定致しましたら速やかにご案
+ 内致しますので、\nご理解ご了承をいただけますよう
+ お願い申し上げます。\n\nBentham\nメンバー・スタッフ一
+ 同\n\nイープラス\n\nローソンチケット　Lコード：61968\n
+ \nチケットぴあ　Pコード：170-794\n\nお問い合わせ：夢
+ 番地 岡山 086-231-3531
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-04-01-1830/
+END:VEVENT
+END:VCALENDAR

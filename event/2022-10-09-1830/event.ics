@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CCC278D3-03E9-499B-B082-6D37C2258EE8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221009T183000
+DTEND;TZID=Asia/Tokyo:20221009T190000
+SUMMARY:【ExVISION】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nGeorge(East Bell)／岡田耕平
+ (ostro)／まつりん♪(ヤサイ)／能勢遊神\n\nhttp://www.pepperl
+ and.net/COVID.html\n上記URLのコロナウイルス対策を実施し
+ ております。\n来場されるお客様、出演者の皆様は予
+ めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-10-09-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:624E116B-ED75-4502-BADA-7B804AC6FE14@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180121T114000
+DTEND;TZID=Asia/Tokyo:20180121T120000
+SUMMARY:【岡山アニカラ祭りVol.2】
+DESCRIPTION:TICKET: 1000／1500(DRINK代別)\n\n１１組の演者がス
+ テージで熱唱！！みんあでアニソン・ゲーソン・ボカ
+ ロ・特撮の曲を楽しもう！\n\nお問い合わせ:公式Twitter 
+ @okaaniinfo\n\nチケットご予約　岡山アニカラ祭りVol.2公
+ 式ツイブラへ参加表明、または各出演者様(ツイブラ参
+ 照）まで
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-01-21-1140/
+END:VEVENT
+END:VCALENDAR

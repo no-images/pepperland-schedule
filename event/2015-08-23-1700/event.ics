@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4353ADA3-3002-40B1-9280-386D23370664@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150823T170000
+DTEND;TZID=Asia/Tokyo:20150823T173000
+SUMMARY:【ぱきら(hansuu)presents「summer vacation of life」】
+DESCRIPTION:TICKET: ¥1\,500-（＋1Drink¥500-）（浴衣・甚平で
+ 来られた方は￥500割引）\n\nリツコ(京都)／little lamplight
+ ／バランスボール／hansuu／Toy's Panic／TACHI-KURAMI／逆走
+ ランニング\n\n初めましての方は初めまして、hansuuのぱ
+ きらと申します。今回は自身の初の自主企画をここペ
+ パーランドで開催することとなりました。普段は別の
+ ライブハウスでライブすることが多いのですが、いつ
+ かペパーでイベントをしたいと考えていたら早数年が
+ 経ち、今回晴れて実現という形になりました。関西発
+ 、ロンドン行き、不沈の3ピースマザーシップ「リツコ
+ 」を迎え、岡山からは新進気鋭ガチンコシューゲイザ
+ ー「little lamplight」、究極のゆるふわギターポップ「バ
+ ランスボール」、個人的に最も漢の中の漢を感じる「
+ 逆走ランニング」をペパーサイドとして迎えています
+ 。そして普段ペパーではお目にかかれないバンド達と
+ して、見た目うらはらゴリゴリ3ピースガールズパンク
+ 「Toy's panic」、寿司を愛して止まないキングオブ寿司
+ バンド「TACHI-KURAMI」、そして自身の「hansuu」という布
+ 陣になります。シーンを超えてバンド、お客さんの繋
+ がりを持つことは自分の夢です。また夏ということで
+ 出店も出し、さらに浴衣・甚平で来られた方にはチケ
+ ット割引も用意しています。人生の夏休み、楽しみま
+ しょう！（hansuu／ぱきら ）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-08-23-1700/
+END:VEVENT
+END:VCALENDAR

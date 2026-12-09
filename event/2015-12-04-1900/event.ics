@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4D0A8B90-3B47-4C69-879D-B935A8675346@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151204T190000
+DTEND;TZID=Asia/Tokyo:20151204T193000
+SUMMARY:【ワディ企画Vol.4-何としても親友の帰省を阻む
+ 編-】
+DESCRIPTION:TICKET: ¥1500-(Drink代￥500−)\n\n青見通り／ethnic i
+ mage／n-style／Electric banana moon／田淵祐喜／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-12-04-1900/
+END:VEVENT
+END:VCALENDAR

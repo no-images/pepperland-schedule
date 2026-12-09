@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:32269E60-FD7B-49E0-ABBE-61A51F0195DD@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210219T183000
+DTEND;TZID=Asia/Tokyo:20210219T190000
+SUMMARY:※公演延期→5/15【後藤まりこ「君と僕のPOP」ツ
+ アー】
+DESCRIPTION:TICKET: 2800 / 3300(DRINK代別) : e+\n\n後藤まりこ／an
+ d more\n\n【2/19岡山公演開催延期のお知らせ】\n\nライブ
+ ハウスとの話し合いを重ねました結果、開催が厳しい
+ との判断になり2/19(金)後藤まりこアコースティックviol
+ ence POP「君と僕のPOP」岡山公演は延期が決定致しまし
+ た。延期日程は決まり次第告知させて頂きます。\n\nま
+ た延期に伴う払い戻しも受付ますので、チケットを無
+ くさずお持ちください。\n\nチケットの払い戻し期間も
+ 決まりましたら告知させて頂きます。\n\n楽しみにして
+ くださっていた皆様にはギリギリでの発表になり、申
+ し訳ありません。\n\n日程　2月19日(金)\n\n場所　岡山ペ
+ パーランド\n\n出演:後藤まりこアコースティックviolence
+  POP
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-02-19-1830/
+END:VEVENT
+END:VCALENDAR

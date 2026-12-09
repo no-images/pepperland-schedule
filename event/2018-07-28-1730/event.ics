@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E6A38836-A6CD-4910-B853-58916258A98F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180728T173001
+DTEND;TZID=Asia/Tokyo:20180728T180001
+SUMMARY:【MOJO BEAT】
+DESCRIPTION:TICKET: 2000／2500(+1DRINK代別)\n\n鮫肌尻子とダイ
+ ナマイト／THE100NIGHT／THE TICTACS／MOJO BEAT／AGGS／鶴＆TheBo
+ ogieMeister／スタールーズ\n\n「ジャンルを問わず素晴ら
+ しいバンドを岡山に」をコンセプトとして2004年に口火
+ を切ったイベントです。\n60's、ブリティッシュビート
+ などを基調としつつも県外から多彩なゲストを迎え行
+ われています。今回は巷で話題沸騰中の鮫肌尻子とダ
+ イナマイト(福岡)のレコ発を、鶴&TheBoogieMeisterの鶴さん
+ との共同企画でお祝いします！他にも今まで出会った
+ クールなバンドも多数出演します！ぜひ遊びに来てく
+ ださい！(mojobeat ユウスケ)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-07-28-1730/
+END:VEVENT
+END:VCALENDAR

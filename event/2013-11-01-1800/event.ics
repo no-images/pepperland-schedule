@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:78575B20-A2AF-4ECA-B149-6DA20E54212D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131101T180000
+DTEND;TZID=Asia/Tokyo:20131101T183000
+SUMMARY:【Heaven flower tour】
+DESCRIPTION:TICKET: ¥2500-／¥3000-（＋1Drink¥500-）Lコード67634
+ \n\nvez／EVIST\n\n初めてのヴィジュアル系の風が日本中に
+ 吹き荒れたのは'80半ば以降かな。ペパーランドにも数
+ えきれないくらいのバンドが出演してくれました。た
+ いていのバンドは姿を消していますがブームを継承し
+ 、生き残って変わらずステージで表現しているミュー
+ ジシャン達が再び岡山へ。○ex.HATEHONEY/BAD SiX BABiES→☆V
+ o.高木フトシ○ex.zi:kill/ex.CRAZE→☆Ba.飯田成一○zeppetstor
+ e/NACANO→☆Dr.柳田英輝○ex.GUNIWTOOL/BUG→☆Gu.ASAKI。嬉し
+ いのひとことにつきます！！写真を拝見すれば少し丸
+ く成ったり表情からトゲが抜けたように見えますが、
+ 歌詞や演奏で変わらないROCK(生き方)を見せてくれると
+ 思います。おそらく15年振りなメンバーも居るよね。
+ 私も丸まるになったけどREALな歌詞を唄うSSWだよ。この
+ 日の岡山バンドは、平均年齢は20代前半の姿や音楽が
+ スリップノットぽい攻撃的なLIVEを展開している新鮮な
+ 魅力が売りのEVIST(エゴイスト)というバンドです。VEZの
+ メンバーはEVISTを見て若い頃の自分達を思い出すでし
+ ょうか？遠方の方はLAWSONで、Lコード67634でチケット購
+ 入よろしくお願いします!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-11-01-1800/
+END:VEVENT
+END:VCALENDAR

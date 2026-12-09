@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6chpln28tegg529utn64h5u5hc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210130T153000
+DTEND;TZID=Asia/Tokyo:20210130T154500
+SUMMARY:【「ここから」vol.1】
+DESCRIPTION:TICKET: 1000(DRINK代別)\n\n酒タバコパチンコ／や
+ めらんねぇよ／-WORFU-／さんスト／豚汁's／思いつき19.3
+ ／ここから\n\n入場など、ライブハウスでのお客様の流
+ れ\n\n入場するまでに時間がかかりますので予め読んで
+ いただけるとスムーズになりますのでご協力ください
+ 。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウイ
+ ルス対策を実施しております。\n来場されるお客様、
+ 出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-01-30-1530/
+END:VEVENT
+END:VCALENDAR

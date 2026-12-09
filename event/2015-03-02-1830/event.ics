@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:874199E2-27BB-47B6-962D-36C495F92104@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150302T183000
+DTEND;TZID=Asia/Tokyo:20150302T190000
+SUMMARY:【GxSxD presents\nKazuhiro “HxAxDxY” Yoshida 追悼イベン
+ ト[SCREAMING DEATH]】
+DESCRIPTION:TICKET: ¥2\,000-（＋1Drink¥500-）\n\nGxSxD／ゆーこ
+ ときカズ／KEiTARO (東京)／540° (姫路)／HATEFULL RAGE (廣島)
+ ／蓮獄／武田充貴／and more\n\n俺達の兄弟、HxAxDxYこと吉
+ 田和弘 儀 (享年三十一歳)が昨年八月二日、帰らぬ人と
+ なりました。彼はGxSxD結成当初のボーカリストであり
+ 、2002年1月結成より彼が脱退する2006年2月までの四年間
+ 、数えきれない苦楽を共にしてきました。3/2(月)、和
+ 弘の誕生日に、追悼イベントをやります。会場は、和
+ 弘在籍時から何度も何度もお世話になった岡山PEPPER LAN
+ Dです。生前、故人にゆかりのあるバンドに集まって頂
+ いています。沢山の皆様と故人を偲ぶイベントに出来
+ ればと思います。当日は平日ですが、お集り頂ければ
+ 幸いです。よろしくお願いします。\n（Yusuke / GxSxD）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-03-02-1830/
+END:VEVENT
+END:VCALENDAR

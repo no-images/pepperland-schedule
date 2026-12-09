@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:220E7048-FF75-4F20-B160-A3F6CB220B8C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150630T190000
+DTEND;TZID=Asia/Tokyo:20150630T193000
+SUMMARY:【ちょっと待て僕らはみんな生きている】
+DESCRIPTION:TICKET: 未定（＋1Drink¥500-）\n\n3color heads／イロ
+ ヅカン／マビキ団／石井智也／藤井宙／千夏クレイジ
+ ー／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-06-30-1900/
+END:VEVENT
+END:VCALENDAR

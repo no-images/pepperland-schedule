@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D3E1F80C-7224-4551-93BE-A53D443F2118@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221206T183000
+DTEND;TZID=Asia/Tokyo:20221206T190000
+SUMMARY:【HAF Local Tour 2022】
+DESCRIPTION:TICKET: 3000/3500(DRINK代別)\n\n出演者：LOVERIN TAMBURI
+ N、 橘新二\n\n司会：魔法少女 ayaT & ボム\n\n主催会社：H
+ AFグループ株式会社\n\n協力会社：株式会社HAF RECORDS、
+ 株式会社GOMA STUDIO\n\nhttp://www.pepperland.net/COVID.html\n上記UR
+ Lのコロナウイルス対策を実施しております。\n来場さ
+ れるお客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-12-06-1830/
+END:VEVENT
+END:VCALENDAR

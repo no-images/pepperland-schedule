@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8FC8B12D-1853-40BD-9133-516BB69E3B92@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200212T220000
+DTEND;TZID=Asia/Tokyo:20200212T220000
+SUMMARY:【魁！音呼塾】
+DESCRIPTION:TICKET: 500(DRINK代のみ)\n\nSONOROUS CHORD\n\nライブ時
+ のバンド全体の音作り、リハの上手なやり方、音のバ
+ ランスの作り方、音に関する知識や、PAの大まかな仕
+ 組みを知り、ステージ内とお客さんに聞こえる外音に
+ 対しての悩みを解決していく企画。スタッフと一緒に
+ 音やバランス作りの基本、応用を相談しながら実際に
+ 演奏しながら音を作っていくという音の塾です！\n参
+ 加は予約制。1人1500円とワンドリンク500円。見学は予
+ 約制、500円とドリンク500円のみ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-02-12-2200/
+END:VEVENT
+END:VCALENDAR

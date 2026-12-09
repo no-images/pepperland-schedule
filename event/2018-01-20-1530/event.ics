@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F42E7BE1-B2F4-4630-B812-F070293558F3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180120T153000
+DTEND;TZID=Asia/Tokyo:20180120T160000
+SUMMARY:【空き缶蹴飛ばすあの感じvol.21 ～向こう岸「水
+ 辺のらせん」release party!!!～】
+DESCRIPTION:TICKET: 2000/2500(D代別途必要)\n\n向こう岸／the cir
+ cus(徳島)／ザ・ジェニィズ(香川)／なまけもの(神戸)／
+ マビキ団\n／sheepdog／冷凍人間／OFF TOWN／plant some life／
+ ぐうたらマジック
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-01-20-1530/
+END:VEVENT
+END:VCALENDAR

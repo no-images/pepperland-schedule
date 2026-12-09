@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8E42DF61-3916-4317-A12D-A8B7072D5A98@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220619T170000
+DTEND;TZID=Asia/Tokyo:20220619T173000
+SUMMARY:【柴田聡子 Tour 2022 "ぼちぼち銀河"】
+DESCRIPTION:TICKET: 4500/5000(DRINK代別) ローソンチケットにて
+ 販売入場問診票\n\n柴田聡子inFIRE (柴田聡子/イトケン/
+ かわいしのぶ/岡田拓郎/ラミ子/Dub Master X)\n\n主催：岡
+ 山ペパーランド／企画：IDEAL MUSIC LLC／制作：SEVEN'S SOFTH
+ OUSE\n\n未就学児入場不可/小学生以上チケット要\n\n入場
+ など、ライブハウスでのお客様の流れ\n\n入場するまで
+ に時間がかかりますので予め読んでいただけるとスム
+ ーズになりますのでご協力ください。\n\nhttp://www.pepperl
+ and.net/COVID.html\n上記URLのコロナウイルス対策を実施し
+ ております。\n来場されるお客様、出演者の皆様は予
+ めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-06-19-1700/
+END:VEVENT
+END:VCALENDAR

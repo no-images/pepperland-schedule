@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:943ACD17-14FC-4026-8E13-F747B4033B6F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191121T193000
+DTEND;TZID=Asia/Tokyo:20191121T200000
+SUMMARY:【FROM LUST TO ULTRA TILL EWING present】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nTILL EWING／AC×DC／FLOATERS
+ ／DESERVE TO DIE／やっほー\n\n出店 THRASHZONE、AC×DCコラボ
+ ビール\n\n昨今のPowerviolenceムーブメントの立役者、ACxDC
+ ことantichrist demoncoreがメンバーチェンジを経て復活。
+ 再び岡山へやってきます。\nPowerviolenceの聖地ともいえ
+ るアメリカ、カリフォルニアを拠点とし、海外ツアー
+ 、勢力的なリリースによって世界的に注目を集めてい
+ る現行Powerviolence最高峰のバンドです。\n現行Powerviolence
+ の特徴であるBlackened感を全面に押し出し、ブチ切れの
+ テンションで畳みかけ、ルールなしの展開で疾走する
+ サウンドは、オリジナルのグルーブを産み出す。\nそ
+ して、今年4月の岡山ライヴも記憶に新しい横浜のDoom r
+ ockトリオFLOATERS。\n振り切ったテンションで勢力的な県
+ 外ツアーも行う、Game Powerviolenceやっほー。\n純度20000%GR
+ IND、新ベースを迎え更にバンドの層が厚くなったDESERVE
+  TO DIE。\n今回、イベントを主催するHARDCORE PUNK、TILL EWIN
+ G。\nこの面子に加えて、横浜のEXTREME BEER、THRASHZONEが、
+ 出店決定。今回のツアーの為に作られたACxDCとのコラ
+ ボビールが飲めるのは今回だけ！\n全ハードコアファ
+ ン、ビアファンにブッ刺さる平日の極上イベント。\n
+ お集まりください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-11-21-1930/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6g7eodn7prnjd4ngfd30mde144@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240803T150000
+DTEND;TZID=Asia/Tokyo:20240803T153000
+SUMMARY:【Stained pre.『CLEAR YOUR MIND  VII』 Stained 5th \, PEPPERLA
+ ND 50th Anniversary Day 2 & DECASION 1st EP 「Epitome of the Affected Th
+ rong 」release show】
+DESCRIPTION:TICKET: 3000/3500(DRINK代別) U20 ¥1\,500 ＋ 1D\n\nDAYS OF
+  OBLIVION（横浜）／\nDECASION (名古屋）／\nMOSTHIGHGAME （徳
+ 島）／\nGATES OF HOPELESS（大阪）／\nUNHOLY11（大阪）／\nSta
+ ined\n\n【DJ】\nTSUTOMU\n\n【SHOP】\nDIG DIG
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-08-03-1500/
+END:VEVENT
+END:VCALENDAR

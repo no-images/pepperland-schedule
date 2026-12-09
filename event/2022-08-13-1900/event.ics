@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:hj739uofbbn22gv7602jop3bt4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220813T190000
+DTEND;TZID=Asia/Tokyo:20220813T193000
+SUMMARY:【EX-VISION 轟音ナイト】
+DESCRIPTION:TICKET: 1400(DRINK代別) 入場問診票\n\n能勢遊神／a
+ toms lost in space\n\n出演休止：木村匡孝／Eri Minamiguchi／MIN
+ D’S CRUISER\n\n入場など、ライブハウスでのお客様の流
+ れ\n\n入場するまでに時間がかかりますので予め読んで
+ いただけるとスムーズになりますのでご協力ください
+ 。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウイ
+ ルス対策を実施しております。\n来場されるお客様、
+ 出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-08-13-1900/
+END:VEVENT
+END:VCALENDAR

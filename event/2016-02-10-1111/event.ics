@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9126884F-0F2E-44AE-8493-BBD2DC6242F9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160210T111101
+DTEND;TZID=Asia/Tokyo:20160210T111101
+SUMMARY:【LET IT BE】<font color="#ff0000">★出演者募集中!!</fon
+ t>
+DESCRIPTION:TICKET: ¥未定（＋1Drink¥500-）\n\nPETA(ex.GARLIC BOYS)
+ ／マビキ団／森岡大輔／三宅亮仁／and more\n\nPizza of Deat
+ hレーベルの大阪発激情ロックバンドgarlicboys Vo.PETAさん
+ がアコースティックソロとしてペパーランドに帰って
+ きます！みんなから惜しまれつつも活動29年でバンド
+ を一時休止しましたが、動きを止めることなくソロで
+ のライブやオリジナルレーベル「ペタズミュージック
+ 」設立。そしてオリジナルブランド「ペタズクロージ
+ ングス」をスタートさせ、更に幅広く全国に発信して
+ いるPETAさん。garlicboysではスラッシュ系の激しさに大
+ 阪らしいユーモア溢れて笑いも涙も誘う歌詞がありま
+ したがソロでは、哀愁漂ったバラードでストレートな
+ 涙を誘う歌詞で独りでしか醸し出せない楽曲からは、
+ 紆余曲折しながらも前に進んでいるPETAさんが感じられ
+ ます。一味二味変化し、でも音楽を止めないPETAさんの
+ ソロをgarlicboys時代も好きであった方にも見ていただき
+ たい。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-02-10-1111/
+END:VEVENT
+END:VCALENDAR

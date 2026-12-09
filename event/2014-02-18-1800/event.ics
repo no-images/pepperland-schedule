@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3A895F57-35D2-4988-8DA6-D4350613F84A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140218T180000
+DTEND;TZID=Asia/Tokyo:20140218T183000
+SUMMARY:【水色 on the sunと岡山PEPPERLAND pre.『さよなら僕ら
+ のリッケンバッカー』〜BAND A ライブ会場限定シングル
+ 「テレパシー」リリースツアー”即売会”〜】
+DESCRIPTION:TICKET: ¥1500-／¥2000-（＋1Drink¥500-）\n\nBAND A(東
+ 京)／水色on the sun／1862kcal／fat／モーニングブルー／凍
+ 死トナカイ(京都)／それでも愛してるズ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-02-18-1800/
+END:VEVENT
+END:VCALENDAR

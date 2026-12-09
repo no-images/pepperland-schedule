@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5EEB3D15-49DD-4691-A3FC-2E8C6115D34C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141011T190000
+DTEND;TZID=Asia/Tokyo:20141011T193000
+SUMMARY:【SxOxB vs RISE FROM THE DEAD】
+DESCRIPTION:TICKET: ¥2500-/¥3000-（＋1Drink¥500-）Lコード：6486
+ 3／e+\n\nSxOxB／RISE FROM THE DEAD／O.A. Idol Punch\n\n日本におい
+ てハードコアバンドの生きる伝説と言っても過言では
+ なく、国内外、ジャンルも問わず現代においても様々
+ なバンドに影響を与えてきたバンド、SxOxBとRISE FROM THE 
+ DEADがPEPPERLANDにやってきます！活動歴が20年を超える関
+ 西ハードコアバンドの重鎮である両雄が「VS」という
+ 形でイベントし、久々に来岡しPEPPERLANDで激突！迎え打
+ つは久々登場のIdol Punch！パンク、ハードコア、ファス
+ トコア、スラッシュメタル等のバンドをやっている若
+ いバンドマンのみならず、そのジャンルの名前を一度
+ でも耳にしたことある人全てにライブを体感してほし
+ いイベントです。同じメンツのライブはあったとして
+ も、同じライブは二度とはない！本物の空気を体感し
+ に来てください！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-10-11-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:onl5e7gdr2lmphte4vce308uso@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250506T170000
+DTEND;TZID=Asia/Tokyo:20250506T173000
+SUMMARY:【はるうらら、音の中で】
+DESCRIPTION:TICKET: 2000/2500(DRINK代別)\n\nLila／アストロノー
+ ツ／蟹蟹／ShamSleep
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-05-06-1700/
+END:VEVENT
+END:VCALENDAR

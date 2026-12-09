@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ccs34dr36op68bb5c9j38b9kc4om4bb2cli68b9mchhm8c9k69j3gc1gcg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171102T173000
+DTEND;TZID=Asia/Tokyo:20171102T180000
+SUMMARY:【ゴシップ単独公演tour2017-2018 日本参拝全国煩悩
+ 行脚108本「我々ガゴシップデス」】
+DESCRIPTION:TICKET: ￥3500-/￥4000(DRINK代別)\n\nゴシップ\n\n【
+ プレイガイド詳細】\n\n◆イープラスプレオーダー(Aチ
+ ケット)\n\n【受付期間】2017年08月18日(金)12:00～2017年09
+ 月01日(金)18:00\n\n【入金期間】2017年09月05日(火)13:00～201
+ 7年09月07日(木)21:00\n\n※購入制限(プレオーダー・一般
+ 共通):お一人様１IDにつき2枚まで\n※申し込み回数制限
+ (全公演共通)：1回まで\n\n◆イープラス一般(Bチケット)
+ \n2017年09月23日(土)10:00より発売\n※購入制限(プレオー
+ ダー・一般共通):お一人様１IDにつき2枚まで\n※申し込
+ み回数制限(全公演共通)：1回まで\n\n■購入ページURL（
+ パソコン／スマートフォン／携帯共通）\nhttps://eplus.jp/
+ ath/word/67039\n\n※バンド予約なし\n※入場順:プレオーダ
+ ー(Aチケット)→一般(Bチケット)→当日券\n\n主催/企画/
+ 制作/協力:Ains/MadWink.\nお問い合わせ:岡山ペパーランド(
+ TEL:086-253-9758)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-11-02-1730/
+END:VEVENT
+END:VCALENDAR

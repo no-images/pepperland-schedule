@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:jso8pif1ev5j1r0qi0i4r21js4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240820T183000
+DTEND;TZID=Asia/Tokyo:20240820T190000
+SUMMARY:【『世界の港町』\nPEPPERLAND 50th Anniv Year Celebration 
+ Series Part 10 - Howie Reeve Japan Tour 2024 -】
+DESCRIPTION:TICKET: 2000(DRINK代別) ※大学生以下は身分証提
+ 示で¥1\,400 + 1drink ／チケット予約＆問い合わせ : ketch.i
+ shihara@gmail.com\n\nHowie Reeve (Glasgow UK)／\nmiiton heartbreaker (
+ 尾道)／\nmurmur／\nikdtky／\nMIND's CRUISER\n\n"Howie Reeve"はグ
+ ラスゴーのアンダーグラウンドシーンを拠点にしつつ
+ 、世界中に散らばるDIYコミュニティを渡り歩きながら
+ 、数十年に渡り活動する音楽家。福岡のプログレッシ
+ ヴフォークシンガー"倉地久美夫"とのスプリット盤を
+ リリースなど近年は日本のシーンとも親交が深い。ペ
+ ル・ウブやディーヴォなどのポストパンクや、ロバー
+ ト・ワイアット、フランク・ザッパなどのアヴァンポ
+ ップ、ミニットメンなどのポストハードコア、フリー
+ ジャズなどの彼にとっての啓示的な音楽で養った感性
+ と、数々のバンドを渡り歩いてきた経験を経て独自に
+ たどり着いた他に類をみない型破りなアヴァンポップ
+ ワールド。繊細な爪弾きから豪快なストロークまで往
+ 来しながら弦の軋む音とフレットノイズをともなって
+ 生々しく不穏でありつつもエネルギーに満ちた奔放な
+ アコースティックベース演奏、茶目っ気がありつつも
+ リリカルでアイロニックな歌い口、日々の生活への鋭
+ い観察眼で描く断片的なエピソードから時にポリティ
+ カルなテーマまでを超現実的な混沌の中に放り投げて
+ 構築する詩世界….妙に人懐っこいポップセンスを一貫
+ させながらも、既存のアプローチから脇道へと逸脱し
+ て常にリスナーの頭に心地よい混乱を生み出すエキセ
+ ントリックな音楽性を本質にもつ、まさに鬼才、Howie R
+ eeveの音世界をぜひ体験してください！\n\ntext by Give me l
+ ittle more.\n\nhttp://givemelittlemore.blogspot.com/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-08-20-1830/
+END:VEVENT
+END:VCALENDAR

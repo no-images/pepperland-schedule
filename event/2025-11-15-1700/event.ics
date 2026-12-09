@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6t5tglu01qufdiqoja1s8tf2b4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251115T170000
+DTEND;TZID=Asia/Tokyo:20251115T173000
+SUMMARY:【言い得て妙 vol.29】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nモラトリアム(京都)／\nL
+ ila／\nHvy Stuff／\n八塔理沙／\nトキコウジバンド
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-11-15-1700/
+END:VEVENT
+END:VCALENDAR

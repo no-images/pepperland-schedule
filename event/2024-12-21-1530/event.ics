@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:00c3g2hmag5flf6u4khuunud38@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241221T153000
+DTEND;TZID=Asia/Tokyo:20241221T160000
+SUMMARY:【MASTERPEACE presents】
+DESCRIPTION:TICKET: 3000 / 3500(DRINK代別) Pコード：284160 →http:
+ //ticket.pia.jp/pia/event.ds?eventCd=2440251\n\nLIVE:\nCARRIE(出雲)／\
+ nCRIKEY CREW／\nCROSSBRED(大阪)／\nDANCE MY DUNCE／\nIdolPunch／\nO
+ rigin of M(広島)／\nSKIZOPHRENIA／\n神闘歌／\nやっほー／\nMA
+ STERPEACE\n\nDJ:\n10432／\n888／\n黒毛和牛／\n小野(record shop D
+ IGDIG)\n\nLIVE PAINT:\nCASPER(CMKgallery)\n\nFOOD:\nED苑\n\nSHOP:\nmy ba
+ ckyard rug
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-12-21-1530/
+END:VEVENT
+END:VCALENDAR

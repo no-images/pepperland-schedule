@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1v1epvvt44om2uk0hmdad0bilg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260111T163000
+DTEND;TZID=Asia/Tokyo:20260111T170000
+SUMMARY:【『THRASH TILL BACK IN TIME』\n〜FOREVER MY FRIENDS / TAKEDA
+  & HARADA〜】
+DESCRIPTION:TICKET: 4000(DRINK代別) / Tshirts付き6500(DRINK代別)\n\
+ nタタ生カタリ／\nточка (tokyo)／\nSHORTFUSE (tokyo)／\nSLUB
+  JUDGE (tokyo)／\nPADLOCK (tokyo)／\n324 (tokyo)／\nCRIKEY CREW／\nCA
+ NARIA\n\nFOOD／\nアチェチェ／\nフリーダムタコス
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-01-11-1630/
+END:VEVENT
+END:VCALENDAR

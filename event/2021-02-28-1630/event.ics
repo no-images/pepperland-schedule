@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:67BC3CB7-B456-4868-8EB3-49053D83B682@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210228T163000
+DTEND;TZID=Asia/Tokyo:20210228T170000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 1400(DRINK代別)\n\nFICUS LOT／ジュース／デ
+ リックアットサイケ／またこんど／GUAYS／MANISDRON／残
+ 響回路\n\n入場など、ライブハウスでのお客様の流れ\n\
+ n入場するまでに時間がかかりますので予め読んでいた
+ だけるとスムーズになりますのでご協力ください。\n\n
+ http://www.pepperland.net/COVID.html\n上記URLのコロナウイルス
+ 対策を実施しております。\n来場されるお客様、出演
+ 者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-02-28-1630/
+END:VEVENT
+END:VCALENDAR

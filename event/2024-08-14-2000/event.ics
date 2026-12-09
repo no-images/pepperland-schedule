@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AFD035A7-13C4-42D7-B355-BFA782D73712@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240814T200000
+DTEND;TZID=Asia/Tokyo:20240814T200000
+SUMMARY:【cafe Radio  PEPPERLAND at 喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\nゲスト: sakisaki
+ hungry\n\nナビゲーター:重政淳志(駅前旅館/The NothingFace Fr
+ om Colombia)\n\n仕事帰りに「ふらッ！」っと寄ってDJさん
+ も、バンドマンも、詩人の方、何もしてない人でも、
+ どんな方でも【雑談】ができる、サロンとしてのペパ
+ ーランドの喫茶営業を始めます。「cafe Radio PEPPERLAND」
+ の場合も喫茶営業をしており、どなたでも入店でき、
+ ラジオの参加が可能です。\n\n「cafe Radio PEPPERLAND」とは
+ \n\nRadioMOMOで放送中の「能勢伊勢雄 MUSICK SPECTACLE」の 新
+ しいアップデート・ブロードキャストとしてスタート
+ します。25 年にわたり、毎週、能勢伊勢雄が進化し続
+ ける尖端音楽をリスナーと共に楽しんできましたが、
+ 番組を、新たな形にリニューアルいたします。このア
+ イデアは、世界的なバーテンダーであり、『THE BAR RADIO
+  COCKTAIL BOOK』Treville 刊などの名著の著者で あった故・
+ 尾崎浩司氏が、東京・青山で始めた「BAR Radio」の精神
+ を受け継ぎたいとい う願いから生まれました。その「
+ BAR Radio」は、文化人たちが毎晩店内で交わす会話 を放
+ 送し、全国に向けて発信されました。私たちはこの先
+ 進的な試みを岡山でも実現させたいと考えました。 ど
+ なたでも自由に参加し、音楽に限らず、自分の意見や
+ 感じたことを発表できる場とし てお楽しみいただけれ
+ ばと思います。\n\n毎週水曜日20:00から開店\n\nワンドリ
+ ンクオーダー\n\n(水曜日にライブ等イベントがあると
+ きは喫茶営業休み)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-08-14-2000/
+END:VEVENT
+END:VCALENDAR

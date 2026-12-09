@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9ase8bt50vlbhgue6tq0rdg84g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200215T173000
+DTEND;TZID=Asia/Tokyo:20200215T180000
+SUMMARY:【THIS IS JAPAN\nTOUR 2020 『We are WEEKENDERS!』】
+DESCRIPTION:TICKET: 2800 / 3300(DRINK代別600)\n\nTHIS IS JAPAN / BALLON
+ D’OR / 錯乱前戦 / Slimcat / Human Dogs\n\n発売日：1/6(月)\nぴ
+ あ(P:174-875) / ローソンチケット(L:74576) / e+\nINFO:086-253-975
+ 8（PEPPERLAND）http://www.pepperland.net
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-02-15-1730/
+END:VEVENT
+END:VCALENDAR

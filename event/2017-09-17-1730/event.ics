@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ccqjedhi6go62b9h74qjab9k64r3cbb2ccsmcb9kclim4or3c5h3ep1k6s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170917T173000
+DTEND;TZID=Asia/Tokyo:20170917T180000
+SUMMARY:【LONDBOY last oneman tour-ミヤコワスレ-】
+DESCRIPTION:TICKET: ¥3500／¥4000(DRINK代別) e+\n\nLONDBOY
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-09-17-1730/
+END:VEVENT
+END:VCALENDAR

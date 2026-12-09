@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:rkn2fs7ef56v0aopi09rmlcqqs@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250531T170000
+DTEND;TZID=Asia/Tokyo:20250531T173000
+SUMMARY:【チリヌルヲワカ20th Tour 「はれて20祭」】
+DESCRIPTION:TICKET: 4500(DRINK代別) 【 学割あり・公演当日、
+ 学生書提示でワンコイン(500円)キャッシュバック】\n\n
+ チリヌルヲワカ\n\n【チケット一般発売：4月12日(土)　
+ 】\nPIA\, LAWSON\, e+\n\n夢番地 岡山 086-231-3531
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-05-31-1700/
+END:VEVENT
+END:VCALENDAR

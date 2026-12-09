@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:26680B5E-E335-43B7-9E6F-8AB962A2C6CA@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20130923T130000
+DTEND;TZID=Asia/Tokyo:20130923T190000
+SUMMARY:講演:升光泰雄\n
+DESCRIPTION:OPEN 13:00／START 13:30\n\n¥2500-（＋1Drink¥500-）\n\n
+ 食にもこだわったシュタイナー教育を主体とした幼稚
+ 園として知られる夢窓幼稚園(京都)園長:升光泰雄さん
+ の講演を中心としたイベント。子育てママや子育てに
+ 不安を持っている未婚の方々の気持ちが少しでも軽く
+ なれば嬉しい。アコースティックLIVEや幼児向けカラオ
+ ケコーナーや要らなくなった洋服、育児アイテム持ち
+ 寄りコーナー等で参加者が楽しめる。フロアーは畳が
+ 敷かれて昼寝も可能なスペースに変わります。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-09-23-1300/
+END:VEVENT
+END:VCALENDAR

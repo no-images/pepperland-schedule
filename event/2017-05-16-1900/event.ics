@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C2FFC70B-FF76-4A13-8980-387C11E57340@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170516T190000
+DTEND;TZID=Asia/Tokyo:20170516T193000
+SUMMARY:【VISION!!!】
+DESCRIPTION:TICKET: ¥1800-（+1Drink¥500-）\n\ndoctor robot ／molmopl
+ ug／モジュララ／spana panda／イカロカロカロ／imagenos／M
+ IRROR LAKES\n\nimagenosプレゼンツ「VISION!!!」海の向こうか
+ らイカしたサウンドを出すやつがやってくる！二夜連
+ 続スペシャル！とでも題してしまいたくなるような奇
+ 跡の2daysです。5/16は9万年先からやってくるスペーシー
+ かつエレクトリックテクノポップなdoctor robot！サウン
+ ドからはギーク臭がプンプンでどこか懐かしい未来の
+ サウンドです。迎え撃つは地球の日本在中、モルモプ
+ ラネッツよりの刺客molmoplug！5/17はドイツからデジュリ
+ ドゥ、シンセサイザーを用いてダークなディープテク
+ ノなサウンドを放つJOIX！20年以上の活動実績は、ベル
+ リンのTresorやEvosonicのようなラジオ局や、南ドイツの
+ 農村の森林で行われた "Harlequins Castle"祭りなどの伝説
+ 的イベントなど多岐に渡っている。両方見逃すことの
+ できないLIVEです！未来人、ドイツ人、宇宙人を迎え撃
+ つのに岡山のアーティストも不足なし！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-05-16-1900/
+END:VEVENT
+END:VCALENDAR

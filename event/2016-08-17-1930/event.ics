@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D59ADBE5-A6CB-4C2C-BD4C-C7013BD432A5@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160817T193000
+DTEND;TZID=Asia/Tokyo:20160817T200000
+SUMMARY:【LET IT BE】<font color="#ff0000">★出演者募集中!!</fon
+ t>
+DESCRIPTION:TICKET: ￥1500-（＋1Drink¥500-）\n\nUM／日高舞／三
+ 宅亮仁／n-style／どぜうごっこ／上田哲也／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-08-17-1930/
+END:VEVENT
+END:VCALENDAR

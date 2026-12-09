@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1BE953AD-91AE-4AD8-9CB1-6C53786D65C2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171216T183001
+DTEND;TZID=Asia/Tokyo:20171216T190001
+SUMMARY:【strike three!present.『POWERPOP MOVEMENT vol.3』 THE DIDITIT
+ S "REFUSE" release memorial】
+DESCRIPTION:TICKET: ￥2000/￥2500(+1D代別途必要)\n\nTHE DIDITITS(
+ 東京)／strike three!／uniTONE／PennyBlack／Revolution for her smile
+ \n\nTHE DIDITITSのハヤシさんに『岡山はグラスゴーみたい
+ な土地だ』と言わせたのが\n記憶に残るライブからち
+ ょうど1年ぶりに新しいアルバム"REFUSE"をリリースしペ
+ パーランドに戻ってきます！\n今回は約1年サポートし
+ たギターのトッシーが卒業して、新しいギタリスト"貴
+ 族"加入後の初岡山ライブ。一足お先にライブを観まし
+ たが、スタイルはトッシーとは正反対ですが、負けず
+ 劣らずの個性で目が釘付けになりました。\nNEWアルバ
+ ムの9曲目に収録されてる"GO TO OKAYAMA"は、\n去年の岡山
+ ツアーでインスパイアされてできた曲なのでは！！と
+ 思わずにはいられない！今回のライブで生で聴けるか
+ も！？\n岡山勢は、uniTONE、Penny Black、REVOLUTION FOR HER SMIL
+ Eとどこを切り取っても熱さとパワーしか感じれないで
+ あろうバンド達を迎えます！\nそしてPOWERPOP MOVEMENT主催
+ の僕達strike three！\n師走の忙しい時期ですが、12月16日
+ はオルタナを体感しに是非ペパーランドへお越しくだ
+ さい。(strike three!ザイマ)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-12-16-1830/
+END:VEVENT
+END:VCALENDAR

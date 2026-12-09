@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E1F4A7D6-C23D-432C-9A67-9FE437E5948D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160417T173000
+DTEND;TZID=Asia/Tokyo:20160417T180000
+SUMMARY:【dios del mal presents】
+DESCRIPTION:TICKET: ￥1500-（＋1Drink¥500-）\n\ndios del mal／888
+ ／nameless／weird kids／riviena／ungodly（高松）／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-04-17-1730/
+END:VEVENT
+END:VCALENDAR

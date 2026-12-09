@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:60pj2ob1chgm2b9j6kr32b9k6sr6cb9p68s38bb3ccp34d9lcoqj8c1nco@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260517T160000
+DTEND;TZID=Asia/Tokyo:20260517T163000
+SUMMARY:【BRIGHTSIDE BOOKING presents.\nHAYWIRE : LIVE IN JAPAN 2026】
+DESCRIPTION:TICKET: ADV ¥3500 / DOOR ¥4000 UNDER 20 ¥1000(+1DRINK)\n\n
+ NUMBERNINE／ILSKA／ ZETTON\n\n・チケット購入(LivePocket)\n\nhttp
+ s://livepocket.jp/e/0ai-v\n\n・チケット予約フォーム\n\nhttps:/
+ /forms.gle/VirEfFzRgDQpYVbz6
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-05-17-1600/
+END:VEVENT
+END:VCALENDAR

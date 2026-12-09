@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6lgm2oppcdim2bb265i32b9kcpij8bb26or3cb9g71j36or46or3ec1g6g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180310T180000
+DTEND;TZID=Asia/Tokyo:20180310T183000
+SUMMARY:【タニユウキ&アブラヤバンドpresents!『今夜はト
+ ゥナイト』〜THE THANKSニューアルバム「ll」レコ発！！
+ ！】
+DESCRIPTION:TICKET: ￥2500(DRINK代別)\n\nタニユウキ&アブラヤ
+ バンド／THE THANKS／バイセーシ／台風クラブ／LiveCleanSta
+ yYoung／TILLEWING／ロンリー／o.aみやまバンド\n\n来る3/10
+ のサタデーナイト。\nパーティーとは一体何だろう？\n
+ \n「放っておいてくれ！」と言われたら放っておかな
+ いし\n「押すな絶対！」と言われたら押してしまうし\n
+ 「混ぜるな危険！」なんて書かれていて混ぜないわけ
+ がない、そんな我々タニユウキ&アブラヤバンド。\n\n
+ そんな我々によるコンセプトも概念も無視して自分た
+ ちが純粋に本能の赴くままに「イケテる！」と感じた
+ 友達を集めた渾身のパーティーでR🔥🔥🔥\n\nゲスト
+ 、ローカルのバンド共々、沖島ジロー氏による\nこの
+ 最高なフライヤーも、これでもかってくらいパーフェ
+ クトなラインナップとなっております！\n\n愛すべき友
+ 達を呼び集める理由なんて「ただ純粋に見たい！遊び
+ たい！」ていうシンプルな動機でよくないっすか？だ
+ ってそれがパーティーだろ？\n\n是非あなたもこのパー
+ ティーの当事者に◎
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-03-10-1800/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6C2C0F95-EB7E-47E3-AADF-3DC027F6FF66@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150926T153000
+DTEND;TZID=Asia/Tokyo:20150926T160000
+SUMMARY:【『言葉紡ぎ、思ひ伝ふ』岡山編】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n高井卓（松江）
+ ／tomoべつ（出雲）／Sound Alive（松江）／小倉小豆／Rubi
+ k／加治昇一郎／じぇ～むず／ゆめみ／mushimaR／マビキ
+ 団／矢谷紀久＆伊藤加奈子／U.M.\n\n私、U.M.と松江を中
+ 心に活動している、高井卓氏と共同企画のアコーステ
+ ィックイベントです。『繋ぐ』がテーマです。音楽を
+ 通じて、岡山と島根を結んでみたい、また、世代を越
+ えた繋がりも持ちたいという想いがあります。島根で
+ は松江駅周辺などで自由にストリートライブができる
+ 場所があり、素敵な歌い手さんがたくさんいらっしゃ
+ るので、岡山でも歌って欲しいと感じたこと。また、
+ 影響を受けたものが異なる世代の音楽に触れて欲しい
+ と感じたこと。こうしたことを経て、時空を越えた新
+ しい音風景が見えてくるかもしれません。みんなで、
+ 素敵な時間を作っていきましょう～♪お誘いあわせの
+ 上、お越しいただけると嬉しいです。どうか宜しくお
+ 願いします。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-09-26-1530/
+END:VEVENT
+END:VCALENDAR

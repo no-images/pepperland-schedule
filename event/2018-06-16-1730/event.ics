@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1C80D18C-CC82-4B54-8CDB-DAC476F8EABD@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180616T173000
+DTEND;TZID=Asia/Tokyo:20180616T180000
+SUMMARY:【チリヌルヲワカLiveTour2018 -ノンフィクション-
+ 】
+DESCRIPTION:TICKET: 前売￥3500(DRINK代別) ローソンチケット
+ （Lコード：62551)、e+、チケットぴあ（Pコード：111-813
+ ）\n\nチリヌルヲワカ\n\n（問）夢番地岡山 086-231-3531\n\n
+ 元GO!GO!7188のVo.Gu.ユウが率いるチリヌルヲワカ。セッシ
+ ョンベーシストとして数々の有名ミュージシャンのサ
+ ポートを行っていたイワイエイキチと、THE COLLECTORSの
+ ドラマーだった阿部耕作というツワモノ揃いのメンバ
+ ー。シンプルかつストレートに届くサウンドは、無駄
+ を全て削ぎ落とし分かり易くわたし達にロックを教え
+ てくれます。そしてVo.ユウの声が優しく時に強く乗っ
+ かり、平成時代のロックとは、、。というのをステー
+ ジ見るものに感じさせてくれるはず！！作曲のみを行
+ っていたGO!GO!7188とは違い、すべての楽曲の作詞作曲を
+ ユウが手がけるチリヌルヲワカ。また違う新しいユウ
+ もGO!GO!7188好きに見ていただきたい！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-06-16-1730/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:57731FE8-EC29-42C2-A77A-10936B4405D4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140228T190000
+DTEND;TZID=Asia/Tokyo:20140228T193000
+SUMMARY:【VISION! STREAM!!】<font color="#ff0000">★出演者募集中
+ !!</font>
+DESCRIPTION:TICKET: ¥1000-（＋1Drink¥500-）\n\nImageNos／house live
+  group／flow cloud／ISAYAMA／n-style\n\n当日のストリーム放送
+ 閲覧アドレス\n\nhttp://www.youtube.com/watch?v=dWVUUp9tuDY\n\nPEPPE
+ RLAND Youtube\n\nhttp://www.youtube.com/user/xxxpepperland1974\n\n（放
+ 送中にトラブルがおきて、再放送した場合はアドレス
+ が変わるのでYoutubeのトップページ「ライブ配信」から
+ 再閲覧可能です。）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-02-28-1900/
+END:VEVENT
+END:VCALENDAR

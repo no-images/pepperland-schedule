@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:40A89127-12B4-4429-AB39-60218DA35384@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131010T190000
+DTEND;TZID=Asia/Tokyo:20131010T193000
+SUMMARY:【「夜のみずたまり〜シタマチマンドリルレコ
+ 発編〜】
+DESCRIPTION:TICKET: ¥1000-（＋1Drink¥500-）\n\nシタマチマンド
+ リル(福山)／CONFUSION／FCFS!／THE NOUP／ユウダイROY／DJ karm
+ a／オカザキハヤト(ロンリー)／ICHIROUTA\n\n「シタマチマ
+ ンドリル」その奇妙な名前をもつ成人男性三人組は広
+ 島県福山市で生活そして活動しています。レコード屋
+ の片隅、点滅する電灯の下でホコリを被り一枚100円ぐ
+ らいで叩き売られている様々なレコードをかき集め、
+ 愛し、吸収し、吐き出した瞬間、街から掃き出されて
+ しまったような、雑多でストレンジ、尚且つPOPな音楽
+ 性は、実はこの場所にルールなんて何ひとつないこと
+ を教えてくれます。自分たちの「業」を貫くことによ
+ って、はみ出さざるを得なかった、そんな「退屈育ち
+ の三匹 」ことシタマチマンドリル。音楽を愛し、愛す
+ ことによって生まれる軋みを思いながら日々生活を営
+ まれているすべての皆様に観ていただきたいです。こ
+ の日は彼らのアルバム発売を祝し、盛りに盛り上げて
+ いきます！是非ご参加ください＼(^o^)／
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-10-10-1900/
+END:VEVENT
+END:VCALENDAR

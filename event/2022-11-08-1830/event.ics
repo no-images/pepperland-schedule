@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4F6960F0-9B4F-4C27-BDFC-DA65F3864BB7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20221108T183000
+DTEND;TZID=Asia/Tokyo:20221108T190000
+SUMMARY:【Moorworks ＆ PEPPERLAND ＆ 世界の港町 presents Jasper S
+ loan Yip Japan Tour 2022 in Okayama】
+DESCRIPTION:TICKET: 2000/2500(DRINK代別)\n\nJasper Sloan Vip(from Vanco
+ uver Canada)／possession／ファズモトヒロユキ／strike three!
+ ／Human Dogs／MIND's CRUISER／Opening Act：能勢慶子\n\nhttp://www
+ .pepperland.net/COVID.html\n上記URLのコロナウイルス対策を実
+ 施しております。\n来場されるお客様、出演者の皆様
+ は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-11-08-1830/
+END:VEVENT
+END:VCALENDAR

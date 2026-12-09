@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:03638E69-40E4-4B94-BA08-F64CC01BF1FD@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140530T193000
+DTEND;TZID=Asia/Tokyo:20140530T200000
+SUMMARY:【VISION! STREAM!】<font color="#ff0000">★出演者募集中!
+ !</font>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nsubways／kyarioka／
+ n-style／imagenos／木村匡孝\n\nライブ配信アドレス\n\nhttps
+ ://www.youtube.com/watch?v=-_tH8mdL_CQ\n\nPEPPERLAND STAFFの遊神が企
+ 画する「ViSiON!!!」の特別企画として2014年から月一で行
+ われている「ViSiON STREAM!!」。この企画はYouTubeを使いラ
+ イブ配信を行う企画です。遠方の方や家事、仕事で忙
+ しくて会場に来れない方は是非御覧ください。アンダ
+ ーグラウンドで活躍するアーティストや旬なバンドな
+ ど、どんなライブに出会えるかはその時次第！映像を
+ 見て気になったらライブ会場に足を運んでみるも良し
+ ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-05-30-1930/
+END:VEVENT
+END:VCALENDAR

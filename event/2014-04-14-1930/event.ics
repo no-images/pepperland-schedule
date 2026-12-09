@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DEDA7445-3FD5-46EC-9E01-8891EE16479D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140414T193000
+DTEND;TZID=Asia/Tokyo:20140414T193000
+SUMMARY:【タタラバ -漆】
+DESCRIPTION:TICKET: ¥2500／¥3000（＋1Drink¥500-）（フライヤ
+ ー持参かFacebookイベント参加で前売価格で入場できま
+ す）\n\nSOUND SYSTEM：最高音響　LIVE：怒神（ナルカミ=KK N
+ ULL+富松慎吾）／ATEOTO／imagenos／CazU-23／HONDUB HIROAKI（最
+ 高音響）／武田充貴+井川／doppelgenger\n\nDECO:聖紅\nLIVE PA
+ INT:かつなり\nFOOD:\nDESERT TIME
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-04-14-1930/
+END:VEVENT
+END:VCALENDAR

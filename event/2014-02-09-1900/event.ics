@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:47670A1F-63C7-43DB-B23E-04096F0C1E87@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140209T190000
+DTEND;TZID=Asia/Tokyo:20140209T193000
+SUMMARY:【タタラバ 陸 - 太鼓祭り】
+DESCRIPTION:TICKET: ¥2000（＋1Drink¥500-）\n\n武田充貴（REAL RE
+ GGAE／CRIKEY CREW／LARGE400）／能勢遊神（YES WE ARE ALL MEN／Th
+ e last supper／ImageNos）／takao（jailbird y／spiritual game）／
+ モックン（MASTERPEACE／やじん）／ケンタロス（libra.weapo
+ ns?／thekentaroz）／石原慧（ケッチ(Gt.Vo.)／BOMB KETCH(Gt.Vo.)
+ ／LIVE CLEAN STAY YOUNG(サポートGt.)）／太田世聖夫（BULLET B
+ ALLET／SABRETOOTH／SIC／GxSxD(Support Drum)／カナリア(Support Dru
+ m)）／コウキ（think about）／たこ焼き屋ももちゃん（CAR
+ ／POCKETLIFE）／能登谷祐史（BOOCUSS／Fisherman's Knot）／羽
+ 沢翼（みをあわつばさ／BROKEN HEARTS  CLUB BAND）／三木章
+ 弘（neco眠る／おみこしボーイズ）／山下晶（Scream of  s
+ tupid／Mountain U sugar）／山田晋司（shuly to 104kz／the beautif
+ ul poetic／OUTCAST／TOP 40 AGE）／舟尾和晃(かけるさん／marc
+ o／aalto)／LIVE PAINT:Like kragy tattoo／DECO:seikou
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-02-09-1900/
+END:VEVENT
+END:VCALENDAR

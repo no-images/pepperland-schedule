@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E07EC16D-BA99-42E8-A47C-73DCF600DDD2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190511T183001
+DTEND;TZID=Asia/Tokyo:20190511T190001
+SUMMARY:【yoromeki&little lamplight presents!『ボーッと生きてん
+ じゃねーよ！』
+DESCRIPTION:TICKET: 1800(DRINK代別)\n\nyoromeki／atsuiso(京都)／pil
+ e of hex(京都)／Littlelamplight／Ostro／matou.\n\n私達の住んで
+ いる日本は元号も新しくなり、音楽の世界も新たな刺
+ 激を求め、その衝動から新たな音が生まれてくるかも
+ しれない。\n\n今回、集まってくれた出演バンドはその
+ 可能性を感じるバンド達！！\n\n京都から、新作CDを引
+ っさげて乗り込んでくるatuiso、まだ得体の知れないPile
+  of hex、どんな音を披露してくれるのか楽しみ！！\n\n
+ 岡山勢は県内に留まらず県外ライブ活動して、自らの
+ 可能性を追い求めている、little lamplight、Ostro、matou、
+ それぞれ音作りの個性をしっかり持っているバンド達
+ ！！要チェック！！\n\nyoromekiは1番目の出演！最初から
+ 最後まで、ボーっとしてる間はないですよ！！終わっ
+ た後に皆んな何か気付く事が有ると思う。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-05-11-1830/
+END:VEVENT
+END:VCALENDAR

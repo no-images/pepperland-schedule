@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C33F6E89-6BAF-4F9D-B9D8-8C78F67E507F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140329T190000
+DTEND;TZID=Asia/Tokyo:20140329T193000
+SUMMARY:【NOUP PARADE!】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nTHE NOUP／シタマ
+ チマンドリル(福山)／SCHROWDADA(神戸)／fat／REAL FANTASY／
+ ロバQ\n\n今回のNOUP PARADE!は、先日も「LED」という新バ
+ ンドで岡山に来ていたふじもん君率いる福山の生んだ
+ 毎度お騒がせトリオ「シタマチマンドリル」と、さら
+ に大阪より、イギリスのインディーロック色を含んだ
+ 曲にクラウトロック電子音楽の浮遊感テイストを混ぜ
+ 合わせたような独特の音を鳴らす、シンセサイザーと
+ ギターから成るドラムレスバンド「シュローダダ」を
+ 迎えての企画！岡山より「REAL FANTASY」「ロバQ」と渋さ
+ 満点サイケデリックサウンドに加え、最近ライブを見
+ てこのイベントにバッチリだと感じた若手新星バンド
+ 「fat」も出演！そしてこの日はシタマチマンドリルが
+ 先日出した1stアルバムのREMIX盤を持ってくるとの情報
+ も入っとりますのでこれも要チェック！皆様のご来場
+ お待ちしております！(THE NOUP Dr.Vo.岡田高史)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-03-29-1900/
+END:VEVENT
+END:VCALENDAR

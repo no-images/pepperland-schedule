@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1EB66BA4-813D-4790-8469-4BC826E2DD23@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180924T173000
+DTEND;TZID=Asia/Tokyo:20180924T180000
+SUMMARY:【ナードマグネット【だいだっそうツアー　岡
+ 山編　"FREAKS＆GEEKS / THE GREAT ESCAPE" 発売記念】
+DESCRIPTION:TICKET: 3000／3500(DRINK代別) Lコード：75106／Pコー
+ ド：124-580／e+\n\nナードマグネット／グッバイフジヤマ
+ ／Lucie\,Too\n\n岡山っ子みんな大好き！日本語パワーポ
+ ップバンド、ナードマグネット！「FREAKS & GEEKS / THE GREA
+ T ESCAPE」リリースおめでとうとございます！実力と知
+ 名度は右肩上がりでライブの本数も増える中、普段は
+ サラリーマンをこなすというストイックさ…。現代の
+ バンドマンの姿を私はナードマグネットに感じます。\
+ nそんなナードマグネットと岡山勢も対バンした事があ
+ るバンドマンが多いのではないでしょうか？私もご一
+ 緒した事があるんですけどね、その時はちょうど自分
+ の出番前がナードマグネットだったんですよ。フロア
+ 超盛り上がってるし、みんな笑顔だし、曲最高だし…
+ 。こんなハートフルでええバンドが出た後に、自分達
+ めっちゃ出にくい…！！っとゆうホロ苦い思い出もあ
+ ります(笑)。兎にも角にもみんなピースフルでハッピ
+ ーで笑顔100%になるバンドなんで観に来て欲しい！お待
+ ちしております！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-09-24-1730/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8FE37935-2420-4003-A613-28A21FCD3CFA@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160330T193000
+DTEND;TZID=Asia/Tokyo:20160330T200000
+SUMMARY:【yussan presents 「EARACHE」Noothgrush Japan tour 2016 with N
+ epenthes\n---- The Endless Nightmare Tour】
+DESCRIPTION:TICKET: ¥2500-／¥3000-（＋1Drink¥500-）\n\nNoothgrush(
+ USA)／nepenthes(TOKYO)／CORRUPTED(OSAKA)／BLACK HUMOR CONTROL(TSUYAMA)
+ ／TILL EWING／Tinnitvs【FOOD】FREEDOM TACOS\n\nTILLEWING、DANCE MY D
+ UNCEでギターを担当するPEPPERLANDスタッフ、ゆっさん企
+ 画！今回はアメリカよりひたすら暗く重く遅いドゥー
+ ムサウンドにハードコアな怒りや激情が加わったスラ
+ ッジコアバンドNOOTHGRUSHを招いてのイベント！東京から
+ はCHURCH OF MISERYやASSAULT、G.A.T.E.S.、EARTH BLOWに参加してい
+ たメンバーや現MARBLE SHEEPのメンバーからなるハードロ
+ ック、ブルースを土台にし独特な曲を展開するハード
+ コアバンドnepenthes。大阪からは数年ぶり、メンバーが
+ 変わってからは初めて岡山にやってくるDOOM、スラッジ
+ バンドのカテゴリーに収まりきらない世界でもっとも
+ 過激な音を出すバンドCORRUPTED！そして津山からたった
+ 数回のライブでみるものの耳と心を鷲掴みにし4月に7"
+ レコードがでる(帯の紹介文はTHE SHRINEのJosh！)BLACK HUMOR 
+ CONTROL。この日が初ライブのex-flosted/ATEOTO/BELCH/FCFS/Jusyayu
+ gaのメンバーからなるTinnitvs 。そして昨年ReleaseしたCD
+ 【Highest bash in the fuckin babylon】も記憶に新しい我らがTIL
+ L EWING！濃厚で歴史的な一日になること間違いなし！見
+ 逃すな！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-03-30-1930/
+END:VEVENT
+END:VCALENDAR

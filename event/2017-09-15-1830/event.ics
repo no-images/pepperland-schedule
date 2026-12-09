@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:c5hj8opicop36bb1cko6ab9k6or6ab9o6csjab9i6cp64dr3cooj8dr5c8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170915T183000
+DTEND;TZID=Asia/Tokyo:20170915T193000
+SUMMARY:【Revision of sence ワンマン!洗脳会 日本全国 聖地
+ 巡礼ツアー ～まだ見ぬ聖地を探して～】
+DESCRIPTION:TICKET: 前売/当日 入場無料　(DRINK代別)\n\nRevisio
+ n of sence\n\n■TICKET INFO■\n\nリビジョンを知らない人を
+ 連れてきたら、\n連れてきた人も連れてこられた人も
+ 入場無料\n\n(※入場時1ドリンク代のみ頂戴いたします)
+ \n\n■参加条件■\n\nReVision of Senceのライブを全くorちゃ
+ んと観たことがない方を1人以上連れてくること\n\n※
+ 連れてくる方の人数に制限はありません。\n\n※リビ教
+ を広めるための洗脳会ですので、すでにReVision of Sence
+ が好きな人単独や、好きな人同士のみでのご参加はご
+ 遠慮ください。\n\n※知らない人同士でのご参加はOK！\
+ n\n■入場整理■\n\n※16:30より、整理券を配布する予定
+ です。\n\n※整理券が規定枚数に達し次第、入場を制限
+ させていただく場合がございます。\n\n※お一人での整
+ 理券の受け取りは、10枚を上限とさせていただきます
+ 。\n\n※入場整理の方法は変更となる場合がございます
+ 。\n\n＜HPメール予約＞\n\n受付しておりません。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-09-15-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1D3B1EED-1413-436A-97DA-8389CE44AF33@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171014T190000
+DTEND;TZID=Asia/Tokyo:20171014T193000
+SUMMARY:【vez tour 2017  Children of barefoot ~ 裸足のままの子供
+ たち ~】
+DESCRIPTION:TICKET: 3000／3500(DRINK代別)／e+／Lコード：62466\n\
+ nvez／human dogs\n\n当初のスタート時間が遅めに変更にな
+ っています。ご注意下さい。\n\ne+でのチケットの購入
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-10-14-1900/
+END:VEVENT
+END:VCALENDAR

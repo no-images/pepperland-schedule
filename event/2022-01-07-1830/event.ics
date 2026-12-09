@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:61B7FACA-F37D-4828-9A00-EC32E67937D9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220107T183000
+DTEND;TZID=Asia/Tokyo:20220107T190000
+SUMMARY:【ex. VISION】
+DESCRIPTION:TICKET: 1800/2300(DRINK代別) 入場問診票\n\nSDG's(ス
+ ペースドラビデオグラインダースペシャル)／能勢遊神
+ ／plugman／wednesday／阪口昌祥／possession／atoms lost in space
+ ／MIND'S CRUISER\n\n入場など、ライブハウスでのお客様の
+ 流れ\n\n入場するまでに時間がかかりますので予め読ん
+ でいただけるとスムーズになりますのでご協力くださ
+ い。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウ
+ イルス対策を実施しております。\n来場されるお客様
+ 、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-01-07-1830/
+END:VEVENT
+END:VCALENDAR

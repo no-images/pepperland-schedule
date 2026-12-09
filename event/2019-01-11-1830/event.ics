@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2724335C-B6A2-4400-910B-71E415A2100E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190111T183000
+DTEND;TZID=Asia/Tokyo:20190111T190000
+SUMMARY:【プピリットパロ 3rd mini Album「パロイズムレジ
+ スタンス」リリース\n《パロイズムレジスタンTOUR2018-20
+ 19》】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nプピリットパロ／スキ
+ ッツォイドマン／虎の子ラミー／AGGS／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-01-11-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C45410B3-B763-4DD5-B4B3-A6B69A543FAD@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240617T190000
+DTEND;TZID=Asia/Tokyo:20240617T193000
+SUMMARY:【ジャンナト 1st mini album『ニュークライス』relea
+ se tour『ファーストストロークツアー!!』-岡山編-】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nジャンナト（神戸）／sa
+ kisakihungry／八塔理沙／田中裕貴(theHz)／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-06-17-1900/
+END:VEVENT
+END:VCALENDAR

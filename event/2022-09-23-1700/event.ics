@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AD146958-AC34-4592-ADD3-141E4F67E23B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220923T170000
+DTEND;TZID=Asia/Tokyo:20220923T173000
+SUMMARY:【空き缶蹴飛ばすあの感じ vol.29】
+DESCRIPTION:TICKET: 2000/2500(DRINK代別) 入場問診票\n\nぐうた
+ らマジック／スタールーズ／KETCH／うたのこへ／メン
+ フクロウ／HOUSE MA\n\n入場など、ライブハウスでのお客
+ 様の流れ\n\n入場するまでに時間がかかりますので予め
+ 読んでいただけるとスムーズになりますのでご協力く
+ ださい。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロ
+ ナウイルス対策を実施しております。\n来場されるお
+ 客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-09-23-1700/
+END:VEVENT
+END:VCALENDAR

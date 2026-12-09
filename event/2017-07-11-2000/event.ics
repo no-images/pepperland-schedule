@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:h41bqg8lhp2q61amobv42rfabk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170711T200000
+DTEND;TZID=Asia/Tokyo:20170711T200000
+SUMMARY:【読書部 第三夜 ☆参加自由☆】
+DESCRIPTION:TICKET: Drink代¥500-のみ\n\nPEPPERLAND部活動「読書
+ 部」とは？\n\nライブの出演の楽しみは、演奏の他にも
+ ライブの合間やライブ後の会話にもあります。\n\n音楽
+ のみならず映画や本等様々な会話が飛び交い、もっと
+ 話していたいのに時間が持てない…。\n\nそんな時間を
+ ゆっくり持てるようにスタートさせたサークルです！\
+ n\nバンドマンのみならず、ライブのお客様も自由に参
+ 加でき、みんなで好きな本やCD、映像作品等、なんで
+ もオススメし合あえるサークルです。\n\n自分のイベン
+ ト宣伝にも是非お越しください！\n\n参加費１DRINKオー
+ ダー¥500\n\n宣伝役・問い合わせ：能勢慶子
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-07-11-2000/
+END:VEVENT
+END:VCALENDAR

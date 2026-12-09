@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0DEE275B-4F11-4AD4-84DF-7A091629B163@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180827T183001
+DTEND;TZID=Asia/Tokyo:20180827T190001
+SUMMARY:【BLUEMONDAY 特別企画】モーツアルテ・ユーゲント
+ ／PBC Presents 『伝説のライブ「鋼鉄のオペラ」LIVE&上映+
+ TALK』
+DESCRIPTION:TICKET: ¥2000(DRINK代別)\n\nLive:谷崎テトラ+岩崎園
+ 子 & Talk 谷崎テトラ+能勢伊勢雄\n\n「鋼鉄のオペラ」
+ の挿入歌を中心にした 岩崎園子(Vo)+谷崎テトラ(Sound Des
+ ign)のライブパフォーマンスと\n「鋼鉄のオペラ
+ 」の記録映像を上映しながら、谷崎テトラを中心に
+ 能勢伊勢雄(PEPPERLAND主宰)がトークに加わるイベン
+ トです。\nPEPPERLANDスタッフの藤村綾佳が月例で
+ 開催している 「BLUEMANDAY」の特別企画として開催!!!!\n\n
+ 映像上映作品\n1 モーツアルテ△ユーゲント「鋼鉄の
+ オペラ」(1987/2017)のハイライト\n2 PBC 鉄鋼島 LIVE(2017)*
+ 抜粋\n3 PBC LIVE(1987-1994)*抜粋 4「GOD+ANALOGIA」(1991)J. P.Tenshi
+ n+能勢伊勢雄*抜粋
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-08-27-1830/
+END:VEVENT
+END:VCALENDAR

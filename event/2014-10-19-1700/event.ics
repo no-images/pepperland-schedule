@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:77A949A0-EB10-4B1E-A8EA-E833FA672913@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141019T170000
+DTEND;TZID=Asia/Tokyo:20141019T173000
+SUMMARY:【MOJO BEAT vol.16&17\n10th anniversary 2days special!!】
+DESCRIPTION:TICKET: 1day   ticket ¥2500（＋1Drink¥500-）\n／2days t
+ icket ¥4000（＋1Drink¥500-×2day)\n\nKING BROTHERS(nishinomiya)／THE
+  クルマ(osaka)／SYAS(osaka)／MONDODIAMOND(takamatsu)／AGGS／YerBum
+ s\n\n「ジャンルを問わず素晴らしいバンドを岡山に」
+ をコンセプトとしてやってきたMOJOBEATですが、今年で10
+ 年目を迎えました。縁あって、いつも来てくれるお客
+ さん、支えてくれている先輩や後輩、力になってくれ
+ る仲間たち。皆さんのおかげで10年続けてくる事がで
+ きました。本当にありがとうございます。今回は第二
+ 弾として、10周年に相応しい豪華なバンドを迎えて2days
+ でお送りします。準備はいいかい？いつもの場所で待
+ ってます！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-10-19-1700/
+END:VEVENT
+END:VCALENDAR

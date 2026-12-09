@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F862BF54-F2CC-43F8-872A-DB46CCBD3F64@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180626T190000
+DTEND;TZID=Asia/Tokyo:20180626T193000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 2000／2300(+1DRINK)\n\nblue blut(AUS)／七曲竜／
+ RroseSelavy/celine+岩本象一／金子泰子／andmore\n\n＜BIOGRAPHY
+ ＞\n「ポスト・パンクと実験的なサウンドをそのまま
+ 混ぜたような音と楽曲は、これまででいちばん効果的
+ な”モーニング・コール”となり得るだろう」\nブル
+ ーブルートはオーストリアを拠点として活動する女性
+ テルミン奏者パメリア・スティックニー、英国のジャ
+ ズ・ロック・バンドLED BIBで知られるマーク・ホルブ(dr
+ )、ウィーンで活動するコンポーザー/ギタリストのク
+ リス・ヤンカから構成される即興トリオ。\nウィーン
+ のアンダーグラウンド・シーンで互いに知り合いであ
+ った3人が２０１３年にPorgy&Bess clubで始めて共演したの
+ をきっかけに結成され、ギターのクリス・ヤンカ所有
+ のスタジオでのセッションによりファースト・アルバ
+ ムである本作「ハーツ・ソー・ガッツ」リリースの運
+ びとなった。ゴング～RIO系に至る”ひねくれ”アヴァ
+ ン・ロックにキング・クリムゾンのプログレ感をまぶ
+ しインプロ要素をふんだんにちりばめた音楽と言った
+ 印象。そこにテルミンが絡む事でサイケにも通じるよ
+ うな特異な質感が加えられているところがミソ。多様
+ なエフェクト処理を加えつつも常に”肉声”のように
+ 響くテルミンのサウンドは聞くものにある種の幻惑を
+ 与え、その肉声とのコラボレーションによる他に類を
+ 見ないようなサウンド展開。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-06-26-1900/
+END:VEVENT
+END:VCALENDAR

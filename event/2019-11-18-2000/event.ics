@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:59srvcigd9e0m2jojj6q633csh@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191118T200000
+DTEND;TZID=Asia/Tokyo:20191118T200000
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\n選曲者:神闘歌／くらた
+ かなで(Humandogs)\n\n●普段はライブ主体のペパーランド
+ をラウンジとして使用。岡山市内で活躍するDJやバン
+ ドマンがLoungeDJとして時に曲解説をしてもらいながら
+ ディスクジョッキーとして参加します！週末のド派手
+ なイベントも良いですがGoodMusicと美味しいお酒とおつ
+ まみつまみながら、そして楽しい話に花を咲かせて新
+ たな音楽の発見とブルーにならないハッピーな月曜日
+ を送りに来てください♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-11-18-2000/
+END:VEVENT
+END:VCALENDAR

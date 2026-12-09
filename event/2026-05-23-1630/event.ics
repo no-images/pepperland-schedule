@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5A400E18-5282-420D-B313-95B74A002464@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260523T163000
+DTEND;TZID=Asia/Tokyo:20260523T170000
+SUMMARY:【LIVE TOUR 2026 "COVER GIRLS"】
+DESCRIPTION:TICKET: 前売 プレミアムスタンディング¥6\,500
+ ／\n前売 学割プレミアムスタンディング¥5\,500／\n前売
+  スタンディング¥4\,500／\n前売 学割スタンディング¥3\
+ ,500／(各チケットDRINK代別)\n\n浜野はるき\n\n主催：ICML L
+ LC.／企画・制作：ビクターミュージックアーツ／\nお
+ 問合せ：YUMEBANCHI(広島) 082-249-3571 平日12:00～17:00　https:/
+ /www.yumebanchi.jp/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-05-23-1630/
+END:VEVENT
+END:VCALENDAR

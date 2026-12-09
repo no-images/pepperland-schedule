@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:cdhj8dr360r38b9l6ph6cb9kc9h34bb169gj4bb268s68c9jclh64e9nco@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180216T183000
+DTEND;TZID=Asia/Tokyo:20180216T190000
+SUMMARY:【UCHUSENTAI:NOIZ\nONEMAN TOUR 2018\n☆G@SP☆】
+DESCRIPTION:TICKET: 3900 / 4500 (DRINK代別) Lコード：72487|e+\n\nUC
+ HUSENTAI:NOIZ\n\n【プレイガイド】\n12/9（土）10:00～発売開
+ 始！\n\nローソンチケット\n【Lコード：72487】チケット
+ 詳細\n\nイープラス\nチケット詳細\n\n【入場順】FC優先
+ チケット→ローチケ、e+並列→当日券【問い合わせ】\n
+ \nPEPPERLAND : 086-253-9758
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-02-16-1830/
+END:VEVENT
+END:VCALENDAR

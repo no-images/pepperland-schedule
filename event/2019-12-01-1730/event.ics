@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6sm4iu1r80r12637hct9nb635l@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191201T173000
+DTEND;TZID=Asia/Tokyo:20191201T180000
+SUMMARY:【神聖かまってちゃん「メランコリー × メラン
+ コリー」ツアー
+DESCRIPTION:TICKET: 前売:4400（ドリンク代別）当日:未定\n\n
+ 神聖かまってちゃん\n\nオフィシャル最速先行\n期間：9
+ /2（月）21:00 ～9/16（月・祝）23:59\nチケットURL：http://w.
+ pia.jp/t/kamattechan/\n学割あり\n※学割は高校生以下を対象
+ 。当日顔写真つき学生証の提示で、¥500キャッシュバ
+ ック （当日のみ有効となります）\n\n企画制作： PERFECT
+  MUSIC /ATFIELD inc.  協力：ワーナーミュージック・ジャパ
+ ン
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-12-01-1730/
+END:VEVENT
+END:VCALENDAR

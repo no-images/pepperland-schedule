@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D8034EF0-4183-4375-9D4D-2987FE0459CA@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161013T190000
+DTEND;TZID=Asia/Tokyo:20161013T193000
+SUMMARY:【VISION - France Jobin Japan Tour 2016】
+DESCRIPTION:TICKET: ¥1800-（＋1Drink¥500-）\n\nFrance Jobin (from ca
+ nada)／DJ AYAKA／田淵祐喜／Rrose Selavy/celine／imagenos／summer
+ 71／and more\n\nFrance Jobinはカナダ、モントリオール在住
+ の女性サウンドアーティスト。\n繊細かつ透明度があ
+ り、デジタルとアナログを行き来する彼女の創りだす
+ 音は「音の彫刻」として形容されます。\n現在までにFr
+ ance Jobin名義、i8u名義でpopmuzik records (JP)\, bake/staalplaat (N
+ L)\, ROOM40 \, ATAK (JP)\, murmur records (JP)\, Baskaru (FR) LINE (US)
+ など様々なレーベル、国より作品をリリースしていま
+ す。\ni8u名義での来日の前回から５年の２０１６年秋
+ 、全国５ヶ所でFarnce JobinのJAPAN TOURを開催。\n\nオフィ
+ シャルサイト\n\nhttp://www.francejobin.com\n\n関連サイト\n\nht
+ tp://popmuzikrecords.com/tour2016/\n\nhttp://popmuzikrecords.com/rec/002/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-10-13-1900/
+END:VEVENT
+END:VCALENDAR

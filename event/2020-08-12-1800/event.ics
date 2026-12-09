@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:dmm3fr994lkjem7nngo4f6ged0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200812T180000
+DTEND;TZID=Asia/Tokyo:20200812T183000
+SUMMARY:【YAMAMOTO SONIC 2020「マスク、フェイスシールドを
+ 蒸着セヨ」】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nThe 7inch's／トキコウジバ
+ ンド／dance my dunce／閃光玉\n\nhttp://www.pepperland.net/COVID.ht
+ ml\n上記URLのコロナウイルス対策を実施しております。
+ \n来場されるお客様、出演者の皆様は予めご一読くだ
+ さい。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-08-12-1800/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4jbhmtsv88567bu1eqkp614v3o@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210827T190000
+DTEND;TZID=Asia/Tokyo:20210827T193000
+SUMMARY:10/15へ延期になりました【Loosen vol.2】
+DESCRIPTION:TICKET: 1500/1800(DRINK代別)入場問診票\n\nLive This Mo
+ ment／Sugano Takeshi／ISSON／Ryo／MANISDRON\n\n入場など、ライ
+ ブハウスでのお客様の流れ\n\n入場するまでに時間がか
+ かりますので予め読んでいただけるとスムーズになり
+ ますのでご協力ください。\n\nhttp://www.pepperland.net/COVID.h
+ tml\n上記URLのコロナウイルス対策を実施しております
+ 。\n来場されるお客様、出演者の皆様は予めご一読く
+ ださい。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-08-27-1900/
+END:VEVENT
+END:VCALENDAR

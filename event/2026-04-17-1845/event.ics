@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:qov2obevg66f8960oi54m6hhto@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260417T184500
+DTEND;TZID=Asia/Tokyo:20260417T190000
+SUMMARY:【マスカット•オブ•アレキサンドリア＆RJBバ
+ ンド愛好会＆電子音楽愛好会〜合同新歓ライブ〜】】
+DESCRIPTION:TICKET: 新入生学生証提示無料、その他の方DRINK
+ 代¥600-\n\nPERFORMANCE BY:\n\nRJB [ELLEGARDEN]\nDEN♩ON [RADWIMPS]\n
+ マスカット [King Gnu]
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-04-17-1845/
+END:VEVENT
+END:VCALENDAR

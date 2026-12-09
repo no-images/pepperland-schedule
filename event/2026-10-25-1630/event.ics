@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4jpg260n5eg8j6mq3frolc0gno@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20261025T163000
+DTEND;TZID=Asia/Tokyo:20261025T170000
+SUMMARY:【アーバンギャルドpresents千位十体ツアー\n～BAND
+ SET＆TECHNOPOPSET十番勝負～\n】
+DESCRIPTION:TICKET: 優先入場券：5500円(DRINK代別)／\n一般入
+ 場券：5000円(DRINK代別)／\n U-25チケット：4000円(DRINK代別
+ )※身分証明書提示\n(DRINK代別)\n\nアーバンギャルド - 
+ テクノポップ（三人編成）編
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-10-25-1630/
+END:VEVENT
+END:VCALENDAR

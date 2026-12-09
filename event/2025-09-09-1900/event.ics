@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:646C152E-6276-4C80-AE85-859A91F97989@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250909T190000
+DTEND;TZID=Asia/Tokyo:20250909T193000
+SUMMARY:【映画『空白ライブ kuuhaku Live 2020-2023』】
+DESCRIPTION:TICKET: ¥1800(DRINK代別)\n\n映画『空白ライブ』\n\
+ n主な出演：山下翔生／波辺圭一／坪内守\n／梶浦雅弘
+ ／矢野一成／坂田”鬼平”神一／佐藤柚葉／田坂哲郎
+ ／MASAL／葉月さな／シタンダアキラ／林 徳全 他\n\n監
+ 督 撮影 編集：下本地 崇『6600ボルト』『ドクソウシネ
+ マ」『雲旅』\n\n題字：真 照\n\n撮影補佐：平山賢藍蓮\
+ n\n歌・ピアノ：塚田紗都子\n\n制作：TRAVEL HIGH\n\n製作配
+ 給：PUBLIC CHANNEL inc.\n\nhttp://www.pubchan.com\n\n[INFORMATION]\nパ
+ ブリックチャンネル\n\nTEL：092-283-6155 FAX：092-283-6156\n\nm
+ ail:info@pubchan.com
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-09-09-1900/
+END:VEVENT
+END:VCALENDAR

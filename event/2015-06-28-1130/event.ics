@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:72343049-76D3-417A-B706-B32D56190186@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150628T113000
+DTEND;TZID=Asia/Tokyo:20150628T120000
+SUMMARY:【GottAni.】
+DESCRIPTION:TICKET: ¥2000-/¥2500-（＋1Drink¥500-）( 学割¥1000-+
+ ¥500-)\n\nAmuse／RESISTANCE／余人／The Middle Fingers／ランカ
+ 自動車\n\nアニソンバンドは非アニソンを一曲\n非アニ
+ ソンバンドはアニソンを一曲\nという縛りルールのあ
+ るイベントです！お昼から夕方までの開催なので中高
+ 生のみなさんもお気軽に遊びに来てください♪学割も
+ ありますよ～アニソンコピー、邦ロックコピー\n入り
+ 乱れるセットリストで皆さんと盛り上がって行きたい
+ と思います！\n\n【出演予定】\n\n☆【DJふーま】☆歌謡
+ 曲からロック、アニソンゲーソンドルソン\n果ては乙
+ 女系までなんでも回すキュートなDJ♪\n☆【Amuse】☆(香
+ 川)ラブライブ！ユニット\nTwitter→@A_muse_\n\n☆【ランカ
+ 自動車】☆(香川)アニソンコピーバンド\n\n☆【余人】
+ ☆(香川)アニソンコピーバンド\n\n☆【RESISTANCE】☆(倉
+ 敷)GLAYコピーバンド\n\n☆【the Middle Fingers】☆(岡山)東
+ 京事変コピーバンド
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-06-28-1130/
+END:VEVENT
+END:VCALENDAR

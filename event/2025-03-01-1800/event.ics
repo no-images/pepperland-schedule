@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4qm6lqk24e52sal69i2lj01qak@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250301T180000
+DTEND;TZID=Asia/Tokyo:20250301T183000
+SUMMARY:【ilskaoyc presents # 2】
+DESCRIPTION:TICKET: 2400/2900(DRINK代別)\n\nThe Spit\n\nSLUG\n\nFester 
+ Decay\n\nTill Ewing\n\nStained\n\nilska
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-03-01-1800/
+END:VEVENT
+END:VCALENDAR

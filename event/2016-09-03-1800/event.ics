@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8F70C851-0533-4118-A2E6-504962B22AD7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160903T180000
+DTEND;TZID=Asia/Tokyo:20160903T183000
+SUMMARY:【Morning Erections Pre."NISHIGUCHI WAITING~ナードマグネ
+ ット1st Full Album『CRAZY\,STUPID\,LOVE』Release Party~"】
+DESCRIPTION:TICKET: ¥2\,000-/¥2\,500（＋1Drink¥500-）\n\nナード
+ マグネット(大阪)/ブルボンズ(東京)/向こう岸/Morning Erec
+ tions\n※40min Long Stage!!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-09-03-1800/
+END:VEVENT
+END:VCALENDAR

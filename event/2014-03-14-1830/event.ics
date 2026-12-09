@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:381BFA3E-0560-497C-8E8B-D68939A0E79F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140314T183000
+DTEND;TZID=Asia/Tokyo:20140314T190000
+SUMMARY:【春射る矢】
+DESCRIPTION:TICKET: ¥4000／¥4500（＋1Drink¥500-）Lコード：6918
+ 5\n\nGargoyle\n\n主催：ペパーランド\n\n企画：（有）ファ
+ ースト・セル\n\n制作：（有）ファースト・セル\n\n問
+ い合わせ： ペパーランド.：086-253-9758｜ （有）ファー
+ スト・セル：03-3382-9180
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-03-14-1830/
+END:VEVENT
+END:VCALENDAR

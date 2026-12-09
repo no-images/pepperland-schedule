@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5A3EE893-B3F2-43E9-A01C-F82A7819E4B3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240218T173000
+DTEND;TZID=Asia/Tokyo:20240218T180000
+SUMMARY:【『世界の港町』\nPEPPERLAND 50th Anniv Year Celebration 
+ Series Part 3\n\nRisa Takeda 1st Live Album "VERTIGO" Release Tour】
+DESCRIPTION:TICKET: 3000(DRINK代別) ※大学生以下は身分証提
+ 示で¥2\,000 (DRINK代別)\n\n武田理沙／\n頭士奈生樹／\nド
+ ラびでお／\n元山ツトム／\nKETCH\n\n幼少期にクラシック
+ ピアノを出発点としながらも、ジャンルや楽器に囚わ
+ れない超横断的感覚を持った若き奇才音楽家・武田理
+ 沙が、自身初のライブアルバムを携えたソロツアーで
+ 『世界の港町』に登場！また、日本アンダーグラウン
+ ド音楽史に輝く数々の場面でドラマーとしての腕を振
+ るいながらも、現在はモジュラーシンセをベースにメ
+ ディアアートとしてその感覚とアプローチを拡張/更新
+ し続けるドラびでおも寄港し、昨年末に話題となった
+ 武田との共演を再び果たします！更に、神戸からはOUTO
+ をはじめ数々のハードコアパンクバンドや関西アンダ
+ ーグラウンドシーンでギタリストとして活動したのち
+ ペダルスチールギターと出会い、ゑでぃまぁこんへの
+ 参加を経て、現在GOFISHや豊田道倫 & New Sessionはじめ数
+ 々の客演やセッションで活躍する元山ツトムも久々の
+ 来港。そして、非常階段のオリジナルメンバーであり
+ 、その後もidiot o'clock、ハレルヤズ、渚にてへの参加や
+ 自身のソロワークなどを通じて"トランス"を探求し続
+ ける日本アンダーグラウンド音楽界の紛うこと無き至
+ 宝のギタリスト・頭士奈生樹も登場する超豪華な一夜
+ ！表現の最前線として50周年に突入したPEPPERLANDで極上
+ の音楽体験を是非ともご一緒に！！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-02-18-1730/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4B913C87-7452-4966-A951-B5F34C31926E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160929T190000
+DTEND;TZID=Asia/Tokyo:20160929T193000
+SUMMARY:【VISION - Drop's Tour 2016】<font color="#ff0000">★出演者
+ 募集中!!</font>
+DESCRIPTION:TICKET: ¥1800-（＋1Drink¥500-）／ローソンチケッ
+ ト／e+\n\nDrop's（札幌）／トキコウジバンド／Vanco-henders
+ ons／hansuu／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-09-29-1900/
+END:VEVENT
+END:VCALENDAR

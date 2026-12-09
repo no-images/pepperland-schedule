@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6B157CAD-E79F-46D3-A39C-F6F5F9341B8B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140327T190000
+DTEND;TZID=Asia/Tokyo:20140327T193000
+SUMMARY:【VISION! STREAM!】<font color="#ff0000">★出演者募集中!
+ !</font>
+DESCRIPTION:TICKET: ¥1000-（＋1Drink¥500-）\n\nImageNos／ユウダ
+ イROY／井上調／田淵祐喜／norimitsu moriyama／岡田高史／a
+ nd more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-03-27-1900/
+END:VEVENT
+END:VCALENDAR

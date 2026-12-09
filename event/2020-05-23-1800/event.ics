@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:j8ubnq5qvr7odpbn6sg8othn54@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200523T180000
+DTEND;TZID=Asia/Tokyo:20200523T183000
+SUMMARY:公演延期：【スキッツォイドマン×ロマンス＆バ
+ カンス×プピリットパロ共催「はじけて楽園地獄〜岡
+ 山編〜」】
+DESCRIPTION:TICKET: 2500／3000(DRINK¥600)\n\nプピリットパロ／
+ ロマンス＆バカンス／スキッツォイドマン／虎の子ラ
+ ミー／私の思い出\n\nプレイガイト\ne＋先行：抽選期間
+ 1/31(金)12:00~2/9(日)23:59\ne＋一般：2/15(土)10:00～
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-05-23-1800/
+END:VEVENT
+END:VCALENDAR

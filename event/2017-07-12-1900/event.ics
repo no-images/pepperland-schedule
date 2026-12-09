@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1r7o3a3niad9ja3utehiedlul0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170712T190000
+DTEND;TZID=Asia/Tokyo:20170712T193000
+SUMMARY:【SOUNDHOLIx世界の港町】
+DESCRIPTION:TICKET: ¥1800-／¥2300-(+1Drink¥500-)\n\nJayArner(canada)
+ ／向こう岸／池田拓哉／石原慧／NattyNafree／
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-07-12-1900/
+END:VEVENT
+END:VCALENDAR

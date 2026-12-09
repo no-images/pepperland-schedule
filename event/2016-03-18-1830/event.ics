@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2FFB095E-499D-4DCC-BA76-CFC23155AC0F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160318T183000
+DTEND;TZID=Asia/Tokyo:20160318T190000
+SUMMARY:【Goodbye holiday presents "with YOU"tour~みんなひっつき
+ もっつきじゃ~】
+DESCRIPTION:TICKET: ¥3300-（＋1Drink¥500-） ／Lコード:64626／e+
+  ／Pコード:283-904\n\nGoodbye holiday
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-03-18-1830/
+END:VEVENT
+END:VCALENDAR

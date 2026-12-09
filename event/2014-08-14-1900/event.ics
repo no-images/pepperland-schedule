@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:32B90508-3CCE-463C-932D-BB9A886951D4@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140814T190000
+DTEND;TZID=Asia/Tokyo:20140814T193000
+SUMMARY:【ViSiON! 】
+DESCRIPTION:TICKET: ¥1800-（＋1Drink¥500-）\n\nimagenos／DJ  DAIFUK
+ U(熊本)／Keita Yano(UMKDT/STRUCT)(熊本)／monorig／n-style／スタ
+ ールーズ\n\n■購入ページURL（パソコン／スマートフォ
+ ン／携帯共通）\n\nhttp://sort.eplus.jp/sys/T1U14P0010843P006001P00
+ 2133142P0030001\n\nKeita Yano _ Profile\n\n熊本出身、在住のトラ
+ ックメイカー。\n\n仮想の僻地に伝わるトラッド・ミュ
+ ージックのような、アブストラクトなダンスミュージ
+ ックを主軸として展開する。\nあらゆるムーブメント
+ の外側に存在し、流行り廃れには目もくれず、自身に
+ しか現せない何かを楽曲に宿すという行為を現在も継
+ 続中。\nミニマル、インダストリアル、トライバル、
+ プログレッシブ、オルタナティブ、様々な形式名称が
+ あるが、それらどれもが彼の作る音楽に当てはまるし
+ 、また同時にどれ一つとして当てはまらない。危なっ
+ かしいほどの異常なこだわりを持ち、ひとり機材に向
+ かい続けてきた彼にとって、ジャンルなど微塵の価値
+ もない。価値あるものは鳴りと響き、それだけだ。\n
+ その独自の指向性を持った楽曲は、孤立を存在価値の
+ 一つと肯定する。少数派を価値無きものとする現代社
+ 会に真っ向から歯向かい、個性を好み、独自性を愛す
+ る。その”鳴り”と”響き”は、結果的にマイノリテ
+ ィ達のパラノイアを解放し、さらには、普遍性と特殊
+ 性は等価であると、聴き手の心に刻み込む。\n\nこれま
+ でに、1st Album ”nine stories” をリリースし、今夏には
+ 、THA BLUE HERB の O.N.O が立ち上げた新たなレーベル "STRUC
+ T" より、12インチシングルをリリース予定。\n\nスケー
+ ターやDJ、ミュージシャン等で構成された、幼馴染み
+ による無軌道集団 “UNMEIKYOUDOUTAI” の代表も務める。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-08-14-1900/
+END:VEVENT
+END:VCALENDAR

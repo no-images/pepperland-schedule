@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:665A489D-7E25-4EE4-B00C-761D93A09ABD@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20130826T190000
+DTEND;TZID=Asia/Tokyo:20130826T230000
+SUMMARY:【BLUE MONDAY】DJ:TICK／kawahara LIVE:沖島二朗／土井宣
+ 尚\n｜OPEN／START 19:00  ¥2000-（with 2Drink）
+DESCRIPTION:DJ:TICK／kawahara LIVE:沖島二朗／土井宣尚\n｜OPEN
+ ／START 19:00  ¥2000-（with 2Drink）\n\n普段はライブ主体の
+ ペパーランドをラウンジとして使用。岡山市内で活躍
+ するDJにLoungeDJとしてDJしてもらい、ペパーランドがお
+ 薦めする弾き語りミュージシャンにライブしてもらい
+ ます。土日のど派手なイベントも良いですがGoodMusicと
+ 種類の増えた美味しいお酒達、そして楽しい話に花を
+ 咲かせて月曜の憂鬱を吹き飛ばそう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-08-26-1900/
+END:VEVENT
+END:VCALENDAR

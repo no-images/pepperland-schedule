@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:kb7tlo4qr8vrdkmc5btu3d2agk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250730T183000
+DTEND;TZID=Asia/Tokyo:20250730T190000
+SUMMARY:【LETITBE】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\ndins(尾道)／aro(山梨)／八
+ 塔理沙／ファズモトヒロユキ／ikdtky／土屋雄太
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-07-30-1830/
+END:VEVENT
+END:VCALENDAR

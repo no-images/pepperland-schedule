@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ujgjd09990ki1dibrr913vt0eo@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250712T153000
+DTEND;TZID=Asia/Tokyo:20250712T160000
+SUMMARY:【THE WORM HAS TURNED\n\n〜Need For Speed\n「社会の豚蠕
+ 虫(ぶたぜんちゅう)」\nリリースイベント〜】
+DESCRIPTION:TICKET: 3000(DRINK代別)\n\nBELCH／\ndios del mal／\nBOYCO
+ TTT SENTENCE(東京)／\nGODFREE HO(高知)／\nLAST／\nEXCRETEASS／\nE
+ VOLNATAS(福岡)／\nFUCK ON THE BEACH(東京)／\nNeed For Speed
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-07-12-1530/
+END:VEVENT
+END:VCALENDAR

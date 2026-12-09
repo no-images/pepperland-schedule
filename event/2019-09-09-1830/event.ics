@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:230185B1-D7D6-40D2-8BE9-8D11862F3542@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190909T183000
+DTEND;TZID=Asia/Tokyo:20190909T190000
+SUMMARY:【mothra music presents!『折坂悠太"合奏"岡山公演』
+ 】
+DESCRIPTION:TICKET: 3500／4000(DRINK代別)\n\n折坂悠太\n\n主催:
+ モスラミュージック\n\nお問い合わせ:ペパーランド
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-09-09-1830/
+END:VEVENT
+END:VCALENDAR

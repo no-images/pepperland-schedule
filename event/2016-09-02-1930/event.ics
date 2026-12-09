@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:89CD1CC3-6BC4-4CDF-A185-4EF94C2DEC95@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160902T193000
+DTEND;TZID=Asia/Tokyo:20160902T200000
+SUMMARY:【フキダシくりだし】
+DESCRIPTION:TICKET: ¥2000-（＋1Drink¥500-）\n\nTHE MAGNETIC EAGLE(
+ デンマーク)／TGIF／holeman／Little lamp light／ケッチ／and m
+ ore\n\n近年コンスタントにやって来るツアーバンドの質
+ の高さからもその充実振りがここ日本までプンプン漂
+ って来ているデンマークはコペンハーゲンのシーンか
+ らまた新たな刺客が来日！メンバー各々の並々ならぬ
+ 表現力による新旧様々な音楽的要素が入り乱れた緊張
+ 感漲る即興演奏を、あたかも既存の楽曲かのようにし
+ なやかにポップに聴かせる非常にユニークで実力派な
+ アヴァンロックバンド・THE MAGNETIC EAGLEが来日！これは
+ 是非生で見ておくべき！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-09-02-1930/
+END:VEVENT
+END:VCALENDAR

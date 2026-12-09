@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:coqm8e9o6pijcb9p74s3cb9kcdhjgbb16os38b9ncdij4o9hcgpjac366o@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260218T200000
+DTEND;TZID=Asia/Tokyo:20260218T200000
+SUMMARY:【「play:spiel!」ボードゲーム遊戯会 in 喫茶ペパ
+ ーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\nplayは英語、spi
+ elはドイツ語。どちらも「おもちゃやゲームで遊ぶ」
+ 「演奏する」という意味。これは、老舗ライブハウス
+ ペパーラソドで、ボードゲームを遊ぶイベントです。\
+ n音楽だけでなくボードゲームにも魅了され、kirinonaka
+ 、Ostro、霊体、Cielo Estrelladoなど、さまざまなバンドで
+ 活動する前原佑亮が主催する【ボードゲーム遊戯会】2
+ 年目突入！誰でもお気軽にお越しください！\n\n【喫茶
+ ペパーランド】\n\n仕事帰りに「ふらッ！」っと寄って
+ DJさんも、バンドマンも、詩人の方、何もしてない人
+ でも、どんな方でも【雑談】ができる、サロンとして
+ のペパーランドの喫茶営業を始めます。ライブイベン
+ トが開催されない水曜日にオープンするカフェ。バン
+ ドマンが音楽以外にも熱中するさまざまな文化を発表
+ ・体験できるイベントも開催しています。\n\n【ボード
+ ゲーム遊戯会】\n\n前原氏が持ち込む多彩なボードゲー
+ ムに触れ、楽しさを発見できるイベント。喫茶ペパー
+ ランドで三ヶ月に一度のペースで開催され、ボードゲ
+ ームの魅力を知るきっかけとして、多くの参加者を魅
+ 了しています。また、参加者自身がボードゲームを持
+ ち込むことも可能です。\n\n毎週水曜日20:00から開店\n\n
+ ワンドリンクオーダー\n\n(水曜日にライブ等イベント
+ があるときは喫茶営業休み)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-02-18-2000/
+END:VEVENT
+END:VCALENDAR

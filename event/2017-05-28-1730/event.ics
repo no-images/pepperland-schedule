@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8C34EC6D-1AFE-40D2-9420-5BF36F429405@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170528T173000
+DTEND;TZID=Asia/Tokyo:20170528T180000
+SUMMARY:【ワンマンツアー”NEW TRIBE-新・民族大移動-”】
+DESCRIPTION:TICKET: ¥3500-／未定（＋1Drink¥500-）Lコード：633
+ 46／Pコード： 314-449／e+\n\na flood of circle\n\n企画・制作
+ ：（株）青/VINTAGE ROCK\n\nお問合せYUMEBANCHI　夢番地(岡山
+ )：086-231-3531\nウェブサイトwww.yumebanchi.jp
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-05-28-1730/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:frpheqljv2a4hm9m64vfk5ta4k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240428T153000
+DTEND;TZID=Asia/Tokyo:20240428T160000
+SUMMARY:【言い得て妙 vol.14 -PEPPERLAND編-」】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nNoranekoguts(京都)／\n向こ
+ う岸／\nSUNLIGHT CHOICE／short*short／\nスタールーズ／\nposse
+ ssion／\nヤサイ／\nターコイズ／
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-04-28-1530/
+END:VEVENT
+END:VCALENDAR

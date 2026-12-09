@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:cdhm2d9jclij4bb5cgqj8b9kcopjcb9p74qjeb9nc4om6d1h65h32oj5co@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180224T180000
+DTEND;TZID=Asia/Tokyo:20180224T183000
+SUMMARY:【STRIKE THREE!&subways presents!  subways get the STRIKE THREE!
+ 】
+DESCRIPTION:TICKET: 2000/2500(DRINK代別)\n\n50/50's(大阪)／スター
+ ルーズ／逆走ランニング／subways／STRIKE THREE!／DJハイジ
+ (ROCKISHRE/永遠少年)／DJ スミダカズミチ(MONKEY TUNE)\n\n岡
+ 山インディ界でもとりわけアンダーグラウンドに活動
+ を続けるsubwaysとstrike three!が手を組んでの共同企画！\n
+ \nフジロック出演も記憶に新しい大阪の激烈2ピースガ
+ レージR&Rバンド50/50’sを迎えてのロッキンなイベント
+ です\n\n地元バンドは、ラウドでパンキッシュ具合がモ
+ アファンなスタールーズ、このライブから改名して心
+ 機一転 逆走ランニング改めGyakuso\n\nこのイベントのた
+ めにロックDJも大阪から呼んでます！\n硬派なロックや
+ パンクを主軸に置きながらも、歌謡曲からアイドル、
+ サイケデリック、アニソンも同一線上に並べ、常にい
+ たずら心溢れる選曲で魅了するハイジ（ROCKISHERE/永遠
+ 少年）、パンク/2tone/スカなどを中心に緩急つけたロッ
+ キンな選曲のスミダカズミチ（MONKEY TUNE）がトイレ休
+ 憩すらももったいないサイコーな時間をお約束します
+ ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-02-24-1800/
+END:VEVENT
+END:VCALENDAR

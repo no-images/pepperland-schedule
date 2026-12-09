@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:m0mdv2a93f7ttlfitl84jrdd6o@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200523T212500
+DTEND;TZID=Asia/Tokyo:20200523T213000
+SUMMARY:【LETITBE】at BROADCAST [MUSICK INFLUENCER] #10
+DESCRIPTION:TICKET: 投げ銭\n\nEast Bell / and more\n\nhttps://www.yout
+ ube.com/user/xxxpepperland1974
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-05-23-2125/
+END:VEVENT
+END:VCALENDAR

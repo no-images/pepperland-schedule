@@ -2,8 +2,8 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
-UID:34lh2fhbej63hktscgqo62tdm0@pepperland-schedule
-DTSTAMP:20261209T204524Z
+UID:34lh2fhbej63hktscgqo62tdm0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
 DTSTART;TZID=Asia/Tokyo:20261202T190000
 DTEND;TZID=Asia/Tokyo:20261202T193000
 SUMMARY:【天輪骸pre. 4ray Release Tour 岡山編】

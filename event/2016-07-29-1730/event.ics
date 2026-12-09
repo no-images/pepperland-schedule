@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D09ECBC8-EC79-4E73-897C-FE1ED71529DA@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160729T173001
+DTEND;TZID=Asia/Tokyo:20160729T183001
+SUMMARY:【怪帰大作戦〜岡山グロテスク変〜】
+DESCRIPTION:TICKET: ¥3000-/¥3500（＋1Drink¥500-）\n\nストロベ
+ リーソングオーケストラ(大阪)／犬神サアカス園(東京)
+ ／ゴトウイズミ(広島)／首振りDOLLS(福岡)／水色赤\n\n-
+ 後日の為 一筆覚書を記し置き候。打ち続く怪異と恐怖
+ の為、心乱れ気騒ぎ、殆んど心地死ぬばかりなるも、
+ 此に記すはゆめゆめ狂人の狂夢には候わず、これこそ
+ 世にも恐ろしき事実譚にて候-\n\n見世物パンク一座『
+ ストロベリーソングオーケストラ』岡山公演！！\n西
+ 日本グロテスク通夜(ツアー)２０１６〜怪帰大作戦･
+ 岡山グロテスク変〜 真夏の見世物小屋へようこそ。\n
+ 関西を中心に全国各地でカルト的人気を集めている見
+ 世物一座｢ストロベリーソングオーケストラ｣。共演
+ に｢犬神サアカス團｣、｢首振りDolls｣、｢ゴトウイ
+ ズミ｣、｢水色赤(岡山グロテスク変のみ)｣。\n現代演
+ 劇、呪術音楽、白塗り、狐憑、暗黒舞踏に血の惨夜。
+ 今宵ペパーランドが文字通り｢見世物小屋｣へと変貌
+ します。\n\nお太鼓叩いて 笛吹いて\nあどけない子が 
+ 金曜日\n畳の上で 遊びます\nお太鼓叩いて 笛吹いて\n
+ 遊んでいれば 雨が降る\n櫺子に 真っ赤な雨が降る\n\n(
+ 叫化子 十二月/水色赤)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-07-29-1730/
+END:VEVENT
+END:VCALENDAR

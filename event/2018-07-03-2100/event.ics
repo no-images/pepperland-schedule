@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A5E9A223-F33B-41EC-95A3-1B0609110E6B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180703T210000
+DTEND;TZID=Asia/Tokyo:20180703T210000
+SUMMARY:【魁！音呼塾！】<font color="#ff0000">★出演者募集
+ 中!!</font>
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nThe Collective Genius／エイ
+ ムトランジスタ\n\nライブ時のバンド全体の音作り、リ
+ ハの上手なやり方、音のバランスの作り方を音に関す
+ る知識や、PAの大まかな仕組みを知り、ステージ内と
+ お客さんに聞こえる外音に対しての悩みを解決してい
+ く企画。スタッフと一緒に音やバランス作りの基本、
+ 応用を相談しながら実際に演奏しながら音を作ってい
+ くという音の塾です！\n参加は予約制。1人1500円とワン
+ ドリンク500円。見学も予約制でドリンクのみ500円のみ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-07-03-2100/
+END:VEVENT
+END:VCALENDAR

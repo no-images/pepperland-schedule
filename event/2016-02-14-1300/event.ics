@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7D981995-96EC-4C67-8E53-AF99FC710A8E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160214T130000
+DTEND;TZID=Asia/Tokyo:20160214T133000
+SUMMARY:【THE GLEAMS NEW ALBUM「THE LOVE ROMANCE THEATER 」レコ発
+ 　ONEMAN LIVE ~LOVE&PEACE FOREVER~】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）/ 小学生以下Drink¥5
+ 00- のみ\n\nTHE GLEAMS\n\n生きていく上で、人に欠かせない
+ もの、それが「愛」。そんな愛をテーマに書き上げた
+ ９曲。聞いてくれる全ての人たちに、愛を伝えます。\
+ n\nTHE GLEAMS渾身の２nd ALBUM「THE LOVE ROMANCE THEATER」\n２／
+ １４発売！\n\n我らがTHE GLEAMSのワンマンライブが今年
+ も行われます！2016年で三回目となるワンマンライブは
+ なんとレコ発！究極の9曲入りアルバムとなっているそ
+ うです！今年も熱いライブを届けるため、着々と準備
+ をしているGLEAMS。ステージに上がるライブのみならず
+ 、日々の生活がライブなのだと言わんばかりにメッセ
+ ージを楽曲に乗せ、暑苦しいまでに愛こそ全てなのだ
+ と叫ぶ。バッドボーイだからこそ辿り着く境地。善し
+ 悪しの全てに本気で体当たりしてきた男達の生き様を
+ 塊にした一日！体感せよ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-02-14-1300/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:44B7282E-0F75-48FF-AE76-7EE4082A1A1E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180526T180001
+DTEND;TZID=Asia/Tokyo:20180526T183001
+SUMMARY:【4ライブハウス合同イベント】
+DESCRIPTION:TICKET: 1500 (DRINK代別)\n\n艶街(東京)／水色赤／
+ マッシュ星川／grumble grumble／エイムトランジスタ／Mana
+ \n\n岡山にあるライブハウス、CRAZY MAMA2Room、image、REDBOX
+ 、PEPPERLANDの合同イベント！\n\n４週にわたり、各ライ
+ ブハウスで、各々のライブハウス代表の出演者が多数
+ 出演します。\n\n6日(Sun)CRAZY MAMA2Room編\n\n12日(Sat)image編\n
+ \n19日(Sun)REDBOX編\n\n26日(Sat)PEPPERLAND編\n\n岡山のcrazymama2nd
+  room、image、PEPPERLAND、そして倉敷REDBOXの4つのライブハ
+ ウスで行われる合同イベント「OKAYAMA VIVACE」の記念す
+ べき第1回目です！5/6(日)crazymama2編を皮切りに5/12(土)ima
+ ge編、5/19(土)REDBOX編、5/26(土)PEPPERLAND編と4週に渡って、
+ 普段はそれぞれの箱をホームとしていたり馴染みが深
+ いバンドがいつもと違った場所で若手からベテランま
+ で、またジャンルや文化の垣根を超えた交流を目指し
+ ていきたいと考えています！\nどの日程も外せないボ
+ リュームとなっておりますのでお時間許す限り楽しん
+ でいただけるかと思います。今までありそうで無かっ
+ たこのイベント！岡山の音楽シーンの発展に少しでも
+ 貢献できたらと思います。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-05-26-1800/
+END:VEVENT
+END:VCALENDAR

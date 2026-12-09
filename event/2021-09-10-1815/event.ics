@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:su9bk9fr8quisq76n4hkf8sul4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210910T181500
+DTEND;TZID=Asia/Tokyo:20210910T190000
+SUMMARY:【KOTORI PLAY FOR THE FUTURE TOUR】
+DESCRIPTION:TICKET: 3500(DRINK代別)\n\nKOTORI\n\n※未就学児入場
+ 不可\n\n※お一人様2枚まで\n\nチケット発売日：未定\n\n
+ 入場など、ライブハウスでのお客様の流れ\n\n入場する
+ までに時間がかかりますので予め読んでいただけると
+ スムーズになりますのでご協力ください。\n\nhttp://www.p
+ epperland.net/COVID.html\n上記URLのコロナウイルス対策を実
+ 施しております。\n来場されるお客様、出演者の皆様
+ は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-09-10-1815/
+END:VEVENT
+END:VCALENDAR

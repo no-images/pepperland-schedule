@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7cuj5mn6ar9b7hj61u1g0vq7e3@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191119T190000
+DTEND;TZID=Asia/Tokyo:20191119T193000
+SUMMARY:【LETITBE】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nさとうもとき(東京)／岡
+ 田耕平／まこと(夜の散歩)／ネズクマ／Flyershop
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-11-19-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CCFB2FE4-2799-4369-BBB6-207D2E49AA15@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151012T183000
+DTEND;TZID=Asia/Tokyo:20151012T190000
+SUMMARY:【BEATLEBUM】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nブルボンズ（東
+ 京）／AGGS ／上田哲也／Lotus leaf／トキコウジBAND\n\n結
+ 成12年！ロックンロールで正面から突きまくるブルボ
+ ンズが岡山に久しぶりに降り立つ！荒々しい歌詞に、
+ そこらのおしゃれなロックンロールとは一味違う大人
+ な色気と振る舞いで、昔から散々王道ロックバンドが
+ 伝えてきたことを、現代のロックンロールバンド、ブ
+ ルボンズが堂々とリアルに歌い上げ現在の生ぬるい世
+ 界をブッタ切る！忘れかけてた素直な気持ち。。それ
+ をロックンロールで貫き通すブルボンズを見逃すこと
+ なかれ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-10-12-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BDBD18ED-5B7A-4904-84CF-9E93EBAC0824@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220523T183000
+DTEND;TZID=Asia/Tokyo:20220523T190000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 1900(DRINK代別) 入場問診票\n\nハナクソ(高
+ 知)／マビキ団／神闘歌／マナブヘンダーソン／オッス
+ ！オラ和人！／きんたんめん／Minamiguchi Eri ／o.a能勢慶
+ 子\n\n入場など、ライブハウスでのお客様の流れ\n\n入
+ 場するまでに時間がかかりますので予め読んでいただ
+ けるとスムーズになりますのでご協力ください。\n\nhtt
+ p://www.pepperland.net/COVID.html\n上記URLのコロナウイルス対
+ 策を実施しております。\n来場されるお客様、出演者
+ の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-05-23-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3C95C96A-252B-41D4-BB99-9C7C3D70C2E8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151006T190000
+DTEND;TZID=Asia/Tokyo:20151006T193000
+SUMMARY:【BOMB KETCH presents「世界の港町」】
+DESCRIPTION:TICKET: ￥2500-／¥3000-（＋1Drink¥500-）\n\nVampillia
+ ／Thee Oh Sees（USA）／BOMBKETCH／jugz\n\n今年もやって来ま
+ した！関西に於けるポストBOREDOMS世代の雄たるエクス
+ ペリメンタルでポップなブルータルオーケストラ・Vamp
+ illiaが、毎度選りすぐりの要注目海外アーティストを
+ 招聘して行う恒例のジョイントツアーが再びペパーラ
+ ンドに上陸！今回のゲストは、何と何とDamaged BugのJohn 
+ Dwyer率いる米・西海岸発の最新鋭ガレージサイケデリ
+ ックロックバンド・Thee Oh Seesです！！先の来日でも多
+ くの聴衆を魅了し、”Pitchfork”はじめ数々のレビュー
+ サイトや音楽雑誌などに於いても世界レベルの高評を
+ 博している彼らですが、やはりその魅力はパワフルで
+ エネルギッシュな圧巻のライブパフォーマンスに有り
+ ます！！今作からツインドラム編成へと進化し、益々
+ 磨きのかかったビビッドなガレージサイケサウンドは
+ 全ロックファン必聴。かたや、同伴のVampilliaも、Ruins
+ や高円寺百景でお馴染み、日本が世界に誇る鬼才・吉
+ 田達也氏と、NICE VIEWやTURTLE ISLANDでお馴染みの破天荒ド
+ ラマー・竜巻太郎氏による最強のツインドラム編成で
+ 初の岡山公演となります。新メンバーに相対性理論の
+ 真部脩一氏も加入し、益々増殖を続ける一つの巨大な
+ 生命体の様なその存在と唯一無二の世界観で魅了する
+ ライブパフォーマンスは要チェックです！地元からは
+ 、摩訶不思議で奇天烈なローファイサウンドとロック
+ のバイブルをビリビリに破いて、コラージュしまくっ
+ たかの如き楽曲群で各地に中毒者を続出させている男
+ 女ロックデュオ・jugzと、岡山の眠れる獅子こと我々ケ
+ ッチでお贈りします。大袈裟でなく、普通なら岡山で
+ は有り得ない大事件なこの一夜。どなた様もお見逃し
+ 無き様、よろしくお願いします！！（ケッチ／石原）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-10-06-1900/
+END:VEVENT
+END:VCALENDAR

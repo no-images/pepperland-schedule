@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:a0d3erbnug8p14ds9sd6a3avm0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260418T143000
+DTEND;TZID=Asia/Tokyo:20260418T150000
+SUMMARY:【音楽室新歓ライブ】
+DESCRIPTION:TICKET: 新入生学生証提示無料、その他の方¥400
+ - + DRINK代¥600-\n\nコピーバンド出演者多数
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-04-18-1430/
+END:VEVENT
+END:VCALENDAR

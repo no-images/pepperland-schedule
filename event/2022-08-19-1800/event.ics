@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E1A53019-B490-4362-85BD-001A0B549CC1@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220819T180000
+DTEND;TZID=Asia/Tokyo:20220819T183000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 1900(DRINK代別) 入場問診票\n\nSiMoN (広島)
+ ／旧こいけ(京都)／能勢慶子／加治昇一郎／navire(矢谷&
+ 伊藤)／マビキ団\n\n入場など、ライブハウスでのお客
+ 様の流れ\n\n入場するまでに時間がかかりますので予め
+ 読んでいただけるとスムーズになりますのでご協力く
+ ださい。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロ
+ ナウイルス対策を実施しております。\n来場されるお
+ 客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-08-19-1800/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:oouh2tvti5b07po0ma1kud9ju0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170429T183000
+DTEND;TZID=Asia/Tokyo:20170429T190000
+SUMMARY:【竹内ゆえと猫の倫理tour】
+DESCRIPTION:TICKET: ¥1800-(+1Drink¥500-)\n\n竹内ゆえと猫の倫理
+ （竹内ゆえ（VoG）\,藤原保之（Per）\,ＣＵＭ 吉田宥正
+ （VoG）\,難波範晃（B） \,藤原保之（Ds））／石原慧／To
+ shi／矢谷&伊藤／三宅亮仁／CUM／土岐幸司
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-04-29-1830/
+END:VEVENT
+END:VCALENDAR

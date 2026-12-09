@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6go6coj1ckr32b9ncgqmcb9k70sjibb1c4o3ebb168p66p3374p34ob56o@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160718T170001
+DTEND;TZID=Asia/Tokyo:20160718T170001
+SUMMARY:【ロンリーpresents!『やみよのさくせい』】
+DESCRIPTION:TICKET: ¥3000-(+1Drink¥500-)\n\n︎LIVE:Hei Tanaka(東京)
+ ／伴瀬朝彦(東京)／KEITA SANO／Shirabe Inoue／ロンリー\n\nDJ
+ :やけのはら／サモハンキンポー(思い出野郎Aチーム）
+ ／高橋一(思い出野郎Aチーム)\n\nFOOD\nFREEDOM TACOS
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-07-18-1700/
+END:VEVENT
+END:VCALENDAR

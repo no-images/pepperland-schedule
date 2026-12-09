@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8B4DE1B1-DD65-40EB-B884-624EF35BA02B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131229T130000
+DTEND;TZID=Asia/Tokyo:20131229T133000
+SUMMARY:【2013 - 2014 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥300-）\n\nBackStep／BxLxK／内
+ 田幸知／佐竹紀秋／ELECTRIC BANANA MOON／広島バグパイプ
+ 協会：杉山憲司／トキコウジバンド／鶴 & THE Boogie Meist
+ er／sheepdog／Nameless／monorig／ちはやふる／マビキ団／TOK
+ I -with- BULLET BALLET／龍ZHIN団／SIC／海底二万マイルス／Br
+ assCore／MILDSTEP／KING OF CAFE’ THE SKA STYLE／THE CHESTNUTS／The 
+ Wailars／AGGS／PITTY／ボムケッチ (BOMB KETCH)\n／n-style／888 E
+ ternity Equal Extremite\n\nFOOD：SCARFACE COMPANY（16:00〜）\,COTAN\,
+ 聖紅食堂\n（タイムテーブルは専用ページをご確認く
+ ださい　http://www.pepperland.net/2013final.html）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-12-29-1300/
+END:VEVENT
+END:VCALENDAR

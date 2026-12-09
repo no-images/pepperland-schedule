@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:27BBB0A5-358B-4BB8-8729-7619317CEC13@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191022T180000
+DTEND;TZID=Asia/Tokyo:20191022T183000
+SUMMARY:【ナードマグネット - だいそうさくツア
+ ー】
+DESCRIPTION:TICKET: 3000(DRINK代別600円) e+｜チケットぴあ\n\n
+ ナードマグネット／2／w.o.d\n\nナードマグネッ
+ ト待望の2nd フルアルバム「透明になったあなたへ」
+ をリリースするナードマグネット!\n8/4には、初の
+ 主催フェス「ULTRA SOUL MATE 2019」を地元 大阪城音楽堂て
+ ゙開催。そしてアルバムを引っさげて、8/10千葉LOO
+ Kを皮切りに全国ツアーを開 催。そのツアーファイナ
+ ルとして初の大阪心斎橋BIGCAT にてワンマン公演を行う
+ 。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-10-22-1800/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:89jfuba5nu9mbo55dm7g4g9850@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260407T183000
+DTEND;TZID=Asia/Tokyo:20260407T190000
+SUMMARY:【Audiovisual Performance • Japan Tour April 2026 】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nLEIPOLD / PERRET / TURNER ／能
+ 勢遊神／Eri Minamiguch／Mind's Cruiser／Maya killtron(Canada)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-04-07-1830/
+END:VEVENT
+END:VCALENDAR

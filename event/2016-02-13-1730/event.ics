@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:98F090E8-49C6-4787-94F8-2C22A3F49F3C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160213T173001
+DTEND;TZID=Asia/Tokyo:20160213T180001
+SUMMARY:【AFTER SCHOOL TOURS "now and here"】
+DESCRIPTION:TICKET: ¥2800-／¥3300-（＋1Drink¥500-）／e+\n\nKONCOS
+ (東京)／ザ・なつやすみバンド(東京)／aaps／ロンリー
+ ／イロヅカン／DJ kawahara／DJ ari-chang\n\nKONCOSの企画、【A
+ FTER SCOOL】が初のツアー、【AFTER SCOOL TOURS \, "now and here"
+ 】として、京都、岡山、広島へ！そしてファイナル東
+ 京で打ち上げます！KONCOSは3rd アルバムのレコーディン
+ グを終え、そこで得たものをこのツアーで披露します
+ 。アルバム収録曲も惜しみなく演奏！！今回のツアー
+ はアルバム収録バージョンに最も近いアレンジを聴く
+ ことができます！先取りするチャンス！そしてこのツ
+ アー、ザ・なつやすみバンドも一緒に旅をします！2nd 
+ アルバム「パラード」リリース後、精力的にライブを
+ 行い、その音楽を進化させてきました。最近のライブ
+ では新しい試みも...このツアーでは新曲を携えてやっ
+ てきます！もちろん迎え撃つ現地のバンドも、この2組
+ に負けないパフォーマンスを見せてくれます！そこに
+ 華を添えるDJ陣は各地の素晴らしいパーティーを開催
+ し、活躍するDJばかり。最高の空気を作ってくれます
+ ！\nさらに今回、KONCOSの47都道府県ライブツアー、「旅
+ するコンコス」に同行し、撮影した写真家、山川哲矢
+ さんも同行。会場の皆様の思い出が形になる、最高の
+ 瞬間の記録の一部になるチャンスです。そしてまだと
+ んでもない追加情報も...お楽しみに...みんなで「あの
+ バンドも呼ぼう！」、「それもやりたい！」、「最高
+ じゃん！」って話していたらこんなスケールになって
+ しまったツアー（笑）二度とできないと思っていただ
+ いて構いません！現地の皆様はもちろん、遠方の方も
+ 来て下さい！この日、このときしか味わえない、最高
+ のパーティーを楽しみましょう～！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-02-13-1730/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DE792FE0-1F3C-4A2D-8CAC-AA2B9AB5DD75@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140919T190000
+DTEND;TZID=Asia/Tokyo:20140919T193000
+SUMMARY:ケッチpresents『フキダシくりだし』×YUZIN presents
+ 『ViSiON!』\n【PET BOTTLE NINGEN and RYO FUJIMOTO Japan Tour in OKAYAM
+ A】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（＋1Drink¥500-）\n\nPET BOTTLE 
+ NINGEN (NY/USA)(Nonoko Yoshida(sax)\, Dave Scanlon(Gt.)\, Dave Miller(Dr.
+ )／RYO FUJIMOTO (ベルリン)／dayzero／n-style／ケッチ／遠藤
+ 祐紀／田淵祐喜\n\n※1ヶ月以内のケッチ及びボムケッ
+ チ主催イベントのチケット半券提示で入場料が500円割
+ 引になります。\n\nかの鬼才ジョン・ゾーンも認めるNY
+ 在住新鋭サックス奏者で、今年5月にMOLECULESのロン・ア
+ ンダーソン、RUINSの吉田達也と共に《PAK》として来岡
+ した吉田野乃子が、同じくNYを中心に活動する20代の俊
+ 英前衛音楽家三人で結成したバンド《PET BOTTLE NINGEN》
+ で再来日！\n更に、ヒューマンビートボックスとエレ
+ クトロニクスを融合した独自のパフォーマンスで音楽
+ シーンのみならず様々な世界から注目を集めるベルリ
+ ン在住の若き日本人で、昨年DOMMUNEにも出演している《
+ RYO FUJIMOTO》も期待の初来岡！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-09-19-1900/
+END:VEVENT
+END:VCALENDAR

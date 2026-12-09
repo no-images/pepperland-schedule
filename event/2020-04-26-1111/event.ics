@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ovetca8mnvccsod8fa3102o144@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200426T111100
+DTEND;TZID=Asia/Tokyo:20200426T111100
+SUMMARY:公演延期【Ostro企画「HELLO\,Stranger」Rekease party!!】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\nOstro／Littlelamplight／コ
+ ットンキャンディーズ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-04-26-1111/
+END:VEVENT
+END:VCALENDAR

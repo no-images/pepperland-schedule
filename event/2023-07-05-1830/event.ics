@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:q9kuifbd2n09b3i3lbhqfig42o@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230705T183000
+DTEND;TZID=Asia/Tokyo:20230705T190000
+SUMMARY:【ExVISION - Drew Wesely Japan Tour】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nDrew Wesely(From N.Y)／能勢
+ 遊神／wednesday／n-style／A Tribe Called NoiZ／Betts(JP)／Rrose Se
+ lavy/celine
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-07-05-1830/
+END:VEVENT
+END:VCALENDAR

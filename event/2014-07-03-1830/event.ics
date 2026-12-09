@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CE5E8C35-AE0B-41AE-9889-51C553F27B9C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140703T183000
+DTEND;TZID=Asia/Tokyo:20140703T190000
+SUMMARY:【“MELODIC PUNKS NOT DEAD!!!” TOUR】
+DESCRIPTION:TICKET: ¥2800-（＋1Drink¥500-）Lコード:62112／P
+ コード:228-453／e+\n\nNAMBA69\n\nチケット一般発売：2014
+ 年4月26日（土）\n\n2010年3月からソロアーティストとし
+ て活動を続けてきた難波章浩が、2013年3月にライフ
+ ゙でのメンバーとしてずっと活動を共に してき
+ たK5(Guitar)、SAMBU(Drums)と共に3ピースバンド "NAMBA6
+ 9(ナンバシックスティーナイン)" としてバンド
+ 活動を開始! そしてバンドとしてのデビュー
+ シングル「MELODIC PUNKS NOT DEAD!!!」 を6月9日(月)にリリ
+ ースする事が決定した!\nNOTES エンジニアにHi-STANDAR
+ Dの1枚目、2枚目やNOFX\,MEGADEATHなどの 仕事でも知ら
+ れるRyan Greenを迎えて レコーディングさてたサウ
+ ンドは世界標準のロックサウンドに仕上がって
+ いる。そのデビューシングルをひっさげての
+ ツアーも決定! NAMBA69として新たなレベルに到達した
+ バンドサウンドでのツアーが非常に楽しみ
+ である。\n\n主催：YUMEBANCHI\n\n企画：ULTRA BRAIN / SMASH\n\
+ n問合：YUMEBANCHI
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-07-03-1830/
+END:VEVENT
+END:VCALENDAR

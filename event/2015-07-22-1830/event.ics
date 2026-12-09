@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:908472B9-F725-4DA4-B852-A624940DA619@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150722T183000
+DTEND;TZID=Asia/Tokyo:20150722T190000
+SUMMARY:【ラフィン✕ロティカ・タンブリング Heaven or Hel
+ lツアー "ガチ２マンGIG!!!"】
+DESCRIPTION:TICKET: ¥2500-/¥3000-（＋1Drink¥500-）／Lコード：6
+ 9326／e+\n\nニューロティカ／LAUGHIN' NOSE\n\nもはや説明不
+ 要！と言うくらいにバンドをしているものなら両者の
+ 名前を一度でも耳にしたことがあるLAUGHIN’ NOSE、ニュ
+ ーロティカが、ガチの2マンGIGをペパーランドにて行い
+ ます！30年を超えて活動する両者、バンドとは何か、
+ 続けることにより見えてくるものなど音楽だけでなく
+ 見せてくれる、パンクの鑑であり灯台のような存在で
+ す。変わらず貫くこと、パンクとしての生き方、ライ
+ ブの熱を体感しに来て欲しい！そしてニューロティカ
+ 結成30周年記念で製作されたボーカルあっちゃんの半
+ 生を描いたドキュメンタリー映画「あっちゃん」と、L
+ AUGHIN’ NOSEのYouTubeで公開されている「ラフィンノーズ
+ という生き方」という映像も必見です！様々な生き方
+ が選べる時代にパンク・バンドという生き方を貫き通
+ している男たちのライブを間近で体験できる機会です
+ ！皆で拳を上げて叫ぶしかないでしょう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-07-22-1830/
+END:VEVENT
+END:VCALENDAR

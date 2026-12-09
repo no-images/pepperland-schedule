@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5rc31144kb3k46hotqsdjj4m4o@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200531T212500
+DTEND;TZID=Asia/Tokyo:20200531T213000
+SUMMARY:BROADCAST [MUSICK INFLUENCER] #14
+DESCRIPTION:TICKET: 投げ銭\n\nよろめき / and more\n\nhttps://www.y
+ outube.com/user/xxxpepperland1974
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-05-31-2125/
+END:VEVENT
+END:VCALENDAR

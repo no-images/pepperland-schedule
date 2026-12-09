@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F9C637B9-2785-462E-95AC-5BEDE9C9D260@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150326T190000
+DTEND;TZID=Asia/Tokyo:20150326T193000
+SUMMARY:【四つ葉のクローバーツアー 2015】
+DESCRIPTION:TICKET: ¥3000-（＋1Drink¥500-）\n\n少年ナイフ\n\n
+ 日本が誇るガールズバンド「少年ナイフ」が、ペパー
+ ランドにてワンマンライブを決行します！題して『四
+ つ葉のクローバーツアー』。なぜ四つ葉なのか…！？
+ 今回のツアーは、Gu. ナオコさんの妹でもあり少年ナイ
+ フのオリジナルメンバーであるアツコさんも参加する
+ ツアーなのです！3ピースを守り抜いてきた少年ナイフ
+ の30年の歴史を遡っても、この4人編成はレア中のレア
+ ！！結成当初からのファンの方はもちろんのこと、も
+ う二度と見れないかもしれない4人編成でのフルステー
+ ジを皆さまに見逃してほしくはございません！日本の
+ ガールズバンド代表としてさらなる進化を遂げる少年
+ ナイフ！！必見です！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-03-26-1900/
+END:VEVENT
+END:VCALENDAR

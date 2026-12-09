@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ABBE35FF-751A-416B-94FE-31F023278C50@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220301T183000
+DTEND;TZID=Asia/Tokyo:20220301T190000
+SUMMARY:【ExVISION】
+DESCRIPTION:TICKET: 1400(DRINK代別) 入場問診票\n\nwendsday／MIND
+ ’S CRUISER／能勢遊神／能勢慶子／Plugman\n\n入場など、
+ ライブハウスでのお客様の流れ\n\n入場するまでに時間
+ がかかりますので予め読んでいただけるとスムーズに
+ なりますのでご協力ください。\n\nhttp://www.pepperland.net/C
+ OVID.html\n上記URLのコロナウイルス対策を実施しており
+ ます。\n来場されるお客様、出演者の皆様は予めご一
+ 読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-03-01-1830/
+END:VEVENT
+END:VCALENDAR

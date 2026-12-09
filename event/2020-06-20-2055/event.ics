@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6s09hlvroj7icgvm3f25ru3db4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200620T205500
+DTEND;TZID=Asia/Tokyo:20200620T210000
+SUMMARY:BROADCAST [MUSICK INFLUENCER] 
+DESCRIPTION:TICKET: 投げ銭\n\nロバQ（ワンマン）\n\nhttps://www
+ .youtube.com/user/xxxpepperland1974
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-06-20-2055/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:388t0hkk6ufv0p94er48p6m1bc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250410T190000
+DTEND;TZID=Asia/Tokyo:20250410T193000
+SUMMARY:【LET IT BE! - 黙雷 JAPAN TOUR】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n黙雷(Jere Kilpinen & 明夜) h
+ ttps://www.youtube.com/watch?v=uxWAtZGA52s／靈幻 Ghost Hallucination(
+ 成瀬信彦×能勢遊神)／田中惠一\n犬養佳子／o.a能勢慶
+ 子／possession
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-04-10-1900/
+END:VEVENT
+END:VCALENDAR

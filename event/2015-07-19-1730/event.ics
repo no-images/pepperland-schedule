@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:833D06DB-4D40-49E3-B4F8-75960145CB96@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150719T173000
+DTEND;TZID=Asia/Tokyo:20150719T180000
+SUMMARY:【Aguirre＋GUEVNNA＋Zothique JAPAN TOUR 2015】
+DESCRIPTION:TICKET: ¥2000-/¥2500-（＋1Drink¥500-）\n\nAguirre(フ
+ ランス)／GUEVNNA(東京)／Zothique(東京)／Nameless／deserve to d
+ ie／dios del mal／ and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-07-19-1730/
+END:VEVENT
+END:VCALENDAR

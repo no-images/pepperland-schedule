@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C0EA3112-FAC8-4D7E-AB84-35F1EDF72911@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140809T183000
+DTEND;TZID=Asia/Tokyo:20140809T190000
+SUMMARY:【タニはー企画】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nサコッチ／3color
+  heads／Ninja VS Akudaikan／Jelly Slone／The Domino cats／アンダ
+ ーザサン
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-08-09-1830/
+END:VEVENT
+END:VCALENDAR

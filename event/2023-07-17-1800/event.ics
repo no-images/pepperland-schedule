@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3f3edep56v7kff4294jr8mtgm4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230717T180000
+DTEND;TZID=Asia/Tokyo:20230717T183000
+SUMMARY:【宇宙三輪車×THE VOTTONES 力ずくアドベンチャー20
+ 23 　　〜夏のおとしもの〜】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n宇宙三輪車／THE VOTTENS／
+ オッス！オラ和人！／156／ケッチ／7inch's
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-07-17-1800/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:824361BC-0D46-4979-A2AC-D8D437991FB3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170320T173000
+DTEND;TZID=Asia/Tokyo:20170320T180000
+SUMMARY:【黒百合と影 単独公演 TOUR 2017 「  」ツアー。】
+DESCRIPTION:TICKET: ¥3500-／¥4000-（＋1Drink¥500-）\n\n黒百合
+ と影\n\n2016年12月25日(日)10:00~\n\nお一人様1IDにつき2枚ま
+ で\n\n企画・制作 ：闇革命\n\nお問い合わせ：岡山ヘ
+ ゚パーランド(086-253-9758)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-03-20-1730/
+END:VEVENT
+END:VCALENDAR

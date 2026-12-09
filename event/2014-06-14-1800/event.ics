@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C56E3D89-2F07-4809-BAE3-017DB77E474B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140614T180000
+DTEND;TZID=Asia/Tokyo:20140614T190000
+SUMMARY:【Morning Erections' ONE MAN SHOW】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）高校生は学生証提
+ 示で¥500(+1Drink)で入場可能\n\nMorning Erections\n\n遂にこの
+ 日がやって来ました！岡山の各地で3マン、2マンのラ
+ イブを行い遂にワンマンライブを行うモーニングエレ
+ クションズことモニエレ！ロックを愛してやまない彼
+ らの生き様をギュッと詰め込んだような一日となるで
+ しょう！モニエレが愛されるのは音楽だけでく、メン
+ バーの人柄あってだと思います。みんなでPEPPERLANDを揺
+ らしに来よう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-06-14-1800/
+END:VEVENT
+END:VCALENDAR

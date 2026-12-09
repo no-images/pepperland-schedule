@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3gfoqh98p3v1fgl99qbsopjpt8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241108T183000
+DTEND;TZID=Asia/Tokyo:20241108T190000
+SUMMARY:【こんな世界なんて大っ嫌いだっ！憂鬱天使ツ
+ アー】
+DESCRIPTION:TICKET: 5500(DRINK代別)\n\n神聖かまってちゃん
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-11-08-1830/
+END:VEVENT
+END:VCALENDAR

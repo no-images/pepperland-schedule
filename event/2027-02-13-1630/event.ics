@@ -2,8 +2,8 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
-UID:k6oi0olb0ttr6982vcddhcpfhk@pepperland-schedule
-DTSTAMP:20261209T204524Z
+UID:k6oi0olb0ttr6982vcddhcpfhk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
 DTSTART;TZID=Asia/Tokyo:20270213T163000
 DTEND;TZID=Asia/Tokyo:20270213T170000
 SUMMARY:【めろんDJくぴぽの東名阪ツアー\n『怒恋死好2027

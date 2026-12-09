@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:k4cipeof3vvvrlqb9vacn3tfd8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230226T180000
+DTEND;TZID=Asia/Tokyo:20230226T183000
+SUMMARY:【ExVISION 轟音ナイト】
+DESCRIPTION:TICKET: 1400(DRINK代別)\n\nWednesday X atoms lost in space 
+ X 能勢遊神／MACCOY／Eri Minamiguchi／彼岸\n\nhttp://www.pepperla
+ nd.net/COVID.html\n上記URLのコロナウイルス対策を実施して
+ おります。\n来場されるお客様、出演者の皆様は予め
+ ご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-02-26-1800/
+END:VEVENT
+END:VCALENDAR

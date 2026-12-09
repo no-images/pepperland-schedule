@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DF95E22A-102E-4FB8-B9F7-1FCF307AE82E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160326T093000
+DTEND;TZID=Asia/Tokyo:20160326T100000
+SUMMARY:【小中高生バンドフェス】
+DESCRIPTION:TICKET: ¥500（＋1Drink¥500-）\n\nsix nine／The Bound Do
+ g's／FRYVE Crysoprase／速水つむぎ／TU CHI NO KO.／みはね＆
+ こはく／Good Style／and more\n\n第８小中高生バンドフェス
+ 開催決定！\n音楽の力で被災地にエールを！\n\nライブ
+ ハウス経験ない方もOK！卒業の記念にステージあがっ
+ てみようとかOK！文化祭くらいしか経験ないでもOK！な
+ んならこのイベントのためにバンド組んだとかもOK！\n
+ 条件はバンドメンバーに小学生・中学生・高校生が１
+ 人いること。それだけ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-03-26-0930/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E75223C0-0344-4AF0-A636-1967E23F8C7C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150915T193000
+DTEND;TZID=Asia/Tokyo:20150915T200000
+SUMMARY:【ひらかれた月／openingmoon 2015 −耳をすませ、蟋
+ 蟀のように−】
+DESCRIPTION:TICKET: ¥2500-(1Drink¥500-)\n\n"月齢は1.8だ、眉にも
+ ならぬうすい月。蟋蟀は鳴き羽でひそひそ話す、にぎ
+ やかに話す、きみのこと、わたしのこと。耳をひらけ
+ 、闇をひらけ、ひらかれた空に、もう音は膨らんでい
+ る。"\n\n東京からトランペッターとダンサー、神戸か
+ らはギターとタブラ、そしてことばを担いだ男たち、
+ 迎え入れてくれるのはトロンボーンと詩人のひびき。
+ 七人が織りなす”からだ、ことば、おと”、さぁ、新
+ 月の夜をお楽しみください。\n\n金子雄生(tp)／金子泰
+ 子(tb)／wa-no(gt)／広本雄次(tabla)／ミシマショウジ、郡
+ 宏暢(poetry reading)／Margatica(dance)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-09-15-1930/
+END:VEVENT
+END:VCALENDAR

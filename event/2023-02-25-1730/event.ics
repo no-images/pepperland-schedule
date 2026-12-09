@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4n75u45p8humkt9kcn921e3i54@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230225T173000
+DTEND;TZID=Asia/Tokyo:20230225T180000
+SUMMARY:【結成20周年記念ワンマンツアー「キミとボクTOU
+ R」】
+DESCRIPTION:TICKET: 5000(DRINK代別)\n\nアルカラ\n\nhttp://www.peppe
+ rland.net/COVID.html\n上記URLのコロナウイルス対策を実施し
+ ております。\n来場されるお客様、出演者の皆様は予
+ めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-02-25-1730/
+END:VEVENT
+END:VCALENDAR

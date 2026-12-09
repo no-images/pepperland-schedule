@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:fhkdqc8asekk8u72328r67arus@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190916T180000
+DTEND;TZID=Asia/Tokyo:20190916T183000
+SUMMARY:【2019 横道坊主 35th Anniversary Tour「Aim high」】
+DESCRIPTION:TICKET: 4000/4500(DRINK代別¥600) Lコード：63043／e+\n
+ \n横道坊主
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-09-16-1800/
+END:VEVENT
+END:VCALENDAR

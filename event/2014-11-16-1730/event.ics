@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A237667B-CB73-4791-8140-F99FD738BFF9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141116T173000
+DTEND;TZID=Asia/Tokyo:20141116T180000
+SUMMARY:【POPWAGONESQUE!】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（＋1Drink¥500-）\n\nLIVE：toto
+ s／Micro Giant／しーちきんず／ramca／folks／WILD DUCKS／strik
+ e three!／aaps\n\nDJ：Chanhee（まんじゅうメタモルフォーゼ
+ ）／kawahara（LISTEN TO YOUR RADIO）\n\nstrike three!とaapsがお送
+ りするイベント、POPWAGONESQUE！東京のギターポップシー
+ ンで大注目バンド「totos」が、ペパーランドに初登場
+ です！！ゆるゆるのんびりした雰囲気から、グッドメ
+ ロディにのせた甘酸っぱい男女ツインボーカルに、き
+ らめくギターサウンド。BMX Bandits、Farrah、The Wellingtons
+ など、海外バンドのサポートも行っています。岡山か
+ らは、MICRO GIANT、しーちきんず、ramca、folks、the wild duck
+ sといった、多彩なバンドが出演！！DJ Chanhee、DJkawahara
+ もお迎えし、POPを愛してやまない人達で送る最高のギ
+ ターポップナイト「POPWAGONESQUE！」\n岡山では、こうも
+ ギターポップシーンが集ったイベントは珍しい？！と
+ 思います。ぜひ見逃さず、ご来場ください！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-11-16-1730/
+END:VEVENT
+END:VCALENDAR

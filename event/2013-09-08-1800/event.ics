@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9B9E1346-BFF8-4B4B-BE9C-94742EB1BC9A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20130908T180000
+DTEND;TZID=Asia/Tokyo:20130908T183000
+SUMMARY:【3style『GENERATION』RELEASE TOUR】
+DESCRIPTION:3style／forestribe／koya／FLIGH／BROWN RAT／BACK STAB／
+ LUNCH BOX／Let Me Fall\n\nOPEN 18:00／START 18:30\n\n¥1500-（＋1Drin
+ k¥500-）\n\n2007年に結成。千葉を中心に活躍する3styleが
+ 昨年に引き続きやってきます！前作から約一年ぶりと
+ なる2nd Album『GENERATION』は、「自分たちが単純にいいと
+ 思ったこと、やりたいことを詰め込んだ作品。だから
+ こそこのアルバムで僕らが突き進むことによって、一
+ つの世代、時代を築き上げたい。 その思いを込めてつ
+ けました。」と語る通り、自信作となっているようで
+ す！是非アルバムを聴いて、ライブに来て、ネクスト
+ ステージに到達した彼らを目撃してください！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-09-08-1800/
+END:VEVENT
+END:VCALENDAR

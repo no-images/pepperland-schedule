@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:v09vao4r57o0jfas7jdnlsthq0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260401T190000
+DTEND;TZID=Asia/Tokyo:20260401T190000
+SUMMARY:【Flea Market vol.03@ 喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\n出店\n\n🎸White
+  Sound(楽器店)\n\n👕ATOMNOMOGNEO(アトムノモーノ)(zooあとむ
+ 君のフリマ)\n\n👕flyer shop(古着など)\n\n👕PIFM STORE(古着
+ )\n\n🎮the front field(ボードゲームなど)\n\nライブ出演\n\n
+ 🎸mahola\n\n23:00まで営業\n\n仕事帰りに「ふらッ！」っ
+ と寄ってDJさんも、バンドマンも、詩人の方、何もし
+ てない人でも、どんな方でも【雑談】ができる、サロ
+ ンとしてのペパーランドの喫茶営業を始めます。\n\n毎
+ 週水曜日20:00から開店\n\nワンドリンクオーダー・軽食(
+ サンドイッチなど)あり\n\n(水曜日にライブ等イベント
+ があるときは喫茶営業休み)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-04-01-1900/
+END:VEVENT
+END:VCALENDAR

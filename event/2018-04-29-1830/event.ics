@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:74ojgo9j75i62bb2clj6ab9kcoq68bb26sp36bb460pj4dhmc4pj4pb260@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180429T183001
+DTEND;TZID=Asia/Tokyo:20180429T190001
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: ￥1500 (DRINK代別)\n\n片岡靖浩(鶴&TheBoogieMe
+ ister)／Siberia／Sweet Chicken／マビキ団／ナカジマヒデア
+ キ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-04-29-1830/
+END:VEVENT
+END:VCALENDAR

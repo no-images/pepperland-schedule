@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1B7EFEFC-375F-4025-BE85-8959E196DF1D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240217T150000
+DTEND;TZID=Asia/Tokyo:20240217T153000
+SUMMARY:【Stained pre.\n『CLEAR YOUR MIND VI』】
+DESCRIPTION:TICKET: 2500/3000(DRINK代別) STUDENT ¥500＋1D (under 18 y
+ ears )\n\n【BAND】\nnim／\nFallen grace ／\nALSEID／\nshe says she..
+  ／\nTERROR CHORD／\nStained／\nRevolution for Her Smile ／\nMaelstro
+ m ／\nH@lon zombie／\nstrike three!\n\n【DJ】\nHiroyuki-Jett\n\n【FO
+ OD】\nSATO FOODCORE
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-02-17-1500/
+END:VEVENT
+END:VCALENDAR

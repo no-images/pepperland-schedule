@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DFC08B92-2574-4C95-A747-EEB83DBAE5E2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140407T200000
+DTEND;TZID=Asia/Tokyo:20140407T200000
+SUMMARY:【BLUE MONDAY】
+DESCRIPTION:TICKET: ¥2000-(with2Drink)\n\nDJ:KIYOTO\,MUSH☆KAWA\,kawaha
+ ra\,slowboy  LIVE: 池上聡\n\n普段はライブ主体のペパーラ
+ ンドをラウンジとして使用。岡山市内で活躍するDJにLo
+ ungeDJとしてDJしてもらい、ペパーランドがお薦めする
+ 弾き語りミュージシャンにライブしてもらいます。土
+ 日のど派手なイベントも良いですがGoodMusicと種類の増
+ えた美味しいお酒達、そして楽しい話に花を咲かせて
+ 月曜の憂鬱を吹き飛ばそう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-04-07-2000/
+END:VEVENT
+END:VCALENDAR

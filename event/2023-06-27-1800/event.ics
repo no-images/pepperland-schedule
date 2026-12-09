@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:sa9dgqvu1r4ssett4rt3pn36g0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230627T180000
+DTEND;TZID=Asia/Tokyo:20230627T183000
+SUMMARY:【合縁奇縁 Vol.1】
+DESCRIPTION:TICKET: 2500(DRINK代別)\n\n鈴木ひろし(EASTBELL)／\n
+ 叫恋 (良口病)\n／ﾌｧｽﾞﾓﾄﾋﾛﾕｷ(StrikeThree)\n／
+ 岩下 潤\n／Calaveras
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-06-27-1800/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ks0ippf4t8hlneja5k0b229rls@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260322T163000
+DTEND;TZID=Asia/Tokyo:20260322T170000
+SUMMARY:【アルカラ12th「ムク」リリース記念ワンマンTOUR
+ 「ムクにゆく」】
+DESCRIPTION:TICKET: 前売 ¥5000（U-22￥2000） 当日 ¥6000 (DRINK
+ 代別)\n\nアルカラ\n\n・オフィシャル先行(抽選)\n\n11/23(
+ 日)18:00〜11/30(日)23:59\n\nhttps://eplus.jp/arukara/\n\n・一般発
+ 売12/13(土)10:00〜\nhttps://eplus.jp/arukara/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-03-22-1630/
+END:VEVENT
+END:VCALENDAR

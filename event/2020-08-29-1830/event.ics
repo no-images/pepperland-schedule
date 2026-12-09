@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4m16smqu4m4a2k54g05273q83c@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200829T183000
+DTEND;TZID=Asia/Tokyo:20200829T190000
+SUMMARY:【美良政次×間々田優×中村ピアノ全国ツアー\n
+ 令和3人旅実況生配信チケット】
+DESCRIPTION:TICKET: 3800(DRINK代別)\n\n美良政次×間々田優×中
+ 村ピアノ／水色赤／能勢慶子\n\nhttp://www.pepperland.net/COVI
+ D.html\n上記URLのコロナウイルス対策を実施しておりま
+ す。\n来場されるお客様、出演者の皆様は予めご一読
+ くださいませ。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-08-29-1830/
+END:VEVENT
+END:VCALENDAR

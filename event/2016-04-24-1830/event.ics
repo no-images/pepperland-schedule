@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:n3qq8ioi4kf5i66m1bforb19ik@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160424T183001
+DTEND;TZID=Asia/Tokyo:20160424T190001
+SUMMARY:くつした『きのうみたゆめ』release tour in岡山
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n■BAND\nくつした
+ (京都)／馬車馬(大阪)／aaps／cats in a bowl／さんだるズ／
+ Zoo／タニユウキ&アブラヤバンド\n■DJ\nari-chang／あさひ
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-04-24-1830/
+END:VEVENT
+END:VCALENDAR

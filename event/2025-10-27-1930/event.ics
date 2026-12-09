@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:vh11thr4uqj98li7u4hbuana74@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251027T193000
+DTEND;TZID=Asia/Tokyo:20251027T200000
+SUMMARY:【空き缶蹴飛ばすあの感じvol.37】
+DESCRIPTION:TICKET: ¥1500(DRINK代別)\n\nマヌカンの顔(神戸)／
+ マビキ団／上川周平とじゃがいもフィルハーモニー／
+ 加治昇一郎／あんこのみそしる
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-10-27-1930/
+END:VEVENT
+END:VCALENDAR

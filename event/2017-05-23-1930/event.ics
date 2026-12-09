@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B9664020-F743-4614-BB01-C9A9EF6E1D38@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170523T193000
+DTEND;TZID=Asia/Tokyo:20170523T200000
+SUMMARY:【BOMB KETCH\,imagenos presents『世界の港町&VISION!!!』
+ 】
+DESCRIPTION:TICKET: 2300／2800（＋1Drink¥500-）\n\nドラ☆美保
+ ／imagenos／壊れたホテル／彼岸／BOMB KETCH／n-style\n\nド
+ ラレーザー！大復活！ドラビデオ、一楽氏が主宰する
+ 「ギガノイズ」というイベントで不幸にも故障。。。
+ 自身が募ったクラウドファンディングで53万円という
+ 目標金額を遥かに超えて達成し、復活したレーザーシ
+ ステムをひっさげ、AV・SM界の新女王こと若林美保氏と
+ 一緒にドラ★美保として岡山にもやってきます！けた
+ たましく輝くレーザーと美しく妖艶な身体が織りなす
+ 幻想的な空間に、飛び交う轟音のライブは体験した者
+ の記憶に残り、他では味わえない体験です！岡山から
+ ドラ美保に所縁あるアーティストが轟音で勝負！と言
+ わんばかりの面々で迎えます！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-05-23-1930/
+END:VEVENT
+END:VCALENDAR

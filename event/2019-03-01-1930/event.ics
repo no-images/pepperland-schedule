@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E093DF4A-5FB4-41C7-9325-A31D176C1E77@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190301T193000
+DTEND;TZID=Asia/Tokyo:20190301T200000
+SUMMARY:【しゃべる詩人の会】
+DESCRIPTION:TICKET: 1000(DRINK代別)\n\nホムラ／andmore\n\nバンド
+ や弾き語りをしている人は、歌の練習、ギターの練習
+ は当然してると思うん\nですが、詩を書く練習をした
+ 事はあるでしょうか?私は全くないです!と言う事で、\n
+ コードを覚えたりギターソロを練習するように、詩を
+ 書くテクニックを覚えよう!\nと言う企画をします!詩人
+ の立場から「押さえておくと便利なスキル」や「やら
+ ない方がいい詩の書き方」などを、質問を受け付けな
+ がら伝えて貰おうと思ってます。また、個別に具体的
+ な\n詩作についての相談なども、時間が許す限り対応
+ したいと思ってます。講師には、西日本最大級の朗読
+ イベント【READ ME TONIGHT !!】を主催する朗読詩人ホムラ
+ さん白魔術詩人Saiこと正統派詩人武田章利さんのお二
+ 方をお招きしています。これから作詞してみたい人、
+ 作詞に行き詰まってる人、詩を専門的に勉強した事が\
+ nない人等、ふるってご参加下さい!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-03-01-1930/
+END:VEVENT
+END:VCALENDAR

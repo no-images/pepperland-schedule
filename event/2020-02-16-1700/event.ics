@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:EDAB3B67-F0BA-463D-BDF1-00A57E60E58E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200216T170000
+DTEND;TZID=Asia/Tokyo:20200216T173000
+SUMMARY:【The THIRTEEN tour2020\nENIGMA\n-Dead Eyes See No Future-】
+DESCRIPTION:TICKET: 5000(DRINK代別600)\n\nThe THIRTEEN\n\n11/9(土)12:0
+ 0より、\nThe THIRTEEN MOBILE SITEチケット先行受付スタート
+ ！！\n\n一般チケット発売：1/8(水)より、ローソンチケ
+ ットにて発売。\n\n詳細はオフィシャルサイト＆The THIRT
+ EEN MOBILE SITEまで！\n\nhttp://the-thirteen.com/\n\nhttps://sp.the-th
+ irteen.jp/special/information_tour2020/\n\n問い合わせ：キャンデ
+ ィープロモーション
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-02-16-1700/
+END:VEVENT
+END:VCALENDAR

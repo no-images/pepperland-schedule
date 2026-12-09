@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0EF8905B-91BC-4B31-A26D-1CD916BD7153@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180811T173001
+DTEND;TZID=Asia/Tokyo:20180811T180001
+SUMMARY:【ちょっと待て、僕らはみんな生きている】
+DESCRIPTION:TICKET: 1800(DRINK代別)\n\n平井正也&森孝充DUO／ア
+ リモトマサヒロ／正射優希／柏原健太／向こう岸／reut
+ ime reutime／池藤雅也／andmore
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-08-11-1730/
+END:VEVENT
+END:VCALENDAR

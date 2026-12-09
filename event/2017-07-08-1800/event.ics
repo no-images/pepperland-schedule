@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:qij4qiaglas9gij7e65a2siekg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170708T180000
+DTEND;TZID=Asia/Tokyo:20170708T183000
+SUMMARY:【二弦の共鳴 tour 2017】
+DESCRIPTION:TICKET: ¥3500-/¥4000(+1Drink¥500-)\n\nKiyoshi a.k.a.freema
+ n×高木フトシ\n\n[ticket] adv.￥3\,500(+D)/DOOR￥4\,000(+D)\n\n[ti
+ cket先行受付] 4/21(金)22:00～4/30(日)24:00まで\n\n[ticket一般
+ 発売] 5/21(日)10:00～\n\nMAD STOREにて http://mad-star.info/store/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-07-08-1800/
+END:VEVENT
+END:VCALENDAR

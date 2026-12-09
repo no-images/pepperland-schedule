@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:uradol7d87pci3197akjnjd8c4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170709T180000
+DTEND;TZID=Asia/Tokyo:20170709T183000
+SUMMARY:【納涼！やったもん勝ち選手権！】
+DESCRIPTION:TICKET: ¥1500-(+1Drink¥500-)\n\n吉見拓哉とつゆ知ら
+ ず(大阪)／etc(大阪)／50/50's(大阪)／1.40秒／グッドナイ
+ ト流星群／向こう岸／田邊雄樹
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-07-09-1800/
+END:VEVENT
+END:VCALENDAR

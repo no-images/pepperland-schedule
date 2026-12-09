@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:jjpia3199msefv4307db3iecok@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250404T183000
+DTEND;TZID=Asia/Tokyo:20250404T190000
+SUMMARY:【『世界の港町』 -Ryo Fujimoto & 吉田野乃子 再び
+ ！-】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\nRyo Fujimoto\n\n吉田野乃
+ 子\n\n神闘歌\n\nwednesday\n\n近藤良 (増間)\n\nMIND's CRUISER\n\n
+ "SAKEBINIST"を自称し、歌/語り/絶叫/ビートボックスなど
+ 自身の肉声を駆使した様々な表現とエレクトロニクス
+ を用いて世界各地で多様なパフォーマンスを展開して
+ きたRyo Fujimoto。ジョン・ゾーンやネッド・ローゼンバ
+ ーグの血を引くサックス奏者であり、自身のアヴァン
+ ジャズバンド"PET BOTTLE NINGEN"や、鬼才ロン•アンダーソ
+ ン＆吉田達也とのトリオ"PAK"でも知られる吉田野乃子
+ 。2014年にたまたまPEPPERLANDで共演したことがきっかけ
+ で知り合ったと言う二人の奇才がカップリングツアー
+ で再び！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-04-04-1830/
+END:VEVENT
+END:VCALENDAR

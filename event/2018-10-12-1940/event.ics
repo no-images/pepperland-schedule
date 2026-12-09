@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2srbnu63tp9rqr908vmkmiuolj@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181012T194001
+DTEND;TZID=Asia/Tokyo:20181012T200001
+SUMMARY:【U.M presents! 「à la carte」】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nU.M.／ヤンバル☆Quintet／
+ 心神太／molmo plug／yoromeki／加治昇一郎\n\n10月12日(金)「
+ à la carte」と称して、企画ライブをさせていただくこ
+ とになりました。\n音楽といっても、表現方法は様々
+ です。\nその様々なスタイルを、１つのライブイベン
+ トでつなぎ合わせてみたい。\nそこから、これまで気
+ 付かなかった音楽の新たな魅力が発見できるのではな
+ いか？\nそんな想いで、ご一緒したいバンドさん、ユ
+ ニットさん、そしてソロの歌い手さんをお誘いし、皆
+ さん快く引き受けていただけた事で、この企画を実現
+ することができました。\n本当に心から聴いて欲しい
+ 方ばかりです。\nライブ好きな方はもちろん、ライブ
+ ハウスに足を運んだ事の無い方にも、デジタル再生で
+ 様々な事が再現できるこの時代に、デジタルでは完全
+ に再現される事ができない音世界を、その場で産み出
+ される生きた音楽(ライブ)を一緒に感じていただける
+ と嬉しいです。\nこの日にお客様、演者、スタッフの
+ みんなで、一緒に心に残る時間を作りあげていくこと
+ 、とても楽しみにしています。\n皆様のお越しをお待
+ ちしています。よろしくお願いします。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-10-12-1940/
+END:VEVENT
+END:VCALENDAR

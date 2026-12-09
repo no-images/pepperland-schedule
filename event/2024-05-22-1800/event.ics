@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:EBC5590B-74BB-46E9-96DB-CE962B08B704@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240522T180000
+DTEND;TZID=Asia/Tokyo:20240522T183000
+SUMMARY:【DEZERT LIVE TOUR 2024 “The Heart Tree” 【PHASE_2】 -匿
+ 名の神様編-】
+DESCRIPTION:TICKET: 6000(DRINK代別)\n\nDEZERT\n\n※未就学児童入
+ 場不可\n\n一般発売 2024/02/25 (日)\n\n主催：YUMEBANCHI\n\n企
+ 画：MAVERICK\n\n制作：com agent/Glitterbest LLC\n\nお問合せ：YU
+ MEBANCHI(岡山) 086-231-3531 (岡山公演)\nhttps://www.yumebanchi.jp/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-05-22-1800/
+END:VEVENT
+END:VCALENDAR

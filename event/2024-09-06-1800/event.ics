@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:13EF0E46-9D36-40E1-A9D2-D57B1BF544C6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240906T180000
+DTEND;TZID=Asia/Tokyo:20240906T183000
+SUMMARY:【踊らにゃソンソンズ🎵presents『わやじゃ！　
+ 笑うだけの夜』】
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\n石坂マサヨ(ロリータ18
+ 号)\n／シャク(シャク&リハビリーズ)\n／チビとデブ\n(Go
+ !&コーヘイfrom JUNIOR)\n／サーカス⭐ワルツ\n／U'nderway\n
+ ／トキコウジバンド\n／踊らにゃソンソンズ🎵(マリチ
+ ャン、タケダタケタ、シオリーナch.)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-09-06-1800/
+END:VEVENT
+END:VCALENDAR

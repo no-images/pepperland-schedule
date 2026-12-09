@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:50798089-3FFF-4853-B91D-E50E714B3228@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140516T190000
+DTEND;TZID=Asia/Tokyo:20140516T193000
+SUMMARY:【COPY or COVER or DIE!! vol.12】<font color="#ff0000">★出
+ 演者募集中!!</font>
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n90'sJ-POPPERS／水
+ 色赤／ザスプロケッツ／浜代／いきなりダイヤモンド
+ ／The Last Supper／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-05-16-1900/
+END:VEVENT
+END:VCALENDAR

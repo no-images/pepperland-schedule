@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F03AFBDD-2F76-44B1-B808-F8A220651237@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150911T183000
+DTEND;TZID=Asia/Tokyo:20150911T190000
+SUMMARY:【LET IT BE】<font color="#ff0000">★出演者募集中!!</fon
+ t>
+DESCRIPTION:TICKET: ¥1800-（＋1Drink¥500-）\n\nキリングマネー
+ ズ(大阪)／AGGS／日高舞／ふかまちこん／向こう岸／ぽ
+ たぽた焼き〜ず／E.BananaMoon／cats\nin a bowl
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-09-11-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:1t36900ahr6ouphiiqloqefr2k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230204T180000
+DTEND;TZID=Asia/Tokyo:20230204T183000
+SUMMARY:【BrandNewRock’n‘RollShow】
+DESCRIPTION:TICKET: 2000/2500(DRINK代別)\n\nマナブヘンダーソン
+ ／ strike three!／Oz／The lostnumbers ／PEACH RAMONE ／156=イチコ
+ ロ\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウイ
+ ルス対策を実施しております。\n来場されるお客様、
+ 出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-02-04-1800/
+END:VEVENT
+END:VCALENDAR

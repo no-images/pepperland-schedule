@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FC51B2B1-DFA2-43A0-B41C-4707822B4DCA@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20141006T190000
+DTEND;TZID=Asia/Tokyo:20141006T193000
+SUMMARY:【TILL EWING presents「FROM LUST TO ULTRA」】
+DESCRIPTION:TICKET: ¥2000（＋1Drink¥500-）\n\nCAPITALIST CASUALTIES 
+ (from US)／MOLD／TILL EWING\n\n(CAPITALIST CASUALTIES)90年代初頭。
+ これまでにあったHARDCOREサウンドをより速く、より凶
+ 暴化させたFASTCORE、POWERVIOLENCEと呼ばれる音楽が産まれ
+ た。数多くの名バンドを産むアメリカのシーンの中で
+ その中心的位置を確立したのが、Capitalist Casualtiesだ。3
+ 度目の日本ツアーを敢行する彼らだが、今回、初の岡
+ 山LIVEが決定した。アメリカのFASTCORE界、最強のバンド
+ がやってくる。唯一無二の曲のセンス、ハイエナジー
+ なライブパフォーマンスを体感できる、貴重な日だ。
+ 歴史的瞬間を是非、皆で共有していただきたい。（TILL
+  EWING／massam）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-10-06-1900/
+END:VEVENT
+END:VCALENDAR

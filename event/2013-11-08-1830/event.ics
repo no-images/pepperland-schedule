@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:prg5064jhpudf6os3mk8trsek8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131108T183000
+DTEND;TZID=Asia/Tokyo:20131108T190000
+SUMMARY:【オワリカラ「踊るロールシャッハ」リリース
+ ツアー『ロールシャッハがやって来る シャッ！ハッ！
+ ハッ！』】
+DESCRIPTION:TICKET: ¥2500-／¥3000-（+1Drink¥500-） Lコード：679
+ 67\n\nオワリカラ／Kidori Kidori／フレデリック\n\n東京発
+ オーバーグラウンドとアンダーグラウンドを縦横無尽
+ に駆け巡る次世代ロックの担い手’’オワリカラ’’
+ 。今年はサーキットイベント「渋谷モンパルナス」や
+ 実験的ワンマン「真昼の実験惑星」を開催し話題を振
+ りまいた彼らがタワレコ限定でシングル『踊るロール
+ シャッハ』をリリース！(完全数量限定生産みたいなの
+ でお買い求めはお早めに!!)バンド初期からPEPPERLANDに通
+ い続けてくれているオワリカラ。見る度に良くなって
+ いってて、その活動の充実ぶりが毎回伺えます。この
+ 日は前回のライブ時に披露されたPEPPERLANDをモチーフに
+ した歌は再び披露されるのでしょうか！?その辺りにも
+ 注目しつつオワリカラのライブをゆっくりお楽しみく
+ ださい！対バンにはKidori Kidori、フレデリックの2組が
+ 揃ってPEPPERLAND初登場とこちらも非常に楽しみです！皆
+ 様のご来場お待ちしております〜！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-11-08-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3F1BAEA1-90A7-4502-9310-A9B1F571EF08@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161216T200000
+DTEND;TZID=Asia/Tokyo:20161216T203000
+SUMMARY:フキダシくりだしpresents...【Acid Mothers Temple & the m
+ elting paraiso U.F.O Western japan tour】
+DESCRIPTION:TICKET: ¥2\,300-／¥2\,500-（＋1Drink¥500-）※11月30
+ 日開催の『フキダシくりだし』にて配布分のリピータ
+ ー割引券持参で500円OFF!!\n\nACID MOTHERS TEMPLE & THE MELTING PAR
+ AISO U.F.O. :\n(河端一 : guitar\, synthesizer\, voice\, speed guru\n
+ 東洋之 : synthesizer\, theremin\, harp\, voice\, noodle king\nミツ
+ コ☆タバタ : guitar\, guitar-synthesizer\, voice\, maratab\n砂十
+ 島NANI : drums\, voice\, another dimension\nS/T : bass\, voice\, space &
+  time)／\nTHE NOUP／ケッチ\n\n日本が誇る世界屈指のサイ
+ ケデリア・ACID MOTHERS TEMPLE。元ボアダムスやZENI GEVAのギ
+ タリスト・田畑満の加入やリズム隊の大幅な若返りを
+ 経た新編成となり中北米〜アジア〜欧州各国で例年以
+ 上にタフで破天荒なツアーを繰り広げた今年、結成21
+ 年目にして更なる進化を見せる彼らが1年の総決算とし
+ て西日本ツアーを敢行！HawkwindやGong等のサイケレジェ
+ ンドと並んで世界各地で賞賛される百戦錬磨で無敵の
+ サイケデリックロックを見逃す無かれ!!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-12-16-2000/
+END:VEVENT
+END:VCALENDAR

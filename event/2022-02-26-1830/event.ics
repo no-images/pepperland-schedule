@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9D244AE6-8E04-4FB8-800E-1C6F1EBB939A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220226T183000
+DTEND;TZID=Asia/Tokyo:20220226T190000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 1500(DRINK代別) 入場問診票\n\n狩野幸子(高
+ 松)／LILA(リーラ)／マビキ団／Through Maker／タナクロ\n\n
+ 入場など、ライブハウスでのお客様の流れ\n\n入場する
+ までに時間がかかりますので予め読んでいただけると
+ スムーズになりますのでご協力ください。\n\nhttp://www.p
+ epperland.net/COVID.html\n上記URLのコロナウイルス対策を実
+ 施しております。\n来場されるお客様、出演者の皆様
+ は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-02-26-1830/
+END:VEVENT
+END:VCALENDAR

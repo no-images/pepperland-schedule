@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9219DB0A-6B01-4406-A93E-15A607261832@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191011T180000
+DTEND;TZID=Asia/Tokyo:20191011T183000
+SUMMARY:【Scotish Squalls・Merry Donuts共同企画『MAXIMUM OVERDRIVE
+ 』】
+DESCRIPTION:TICKET: 1000(DRINK代別)\n\nScotish Squalls／Merry Donuts
+ ／Pyropenguin／migs／Siberian Hasky／ヨークシン\n\nメロディ
+ ックパンク同級生バンドMerry DonutsとScottish Squallsによる
+ お互い初となるレコ発企画です！\nタイトルの『MAXIMUM 
+ OVERDRIVE』はメロディック界のレジェンドHi-STANDARDの曲
+ 名から拝借しました！\nさらに同世代４バンドに力を
+ 借りて、企画を盛り上げていこうと思います！！\nた
+ くさんの方に見てもらいたいです！よろしくお願いい
+ たします！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-10-11-1800/
+END:VEVENT
+END:VCALENDAR

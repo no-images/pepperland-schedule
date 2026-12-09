@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ro8qqs85vbe5e020604ndgbi40@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220924T180000
+DTEND;TZID=Asia/Tokyo:20220924T183000
+SUMMARY:【let it be x musick space】
+DESCRIPTION:TICKET: 1500(DRINK代別) 入場問診票\n\nyoromeki／speak
+ er gain teardrop（広島)／possession／Oz (福山)／Electric bananamo
+ on\n\n入場など、ライブハウスでのお客様の流れ\n\n入場
+ するまでに時間がかかりますので予め読んでいただけ
+ るとスムーズになりますのでご協力ください。\n\nhttp:/
+ /www.pepperland.net/COVID.html\n上記URLのコロナウイルス対策
+ を実施しております。\n来場されるお客様、出演者の
+ 皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-09-24-1800/
+END:VEVENT
+END:VCALENDAR

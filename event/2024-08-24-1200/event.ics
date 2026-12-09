@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:djfqkomcbch16t2121jksncank@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240824T120000
+DTEND;TZID=Asia/Tokyo:20240824T120100
+SUMMARY:【SUMMER⚡️SLASH 岡山\nPEPPERLAND 50th Anniv.SP\nアシス
+ タンツ7inchレコ発】
+DESCRIPTION:TICKET: 1900/2400(DRINK代別) 学生割引 1\,000(1drink)\n
+ ※受付で学生証.身分証提示\n\nアシスタンツ／\nBLONDnewH
+ ALF／\nノラ一味／\nMerry Ghosts／\n天国注射／\n320／\nFAKE D
+ UB BAND／\n能勢慶子／\nやっほー／\nオッス！オラ和人！
+ ／\nAGGS／\nTHE LOWKID／\nDo You Still Hate Me?／\n&more!!‼\n\nDJ
+ ：悪夜華／\nMAI(チャイニーズロック)／\nCHAPPY(THE CRANiUM)
+ ／\nお嬢／\n洋食屋のおっさん／\n\nFOOD：\nFREEDOM TACOS／\
+ n深夜洋食タク
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-08-24-1200/
+END:VEVENT
+END:VCALENDAR

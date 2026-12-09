@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DDBE438F-28BD-4442-B87B-CC92872C4917@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240223T173000
+DTEND;TZID=Asia/Tokyo:20240223T180000
+SUMMARY:【スーパーマグナムウルトラデラックスファイ
+ ヤハイパートルネード"OBAKE IN TSUSHIMA-NAKA" リリースパー
+ ティ】
+DESCRIPTION:TICKET: 2400(DRINK代別) 学割:1000円引 (要学生証)\n\
+ nULTRA CUB (京都)／\nSuperBack (京都)／\nhypermiri (東京)／\n超
+ 右腕
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-02-23-1730/
+END:VEVENT
+END:VCALENDAR

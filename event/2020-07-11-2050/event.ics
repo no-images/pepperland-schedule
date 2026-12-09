@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:vv45fgnnuv5mt7e0nc2b6fvd5s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200711T205000
+DTEND;TZID=Asia/Tokyo:20200711T210000
+SUMMARY:【霊体企画】BROADCAST [MUSICK INFLUENCER] 
+DESCRIPTION:TICKET: 投げ銭 1200 yen\n\n霊体／kirinonaka／8-bit fan
+ club\n\nhttps://www.youtube.com/user/xxxpepperland1974
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-07-11-2050/
+END:VEVENT
+END:VCALENDAR

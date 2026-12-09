@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:AD1D1308-1E54-48F2-BE0C-7508EBFE85AB@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140529T193000
+DTEND;TZID=Asia/Tokyo:20140529T200000
+SUMMARY:【NOUP PARADE!】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nTHE NOUP／holeman／
+ 馬車馬(大阪)／田淵祐喜／彼岸\n\n岡山にはもう何度も
+ ライブをしに来ている「B玉」のドラマーセイヤ氏在籍
+ の「馬車馬」が岡山初上陸！アメリカの鬼ドラム＆ベ
+ ースデュオ「LIGHTNING BOLT」を思わせるかのような爆裂
+ 怒濤のリズムとパッションに、ジャーマンサイケバン
+ ド「GURU GURU」などに始まるキテレツに歪んだ音をぶち
+ こみテンションMAXで駆け抜ける大阪の生んだパンク！
+ ずっと岡山に招きたいと思いつつも中々実現できず、
+ 今回やっと岡山で共演できるのが嬉しい！「B玉」や「
+ ワッツーシゾンビ」等様々なバンドで各地でドラムを
+ 叩きまくっている彼のプレイも痛快ですぞー！また、
+ ギター1本でループを多用し、「ANIMAL COLLECTIVE」をより
+ ミニマルにしたような音を鳴らす「田淵裕喜」氏はNOUP
+  PARADE!初登場！先日出会ったナイスなギタープレイヤ
+ ー、「田淵裕喜」氏是非見ていただきたいです！！よ
+ ろしくお願いします！\n皆様のご来場お待ちしており
+ ます！岡田高史/THE NOUP
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-05-29-1930/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C12666AA-E0D3-47FB-B3FE-F1805E794595@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20131216T200000
+DTEND;TZID=Asia/Tokyo:20131216T200000
+SUMMARY:【BLUE MONDAY】 
+DESCRIPTION:TICKET: ¥2000-（with 2Drink）\n\nDJ:matatavi／kawahara\nL
+ IVE:yukinro\n\n普段はライブ主体のペパーランドをラウン
+ ジとして使用。岡山市内で活躍するDJにLoungeDJとしてDJ
+ してもらい、ペパーランドがお薦めする弾き語りミュ
+ ージシャンにライブしてもらいます。土日のど派手な
+ イベントも良いですがGoodMusicと種類の増えた美味しい
+ お酒達、そして楽しい話に花を咲かせて月曜の憂鬱を
+ 吹き飛ばそう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-12-16-2000/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:s29ge2thkq0loalug5mmqod5nk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251107T180000
+DTEND;TZID=Asia/Tokyo:20251107T190000
+SUMMARY:【大木裕之追悼　遺作『メタドラマティック』
+ 初公開！＋併映『オカクレ』】
+DESCRIPTION:TICKET: 1000円(ドリンク付き)＋カンパ  ※皆様か
+ らお預かりしたカンパは、大木監督のご遺族へのお見
+ 舞金、ならびに今後の追悼企画運営費に充当させてい
+ ただきます。\n\n19:00 上映開始 （上映終了後、雑談会
+ を開催いたします）\n\n上映作品：\n・『meta dramatic（最
+ 新mix）』 （HD、2021-25年、40分）\n\n・『オカクレ』 （DV
+ 、2003年、30分）\n\n【大木裕之追悼上映＋雑談会】\n\n
+ このたび、大木さんと生前より関わりの深かった岡山P
+ EPPERLANDにて、下記の通り追悼上映会と雑談会を開催す
+ る運びとなりました。\n皆で大木さんの唯一無二の功
+ 績とそのプロセスを振り返り、彼を偲ぶ機会にしたい
+ とおもいますので、皆様のご来場を心よりお待ち申し
+ 上げます。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-11-07-1800/
+END:VEVENT
+END:VCALENDAR

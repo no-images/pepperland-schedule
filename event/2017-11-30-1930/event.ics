@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:chhjedb461ijgb9p65gjeb9kchgj6bb274o30bb36gpjgd9o6tj32c9l68@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171130T193001
+DTEND;TZID=Asia/Tokyo:20171130T200001
+SUMMARY:BOMB KETCH presents!【世界の港町】
+DESCRIPTION:TICKET: 2300/2800(DRINK代別)\n\nBOMB KETCH／BLOND new HALF
+ (神戸)／UZ JSME DOMA(チェコ)／ロバQ／THE NOUP\n\nチェコの
+ レコメン型変態アホアホ疾走バンド「ウシュ・スマイ
+ ・ドマ」。ユーモラスな民族音楽感覚+パンク+プログ
+ レな音楽を、かなりの腕達者がハイテンションで弾き
+ 倒す様は異様かつ爽快。「Pere UbuとかMagmaをよく引き合
+ いに 出されるけど、別に意識してないよ」とはバンド
+ の弁。\nUJDは1989年にプラハで結成され、これまでに7枚
+ のフルアルバムをリリースし、30箇所以上の長期に渡
+ るアメリカツアーを5回こなしている人気バンドでもあ
+ る。またレジデンツに招かれての共同作業をしたり、
+ チェコ人形劇アニメにも曲を提供したり、ジャケット
+ 画家のヴェリーシェクはチェコ現代芸術の旗手であっ
+ たり、などアーティスティックな活動が目立つ。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-11-30-1930/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:513EC187-F287-4F4C-B3E9-50F70D0EE0BD@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181014T183001
+DTEND;TZID=Asia/Tokyo:20181014T190001
+SUMMARY:【SOUNDHOLI】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nTHE DIDITITS(東京)／strike th
+ ree!／スタールーズ／RUBBISH／little lamplight／ぐりんぐり
+ んズ\n\n自称"意識の低い系"？！バンド、THE DIDITITSが7inc
+ h「kiss me」をリリースし、1年ぶりに"岡山のグラスゴー
+ "ペパーランドへカムバック！90年代のオルタナティブ
+ ミュージックをこよなく愛し貫くVo.Gt.ハヤシさんを筆
+ 頭に、昨年より更なるアップデートした個性強すぎる
+ メンバーで2018年版オルタナミュージックの完成をお披
+ 露目！ハヤシさんの作る楽曲は、血肉となる90'sオルタ
+ ナに今、気になる音楽性をミックスして常に聞いてて
+ 新鮮である。なので毎回新しいTHE DIDITITSを魅せてくれ
+ るので、ペパーへツアーに来てくれるのは、本当にス
+ タッフ一同も楽しみなのです！PENPALS期の世代の方もTHE
+  DIDITITSを見れば、またあの頃の時代を思い出しグッと
+ くるであろう事、間違いなしです！ハヤシさんが放っ
+ た「ペパーランドは、グラスゴーにあるようなライブ
+ ハウスだ。」と言った通り、この日も岡山サイドも様
+ 々なジャンルのバンドが出演する。THE DIDITITSももちろ
+ んですがこちらも是非ワクワクして来てもらってオッ
+ ケー！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-10-14-1830/
+END:VEVENT
+END:VCALENDAR

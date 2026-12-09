@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:EECA0111-018D-4A3A-A666-07B11210DEF8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190330T183001
+DTEND;TZID=Asia/Tokyo:20190330T190001
+SUMMARY:【uniTONE presents!1st Full Album『uniTONE』プレスリリー
+ ススペシャルイベント】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nuniTONE／alligator13foot／土
+ 屋雄太／velico\n\nuniTONE待望の1st Full ALBUM『uniTONE』が2019
+ ／4／10にリリースされます！\n先行プレリリーススペ
+ シャルイベントを開催！チケット代金￥2\,000に今作『u
+ niTONE』が特典として付いてくる！これは来るしかねぇ
+ ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-03-30-1830/
+END:VEVENT
+END:VCALENDAR

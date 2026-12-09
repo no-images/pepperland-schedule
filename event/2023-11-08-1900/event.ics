@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:n0k0m0j3hjs0etma0rsuicd3a8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20231108T190000
+DTEND;TZID=Asia/Tokyo:20231108T193000
+SUMMARY:【let it be!】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n鮭オーケストラ／マビ
+ キ団\n／田中恵一\n／possession\n／Mojica＆Tisa(ｽﾛﾍﾞﾆ
+ ｱ&ｵﾗﾝﾀﾞ)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-11-08-1900/
+END:VEVENT
+END:VCALENDAR

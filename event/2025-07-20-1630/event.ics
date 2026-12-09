@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:2h62iaocd7vdffmdnbb394v160@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250720T163000
+DTEND;TZID=Asia/Tokyo:20250720T170000
+SUMMARY:【 dark side of the moon 】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n【dark side of the moon 】で
+ は、出演アーティストを当日まで非公開とし、参加者
+ 自身のSNSでの発信を通じてイベントを盛り上げていき
+ ます。参加アーティストは共通のハッシュタグ\n「 #072
+ 0pepperland 」 を使って告知を行い、出演者もお客さんも
+ このタグを手がかりに出演者を見つけていくという、
+ 新しい形のライブイベントです。\n\n誰が出演するのか
+ 、どんなパフォーマンスが待っているのか——その全
+ 貌はSNSの中に。タグ検索を通じて、あなた自身の手で
+ このイベントを発掘してください
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-07-20-1630/
+END:VEVENT
+END:VCALENDAR

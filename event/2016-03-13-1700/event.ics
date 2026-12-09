@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E5BD1D11-AA28-4613-AF0A-4F666E46B15A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160313T170000
+DTEND;TZID=Asia/Tokyo:20160313T173000
+SUMMARY:【デビュー15周年記念！ただひたすらのワンマン
+ ツアー！誰もやるな！ウチがやる！！】
+DESCRIPTION:TICKET: ¥3500-／¥3800-（＋1Drink¥500-）Lコード： 6
+ 5193／e+\n\nガガガSP\n\n神戸のゴキブリ！ガガガSP、しぶ
+ とく生きて歌って己の道を突っ走りデビュー15周年！
+ ワンマンツアー！2000年代から青春パンクというジャン
+ ルを貫き通し老若男女問わず胸を熱くさせるガガガSP
+ 。毎回"全曲新曲"と言うコザック前田氏のデビューか
+ ら変わらない気持ちで歌われる曲たちと一度もメンバ
+ ーチェンジをせず時が経ってもなおパワーアップして
+ いる楽器隊。唯一無二の日本の最古青春パンクバンド
+ は、ガガガSP以外当てはまらない。東京WWW\,大阪BIGCATで
+ ワンマンを大成功させた彼らが単独でツアーに回るの
+ は、9年ぶりということでぜひともこの機会を見逃して
+ ほしくないです！\n\n【お問い合わせ】夢番地岡山（086
+ -231-3531）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-03-13-1700/
+END:VEVENT
+END:VCALENDAR

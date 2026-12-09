@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6BD1D99C-6B7F-4F00-8221-AA35629775E6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220308T183000
+DTEND;TZID=Asia/Tokyo:20220308T190000
+SUMMARY:【totemぽぉる HYPER DEMOリリースツアー 『HYPER TOUR
+ 』】
+DESCRIPTION:TICKET: 未定(DRINK代別) 入場問診票\n\ntotemぽぉる
+ ／tambi／トキコウジ／\n\n入場など、ライブハウスでの
+ お客様の流れ\n\n入場するまでに時間がかかりますので
+ 予め読んでいただけるとスムーズになりますのでご協
+ 力ください。\n\nhttp://www.pepperland.net/COVID.html\n上記URLの
+ コロナウイルス対策を実施しております。\n来場され
+ るお客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-03-08-1830/
+END:VEVENT
+END:VCALENDAR

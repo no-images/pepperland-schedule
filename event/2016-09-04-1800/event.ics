@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:83AC9836-9D57-4B44-B616-3ED3B71627AC@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160904T180000
+DTEND;TZID=Asia/Tokyo:20160904T183000
+SUMMARY:【PennyBlack presents!!Rock in your town vol.1】
+DESCRIPTION:TICKET: ¥1500-(+1Drink¥500-)\n\nPennyBlack／／Mountain Un
+ der Sugar／Toki Koji Band／AGGS／mojo beat／\n\n僕達Penny Blackは
+ 、バンドキャリア初となる1stミニアルバム『Are you ready
+ ? Rock'n roll party』をリリースします！それに伴いレコ発
+ イベントを開催します！今回出演する岡山ロック番長A
+ GGS、元ケチャップヘッズのメンバーが主導するMountain u
+ nder Suger、背中を後押しされるようなドストレート球ロ
+ ックンロールTOKI KOJI Bandなど、強力なロックンローラ
+ ーの猛者たちが勢ぞろい！岡山で一番熱いパーティー
+ になること間違いなし！ぜひお越しください！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-09-04-1800/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ba0a8thacrtnj0v8qh5ifjrq0g@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240812T173000
+DTEND;TZID=Asia/Tokyo:20240812T180000
+SUMMARY:【Haze 3rd mini album "陰陽思想" release tour「ID」】
+DESCRIPTION:TICKET: 3500/4000(DRINK代別)\n\nHaze\n\n問合せ：シブ
+ ヤテレビジョン 03-6300-5238 〈平日12:00～18:00〉\n一一般
+ 販売 ： 5月25日(土) 12:00 〜 各公演日前日 23:59\n\nチケッ
+ トURL：https://eplus.jp/haze/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-08-12-1730/
+END:VEVENT
+END:VCALENDAR

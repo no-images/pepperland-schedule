@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:81E38B30-5E0A-4C69-83EB-B020BF99CE13@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151220T190000
+DTEND;TZID=Asia/Tokyo:20151220T193000
+SUMMARY:【Helter Skelter】
+DESCRIPTION:TICKET: ¥1800(Drink代￥500−)\n\nLong Island Iced tea／W
+ IERD KIDS／DxDxD／虚弱ラリアット／百裂軒（大阪）／HELL 
+ BRAIN\n\n5回目を迎えることになりましたハードでロック
+ な音楽祭HELTER SKELTER！今回はクリスマス前のロマンチ
+ ックな企画となりました！あー、寒いー、人肌恋しい
+ ーと唸ってるそこのあなた！！人肌に触れ合いまくれ
+ るハードでロックなライブで寒さをぶっ飛ばしましょ
+ ー！今回は大阪からハードロックスリーピースバンド
+ 百裂軒が来岡！正統派ハードロックサウンドと外人ば
+ りのヘビードラムは必見！福山からはこの企画ではお
+ なじみ、ハードコアバンド、虚弱ラリアットが参戦！4
+ 人編成にパワーアップし、さらに熱いライブになるこ
+ と間違いなし！迎えうつ岡山バンドはこちらも編成が
+ 変わり華麗な変化を遂げたサイコビリーバンドDxDxD、
+ 音源を引っさげこれからのライブ乞うご期待のスピー
+ ドコアバンドWEIRDKIDS、4人編成でラップもこなすミクス
+ チャーロックバンドLong Island Iced Tea、そして今回の企
+ 画バンド、愛と友情男泣きハードロックバンドHELBRAIN
+ ！1年間の鬱憤晴らしにもってこいの企画！リピーター
+ の皆様、ビギナーの皆様、心の臓を熱くするライブコ
+ コにあり！（HELL BRAIN）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-12-20-1900/
+END:VEVENT
+END:VCALENDAR

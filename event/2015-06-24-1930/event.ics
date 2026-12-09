@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3E37FF55-14DA-430B-8132-31214A00E04A@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150624T193000
+DTEND;TZID=Asia/Tokyo:20150624T200000
+SUMMARY:【BOMB KETCH presents...『世界の港町』\n〓 Werewheels Ja
+ pan Tour 2015 〓】
+DESCRIPTION:TICKET: ¥2000-／¥2500-（＋1Drink¥500-）\n\nWerewheels 
+ (STEVE KRAKOW a.k.a LASTIC CRIMEWAVE)(シカゴ)／BOMB KETCH／ラフレ
+ シア (大岩峰男+黒田秀徳+下村真一+K.U.D.O)／Jugz／andmore\
+ n\n毎度世界中からベテランや新鋭が集うBOMB KETCHの名物
+ 企画『世界の港町』、今回は”Plastic Crimewave Sound”を
+ 率いるシカゴ・アングラシーンの重鎮＝STEVE KRAKOWが、
+ サイケデリックロックデュオ”Werewheels”で登場！これ
+ までにアーサー・ブラウン、ロッキー・エリクソン、Y
+ AHOWA13、日本のAcid Mothers Templeともツアーを行って来た
+ 彼だが、サイケマニアのバイブル「Galactic Zoo Dossier」
+ の編集刊行者でもあり、”Drag City”レーベル関連作品
+ などを中心に多くのアートワークを手掛けるアメコミ
+ 作家でもあり、また自身のレーベル運営に加え”Drag Ci
+ ty”のリイシュー盤セレクトに関わるなどなど、非常
+ にマニアックで多彩な顔を持つ。今回はWerewheelsでのラ
+ イブに加え、”DJ PLASTIC CRIMEWAVE”として自身の膨大な
+ コレクションからサイケ７inchシングル盤によるDJも披
+ 露。地元岡山からも趣向返しを！と、最高にデンジャ
+ ラスなDJに鋭意オファー中！また、機材もサウンドも
+ 佇まいも摩訶不思議で唯一無二なローファイデュオ”J
+ ugz”や、岡山の街を暗躍するバッドアダルト大集結な
+ 極上のジャムユニット”ラフレシア”も巻き込んでの
+ 超濃厚な一夜、どなた様もお見逃し無く！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-06-24-1930/
+END:VEVENT
+END:VCALENDAR

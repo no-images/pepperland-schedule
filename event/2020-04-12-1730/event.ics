@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:tqbh5qdgodjor1miljvp4cbr6k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200412T173000
+DTEND;TZID=Asia/Tokyo:20200412T180000
+SUMMARY:公演中止:【URBANGARDE 2020"TOKYOPOP TOUR"】
+DESCRIPTION:TICKET: 前売4500／当日5000(DRINK代別)\n\nアーバン
+ ギャルド\n\n「TOKYOPOP TOUR」\n香川・岡山公演 開催中止
+ のお知らせ\n\n4/11（土）岡山\n4/12（日）香川\n岡山公演
+  開催中止のお知らせ\n\nいつも応援いただきありがと
+ うございます。\n\n日本国内において新型コロナウィル
+ ス感染者数が急増、\n不要不急の外出自粛が求められ
+ られている状況を鑑みて\n誠に残念でありますが、\n4/1
+ 1（土）香川\n4/12（日）岡山公演を中止させていただき
+ ます。\n\n公演を楽しみに待っていてくださったファン
+ の方には\n申し訳ございませんがご理解いただければ
+ と存じます。\n\nチケット払い戻しに関しましては下記
+ をご覧ください。\nhttps://www.urbangarde.net/post/4-11-4-12ticket
+ \n\nお手元のチケットは、大切に保管下さいますようお
+ 願い申し上げます。\nチケット: FC先行・HP先行チケッ
+ ト発売11/14（木）10:00〜発売！\n※URLは後日発売前まで
+ に掲載されます※\n\nイープラス　https://eplus.jp/urbangarde
+ /\n\nぴあ　https://w.pia.jp/t/urbangarde-tr/\n\nローチケ　https:/
+ /l-tike.com/urbangarde/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-04-12-1730/
+END:VEVENT
+END:VCALENDAR

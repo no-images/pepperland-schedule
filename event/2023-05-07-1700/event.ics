@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:03908BAC-DE3B-4FDB-A56D-2F67D2E78247@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230507T170000
+DTEND;TZID=Asia/Tokyo:20230507T173000
+SUMMARY:【LET IT BE】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\ninstinct／How to draw a castle(
+ 高知)／スチルス／アンキモード／possession／Atoms Lost in 
+ Space\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウ
+ イルス対策を実施しております。\n来場されるお客様
+ 、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-05-07-1700/
+END:VEVENT
+END:VCALENDAR

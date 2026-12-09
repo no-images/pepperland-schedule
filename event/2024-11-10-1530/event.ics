@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:guh32r5n8ausqkak2qtibis29s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241110T153000
+DTEND;TZID=Asia/Tokyo:20241110T160000
+SUMMARY:【MANA-BOO FEST  音酒場へんだーそん】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n谷本進(俳優from東京)／
+ 神闘歌／武田充貴／イサオ&アホン$ズ／BOMB KETCH／Nothing
+  Face from Colombia／マナブ・ヘンダーソン
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-11-10-1530/
+END:VEVENT
+END:VCALENDAR

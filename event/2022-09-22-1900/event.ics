@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0712AE24-49AD-4DCD-8684-AD566339DB82@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220922T190000
+DTEND;TZID=Asia/Tokyo:20220922T193000
+SUMMARY:【ザ・ブーン！飛び入りDAY】
+DESCRIPTION:TICKET: 1500(DRINK代別) 入場問診票\n\nPEPPERLANDで行
+ われる月例企画の飛び入りDAY！ザ・ブーン！！！「LIVE
+ をしたいっ！」「曲を書いてるけど発表の場がないっ
+ ！」「友達とお笑いコンビを結成したけど第三者から
+ 見てどうなのかわからないっ！」とにかく人前に立ち
+ たいっ！解って欲しいっ！目立ちたいっ！この中のど
+ れかに当てはまったあなたに朗報です！なんとチケッ
+ ト代￥1500で15分間どなたでもステージに立っていただ
+ けますよ！ボサッと立ってるそこの君っ！デビューの
+ チャンスだっ！\n\n入場など、ライブハウスでのお客様
+ の流れ\n\n入場するまでに時間がかかりますので予め読
+ んでいただけるとスムーズになりますのでご協力くだ
+ さい。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナ
+ ウイルス対策を実施しております。\n来場されるお客
+ 様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-09-22-1900/
+END:VEVENT
+END:VCALENDAR

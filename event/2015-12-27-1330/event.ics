@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3DF1E289-FB6E-4CEA-8AE0-391B2FE6EEE9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151227T133000
+DTEND;TZID=Asia/Tokyo:20151227T140000
+SUMMARY:【41th Anniversary 2015 - 2016 Final and New Year Live!】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥500-）\n\n総勢130アーティ
+ スト以上で行われるペパーランドの年末ライブ！\n今
+ 年も31日はクリトリック・リスを迎え盛大に年越しも
+ 行います！\n年末イベントのプログラム、ペパーラン
+ ドの一年のまとめを記載した無料配布のパンフレット
+ も完成し配布しております！\n\n詳細はこちらhttp://www.p
+ epperland.net/9/2015final.html
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-12-27-1330/
+END:VEVENT
+END:VCALENDAR

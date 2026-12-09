@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:nooj28r50gu524nq0f3ffddlo8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210623T180000
+DTEND;TZID=Asia/Tokyo:20210623T183000
+SUMMARY:【PEPPER NIGHT　※小池弾き語り出演】
+DESCRIPTION:TICKET: 3800(DRINK代別)\n\n小池貞利(teto)／オサキ
+ アユ（さよならポエジー）\n\n※小池貞利の弾き語りで
+ の出演となります。tetoの出演はございません。\n\n▼
+ 一般発売\n\n2021/5/29(土)　10:00～\n\ne+ / ローソンチケッ
+ ト / チケットぴあ\n\n入場など、ライブハウスでのお客
+ 様の流れ\n\n入場するまでに時間がかかりますので予め
+ 読んでいただけるとスムーズになりますのでご協力く
+ ださい。\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロ
+ ナウイルス対策を実施しております。\n来場されるお
+ 客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-06-23-1800/
+END:VEVENT
+END:VCALENDAR

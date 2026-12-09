@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:rvm0h8fpe3pe4jp3fnf56d9keg@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170729T183000
+DTEND;TZID=Asia/Tokyo:20170729T190000
+SUMMARY:【三つ巴悶絶ロックンロール地獄】
+DESCRIPTION:TICKET: ¥3000-／¥3500-(+1Drink¥500-)\n\n首振DOLLS／匕
+ 首蝮／AGGS\n\n「三つ巴悶絶ロックンロール地獄」タイ
+ トル通り悶絶級のロックンロールバンドばかりが集結
+ したスリーマンライブ！出演は…岡山からはハードロ
+ ックとパンクを融合させた爆走ツーピースロックンロ
+ ールバンド「AGGS」と、今現在、現存する唯一の“任侠
+ 系ロックンロールバンド”御意見無用、解説不要、岡
+ 山初激辛任侠ロック、死んで貰うぜ「匕首蝮」！そし
+ て、北九州から全国へと爆発的成長を続ける、今、最
+ も危険なスリーピースバンド「首振りDolls」！「対バ
+ ンキラー」と名高い彼らのライブは中毒性が高く、一
+ 度見ただけで沼にはまって抜け出せなくなるオーディ
+ エンスが続出！この個性溢れる三つ巴地獄は必見！こ
+ の機会を見逃さぬよう、7/29はペパーランドへ！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-07-29-1830/
+END:VEVENT
+END:VCALENDAR

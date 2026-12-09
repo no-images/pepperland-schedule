@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C7453037-A4DB-4420-A797-136914C649ED@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140127T200000
+DTEND;TZID=Asia/Tokyo:20140127T200000
+SUMMARY:【BLUE MONDAY】 DJ ImageNos／AYAKA \, LIVE 和問
+DESCRIPTION:TICKET: ¥2000-（with 2Drink）\n\n普段はライブ主体
+ のペパーランドをラウンジとして使用。岡山市内で活
+ 躍するDJにLoungeDJとしてDJしてもらい、ペパーランドが
+ お薦めする弾き語りミュージシャンにライブしてもら
+ います。土日のど派手なイベントも良いですがGoodMusic
+ と種類の増えた美味しいお酒達、そして楽しい話に花
+ を咲かせて月曜の憂鬱を吹き飛ばそう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-01-27-2000/
+END:VEVENT
+END:VCALENDAR

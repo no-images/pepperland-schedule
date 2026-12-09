@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:cgom2dpi71gj4b9g6or64b9k65j3abb2cop6ab9ic4rm8c3571h66opk60@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20171217T173001
+DTEND;TZID=Asia/Tokyo:20171217T180001
+SUMMARY:【musick space+let it be !】
+DESCRIPTION:TICKET: 1500(+1D代別途必要)\n\n能勢慶子／altermap
+ ／よろめき／id(松江)／Xanado／syrop16g(コピーバンド)／
+ 矢谷と伊藤
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-12-17-1730/
+END:VEVENT
+END:VCALENDAR

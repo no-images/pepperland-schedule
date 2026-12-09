@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C169A18F-0594-4F0D-93C2-AF34E3708196@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150120T040000
+DTEND;TZID=Asia/Tokyo:20150120T043000
+SUMMARY:【SOUND HOLI】<font color="#ff0000">★出演者募集中!!</fo
+ nt>
+DESCRIPTION:TICKET: ¥1200-（＋1Drink¥500-）\n\ncat in a bowl／littl
+ e lamplight／木村匡孝／and more
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-01-20-0400/
+END:VEVENT
+END:VCALENDAR

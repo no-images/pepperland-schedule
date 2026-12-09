@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C55614BD-EEAA-4040-A269-94CF6FE97931@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220403T153000
+DTEND;TZID=Asia/Tokyo:20220403T160000
+SUMMARY:【エクストラやっほーのだいじょうぶだぁ】
+DESCRIPTION:TICKET: 1000(DRINK代別) 入場問診票\n\nTILL EWING／タ
+ ニユウキ&アブラヤバンド／SKM／Revolution for Her Smile Alone
+ ／やっほー／Keiko Nose／駅前旅館\n\n入場など、ライブ
+ ハウスでのお客様の流れ\n\n入場するまでに時間がかか
+ りますので予め読んでいただけるとスムーズになりま
+ すのでご協力ください。\n\nhttp://www.pepperland.net/COVID.html
+ \n上記URLのコロナウイルス対策を実施しております。\n
+ 来場されるお客様、出演者の皆様は予めご一読くださ
+ い。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-04-03-1530/
+END:VEVENT
+END:VCALENDAR

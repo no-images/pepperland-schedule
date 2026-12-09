@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9B478ECD-86C1-4A66-B0BE-C6894494E68D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20150516T180000
+DTEND;TZID=Asia/Tokyo:20150516T183000
+SUMMARY:【血眼 1st Mini Album「whiteout」リリースTOUR！！！
+ 】
+DESCRIPTION:TICKET: ¥1800-/¥2300-（＋1Drink¥500-）\n\n血眼(徳島
+ )／抱きしめるズ(東京)／monorig／uniTONE／alligator13foot／
+ 三木と西山(fr.水色on the Sun)／あいうえお\n\n徳島発３ピ
+ ースガールズバンド、血眼が初の全国流通盤となる１s
+ tミニアルバム「whiteout」のリリースツアーで久々にペ
+ パーランドにやってきます！ポップなメロディセンス
+ とソリッドなギターで女子の世界観を正面からぶつけ
+ てくる血眼。活動開始から約半年で徳島県内で開催さ
+ れている「はなはるバンドコンテスト」にてグランプ
+ リを受賞、ROCKIN’ON PRESENTS「RO69 JACK」の入賞アーティ
+ ストに選出されるなど楽曲のみならず、ライブでの実
+ 力も底知れず。可愛いだけでは終わらない、センセー
+ ショナルなライブを目に焼き付けてください！対する
+ 岡山勢は血眼に縁のあるバンドが多数出演！打ち込み
+ を駆使しバンドサウンド・クラブサウンドを融合させ
+ たダンサンブルな３ピースバンドmonorigや、残響レコー
+ ド主催「残響祭」岡山公演の最優秀バンドにも選ばれ
+ たギターロックバンド水色on the Sunより三木と西山のア
+ コースティックユニットなど、計５組が決まっていま
+ す。この熱い一夜をお見逃しなく！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-05-16-1800/
+END:VEVENT
+END:VCALENDAR

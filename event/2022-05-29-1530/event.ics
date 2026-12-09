@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:86826D9D-28E9-4E53-9E57-74816CFB2A6E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220529T153000
+DTEND;TZID=Asia/Tokyo:20220529T160000
+SUMMARY:【かいじゅうたちのいるところ x Ex-VISION】
+DESCRIPTION:TICKET: 1600(DRINK代別) 入場問診票\n\nlittlelamp light
+ ／☆NORi☆ ＆ 中村隆子／The Dirty Dolls(広島)／雨ノ傍ラ
+ ／ミトン／bedside theater／cha straight／DIPPERS\n\n入場など
+ 、ライブハウスでのお客様の流れ\n\n入場するまでに時
+ 間がかかりますので予め読んでいただけるとスムーズ
+ になりますのでご協力ください。\n\nhttp://www.pepperland.ne
+ t/COVID.html\n上記URLのコロナウイルス対策を実施してお
+ ります。\n来場されるお客様、出演者の皆様は予めご
+ 一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-05-29-1530/
+END:VEVENT
+END:VCALENDAR

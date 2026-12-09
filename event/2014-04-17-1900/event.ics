@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:A6751815-8D66-4315-A283-EEF6A06895A6@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140417T190000
+DTEND;TZID=Asia/Tokyo:20140417T193000
+SUMMARY:【BOMB KETCH presents.『世界の港町』【To\\To Japan Tour 
+ 2014】】
+DESCRIPTION:TICKET: ¥1800-／¥2300-（＋1Drink¥500-）\n\nTo\\To (デ
+ ンマーク／Tobias R. Kirstein × Toke Tietze Mortensen)／cowbells (
+ 四国／井川晃里 × 川崎峰央)／武田充貴 × たこ焼き屋
+ ももちゃん／BOMB KETCH／and more\n\nお馴染みBOMB KETCHによ
+ る名物イベント『世界の港町』をご案内！！この度、
+ ドラびでお・一楽氏の大推薦と協力により来日する未
+ 知のドラムデュオ・To\\Toが、岡山ペパーランドにもや
+ って来る！To\\Toは、冒険心に富んだ先進的な二人のデ
+ ンマーク人による、ミニマルインプロヴィゼイション
+ 、テクノ、民族音楽などの狭間で炸裂するドラムデュ
+ オとの事。単に二人の音楽家の組み合わせというより
+ 、祭儀的な強さを持ったユニットとして打ち鳴らす音
+ そのものが彼らの持ち味だと言う。じっとしていられ
+ ない程重く強烈な聴覚体験の中に、現れては消える幻
+ 覚の波を見よ！乞うご期待！また、四国のキーマン・
+ 井川氏のドラムデュオバンド・cowbellsも活動再開で来
+ 岡決定！更に、岡山のドラム馬鹿代表・我らが武田充
+ 貴が、ex-CAR(CHASE)、ex-pocketlifeのKENZOと対面ドラムバトル
+ を繰り広げるなど、ビートジャンキー、ドラムフェチ
+ には堪らない対面ドラムセット使い倒しの一夜となっ
+ ております！(石原／BOMB KETCH)\n\n《To\\To プロフィール
+ 》\nTo\\Toとは、冒険心に富んだ先進的な二人のデンマ
+ ーク人による、ミニマルインプロヴィゼイション、テ
+ クノ、民族音楽の狭間で炸裂するドラムデュオである
+ 。単に個々のミュージシャンの組み合わせというより
+ 、祭儀的な強さを持ったユニットとして鳴らす音その
+ ものが彼らの魅力である。じっとしていられない程の
+ 重く強烈な聴覚体験の中に、現れては消える幻覚の波
+ を見よ！ドラびでお・一楽氏大推薦。\nこれまでに、Se
+ jerø Festival、Fanø Free Folk Festival、Copenhagen Jazz Festival、Fe
+ stival of Endless Gratitude、Flux Festival、Tampere Jazz Happeningに
+ 出演。過去の共演者に、Morphosis、Oliver Hoiness、Johs Lund
+ 、Mika Vainio、Jean Francois Pauvros、 大友良英、Tony Conrad、Le
+ if Elggreen、Rhys Chatham、内橋和久、Jacob Kirkegaard、芳垣安
+ 洋、CM von Hausswolff、Anders Lauge Meldgaard、イクエ・モリ、O
+ kkyung Leeなど。\n\nツアー詳細→http://www.jvtlandt.com/toto/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-04-17-1900/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:75h64p1n6ssm6b9i6lh6cb9kchhj2b9o64s68b9jccsj8p9o6hj6coj2c8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180326T183000
+DTEND;TZID=Asia/Tokyo:20180326T190000
+SUMMARY:【Green Milk from the Planet Orange tour !!!!】
+DESCRIPTION:TICKET: 1800／2300(DRINK代別)\n\nGreen Milk from the Plane
+ t Orange(東京)／木村匡孝／BELCH／BOMB KETCH／モジュララ／
+ TheNothingFaceFromColombia
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-03-26-1830/
+END:VEVENT
+END:VCALENDAR

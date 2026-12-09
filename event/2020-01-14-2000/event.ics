@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7teblhc53b1mg9uonklvnvjmu8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200114T200000
+DTEND;TZID=Asia/Tokyo:20200114T200000
+SUMMARY:【BLUEMONDAY SP!!】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\n選曲者:YOKOYAMA YUYA(KOTORI)
+ ／MICHINOBU NANAKO(zoo)\n\n普段はライブ主体のペパーランド
+ をラウンジとして使用。岡山市ないで活躍するDJやバ
+ ンドマンがLoungeDJとして時に曲解説をしてもらいなが
+ らディスクジョッキーとして参加します！週末のド派
+ 手なイベントも良いですがGoodMusicと美味しいお酒とお
+ つまみつまみながら。そして楽しい話に花を咲かせて
+ 新たな音楽の発見とブルーにならないハッピーな週初
+ めを送りに来てください。今回は特別編として今や飛
+ ぶ鳥を落とす勢いのKOTORIのフロントマン横山優也さん
+ と彼がカバーしたことでもお馴染み、岡山市内で活動
+ 中のzooから道信菜々子さんをゲストに迎えてお送りし
+ ます。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-01-14-2000/
+END:VEVENT
+END:VCALENDAR

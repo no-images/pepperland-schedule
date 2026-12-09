@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:F5723F68-7BDE-4585-B4A0-BA723F01427F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170509T210000
+DTEND;TZID=Asia/Tokyo:20170509T210000
+SUMMARY:【DTM講座 Vol.6「位相を知る」】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n講師：森山倫充
+ ／能勢遊神\n\n森山倫充\n\n2004年頃からDJとして音楽活
+ 動を始めDUBSTEP/DRUM'N BASS//DUB/REGGAE等のバックグラウンド
+ を現在のMachine Liveに反映する。東日本大震災義援金プ
+ ロジェクトDIY HEARTSに女性ラッパーRUMIのリミックスを
+ 提供。日本人初の日本人のみで作られたGRUZのDUBSTEPコ
+ ンピレーションアルバム1st Ascensionへ参加。イタリアの
+ 次世代ミニマルテクノレーベルSonntag Morgenから作品を
+ 発表する。\n\n能勢遊神\n\n岡山ペパーランドで長年音
+ 響を務め、レコーディングも行う。個人ではimagenosと
+ いう名義で活動し、Macで環境音などを組み合わせフィ
+ ードバック、ループを用い、ドローン、アンビエント
+ 、ノイズ等の音楽を展開する。ソロの他にYES WE ARE ALL M
+ EN、The Last Supperでも活動。ノンビートの中に感じれる
+ リズムを求め、反乱する音の中から音を紡ぎ組み立て
+ る。2017年3月にデモ音源として「no_image #1」を発表。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-05-09-2100/
+END:VEVENT
+END:VCALENDAR

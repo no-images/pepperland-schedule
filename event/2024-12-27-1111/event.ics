@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:l5nvdlqfciji4tjoe7gftp8u2k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241227T111100
+DTEND;TZID=Asia/Tokyo:20241227T111200
+SUMMARY:【50th Anniversary 2024 - 2025 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n年末ライブ！出演申し
+ 込み受付中！http://www.pepperland.net/final.html
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-12-27-1111/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:43911BD2-FB2C-4B01-968D-C439EDB69FB9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191012T111000
+DTEND;TZID=Asia/Tokyo:20191012T113000
+SUMMARY:【アニカラ祭りVol.6】
+DESCRIPTION:TICKET: 1000/1500(DRINK代別)\n\n本日予定されていま
+ した\n「アニカラ祭り」vol.6は、\n台風の影響を考え主
+ 催者の判断により中止させて頂きました。\n代わりの
+ 日にちは、まだ決まっておりません。\n今後のイベン
+ トなどに関してはアニカラのTwitterを御覧ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-10-12-1110/
+END:VEVENT
+END:VCALENDAR

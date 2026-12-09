@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E5D3274F-A96B-42BB-82B8-0E4B24CA3579@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140619T190000
+DTEND;TZID=Asia/Tokyo:20140619T193000
+SUMMARY:【ViSiON! 】<font color="#ff0000">★出演者募集中!!</font
+ >
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nimagenos／day zero
+ ／n-style／田中恵一／田淵祐喜
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-06-19-1900/
+END:VEVENT
+END:VCALENDAR

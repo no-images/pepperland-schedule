@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:j7fi3tru05dlvkbi9c67tagmhs@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170417T183000
+DTEND;TZID=Asia/Tokyo:20170417T190000
+SUMMARY:【LIPHICH oneman tour "発明"振替公演】
+DESCRIPTION:TICKET: 3\,500／4\,000(+1Drink¥500-) Lコード：69362 ／
+ Pコード：318-856／e+\n\nLIPHICH\n\n■『発明』本公演(久我
+ 新悟休養13公演)のチケット(半券あり/未使用)をお持ち
+ の方は、該当振替公演日にご入場できます。他日程/他
+ 会場へのご入場はできませんのでご了承ください。\n\n
+ (主催/問)夢番地広島 082-249-3571
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-04-17-1830/
+END:VEVENT
+END:VCALENDAR

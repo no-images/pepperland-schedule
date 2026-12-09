@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4F237E63-7889-4B2A-A167-020930424286@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190727T183000
+DTEND;TZID=Asia/Tokyo:20190727T190000
+SUMMARY:【VISION!!!〜はいからはくち&THE HIllAndonのWレコ発
+ ツアー岡山編】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nはいからはくち（大阪
+ ）／hill andon（大阪）／50/50's（大阪）／トキコウジバ
+ ンド／Human dogs\n\nはいからはくちがTHE HIllAndonのWレコ発
+ ツアーでやってくる！大阪を拠点に活動し今年の「祝
+ 春一番」に出演したはいからはくちが、2枚目のアルバ
+ ム「コンフント」発表！ワンマンライブも果たして岡
+ 山に久々登場!Wレコ発でやってくるのはペパーランド
+ 初登場、京都で結成されたTHE HillAndon！ておとぎ話との
+ ２マンライブを開催し、踊ってばかりの国、山川のり
+ を、ウルフルケイスケなどなど、名だたるアーティス
+ トとの共演をはたす。そして久々登場の50/50's！、FUJI R
+ OCK FESTIVAL'16 ROOKIE A GO-GOに出演し、翌年2017年にはGUITAR WO
+ LF\, KING BROTHERSとの共演を果たし2018年には海外でのライ
+ ブ、オーストラリアツアーを2度敢行！！岡山地元バン
+ ドも負けず劣らずのロックを持ったバンド達！真夏に
+ ぶっ倒れそうな熱い夜になりそうです！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-07-27-1830/
+END:VEVENT
+END:VCALENDAR

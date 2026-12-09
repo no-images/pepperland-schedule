@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:oiqmipbleduj10651as6j3ntv4@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230527T111100
+DTEND;TZID=Asia/Tokyo:20230527T111200
+SUMMARY:【DESERVE TO DIE presents “raw combat grinder”】
+DESCRIPTION:TICKET: 2400/2900 | 18歳以下無料(DRINK代別)\n\nDESERVE
+  TO DIE ／WRONG STATE／EXCRETEASS／NOIZEGOAT ／leech／GRINNING ／Il
+ ska\n\nhttp://www.pepperland.net/COVID.html\n上記URLのコロナウイ
+ ルス対策を実施しております。\n来場されるお客様、
+ 出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-05-27-1111/
+END:VEVENT
+END:VCALENDAR

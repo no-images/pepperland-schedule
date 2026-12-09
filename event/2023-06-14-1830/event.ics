@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:b9glgum4am10bk2ne1htn1opvo@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230614T183000
+DTEND;TZID=Asia/Tokyo:20230614T190000
+SUMMARY:【'EASY PUNK PARK'23 Japan Tour】
+DESCRIPTION:TICKET: 4500/5000(DRINK代別) 一般発売日\n４月８日
+ （土）AM１０：００～【Ｌコード：】62046／【Ｐコード
+ ：】240－281\n\nTENDOUJI GUEST: DENIMS／THE Hz\n\n企画制作：天
+ 童児 / HOT STUFF PROMOTION\n\n問い合わせ：キャンディープ
+ ロモーション岡山　TEL　086-221-8151
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-06-14-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:df84clqr3vp09r9hlurgbs1c9s@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210702T180000
+DTEND;TZID=Asia/Tokyo:20210702T183000
+SUMMARY:【ふらっとフラカン・シリーズ ～36.2°C～】
+DESCRIPTION:TICKET: 4400(DRINK代別)\n\nフラワーカンパニーズ\n
+ \n入場など、ライブハウスでのお客様の流れ\n\n入場す
+ るまでに時間がかかりますので予め読んでいただける
+ とスムーズになりますのでご協力ください。\n\nhttp://ww
+ w.pepperland.net/COVID.html\n上記URLのコロナウイルス対策を
+ 実施しております。\n来場されるお客様、出演者の皆
+ 様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-07-02-1800/
+END:VEVENT
+END:VCALENDAR

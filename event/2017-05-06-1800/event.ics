@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4dd7kap1sd40g0ltbkdl4i6g6c@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170506T180000
+DTEND;TZID=Asia/Tokyo:20170506T183000
+SUMMARY:ケッチ企画【フキダシくりだし GW special !!!】
+DESCRIPTION:TICKET: ¥2500-/¥2800-(+1Drink¥500-)\n\nSELVHENTER (Copenha
+ gen Denmark)／頭士奈生樹 (螺旋階段\, 非常階段\, IDIOT O'CLO
+ CK\, 渚にて)／USGKZ & The equipments (LARGE400\, Idol Punch\, SK8NIKS
+ )／apartment (神戸)／ 駅前旅館／CRUB\n\nここ数年コンスタ
+ ントにユニークなアーティストばかりを送り込んで来
+ るデンマークはコペンハーゲンのシーンから、バイオ
+ リン+サックス+トロンボーン+ツインドラムと言う女性5
+ 人組エクスペリメンタルバンド・SELVHENTERが岡山初登場
+ ！躍動感溢れるポリリズミックなツインドラムに、バ
+ イオリン、サックス、トロンボーンそれぞれの特徴的
+ な響きが時に深いエフェクトを伴いながらうねり、浮
+ 遊し、閃めく独自のサウンドスケープは正に”現場体
+ 験”が大推薦！！\n\n□ SELVHENTER (Copenhagen Denmark)\nhttp://w
+ ww.jvtlandt.com/live/selvhenter2017/\nhttps://youtu.be/yLj4kLVPRX8\n\n□
+  頭士奈生樹 (螺旋階段\, 非常階段\, IDIOT O'CLOCK\, 渚にて
+  / 津山)\nhttps://www.youtube.com/watch?v=tfRm6wAXrCo&sns=em\nhttps://w
+ ww.youtube.com/watch?v=0v8BzqQ3dJg&sns=em\n\n□ USGKZ & The equipments (
+ LARGE400\, Idol Punch\, SK8NIKS / 大阪)\nhttps://twitter.com/usgkz/stat
+ us/840123192643481600\n\n□ apartment (神戸)\nhttps://m.soundcloud.com
+ /apartopology
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-05-06-1800/
+END:VEVENT
+END:VCALENDAR

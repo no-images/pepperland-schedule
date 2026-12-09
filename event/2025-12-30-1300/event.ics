@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:h93pvks50o8j0je2u1u67rv6lc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251230T130000
+DTEND;TZID=Asia/Tokyo:20251230T133000
+SUMMARY:【51th Anniversary 2025 - 2026 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n岡山を拠点に頑張って
+ いるバンドの為のイベントですが県内外問わず、初ラ
+ イブ、一回限りのバンド、どんなアーティストでも参
+ 加できます。社会人になってブランクがある方、コピ
+ ーバンドで出演したい方も気軽に出演していただきた
+ いです。今年1年の総決算、新年度へのステップとして
+ 奮ってご参加下さい。 http://www.pepperland.net/final.html\n\n
+ 【現在の出演予定（アーティストの出演予定の日にち
+ が移動や変更などあるかもしれません）】\n\n13:30 OTONA 
+ SEA\n14:00𝓡𝓾𝓻𝓲\n\n14:30山岡迷子\n\n15:00霊体\n\n15:30BZ
+ A\n\n16:00YUKI.H\n\n16:30OTABANDSET\n\n17:00kirinonaka(ひとり)\n\n17:3
+ 0シノノメロマンス\n\n18:00ホッキョクグマ\n\n18:30ザ・ル
+ ーディー\n\n19:00田窪嫌一(タクボケンイチ)\n\n19:30The刺
+ 激ex.\n\n20:00るなちー\n\n20:30武田充貴\n\n21:00閃光玉\n\n21:
+ 30KETCH\n\n22:00中年メリケンサック\n\n22:30ほうとう\n\n23:00
+ あんこのみそしる\n\n23:30トキコウジ\n\n24:00Atoms Lost in Sp
+ ace\n\n24:30生霊
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-12-30-1300/
+END:VEVENT
+END:VCALENDAR

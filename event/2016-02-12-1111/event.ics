@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:fockv2am1gh108gr1mku35psus@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160212T111100
+DTEND;TZID=Asia/Tokyo:20160212T111100
+SUMMARY:<font color="#ff0000">★出演者募集中!!</font>
+DESCRIPTION:TICKET: ¥1500-(+1D¥500-)\n\n森琢磨／石原祐太／道
+ 信太郎／バランスボール／U.M／加治昇一郎
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-02-12-1111/
+END:VEVENT
+END:VCALENDAR

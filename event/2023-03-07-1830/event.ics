@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C35A0360-076D-41A3-AE38-DE87D1956BE7@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230307T183000
+DTEND;TZID=Asia/Tokyo:20230307T190000
+SUMMARY:【『世界の港町』Evicshen Japan Tour 2023】
+DESCRIPTION:TICKET: 2500/3000(DRINK代別)\n\nEvicshen (Victoria Shen / U
+ SA)／河端一 (of Acid Mothers Temple)／彼岸／MANISDRON ／A tribe 
+ Called NoiZ／MIND's CRUISER\n\nVictoria Shen (aka. Evicshen)\n\n「Evics
+ hen」という名義にて活動する、サンフランシスコを拠
+ 点とするサウンドアーティスト、実験音楽パフォーマ
+ ー、そして発明家。\n彼女が音を出す時、その核とな
+ るのは音の物質性/身体性および音と身体との関係性で
+ ある。彼女の音楽を特徴づけるのは、アナログのモジ
+ ュラー・シンセサイザー、塩ビ盤レコード、そして自
+ 作の電子楽器である。その音楽は、因習的なハーモニ
+ ーやリズムを意識的に避け、極端な質感や体の動きが
+ もたらす感覚に傾倒する。\nネイル（付け爪）にレコ
+ ード針を埋め込み、レコードの溝を最大5本同時に鳴ら
+ すことができる「Needle Nail」を発明したことでも知ら
+ れる。シェンのDIY的アプローチは楽器の範疇にとどま
+ らず、発表する作品にまで及んでいる。デビューLP「Ha
+ ir Birth」の表ジャケットには銅が用いられており、ジ
+ ャケットをスピーカーとしてレコードを鳴らすことが
+ できるようになっている。最近では拾った素材を埋め
+ 込んだ、手製の塩ビ盤レコードのリリースを開始した
+ 。このレコードは音楽の再生が可能というだけではな
+ く、ユニークな芸術的オブジェとしても機能するよう
+ になっている。\n\n北米のみならず、欧州、メキシコ、
+ 日本等でもライヴ活動を行い、様々なフェスティバル
+ にも出演。またストックホルムのElektronmusikstudion EMS、
+ ロッテルダムのWORM、ニューヨークのKurimanzutto、コペン
+ ハーゲンのSound Laboratory of The Royal Danish Academy、サンフ
+ ランシスコのAUDIUM等にて教鞭を執っている。\n\nhttp://ww
+ w.pepperland.net/COVID.html\n上記URLのコロナウイルス対策を
+ 実施しております。\n来場されるお客様、出演者の皆
+ 様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-03-07-1830/
+END:VEVENT
+END:VCALENDAR

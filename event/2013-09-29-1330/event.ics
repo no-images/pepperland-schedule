@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:410874D7-620A-4D17-9FAB-9FD565D91BD3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20130929T133000
+DTEND;TZID=Asia/Tokyo:20130929T233000
+SUMMARY:【ZIZZY MUSC Circuit fes】
+DESCRIPTION:Scotch／and more\n\nopen 13:30 / start 14:00\n¥2000-／¥25
+ 00-（+1Drink¥500-）\n\nScotch presents 『ZIZZY MUSIC Circuit fes』
+ 岡山では初のライブハウスサーキットイベント開催！
+ ！結成10周年、岡山でずっと活動を続けてきたScotchな
+ らではのイベントをしたい！と思い開催に踏み切りま
+ した。私たちの大好きな岡山！大好きなライブハウス
+ ！そして、大好きな仲間達！！是非全部の会場へ足を
+ 運んで、各バンドに溺れて、各会場ならではの楽しみ
+ を見つけちゃってください！！「次」があるかはわか
+ りません。是非全力で2013年9月29日という１日を一緒に
+ 楽しみましょう。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2013-09-29-1330/
+END:VEVENT
+END:VCALENDAR

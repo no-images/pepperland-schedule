@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9CB06C06-8646-4B3A-A263-D322628D8231@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151002T220000
+DTEND;TZID=Asia/Tokyo:20151002T220000
+SUMMARY:【-Alt.-】
+DESCRIPTION:TICKET: ￥2\,000-（＋1Drink¥500-）\n\n-Guest-\n\nA.K.iii
+ .O!!!(Zuvuya/Madskippers)\n\n∅g∂ω∂\n\n-Special Guest-\n\n能勢伊
+ 勢雄 feat.Ayaka\n\n-Alt. DJs-\n\nYuto／GASHIRA (Heaven Osaka)／Ryu／
+ YuJ!(Oasis)／and more!!\n\n岡山のAlternativeな音楽、カルチャ
+ ーを支え続けてきたペパーランドから、今と未来を発
+ 信する!!!そんな想いで"Alt."を緊急開催させていただき
+ ます!!!\n\n日本最初期のライブハウスとして、岡山とい
+ う枠にも、音楽という枠にも囚われない活動を継続す
+ るPepperlandにて、\n世界中を放浪しながら岡山のアンダ
+ ーグラウンドシーンを牽引してきた"A.K.iii.O!!!"と、\nギ
+ リギリのバランス感覚で時代の最先端を攻め続ける"∅
+ g∂ω∂"をGuestに迎えます!!!\n\nそして更にSpecial Guestと
+ して、ペパーランド主催、フォトグラファー、映像作
+ 家としても活躍する能勢伊勢雄の参加が決定!!\naaps\,Blu
+ e Mondayのオーガナイザー/DJであるAyakaと共に、\n"Selector
+ 能勢伊勢雄/DJ Ayakaのタッグが実現。フロアを果てない
+ 音の渦に巻き込む󾬆\n\n最高の音体験を通過して、新
+ たな朝を迎える... 圧倒的体験に拘った一夜に是非とも
+ おいで下さい!!!\n\nFeel Alternative musick\nfrom Alterd states expe
+ rience\nfor high Altitude.
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-10-02-2200/
+END:VEVENT
+END:VCALENDAR

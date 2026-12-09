@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:81EE9780-8A3E-444F-8CCD-79BF4D86E49C@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20200912T173000
+DTEND;TZID=Asia/Tokyo:20200912T180000
+SUMMARY:【サーカスワルツpresens\n「メケメケサーカス団
+ 伝説 Vol.2」】
+DESCRIPTION:TICKET: 1500(DRINK代別600)\n\nファモピルチー／阿
+ 保達磨／156／Mint condition／strike three!／サーカス☆ワル
+ ツ\n\n入場など、ライブハウスでのお客様の流れ\n\n入
+ 場するまでに時間がかかりますので予め読んでいただ
+ けるとスムーズになりますのでご協力ください。\n\nhtt
+ p://www.pepperland.net/COVID.html\n上記URLのコロナウイルス対
+ 策を実施しております。\n来場されるお客様、出演者
+ の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-09-12-1730/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:kk694ssuv81ijm7k2qe5aidud8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260804T183000
+DTEND;TZID=Asia/Tokyo:20260804T190000
+SUMMARY:【ExVISION】
+DESCRIPTION:TICKET: 2900(DRINK代別)\n\n一楽儀光(ex.doravideo)\n\nMO
+ MOSE YASUNAGA\n\n能勢遊神\n\n能勢慶子\n\n霊体\n\nデンキヒ
+ ツジ\n\nWednesday\n\nThe刺激ex.\n\nMIND's CRUISER
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-08-04-1830/
+END:VEVENT
+END:VCALENDAR

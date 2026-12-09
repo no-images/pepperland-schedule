@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:FA47C861-B9CC-414D-8277-9DC0D2A4C38F@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220618T183000
+DTEND;TZID=Asia/Tokyo:20220618T190000
+SUMMARY:【M.J.Q   Tour 2022】
+DESCRIPTION:TICKET: 3500/4000(DRINK代別) ※25歳以下¥2\,500  高校
+ 生以下¥1\,500  小中学生以下父兄同伴無料入場問診票\n\
+ nM.J.Q  （Kuhara kazuyuki x Hisato Yamamoto）\n\nチケット予約開
+ 始 : 4月1日〜\n\n予約メールアドレス info@pepperland.net\n\n
+ 入場など、ライブハウスでのお客様の流れ\n\n入場する
+ までに時間がかかりますので予め読んでいただけると
+ スムーズになりますのでご協力ください。\n\nhttp://www.p
+ epperland.net/COVID.html\n上記URLのコロナウイルス対策を実
+ 施しております。\n来場されるお客様、出演者の皆様
+ は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-06-18-1830/
+END:VEVENT
+END:VCALENDAR

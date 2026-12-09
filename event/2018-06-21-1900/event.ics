@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:3B4769B9-7AC1-4743-95FF-D32ABA602909@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180621T190001
+DTEND;TZID=Asia/Tokyo:20180621T193001
+SUMMARY:【E-da&Marron tour】
+DESCRIPTION:TICKET: ¥2000(DRINK代別)\n\nE-da+marron(dabmaronnics)／E.
+ bananamoon／三宅亮仁／Nafree Natty／田淵祐喜／sideslow／
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-06-21-1900/
+END:VEVENT
+END:VCALENDAR

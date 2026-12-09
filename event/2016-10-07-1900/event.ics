@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:94DC56E4-DB70-48D5-86CA-CB416696039B@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161007T190001
+DTEND;TZID=Asia/Tokyo:20161007T193001
+SUMMARY:【OSAMU YOKOYAMA MEMORIAL PARTY Vol.3 SPECIAL「Yoko3 CUP GUITAR
+  BATTLE」】
+DESCRIPTION:TICKET: ¥1700-（＋1Drink¥500-）\n\n津和良典(sex4eva)
+ ／石原慧(ケッチ)／山下昂之(short*short)／井上陸(PennyBlac
+ k)／田村一晟(PennyBlack)／トキコウジ／タカティー(THE GLE
+ AMS)／木村匡考(しーちきんず)／矢谷紀久(冷凍人間)マ
+ ツヴァーラ(のろし)／前原ゆうすけ (TheAlternativeLove)／\n
+ \nラップのフリースタイルバトルのように、ギタリス
+ トが様々な言葉ではなく音でバトルするギターバトル
+ ！笑いあり、涙あり、大番狂わせあり、なんでもあり
+ ！オーディエンスの歓声により勝者が決定するシンプ
+ ルなルール！ギターに詳しくなくても盛り上がれるラ
+ イブのようなイベントです。「よこさん」の愛称でバ
+ ンドマンから愛されているスーパーギタリスト横山修
+ 氏が亡くなってしまってから行われている【OSAMU YOKOYAM
+ A MEMORIAL PARTY】の一環として今年も行われます。今月10/
+ 29には【OSAMU YOKOYAMA ceremony party】としてたくさんのバン
+ ドが出演するイベントもあるのでそちらも見逃せませ
+ ん！よこさんのことを知っている人も知らない人も、
+ 酒のんで音楽を楽しもう！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-10-07-1900/
+END:VEVENT
+END:VCALENDAR

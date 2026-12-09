@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:7EEE8661-E97B-41EF-B4B8-AE2819332DED@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220806T190000
+DTEND;TZID=Asia/Tokyo:20220806T193000
+SUMMARY:【公演延期】【岡山ドリルロック2022】
+DESCRIPTION:TICKET: 1500(DRINK代別) 入場問診票\n\nホバーボー
+ ド／NINJA vs AKUDAIKAN／U'nderway／Maelstrom ／kinderwalls(香川)
+ ／ketchup heads\n\n【イベントに関してお詫びのご連絡】\n
+ \n新型コロナ関連での出演キャンセルが相次いだ事や
+ 、\n感染者数の増加が続いている足元の状況を踏まえ
+ まして、感染拡大防止の観点から8/6の岡山ドリルロッ
+ ク2022は公演延期とします。\n\nご来場を予定して頂い
+ ていた方にはご迷惑をおかけして大変申し訳ありませ
+ んが、\nご理解頂ければ幸いです。\n\n改めてペパーラ
+ ンドでのイベント開催を検討していきますので、よろ
+ しくお願いします。\n\nKETCHUP HEADS\n\n入場など、ライブ
+ ハウスでのお客様の流れ\n\n入場するまでに時間がかか
+ りますので予め読んでいただけるとスムーズになりま
+ すのでご協力ください。\n\nhttp://www.pepperland.net/COVID.html
+ \n上記URLのコロナウイルス対策を実施しております。\n
+ 来場されるお客様、出演者の皆様は予めご一読くださ
+ い。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-08-06-1900/
+END:VEVENT
+END:VCALENDAR

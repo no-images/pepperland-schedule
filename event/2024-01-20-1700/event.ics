@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B0B0CA53-1886-4E44-B466-30E8AD5CC9ED@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240120T170000
+DTEND;TZID=Asia/Tokyo:20240120T173000
+SUMMARY:【ニューロティカ40th 〜フィッシュジャパンのク
+ ソ豚野郎〜】
+DESCRIPTION:TICKET: 5000(DRINK代別)\n\nニューロティカ\n\nGuest M
+ ember:修豚 (30%LESS FAT)\n\ne+\n\nチケットぴあ (Pコード259-036
+ )\n\nローソンチケット (Lコード61517)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-01-20-1700/
+END:VEVENT
+END:VCALENDAR

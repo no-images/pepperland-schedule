@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:551cttanu4nj5k75t4javt6r9k@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160425T210000
+DTEND;TZID=Asia/Tokyo:20160425T210000
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: ¥1500-(1drink付き)\n\n選曲 オエン・クレー
+ ビンa.k.a.おっさん(ロンリー)\,DJ tsutomu\n\n普段はライブ
+ 主体のペパーランドをラウンジとして使用。岡山市内
+ で活躍するDJやバンドマンがLoungeDJとして時に曲解説を
+ してもらいながらDJとして参加します！週末のド派手
+ なイベントも良いですがGoodMusicとペパーランドの種類
+ の増えた美味しいお酒達、そして楽しい話に花を咲か
+ せて新たな音楽の発見とブルーにならないハッピーな
+ 月曜日を送りに来てください♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-04-25-2100/
+END:VEVENT
+END:VCALENDAR

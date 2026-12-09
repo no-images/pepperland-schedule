@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:n8nl5pvru1657ilfs9r9shbrms@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20191102T223000
+DTEND;TZID=Asia/Tokyo:20191102T230000
+SUMMARY:【ドキュメント「ＷＥ LOVE かもめのジョナサン
+ 」上映&ライブ】
+DESCRIPTION:TICKET: 1500(DRINK¥500)\n\nyaafus／はるお幕府／ か
+ もめのジョナサン／映画：ドキュメント「ＷＥ LOVE か
+ もめのジョナサン」
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-11-02-2230/
+END:VEVENT
+END:VCALENDAR

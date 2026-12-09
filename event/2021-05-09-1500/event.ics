@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:44DFA944-D9F1-4613-B70D-C7179F88FE0E@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20210509T150000
+DTEND;TZID=Asia/Tokyo:20210509T153000
+SUMMARY:【スタールーズ pre. MDERN BEAT SHOW】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nスタールーズ／イヌガ
+ ヨ／SO-CHO PISTONS／156／strike three!／AGGS／スタールーズ\n\
+ n入場など、ライブハウスでのお客様の流れ\n\n入場す
+ るまでに時間がかかりますので予め読んでいただける
+ とスムーズになりますのでご協力ください。\n\nhttp://ww
+ w.pepperland.net/COVID.html\n上記URLのコロナウイルス対策を
+ 実施しております。\n来場されるお客様、出演者の皆
+ 様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-05-09-1500/
+END:VEVENT
+END:VCALENDAR

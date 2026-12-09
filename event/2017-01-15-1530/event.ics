@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:E1901287-08BD-44AB-A265-7A04A37E796D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170115T153000
+DTEND;TZID=Asia/Tokyo:20170115T160000
+SUMMARY:【空き缶蹴飛ばすあの感じvol.19】
+DESCRIPTION:TICKET: ¥1200-(+1drink¥500-)\n\nぐーたらマジック／
+ サンキュッパ／奄美大島／cats in a bowl／NESS WAS／ポテン
+ ヒッツコレクション／THE JELLY SLONE／holeman／plant some life
+ ／ビバップガール／mahola／little lamplight／向こう岸
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-01-15-1530/
+END:VEVENT
+END:VCALENDAR

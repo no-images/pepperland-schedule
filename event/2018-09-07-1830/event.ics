@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:B173EC8C-9FDD-4C73-AB34-63853F677FFB@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180907T183000
+DTEND;TZID=Asia/Tokyo:20180907T190000
+SUMMARY:【Xanadu presents 『青二、溶ケル』】
+DESCRIPTION:TICKET: 2000／2500(DRINK代別)\n\nXanadu／土曜日と人
+ 鳥とコーヒー(神戸)／human dogs／littel lamplight／the front fi
+ eld／NashBeatz／モジュララ\n\nXanaduとしては初の企画であ
+ る「青ニ溶ケル」の開催が決定しました。僕たちの活
+ 動の中で出会った、カッコ良いと心から思えるバンド
+ に声を掛けさていただきました。どのバンドも心から
+ 溶け合えるような音を出せるバンドです。また兼ねて
+ から共演が夢であった「土曜日と人鳥とコーヒー」が
+ 神戸からゲストで来てくれます。 土曜日と人鳥とコー
+ ヒーは神戸市を拠点に活動し、心地良い轟音をテーマ
+ に、時に優しく、時に激しい楽曲を奏でる。体を包み
+ 込む圧倒的なサウンドは関西バンドシーンでも人気が
+ あります。音楽が好きな人、そうでもない人、何かの
+ 理由の為に音楽を聞く人、ただ何となく音楽をかける
+ 人、音楽の楽しみ方は沢山あります。僕たちなりの音
+ 楽の楽しみ方がこの企画で、来てくださる方に伝われ
+ ばなと思います。沢山の人たちに観てもらいたいです
+ 。この日が、夏も終わり少し涼しさを感じれるような
+ 空間になればなと思います。（Xanadu）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-09-07-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9rv6a5qerp4bdbbduleft77l04@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20231231T173000
+DTEND;TZID=Asia/Tokyo:20231231T180000
+SUMMARY:【49th~50th Anniversary 2023 - 2024 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n出演者一覧、タイムテ
+ ーブルはこちら\nhttp://www.pepperland.net/2023final.html
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-12-31-1730/
+END:VEVENT
+END:VCALENDAR

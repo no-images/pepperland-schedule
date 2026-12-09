@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:26E86F17-7445-4A5E-901C-5AF3C0B81E1D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20151224T193000
+DTEND;TZID=Asia/Tokyo:20151224T193000
+SUMMARY:【MUSH星川定例会 - 千秋楽】
+DESCRIPTION:TICKET: ¥1200（＋1Drink¥500-）\n\n【MUSH星川定例会
+  - 千秋楽】\n\n年末ライブと共通チケットが使用可能で
+ す。\n\nDJ&TALK\n\n彼岸/アベ(cats in a bowl) /マッシュ星川/ a
+ nd more\n\nお世話になってます、マッシュ星川です!マン
+ スリーで基本平日にやらせ てもらってます、定例会。
+ 2015 年度もいよいよ千秋楽ということで、年 末 LIVE の
+ 季節に食い込んでしまいました。私はリア充という言
+ 葉が嫌い です。他者が決めた、リアルの優劣・充実・
+ 堅実・肉体的事実という価値 観に絡みとられてしまう
+ 事で、その人のリアルな感覚というのがあやふや にな
+ ってしまいそうな気がします。ネット用語から日常的
+ に使われるようになる言葉は多いですが、他者と自分
+ を比較することを前提としているような風潮には辟易
+ いたします。隣の 柿は多分旨いし、Facebook 等で人様が
+ 牡蠣パーティの写真とかを公開されていたら、裏山に
+ 登り倒しておら びありぃちゃろうかという心持ちにも
+ なりますが、それを本当にしてしまう人がいる現代社
+ 会への警鐘を、我々 は鳴らし続けていかねばなりませ
+ ん。などと偉そうな事を言いながら、クリスマスイブ
+ に DJ パーティとか開 催しちゃう師走です。クリスマ
+ スプレゼントに月刊カスもオマケ(OSSAN KOTATSU CHILL3)付き
+ です ( ^ω^ ) 皆様どうぞ来年もマッシュ星川定例会をよ
+ ろしくお願いしま〜す♡(マッシュ星川)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2015-12-24-1930/
+END:VEVENT
+END:VCALENDAR

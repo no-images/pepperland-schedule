@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:17FD1704-BE56-4521-9228-73979F9B64D3@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180804T183001
+DTEND;TZID=Asia/Tokyo:20180804T190001
+SUMMARY:【KAMP&世界の港町&SOUNDHOLI presents!】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nVIOLENT NASIGORENG+しんたろ
+ ー(BACK TO BASICS（大阪）／BOMB KETCH／さんだるズ／DANCE MY 
+ DUNCE／DJ：フランケン／James／and more\n\n絵筆を持った殺
+ し屋SHOGUNTAPES代表・2yangと、真夜中の哲人・チン圧によ
+ るモッシュピット大熱唱こぶし系HxCxDJデュオ・VIOLENT NA
+ SIGORENGにBACK TO BASICSのシンタロー氏が合体した謎ユニッ
+ ト"ふーせんがむ"。永遠の中学生の夏休み、宿題ほっ
+ たらかし友達と毎日遊びに出てTシャツ汗だく〜をペパ
+ ーランドで。岡山バンドやDJも岡山夏まつり感満載な
+ 面々でお送りします！\n8月3日〜5日に奉還町KAMPで開催
+ されるSHOGUN TAPES POP UPと併せてどうぞ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-08-04-1830/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:BB93DBCA-F330-4B2C-8621-4BE501DC4AA9@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140605T220000
+DTEND;TZID=Asia/Tokyo:20140605T220000
+SUMMARY:【夢の浮き橋】
+DESCRIPTION:TICKET: ¥1500（＋1Drink¥500-）\n\nimagenos／nensow／
+ 田淵祐喜／熊本年孝／村岡ゆか\n\n平日22:00スタートで
+ すがイベントの内容は「出演者が心地よい空間を作り
+ 、みんなで寝る」という趣旨の企画です！フロアに茣
+ 蓙と布団を敷いてみんなで寝て朝仕事へ向かう。\nそ
+ んなイベントです！\nマイ枕、布団、寝袋など持って
+ きてみんなで寝ようw\n出演者も企画者も全てが初の試
+ みですが是非寝に来てくださいませ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-06-05-2200/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:kco07i0aojladjgh25gthgi1ck@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260512T183000
+DTEND;TZID=Asia/Tokyo:20260512T193000
+SUMMARY:【折坂悠太 弾き語りツアー「独奏遊行らいど 202
+ 6」くそら豆編＞岡山公演】
+DESCRIPTION:TICKET: ¥5\,500円(DRINK代別)\n\n折坂悠太\n\nチケッ
+ ト予約開始日時：3/29（日）正午〜\n\nチケット応募フ
+ ォームのGoogleフォームリンクを、モスラミュージック\
+ n\nInstagramアカウントのプロフィールに貼りますので、
+ そちらからご応募ください。\n\nチケット予約：\n\nhttps
+ ://docs.google.com/forms/d/13thbBl6xR4Fg-\nHEHxrMhuArz7kq1PEiPKZ3_2UnLWtU
+ /edit\n\n出店：おべんとう、にちにち。\n\n問い合わせ 
+ ：mothramusic（モスラミュージック）\n\nmothramusic2013@gmail.
+ com\n\n注意事項：\n\n・枚数制限：お一人様 2枚まで\n\n
+ ・チケット代は当日現金での精算となります。\n\n・ご
+ 予約開始前にお送りされたご予約は無効とさせて頂き
+ ます。\n\n・登録されるメールアドレスは出来るだけPC 
+ アドレスをご記入ください。\n\n・携帯アドレスで登録
+ される方はPC メールが拒否設定されていないか必ずご
+ 確認ください。\n\n携帯アドレスの場合、自動的に跳ね
+ 返ってしまう場合が多いです。\n\n・予約フォームより
+ 送後、予約可否などを1~3日以内にお送りします。（自
+ 動返信メールではありません。）\n\n・会場の専用駐車
+ 場はございません。近隣のコインパーキングのご利用
+ をお願いします。\n\n・小学生以上チケット必要
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-05-12-1830/
+END:VEVENT
+END:VCALENDAR

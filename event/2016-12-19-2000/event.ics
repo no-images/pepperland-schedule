@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:lqe1s86omv4m7th6u7j41js570@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20161219T200000
+DTEND;TZID=Asia/Tokyo:20161219T200000
+SUMMARY:【BLUEMONDAY】
+DESCRIPTION:TICKET: ¥1500-(+1Drink¥500-)\n\n選曲者:タナベユー
+ キ(THE WILD DUCKS)\n\n普段はライブ主体のペパーランドを
+ ラウンジとして使用。岡山市内で活躍するDJやバンド
+ マンがLoungeDJとして時に曲解説をしてもらいながらDJと
+ して参加します！週末のド派手なイベントも良いです
+ がGoodMusicとペパーランドの種類の増えた美味しいお酒
+ 達、そして楽しい話に花を咲かせて新たな音楽の発見
+ とブルーにならないハッピーな月曜日を送りに来てく
+ ださい♪
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-12-19-2000/
+END:VEVENT
+END:VCALENDAR

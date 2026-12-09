@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0D8F65E7-52CC-4FCD-BB5F-2BECB34E36B5@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160907T190000
+DTEND;TZID=Asia/Tokyo:20160907T193000
+SUMMARY:【SOUND HOLI＋世界の港町】
+DESCRIPTION:TICKET: ¥2000−／¥2500-（＋1Drink¥500-）\n\nLambs(ド
+ イツ)／Kacks chlacht(ドイツ)／BOMB KETCH／Trickster／subways／V
+ ANCO-HENDERSONS／FCFS!\n\n'90sのエモコアにも通づる熱く真摯
+ なサウンドのLambsと、シンプルな音に”うんち合戦”
+ と言うバンド名からしてどうにも愛嬌溢れるポンコツ
+ 臭が漂ってくるツーピースのKackschlachtと言う、ドイツ
+ の現行パンクシーンから全くタイプの異なる二組が来
+ 日！『世界の港町』×『SOUND HOLI』のタッグで迎撃しま
+ す！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-09-07-1900/
+END:VEVENT
+END:VCALENDAR

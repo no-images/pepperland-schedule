@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:763237B2-0A22-4B70-84B6-AD840B42E891@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181003T183000
+DTEND;TZID=Asia/Tokyo:20181003T190000
+SUMMARY:【セプテンバーミー　1st Full Album 「セプテンバ
+ ーミー」リリースツアー「Plus Ultra 2018」＜振替公演＞
+ 】
+DESCRIPTION:TICKET: ¥3000(DRINK代別)\n\nセプテンバーミー／ド
+ ラマチックアラスカ\n\n本公演は、「Plus Ultra Tour 2018」
+ ７月８日（日）岡山PEPPERLAND公演の振替公演となります
+ 。\n\n①７月８日（日）岡山PEPPERLAND公演のチケットを
+ お持ちのお客様\n\n上記振替公演にご入場いただけます
+ 。特別な手続きは必要ありません。\n\n②上記公演のチ
+ ケットを新規購入希望のお客様、下記日時より一般発
+ 売を行います。\n\n◆一般発売：８月２５日（土）１０
+ ：００〜\n\nイープラス：eplus.jp
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-10-03-1830/
+END:VEVENT
+END:VCALENDAR

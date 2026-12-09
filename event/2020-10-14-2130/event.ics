@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:76rtc79g53r7788kqi4hngf2pk@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20201014T213000
+DTEND;TZID=Asia/Tokyo:20201014T220000
+SUMMARY:【BROADCAST [MUSICK INFLUENCER]】
+DESCRIPTION:TICKET: 投げ銭\n\nやっほー(ワンマン)\n\nPEPEPRLAND
+  YOUTUBE\n\nhttps://www.youtube.com/user/xxxpepperland1974
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-10-14-2130/
+END:VEVENT
+END:VCALENDAR

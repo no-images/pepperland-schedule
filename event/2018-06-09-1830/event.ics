@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:9E1D333D-1593-4954-A4B0-8ACD502F7AE2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180609T183001
+DTEND;TZID=Asia/Tokyo:20180609T190001
+SUMMARY:【トキコウジpresents!「ROCK NIGHT」】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\n鶴＆TheBoogieMeister／AGGS／
+ リハビリボウズ／倉田奏(Humandogs)／クサチダイスケ／
+ イシイケンタバンド／スタールーズ／ポイスピナーユ
+ ウヤ／タナカマサヒロ／TheNothingFaceFromColombia／Jerry Mous
+ ／向こう岸／TOKI KOJI BAND\n\n自分の予想を超えたエネル
+ ギーを見たとき僕は笑ってしまう。そしてムクムクと
+ 元気がわいてくる。それは何か計画的なものでは無く
+ 無自覚にも夢中に人がなっている瞬間だったり、突発
+ 的に今この状況を変えてしまえるパワーだったり、ど
+ ん底からもう一度立ち上がる人が生きてる力。そんな
+ エネルギー、パワーがここペパーランドにはある。そ
+ れを僕は伝えたいと思っている。言葉だけでは難しい
+ 事だから楽器を持って歌を歌っている。気の合う友達
+ を集めてバンドをやってる。わかってもらえると思う
+ 。6月9日と10日にそんな演者を集めた。総勢28組今決ま
+ っている。あなたの目で確かめてもらいたい。いい日
+ になる。体で感じてほしい。それが全てだと僕は思う
+ 。夢を一緒に見よう。これはとんでもなくでっかい夢
+ の塊なんだ。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-06-09-1830/
+END:VEVENT
+END:VCALENDAR

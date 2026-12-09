@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:h6c3sflnnegf6a420khrbqg5es@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250810T153000
+DTEND;TZID=Asia/Tokyo:20250810T160000
+SUMMARY:【TURN ON\,TUNE IN\,and LIVE !!! 2025 crisis】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\nTalk:ハナムラチカヒロ+
+ 能勢伊勢雄 対談\n「なぜ今の時代に「慈しみ主義」が
+ 必要なのか」\n\nLive&Performance:higa kengo／壊れたホテル(
+ ソロ)+ケンジルビエン(antibody collective・身体パフォーマ
+ ンス)／「見えない首輪～「慈しみ主義」をめぐるダイ
+ アローグ」ハナムラチカヒロ(シアトリカルパフォーマ
+ ンス)+Dr.H.パットナム(Generative AI)+松元享平(質問者)／能
+ 勢遊神+田中恵一+さゆり(beZen鼓空・和太鼓)\n\ndecoration:
+ 能勢聖紅
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-08-10-1530/
+END:VEVENT
+END:VCALENDAR

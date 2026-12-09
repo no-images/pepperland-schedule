@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:am0ms3vojjq6lmunqkh0g2pso8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220430T173000
+DTEND;TZID=Asia/Tokyo:20220430T180000
+SUMMARY:【LOVESONG大会】
+DESCRIPTION:TICKET: 1500(DRINK代別) 入場問診票\n\n能勢慶子／
+ 岡茂毅／梨沙／石原慧／上園佳祐／マナブヘンダーソ
+ ン／加治昇一郎／まみぞう／マッコイ／ZALAR／おーた
+ け@じぇーむず(東京)／トキコウジ／田中雄大／マッシ
+ ュ星川\n\n入場など、ライブハウスでのお客様の流れ\n\
+ n入場するまでに時間がかかりますので予め読んでいた
+ だけるとスムーズになりますのでご協力ください。\n\n
+ http://www.pepperland.net/COVID.html\n上記URLのコロナウイルス
+ 対策を実施しております。\n来場されるお客様、出演
+ 者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-04-30-1730/
+END:VEVENT
+END:VCALENDAR

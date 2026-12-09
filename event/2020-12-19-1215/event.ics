@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0645CA05-3338-42B1-86CE-8B176B73802D@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20201219T121500
+DTEND;TZID=Asia/Tokyo:20201219T123000
+SUMMARY:軽音フォーク年末ライブ
+DESCRIPTION:TICKET: 400(+Drink代別)\n\n出演者多数\n\n例年なら
+ 一年の多くを海外ツアーに明け暮れるはずの世界的サ
+ イケデリア・アシッドマザーズテンプルが西日本四都
+ 市を巡る今年世界で唯一のツアーを敢行！毎年恒例と
+ なっている暮の国内ツアーを迎えられる悦びも今年は
+ 一層格別にして、世界屈指の爆音剛腕サイケが人生を
+ 変え得るとびきりの一夜になるはず！AMTが駆るスペー
+ スシップ・ペパーランドに乗り込んで、暗黒と極彩色
+ の銀河の果てまで！！\n\n入場など、ライブハウスでの
+ お客様の流れ\n\n入場するまでに時間がかかりますので
+ 予め読んでいただけるとスムーズになりますのでご協
+ 力ください。\n\nhttp://www.pepperland.net/COVID.html\n上記URLの
+ コロナウイルス対策を実施しております。\n来場され
+ るお客様、出演者の皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2020-12-19-1215/
+END:VEVENT
+END:VCALENDAR

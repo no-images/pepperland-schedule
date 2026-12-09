@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:mp2lk9jvdfvkomcafevct7n8c8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20231119T173000
+DTEND;TZID=Asia/Tokyo:20231119T180000
+SUMMARY:【TOKYOてふてふ　26都市30公演ONEMAN TOUR「NNEEOORAGE
+ 〜翔翔〜」】
+DESCRIPTION:TICKET: 3000/3500(DRINK代別)\n\nTOKYOてふてふ\n\nhttps:
+ //tiget.net/performers/94256
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-11-19-1730/
+END:VEVENT
+END:VCALENDAR

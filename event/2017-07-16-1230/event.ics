@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:aqsv5oudmiqjdb04gk4onrifao@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20170716T123000
+DTEND;TZID=Asia/Tokyo:20170716T130000
+SUMMARY:【岡大軽音FOLK OB/OG OldWave in 岡山2017】
+DESCRIPTION:TICKET: 一般¥1500-/大学生以下¥0-(+1Drink¥500-)\n\n
+ 夕餉2/3／竹中＆マドンカ／幼稚園バンド／百姓一揆／B
+ ETZ9／ジュリアン／ピープル／行方不明／Mix:Modern／Ku-Do
+ ／Silver 49ers
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2017-07-16-1230/
+END:VEVENT
+END:VCALENDAR

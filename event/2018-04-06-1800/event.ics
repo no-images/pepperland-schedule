@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:4A1A5FFD-996C-427F-A2EF-1824AFFC6129@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20180406T180000
+DTEND;TZID=Asia/Tokyo:20180406T183000
+SUMMARY:【伝説の放浪カモメツアー2018】
+DESCRIPTION:TICKET: 2500／3000(DRINK代別)\n\nスキッツォイドマ
+ ン／PJJ／モケーレムベンベ／ギャーギャーズ／みるき
+ ーうぇい\n\n予約は以下URLから\n\nhttps://asrs.shop-pro.jp/?pid
+ =128647219\n\n各地で様々なメンツで行われ、どの内容も
+ 気になるメンツとなっているASR RECORDS presents「伝説の
+ 放浪カモメツアー2018」がペパーランドにもやってきま
+ す！新メンバーとなっては初の岡山ライブとなる地獄
+ からやってくる、みんなDIE好きスキッツォイドマン、
+ 昨年8月ぶりにやってくる 生活と音楽の中で生まれた
+ ものを歌うモケーレムベンベ。様々なジャンルの音楽
+ を取り込んだ上でPOPかるROCK、そんな理屈を吹き飛ばす
+ ような圧倒的なステージングで見るものを圧倒するギ
+ ャーギャーズ、楽曲にどこか懐かしさを感じさせ、音
+ 楽と向かい合う歌詞が特長的なPJJ。本人の実体験から
+ 生み出されたという歌詞、独特の世界観で展開するみ
+ るきーうぇい。こんな贅沢メンツで何かが起きないわ
+ けがない！！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-04-06-1800/
+END:VEVENT
+END:VCALENDAR

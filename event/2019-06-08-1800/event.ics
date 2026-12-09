@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:DE7EE47C-E699-4EA9-8555-3276BF6FFEEF@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190608T180001
+DTEND;TZID=Asia/Tokyo:20190608T183001
+SUMMARY:【TOKI KOJI presents! "ROCK DAYs 2019"】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nトキコウジバンド／森
+ 安健治／タナカマサヒロ／イシイケンタバンド／宇宙
+ 三輪車（福井）／AGGS／KETCHP HRADS／クサチダイスケ／倉
+ 田奏（Human Dogs）／渦／炙りなタウン／猫田にこ（福山
+ ）BOOCUSS／ホバーボード／チキチキボーンズ／Siberia／
+ リハビリボウズ／向こう岸
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-06-08-1800/
+END:VEVENT
+END:VCALENDAR

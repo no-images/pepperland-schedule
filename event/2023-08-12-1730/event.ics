@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:gi7k0pc26i9i774qiceiepuejc@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230812T173000
+DTEND;TZID=Asia/Tokyo:20230812T180000
+SUMMARY:【奇音がする日 vol.2】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nWednesday／Plugman／能勢遊
+ 神／炭太郎／BAD BLOOD／HD&SN／and more\n\nfood   土佐☆はち
+ きん地鶏炭火焼き&土佐•夏野菜
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-08-12-1730/
+END:VEVENT
+END:VCALENDAR

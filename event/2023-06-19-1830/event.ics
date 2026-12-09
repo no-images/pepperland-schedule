@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:k9nt7qib45uh5lj4btst9442b8@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20230619T183000
+DTEND;TZID=Asia/Tokyo:20230619T190000
+SUMMARY:【Ryosuke Kiyasu Japan tour】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nRyosuke Kiyasu／A Tribe Called 
+ NoiZ／dios del mal／Eri Minamiguchi／武田充貴／Plugman\n\nRyosuke
+  Kiyasu / キヤスリョウスケ\n\nドラマー / スネアドラマ
+ ー。\nソロとしてのライブ活動を2003年カナダのトロン
+ トでスタートする。\nJazzミュージシャンやノイズアー
+ ティストとのセッションや、\n自身リーダーバンドSETE 
+ STAR SEPT\, Kiyasu Orchestraのドラマーとして活動。\n2012年か
+ ら現在まで灰野敬二氏の不失者のドラマーとしても活
+ 動中。\n\n2016年 大手メディアサイトのVICEフランスに特
+ 集記事が掲載、台湾の新聞\n「Taiwan Times」にもインタ
+ ビュー記事が掲載される。\n2018年イギリスの国営放送 
+ BBCニュースでソロパフォーマンスが取り上げられ、ス
+ ウェーデンのアパレルブランド「Our Legacy」のCMにも出
+ 演。\n2022年8月に世界最大級の国際パーカッションフェ
+ スティバル Überschlag Festivalにスネアドラム奏者として
+ 招待される。\n\n現在までに世界55ヵ国をツアーし、200
+ を超える作品（関連作含む）が世界各地のレーベルよ
+ りリリースされている。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2023-06-19-1830/
+END:VEVENT
+END:VCALENDAR

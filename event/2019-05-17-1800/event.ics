@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:84B6D191-5169-4940-BC65-9E63A4CAC712@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20190517T180000
+DTEND;TZID=Asia/Tokyo:20190517T183000
+SUMMARY:【まなっちゃん初夏の行楽ツアー2019 『ぼくらの
+ LIFE』】
+DESCRIPTION:TICKET: 3500(DRINK代別) Lコード61737／e+\n\n永原真
+ 夏＋SUPER GOOD BAND / 東京カランコロン / ワッツーシゾン
+ ビ\n\n(1) e＋ :  https://eplus.jp/sf/detail/\n\n2880050001-P0030001 /\n
+ \n(2) ローソン : Ｌコード 61737\n\nhttps://l-tike.com/search/?key
+ word=61737\n​
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2019-05-17-1800/
+END:VEVENT
+END:VCALENDAR

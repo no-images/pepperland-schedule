@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6E87DFA7-37DF-4FFD-975C-545AFFCF73DB@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20181124T173000
+DTEND;TZID=Asia/Tokyo:20181124T180000
+SUMMARY:【eastern youth 極東最前線/巡業 ～石の上にも三十
+ 年～】
+DESCRIPTION:TICKET: 4000(DRINK代別)\n\neastern youth\n\n一般発売ー
+ 8/11（土）\n\n企画/制作 SMASH / 裸足の音楽社\n\n主催・問
+ い合わせ：YUMEBANCHI 夢番地(岡山):086-231-3531\n\n祝！走り
+ 続けて３０周年！多くのリスナーを魅了し続け、ロッ
+ ク、パンク、ハードコアなど多岐にわたるバンドマン
+ にも影響を与え、愛され続けているeastern youth。長い活
+ 動のなか、吉野氏が倒れたり、ベースの二宮氏の脱退
+ 、村岡ゆか氏が加入するなど、様々な変化をしつつ石
+ の上にも30年。直近アルバム2作が配信解禁、そして30
+ 周年の節目のシングル『循環バス』が9/5にデジタル配
+ 信スタート。2018年フジロックフェスティバル、メイン
+ ステージでの出演など常に最高傑作を作り続け、走り
+ 続けるモンスターバンド。ゆか姉の地元岡山ならでは
+ のライブもありますのでeastern youthファンはもちろんの
+ こと、音源しか聞いたことがない人はこの機会に是非
+ 。eastern youthのライブを見ることでしか感じられない熱
+ があります。必見!!!!
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2018-11-24-1730/
+END:VEVENT
+END:VCALENDAR

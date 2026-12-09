@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:84F5AFFC-5DA4-4BFA-82C8-6B28B2E24796@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160730T180001
+DTEND;TZID=Asia/Tokyo:20160730T183001
+SUMMARY:【HAWAIIAN6 presents Dancers In The Dark TOUR】
+DESCRIPTION:TICKET: ￥3000-／¥3500-（＋1Drink¥500-）http://ikkinot
+ dead.com/dancersinthedark/\n\nHAWAIIAN6 ／dustbox\n\nHAWAIIAN6の4thア
+ ルバム"Dancers in the dark"発売2日後からスタートされるレ
+ コ発ツアー。約半年ぶり！ペパーランドにHAWAIIAN6カム
+ バック！モッシュの嵐‼嵐‼嵐‼だったライブが記憶
+ に新しく、懐かしのあの曲から今回リリースされたア
+ ルバムからの新曲などなど。 どんなセットリストでHAW
+ AIIAN6vsお客さんのLIVEが繰り広げられるのだろうか... ！
+ ！対バンドは、これまたHAWAIIAN6の古友でもあり良きラ
+ イバルでもあるdustboxが決定！真夏の灼熱地獄ペパーラ
+ ンドへぜひ半袖半パン準備満タンでお越しください！
+ ！
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-07-30-1800/
+END:VEVENT
+END:VCALENDAR

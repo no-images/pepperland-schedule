@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:D4D71269-EDDE-4C85-829B-4E70FD3354B2@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20140615T170000
+DTEND;TZID=Asia/Tokyo:20140615T173000
+SUMMARY:【HELTER SKELTER vol.3】
+DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\nWEIRD KIDS／VANCO HE
+ NDERSONS／D×D×D／SCHERZOS／虚弱ラリアット／BROKEN HEARTS CLU
+ B BAND／OUT CAST／ASPHALT／32×38／HELLBRAIN\n\n前回の企画も大
+ 盛況！CD発売したり県外進出したりと勢い乗りまくり
+ のHELL BRAIN企画第3弾！今回は約10年ぶりのCDリリースを
+ はたした広島ハードコア界の重鎮ASPHALTと岡山ではお馴
+ 染みになってきている福山ハードコアバンド、虚弱ラ
+ リアットを迎えてのロックかつパンクなイベントにな
+ っております！両バンドともレコ発という豪華さに加
+ えて津山サイコビリー界からは32×38と地元バンドが7バ
+ ンドの総勢10バンド！！！！来るしかないでしょう！
+ ！！！可愛い奥さんがいるのに女子に大人気(自称)な
+ 究極のリア充イケメンギタリストに祝い酒を飲ませよ
+ う！みんなで打ち上げも参加して盛り上がるっきゃな
+ いでしょう！！！！(HELL BRAIN/Gu. RYOTA)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2014-06-15-1700/
+END:VEVENT
+END:VCALENDAR

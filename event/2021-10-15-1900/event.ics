@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:20BED55C-8D0B-43C1-B6E0-E55F1125F8B8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20211015T190000
+DTEND;TZID=Asia/Tokyo:20211015T193000
+SUMMARY:【Loosen vol.2】振替イベント
+DESCRIPTION:TICKET: 1500/1800(DRINK代別) 入場問診票\n\nLive This M
+ oment／Sugano Takeshi／ISSON／Ryo／MANISDRON\n\n入場など、ライ
+ ブハウスでのお客様の流れ\n\n入場するまでに時間がか
+ かりますので予め読んでいただけるとスムーズになり
+ ますのでご協力ください。\n\nhttp://www.pepperland.net/COVID.h
+ tml\n上記URLのコロナウイルス対策を実施しております
+ 。\n来場されるお客様、出演者の皆様は予めご一読く
+ ださい。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2021-10-15-1900/
+END:VEVENT
+END:VCALENDAR

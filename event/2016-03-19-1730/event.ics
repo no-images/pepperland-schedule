@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:0483BA6F-4A74-4B56-8659-360D4CB79741@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160319T173000
+DTEND;TZID=Asia/Tokyo:20160319T180000
+SUMMARY:【the dark side of the monochrome】
+DESCRIPTION:TICKET: TICKET ￥4500-／¥5000-（＋1Drink¥500-） Lコ
+ ード:6456\n\nKözi / 藤田幸也エレクトリック！/ gibkiy gibki
+ y gibkiy
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-03-19-1730/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:6D964076-00E2-47CD-9102-3601768253CC@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20251031T190000
+DTEND;TZID=Asia/Tokyo:20251031T190000
+SUMMARY:【HIPHOPトークライブ「放課後学習」 KBCのHIPHOPを
+ テーマにしたサブカル・文化系イベント】
+DESCRIPTION:TICKET: 1000（+1drink）\n\nペパーランドで不定期
+ 開催している「HIP HOP」をテーマにしたトークイベント
+ 「放課後学習」、今回は公開レコーディングイベント
+ として開催します。\n\n自作の8小節RAPや詩を持ち寄っ
+ てマイクリレー（Beats by KAZ-SHIT）を制作します。RAPだ
+ けでなく歌での参加も歓迎です。是非面白い曲を制作
+ しましょう。\n\n現役のMC、バンドマンから、今後音楽
+ 活動を考えている方などどなたでも参加できます。ま
+ たレコーディング風景を見学したい閲覧者の入場も可
+ 能です。\n\n◯参加申し込みフォーム\nhttps://sgfm.jp/f/2025
+ 1031pepperland\n\n当日参加も可能ですが、事前に参加フォ
+ ームでお申し込みいただけると当日の運営が円滑に進
+ めることが出来ます。ご協力よろしくお願いします。\
+ nレコーディングした音源は、年内にはYouTubeなどで公
+ 開予定。\n当日はイベント風景の撮影も入ります。\n\n
+ ◯イベント詳細\n\n時間：19:00～23:00（予定）\n\n◯費用\
+ n\nマイクリレー参加者（大人）2\,000円+1D\n\nマイクリレ
+ ー参加者（学生）500円+1D\n\n閲覧者　1\,000円+1D\n\n◯タ
+ イトルとテーマ\n\nタイトル：ROYAL RUMBLE\n\nテーマ：自
+ 己アピール的な内容でOK\n\n※タイトルは、アメリカの
+ プロレス団体WWEが開催する年に一度のオールスター戦\
+ n\n◯ビートURL\n\nhttps://drive.google.com/file/d/1Dq6DuP9unBDe5M200l
+ ILntsEFrLzUtz2/\n\n※今回のマイクリレー以外での使用はお
+ 控えください（無断転載禁止）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-10-31-1900/
+END:VEVENT
+END:VCALENDAR

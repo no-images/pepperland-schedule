@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:64457826-8AB1-46D2-82CC-2CE76B3FD200@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160802T193000
+DTEND;TZID=Asia/Tokyo:20160802T200000
+SUMMARY:【NOUP PARADE!】
+DESCRIPTION:TICKET: ¥1800-／¥2000-（＋1Drink¥500-）\n\n[ACT] HUMAN
+  TOYS(France)／catalogue(France)／駅前旅館／THE NOUP｜[映画上
+ 映] Le Dernier Cri「HOPITAL BRUT」(45min)／andmore\n\nフランスマ
+ ルセイユのアンダーグラウンドシーンで名を轟かす女
+ 性ボーカルゴシックパンクバンドHUMAN TOYSと、ノイジー
+ なギターをエレクトロビートにのせ、ボディミュージ
+ ックにも通じる攻撃的なサウンドを聴かせるcatalogueが
+ 岡山へ！両バンド共に一筋縄ではいかない異質な匂い
+ を漂わせており、日本では接する機会の少ないマルセ
+ イユシーンの音を是非体感していただきたい！\n当日
+ はHUMAN TOYSメンバーと深い親交のあるマルセイユのアー
+ ト集団"Le Dernier Cri(ル・デルニエ・クリ)"が制作した映
+ 像作品「HOPITAL BRUT(45min)」の上映会も、ライブ終演後に
+ 行います。田名網敬一などを彷彿とさせる過激なアニ
+ メーション作品で必見です。\nライブ、映像共に刺激
+ 的な体験になると思いますので、是非ご来場よろしく
+ お願いします！\n\n◎HUMAN TOYS\n\nhttp://youtu.be/1sfGi9PKg10\n\n
+ ◎CATALOGUE\n\nhttps://vimeo.com/147174120\n\nhttps://catalogue.bandcamp
+ .com/\n\n■映画HOPITAL BRUT紹介\nLe Dernier Criの最初のハード
+ コアアニメMEGAMIX作品。1999年作、約45分。\nトリップし
+ まくりの音像とエクストリームノイズが視覚と聴覚を
+ 襲う。\n\n【Le Dernier Criプロフィール】\n\nアートディレ
+ クター“Pakito Bolino”率いる、マルセイユを拠点とする
+ シルクスクリーンを使った出版芸術集団。かつて映画
+ や演劇のポスターなどで日常的に使用されながら、80
+ 年代以降、衰退した“セリグラフ”という印刷技法を
+ 、アーティストの表現メディアとして再興し、以降20
+ 年以上にわたりグラフィックジンの第一線で、世界中
+ のアーティストとのコラボレーションにより刺激的な
+ アートブックやポスターを出版する一方で、世界各地
+ で様々な展覧会を開催している。\n現在では、Le Dernier 
+ Criで研修を受けた多くのアーティストたちが、各々に
+ プリント作品を発表し、セリグラフはフランスの小出
+ 版の世界で不可欠の手段となっている。\n\nル・デルニ
+ エ・クリHP\n\nhttp://www.lederniercri.org/
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-08-02-1930/
+END:VEVENT
+END:VCALENDAR

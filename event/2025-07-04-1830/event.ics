@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:pj5u96auu6ru0p9upeaclameso@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20250704T183000
+DTEND;TZID=Asia/Tokyo:20250704T190000
+SUMMARY:【SOUNDHOLI x 無音の残響】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nじょん／タニユウキ／
+ 生霊／田中恵一 + calendula／山岡迷子／The刺激ex.
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2025-07-04-1830/
+END:VEVENT
+END:VCALENDAR

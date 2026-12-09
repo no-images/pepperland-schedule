@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:C9E23D83-B126-4CF0-8BBC-7B9E48CD9527@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20160917T170001
+DTEND;TZID=Asia/Tokyo:20160917T173001
+SUMMARY:【Colors & Scale Release Tour】
+DESCRIPTION:TICKET: ￥2500-／¥3000-(+1Drink¥500-) ／e+\n\n[LIVE]KONC
+ OS／カジヒデキ／strike three!／さんだるズ／タニユウキ&
+ アブラヤバンド[DJ]kawahara (LISTEN TO YOUR RADIO)／Ari-chang（PO
+ PLIFE）\n\n今年二月ペパーランドで行われたAFTER SCOOL TOUR
+ S \, "now and here"が大盛況に終わったのが記憶に新しいKON
+ COSがバンド編成となり初のニューアルバムをひっさげ
+ 再びやってきます！！\nバンドセットとなり更にパワ
+ ーが増し過去のツアーで積み重ねたスキルとパフォー
+ マンスは、もう今日が最高だ！と常に言ってしまうく
+ らいのライブをかますKONCOS。そしてこちらも今年五月
+ にニューアルバム「THE　BLUE　BOY」を発売したばかりの
+ カジヒデキさんもバックバンドにKONCOSが参加してやっ
+ てきます！\n今年デビュー２０周年を迎えたアニバー
+ サリーイヤーに初のペパーランドとの事で期待大でし
+ かない！！\n\n岡山からはアグレッシブな大人達が奏で
+ るパワーポップバンドstrike three!とキュートでパワフル
+ なガールズポップパンクバンドさんだるズが盛り上げ
+ ます！\nそしてDJは前回同様、Kawahara(LISTEN TO YOUR RADIO)と
+ Ari-chang(POPLIFE)が素敵なBGMを担当！！\n三連休の始まり
+ が最高の夜になりそうです...！\nぜひとも2バンドのニ
+ ューアルバムをGETして予習バッチシでみんなで大合唱
+ しましょう！！（田邊）
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2016-09-17-1700/
+END:VEVENT
+END:VCALENDAR

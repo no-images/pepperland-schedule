@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:ag4nq1u32osbb7e1k2i4cbl8g0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20240818T163000
+DTEND;TZID=Asia/Tokyo:20240818T170000
+SUMMARY:【TRIPLANE 20周年アルバム発売記念 47都道府県ツア
+ ー "BEST FLIGHT"】
+DESCRIPTION:TICKET: 5000(DRINK代別)\n\nTRIPLANE\n\n企画制作：TRIPL
+ ANE / エゾガシマレーベル / ukigmo\n\n問い合わせ：ユニオ
+ ン音楽事務所　TEL:082-247-6111(平日11:00〜17:00)
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-08-18-1630/
+END:VEVENT
+END:VCALENDAR

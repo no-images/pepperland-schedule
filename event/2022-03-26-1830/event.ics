@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CE839221-CB1F-4A41-9BDD-FB6C97F47BE8@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20220326T183000
+DTEND;TZID=Asia/Tokyo:20220326T190000
+SUMMARY:【BrandNewRock’n‘RollShow】
+DESCRIPTION:TICKET: 2000(DRINK代別) 入場問診票\n\nシシカバブ
+ ／暴言部／イサオ＆アホン$ズ／156／トキコウジバンド
+ \n\n入場など、ライブハウスでのお客様の流れ\n\n入場
+ するまでに時間がかかりますので予め読んでいただけ
+ るとスムーズになりますのでご協力ください。\n\nhttp:/
+ /www.pepperland.net/COVID.html\n上記URLのコロナウイルス対策
+ を実施しております。\n来場されるお客様、出演者の
+ 皆様は予めご一読ください。
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2022-03-26-1830/
+END:VEVENT
+END:VCALENDAR

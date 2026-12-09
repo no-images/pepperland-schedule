@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:CC0F78C6-23A2-49F5-8EFA-208E85C2D2CC@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20260828T190000
+DTEND;TZID=Asia/Tokyo:20260828T193000
+SUMMARY:【空き缶蹴飛ばすあの感じvol.45】
+DESCRIPTION:TICKET: ¥2000／学生¥1500(DRINK代別)\n\nタニユウキ
+ &ボルキャニックス\n\nshort*short\n\nスタールーズ\n\nほう
+ とう\n\nぐうたらマジック\n\nテアトルム
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-08-28-1900/
+END:VEVENT
+END:VCALENDAR

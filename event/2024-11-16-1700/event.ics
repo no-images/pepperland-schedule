@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:p1rr6r0gejkdukqvsjrh55eog0@google.com@pepperland-schedule
+DTSTAMP:20261209T211609Z
+DTSTART;TZID=Asia/Tokyo:20241116T170000
+DTEND;TZID=Asia/Tokyo:20241116T170100
+SUMMARY:【MOJO BEAT vol.38  20th anniversary\n涙のラスト！サヨ
+ ナラだけどサヨナラじゃない\n& 夜のストレンジャーズ
+ 『新世界』レコ発！】
+DESCRIPTION:TICKET: 2500(高校生以下無料)(DRINK代別)\n\n【LIVE
+ 】\n\n夜のストレンジャーズ(tokyo)／\nTHE GARNETS(osaka)／\nT
+ HE TICTACS(kobe)／\n吉見拓哉とつゆ知らず(osaka)／\nギター
+ パンダ／\nジャマーズ／\ntrick-star／\nMOJO BEAT\n\n【DJ】\n\
+ n猫／\nyo!hey!\n\n【FOOD】\n\n金星／\nMOJO CURRY
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2024-11-16-1700/
+END:VEVENT
+END:VCALENDAR
