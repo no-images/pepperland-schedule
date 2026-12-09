@@ -35,6 +35,14 @@ Data mapping (house rules, confirmed from real calendar data):
                         fetched, the flyer falls back to the 50th
                         anniversary image. Remaining description HTML
                         is the lineup / details free text.
+
+Recurrence: the public iCal feed does NOT expand recurring events --
+a master VEVENT carries an RRULE and stands for every occurrence.
+Google Calendar (and the connector path, which asks for
+singleEvents) expands them, so events_from_ics expands RRULEs
+itself, honouring UNTIL / COUNT / EXDATE and RECURRENCE-ID
+overrides. Without this, monthly meetings such as Okayama Yukai
+silently vanish from their month pages.
 """
 import argparse
 import base64
@@ -107,6 +115,11 @@ def parse_ics(text):
             cur = None
         elif cur is not None and ":" in line:
             key, _, value = line.partition(":")
+            # Keep the raw line (property name + parameters) as well:
+            # the recurrence machinery needs every EXDATE line and the
+            # RECURRENCE-ID of override instances, which the flattened
+            # name-only dict below cannot represent.
+            cur.setdefault("_lines", []).append((key.strip(), value))
             key = key.split(";")[0].strip().upper()
             cur.setdefault(key, value)
     return events
@@ -128,21 +141,282 @@ def ics_unescape(s):
     return (s or "").replace("\\n", "\n").replace("\\,", ",").replace("\\;", ";").replace("\\\\", "\\")
 
 
-def events_from_ics(text):
+def _raw_lines(raw, name):
+    """All values of a property in a raw VEVENT, parameters stripped.
+
+    parse_ics keeps only the first value per property name, so
+    repeated properties (EXDATE) and parameterised ones
+    (RECURRENCE-ID;TZID=...) are read from the raw line list.
+    """
     out = []
-    for raw in parse_ics(text):
+    for key, value in raw.get("_lines", []):
+        if key.split(";")[0].strip().upper() == name:
+            out.append(value)
+    return out
+
+
+# ------------------------------------------------------------- recurrence
+# The public iCal feed does not expand recurring events: a master
+# VEVENT with an RRULE stands for all of its occurrences. Expand them
+# here so the ICS path produces the same event list as Google
+# Calendar / the connector path (singleEvents). Supported: FREQ
+# DAILY / WEEKLY / MONTHLY / YEARLY with INTERVAL, COUNT, UNTIL,
+# BYDAY (incl. ordinal forms like -1SA), BYMONTHDAY and BYMONTH --
+# covering the patterns this calendar actually uses (monthly last
+# Saturday / last Wednesday) plus the common general ones. EXDATE
+# exclusions and RECURRENCE-ID override instances are honoured.
+
+MAX_OCCURRENCES = 5000   # per master event; far above any real series
+MAX_PERIODS = 20000      # iteration guard for the expansion loops
+
+_WEEKDAY_CODES = {"MO": 0, "TU": 1, "WE": 2, "TH": 3, "FR": 4, "SA": 5, "SU": 6}
+_BYDAY_TOKEN_RE = re.compile(r"^([+-]?\d{1,2})?([A-Z]{2})$")
+
+
+def parse_rrule(value):
+    rule = {}
+    for part in (value or "").split(";"):
+        if "=" in part:
+            k, _, v = part.partition("=")
+            rule[k.strip().upper()] = v.strip()
+    return rule
+
+
+def _parse_byday(value):
+    out = []
+    for tok in (value or "").split(","):
+        m = _BYDAY_TOKEN_RE.match(tok.strip().upper())
+        if m and m.group(2) in _WEEKDAY_CODES:
+            ordinal = int(m.group(1)) if m.group(1) else None
+            out.append((ordinal, _WEEKDAY_CODES[m.group(2)]))
+    return out
+
+
+def _parse_int_list(value):
+    out = []
+    for tok in (value or "").split(","):
+        try:
+            out.append(int(tok))
+        except ValueError:
+            pass
+    return out
+
+
+def _month_candidate_days(year, month, start, byday, bymonthday):
+    """Sorted day-of-month numbers in (year, month) the rule selects."""
+    import calendar as _cal
+    ndays = _cal.monthrange(year, month)[1]
+    days = set()
+    for d in bymonthday:
+        day = d if d > 0 else ndays + d + 1
+        if 1 <= day <= ndays:
+            days.add(day)
+    for ordinal, wd in byday:
+        matches = [d for d in range(1, ndays + 1)
+                   if dt.date(year, month, d).weekday() == wd]
+        if ordinal is None:
+            days.update(matches)
+        elif 0 < ordinal <= len(matches):
+            days.add(matches[ordinal - 1])
+        elif ordinal < 0 and -ordinal <= len(matches):
+            days.add(matches[ordinal])
+    if not byday and not bymonthday and start.day <= ndays:
+        days.add(start.day)
+    return sorted(days)
+
+
+def expand_rrule(start, rule, horizon):
+    """Occurrence start datetimes for an RRULE, chronological.
+
+    COUNT counts rule-generated instances (before EXDATE removal, per
+    RFC 5545) and UNTIL is inclusive; both stop generation, as does
+    `horizon` (the end of the site's target period) and a hard cap,
+    so an open-ended rule cannot run away.
+    """
+    freq = rule.get("FREQ", "").upper()
+    try:
+        interval = max(1, int(rule.get("INTERVAL", "1")))
+    except ValueError:
+        interval = 1
+    count_limit = None
+    if rule.get("COUNT"):
+        try:
+            count_limit = int(rule["COUNT"])
+        except ValueError:
+            count_limit = None
+    until = parse_ics_datetime(rule["UNTIL"]) if rule.get("UNTIL") else None
+    byday = _parse_byday(rule["BYDAY"]) if rule.get("BYDAY") else []
+    bymonthday = _parse_int_list(rule["BYMONTHDAY"]) if rule.get("BYMONTHDAY") else []
+    bymonth = _parse_int_list(rule["BYMONTH"]) if rule.get("BYMONTH") else []
+
+    hard_stop = horizon
+    if until is not None and until < hard_stop:
+        hard_stop = until
+
+    occurrences = []
+
+    def offer(cand):
+        """Record one candidate; False means generation is finished."""
+        if cand < start:
+            return True  # before the first instance: skip, keep going
+        if until is not None and cand > until:
+            return False
+        if cand > horizon:
+            return False
+        occurrences.append(cand)
+        return (len(occurrences) < MAX_OCCURRENCES
+                and (count_limit is None or len(occurrences) < count_limit))
+
+    def done():
+        return (len(occurrences) >= MAX_OCCURRENCES
+                or (count_limit is not None and len(occurrences) >= count_limit))
+
+    tod = start.timetz()
+
+    def at(day):
+        return dt.datetime.combine(day, tod)
+
+    if freq == "DAILY":
+        weekdays = {wd for _, wd in byday} if byday else None
+        step = 0
+        while not done() and step <= MAX_PERIODS:
+            cand = start + dt.timedelta(days=interval * step)
+            step += 1
+            if cand > hard_stop and step > 1:
+                break
+            if bymonth and cand.month not in bymonth:
+                continue
+            if weekdays is not None and cand.weekday() not in weekdays:
+                continue
+            if bymonthday and cand.day not in bymonthday:
+                continue
+            if not offer(cand):
+                break
+    elif freq == "WEEKLY":
+        weekdays = sorted({wd for _, wd in byday}) or [start.weekday()]
+        monday = start.date() - dt.timedelta(days=start.weekday())
+        step = 0
+        while not done() and step <= MAX_PERIODS:
+            week = monday + dt.timedelta(weeks=interval * step)
+            step += 1
+            if at(week) > hard_stop and step > 1:
+                break
+            for wd in weekdays:
+                if not offer(at(week + dt.timedelta(days=wd))):
+                    return occurrences
+    elif freq == "MONTHLY":
+        base = start.year * 12 + (start.month - 1)
+        step = 0
+        while not done() and step <= MAX_PERIODS:
+            y, m0 = divmod(base + interval * step, 12)
+            step += 1
+            if at(dt.date(y, m0 + 1, 1)) > hard_stop and step > 1:
+                break
+            if bymonth and (m0 + 1) not in bymonth:
+                continue
+            for d in _month_candidate_days(y, m0 + 1, start, byday, bymonthday):
+                if not offer(at(dt.date(y, m0 + 1, d))):
+                    return occurrences
+    elif freq == "YEARLY":
+        months = sorted(bymonth) or [start.month]
+        step = 0
+        while not done() and step <= MAX_PERIODS:
+            y = start.year + interval * step
+            step += 1
+            if at(dt.date(y, months[0], 1)) > hard_stop and step > 1:
+                break
+            for m in months:
+                for d in _month_candidate_days(y, m, start, byday, bymonthday):
+                    if not offer(at(dt.date(y, m, d))):
+                        return occurrences
+    else:
+        occurrences = [start] if start <= hard_stop else []
+
+    # DTSTART is always the first instance of the series, even if it
+    # does not itself match the rule (RFC 5545); the rules in this
+    # calendar always match, so this is only a safety net.
+    if (start not in occurrences and start <= hard_stop
+            and (count_limit is None or len(occurrences) < count_limit)):
+        occurrences.insert(0, start)
+    return occurrences
+
+
+def events_from_ics(text):
+    raws = parse_ics(text)
+    parsed = []
+    for raw in raws:
         start = parse_ics_datetime(raw.get("DTSTART", ""))
-        end = parse_ics_datetime(raw.get("DTEND", ""))
         if start is None:
             continue
+        end = parse_ics_datetime(raw.get("DTEND", "")) or start
+        parsed.append((raw, start, end))
+    if not parsed:
+        return []
+
+    # Expansion horizon: the end of the month containing the latest
+    # event in the feed. Every month page the site builds gets its
+    # recurring instances, and open-ended rules stop there.
+    import calendar as _cal
+    latest = max(s for _, s, _ in parsed)
+    horizon = dt.datetime(latest.year, latest.month,
+                          _cal.monthrange(latest.year, latest.month)[1],
+                          23, 59, 59, tzinfo=JST)
+
+    # RECURRENCE-ID instances are hand-edited occurrences of a
+    # recurring series: the generated occurrence at that moment is
+    # suppressed and the override VEVENT takes its place.
+    masters = {}
+    suppressed = set()
+    for raw, start, end in parsed:
+        uid = raw.get("UID", "")
+        if uid and raw.get("RRULE"):
+            masters[uid] = (start, end)
+        for value in _raw_lines(raw, "RECURRENCE-ID"):
+            rid = parse_ics_datetime(value)
+            if rid is not None:
+                suppressed.add((uid, rid))
+
+    out = []
+
+    def emit(raw, start, end, uid_suffix=""):
         out.append({
-            "uid": raw.get("UID", ""),
+            "uid": raw.get("UID", "") + uid_suffix,
             "title": ics_unescape(raw.get("SUMMARY", "")),
             "open": start,
-            "start": end or start,
+            "start": end,
             "location": ics_unescape(raw.get("LOCATION", "")),
             "description": ics_unescape(raw.get("DESCRIPTION", "")),
         })
+
+    for raw, start, end in parsed:
+        uid = raw.get("UID", "")
+        if _raw_lines(raw, "RECURRENCE-ID"):
+            if raw.get("STATUS", "").strip().upper() == "CANCELLED":
+                continue  # this occurrence was cancelled outright
+            if not raw.get("DTEND") and uid in masters:
+                # No end of its own: keep the master event's duration.
+                end = start + (masters[uid][1] - masters[uid][0])
+            emit(raw, start, end)
+            continue
+        if not raw.get("RRULE"):
+            emit(raw, start, end)
+            continue
+        rule = parse_rrule(raw["RRULE"])
+        exdates = set()
+        for value in _raw_lines(raw, "EXDATE"):
+            for piece in value.split(","):
+                ex = parse_ics_datetime(piece)
+                if ex is not None:
+                    exdates.add(ex)
+        duration = end - start
+        for occ in expand_rrule(start, rule, horizon):
+            if occ in exdates or (uid, occ) in suppressed:
+                continue
+            # Instances share the master's UID in the source feed;
+            # suffix the occurrence so the generated feed.ics keeps
+            # a unique UID per event.
+            emit(raw, occ, occ + duration,
+                 uid_suffix="_" + occ.strftime("%Y%m%dT%H%M%S"))
     return out
 
 
