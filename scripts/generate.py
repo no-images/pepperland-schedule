@@ -13,6 +13,19 @@ Data mapping (house rules, confirmed from real calendar data):
   summary            -> event title
   start (DTSTART)    -> OPEN time
   end   (DTEND)      -> START time
+                        Google Calendar cannot express "time TBD",
+                        so staff park undecided shows at sentinel
+                        times: start 11:11 with end 11:11 / 11:12 /
+                        11:41 (the app auto-picks +30 min). If either
+                        the OPEN or the START time is one of these
+                        sentinels, the page shows "OPEN 未定 /
+                        START 未定" instead of the digits.
+                        The Windows calendar app cannot save an
+                        event whose start equals its end, so a show
+                        that really starts when it opens is entered
+                        with the end shifted by one minute (e.g.
+                        20:00 / 20:01). On display, a minute of 01
+                        is therefore shown as 00, on both sides.
   location           -> ticket price text (may include U-25 / student
                         discount notes after a "｜" separator)
   description        -> flyer image for THIS event, resolved in this
@@ -749,7 +762,7 @@ FOOTER_HTML = """<footer class="site-foot">
   <div class="foot-inner">
     <h2 class="foot-h">注意事項</h2>
     <ul class="foot-notes">
-      <li>スケジュールに表記されているチケット代にはドリンク代は含まれておりません。</li>
+      <li>スケジュールに表記されているチケット代にはドリンク代は含まれておりません。<span class="foot-note-inline">※入場時のドリンク代は現在は600円になります</span></li>
       <li>掲載内容は、都合により変更となる場合があります。あらかじめご了承ください。</li>
       <li>現在、ウェブサイト・電話でのチケット予約は行っておりません。購入方法に関しましては電話でのお問い合わせをお願いします。</li>
     </ul>
@@ -775,8 +788,88 @@ HEADER_TMPL = """<header class="site-head">
 </header>"""
 
 
+# Sentinel clock times meaning "time TBD" (see the header docstring):
+# staff set OPEN to 11:11 for undecided shows; the end then stays
+# 11:11, becomes 11:12, or is auto-picked as 11:41 (+30 minutes).
+TBD_TIMES = {(11, 11), (11, 12), (11, 41)}
+
+
+def is_tbd_time(d):
+    return (d.hour, d.minute) in TBD_TIMES
+
+
+def fmt_clock(d):
+    """Clock text for display.
+
+    A minute of 01 is a data-entry artefact (the Windows calendar
+    app cannot save start == end, so the end is shifted by one
+    minute); it is shown as 00. Every other minute is shown as-is.
+    """
+    return "%02d:%02d" % (d.hour, 0 if d.minute == 1 else d.minute)
+
+
+def open_start_text(e):
+    """(OPEN, START) display strings for an event.
+
+    If either time is a TBD sentinel, both render as 未定 and the
+    sentinel digits never reach the page.
+    """
+    if is_tbd_time(e["open"]) or is_tbd_time(e["start"]):
+        return "未定", "未定"
+    return fmt_clock(e["open"]), fmt_clock(e["start"])
+
+
 def esc(s):
     return html.escape(s or "", quote=True)
+
+
+# Body-text linkification. The body is already plain text (tags were
+# stripped upstream). Tokens are split out of the RAW text and every
+# piece is escaped separately, so calendar text can never inject
+# markup into the page. URLs are matched as ASCII runs, so Japanese
+# sentence characters right after a URL stay outside the link.
+LINK_TOKEN_RE = re.compile(
+    r"https?://[\x21-\x7e]+"
+    r"|[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+")
+
+
+def _trim_link_token(tok):
+    """Cut a matched token back to the actual link.
+
+    Stops at quote/bracket characters (they belong to the sentence)
+    and drops trailing punctuation; a closing parenthesis is dropped
+    only when it has no opening partner inside the token.
+    """
+    cut = len(tok)
+    for ch in "\"'<>":
+        i = tok.find(ch)
+        if i != -1:
+            cut = min(cut, i)
+    tok = tok[:cut]
+    while tok and tok[-1] in ".,;:!?":
+        tok = tok[:-1]
+    while tok.endswith(")") and tok.count(")") > tok.count("("):
+        tok = tok[:-1]
+    return tok
+
+
+def linkify_line(text):
+    """Escape one body line, turning URLs / mail addresses into links."""
+    text = text or ""
+    out, pos = [], 0
+    for m in LINK_TOKEN_RE.finditer(text):
+        tok = _trim_link_token(m.group(0))
+        if not tok:
+            continue
+        out.append(esc(text[pos:m.start()]))
+        if tok.startswith(("http://", "https://")):
+            out.append('<a href="%s" target="_blank" rel="noopener">%s</a>'
+                       % (esc(tok), esc(tok)))
+        else:
+            out.append('<a href="mailto:%s">%s</a>' % (esc(tok), esc(tok)))
+        pos = m.start() + len(tok)
+    out.append(esc(text[pos:]))
+    return "".join(out)
 
 
 def fmt_date(d):
@@ -821,9 +914,9 @@ def card_html(e, root):
     d = e["open"].date()
     flyer = display_flyer(e, root)
     detail_url = "%sevent/%s/" % (root, e["slug"])
+    open_txt, start_txt = open_start_text(e)
     share_text = "%s %s OPEN %s / START %s %s" % (
-        d.strftime("%Y.%m.%d"), e["title"],
-        e["open"].strftime("%H:%M"), e["start"].strftime("%H:%M"), VENUE)
+        d.strftime("%Y.%m.%d"), e["title"], open_txt, start_txt, VENUE)
     x_url = "https://twitter.com/intent/tweet?text=%s&url=%s" % (
         urllib.parse.quote(share_text), urllib.parse.quote(detail_url))
     th_url = "https://www.threads.net/intent/post?text=%s" % urllib.parse.quote(share_text + " " + detail_url)
@@ -840,7 +933,7 @@ def card_html(e, root):
     parts.append('<div class="ev-date"><a href="%s">%s</a> <span class="wd %s">%s</span></div>' % (
         detail_url, fmt_date(d), weekday_class(d), WEEKDAY_JP[d.weekday()]))
     parts.append('<div class="times"><span class="lab">OPEN</span> %s <span class="lab">START</span> %s</div>' % (
-        e["open"].strftime("%H:%M"), e["start"].strftime("%H:%M")))
+        open_txt, start_txt))
     if e["ticket_main"]:
         parts.append(ticket_html(e))
     if e["ticket_extra"]:
@@ -850,7 +943,7 @@ def card_html(e, root):
         parts.append('<div class="guides"><span class="lab">プレイガイド</span> %s</div>' % pills)
     parts.append('</div></div>')  # facts / card-main
     if e["body"]:
-        body_html = "<br>\n".join(esc(ln) if ln else "" for ln in e["body"].split("\n"))
+        body_html = "<br>\n".join(linkify_line(ln) if ln else "" for ln in e["body"].split("\n"))
         parts.append('<div class="acts-box"><div class="acts-label">ARTIST / 詳細</div><p class="acts-line">%s</p></div>' % body_html)
     parts.append(
         '<div class="share-row">'
@@ -1008,8 +1101,8 @@ def detail_description(e):
         if ln.strip():
             parts.append("出演：%s。" % ln.strip()[:90])
             break
-    parts.append("OPEN %s / START %s。"
-                 % (e["open"].strftime("%H:%M"), e["start"].strftime("%H:%M")))
+    open_txt, start_txt = open_start_text(e)
+    parts.append("OPEN %s / START %s。" % (open_txt, start_txt))
     if e["ticket_main"]:
         t = "チケット %s" % e["ticket_main"]
         if e["ticket_extra"]:
@@ -1023,13 +1116,14 @@ def detail_page(e, root, site_root_url):
     page_url = "%sevent/%s/" % (site_root_url, e["slug"])
     flyer = e["flyer"] or FALLBACK_FLYER
     flyer_disp = display_flyer(e, root)
-    body_html = "<br>\n".join(esc(ln) if ln else "" for ln in e["body"].split("\n")) if e["body"] else ""
+    body_html = "<br>\n".join(linkify_line(ln) if ln else "" for ln in e["body"].split("\n")) if e["body"] else ""
     guides = ""
     if e["guides"]:
         pills = "".join('<a class="guide-pill" href="%s" target="_blank" rel="noopener">%s</a>' % (esc(g["url"]), esc(g["label"])) for g in e["guides"])
         guides = '<div class="guides"><span class="lab">プレイガイド</span> %s</div>' % pills
     extra = extra_html(e)
     title = detail_title(e)
+    open_txt, start_txt = open_start_text(e)
     return """<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -1085,7 +1179,7 @@ def detail_page(e, root, site_root_url):
         jsonld=json.dumps(event_jsonld(e, page_url), ensure_ascii=False),
         bar=e["bar"], etitle=esc(e["title"]),
         date=fmt_date(d), wdcls=weekday_class(d), wd=WEEKDAY_JP[d.weekday()],
-        open=e["open"].strftime("%H:%M"), start=e["start"].strftime("%H:%M"),
+        open=open_txt, start=start_txt,
         ticket=ticket_html(e) if e["ticket_main"] else "",
         extra=extra, guides=guides, body=body_html,
         gcal=google_cal_url(e), month_url="%s%04d/%02d/" % (root, d.year, d.month),

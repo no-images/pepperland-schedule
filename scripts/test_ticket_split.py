@@ -74,6 +74,33 @@ def test_extra_html_lines():
     assert generate.extra_html({"ticket_extra": ""}) == ""
 
 
+def test_single_line_inline_url_removed():
+    # One line, price + URL + note mixed: the URL token itself is
+    # removed from the text (and still feeds the guide pills).
+    loc = "3300 https://tiget.net/events/537991 (DRINK\u4ee3\u5225)"
+    main, extra = generate.split_ticket(loc)
+    assert main == "3300 (DRINK\u4ee3\u5225)", main
+    assert extra == "", extra
+    guides = generate.find_guide_links("", loc)
+    assert guides == [{"url": "https://tiget.net/events/537991", "label": "TIGET"}], guides
+
+
+def test_single_line_inline_url_real_data():
+    # The actual calendar entry for 2027-02-13 (note before the URL,
+    # double space): URL removed, remaining text keeps its place.
+    loc = "3300(DRINK\u4ee3\u5225)  https://tiget.net/events/537991"
+    main, extra = generate.split_ticket(loc)
+    assert main == "3300(DRINK\u4ee3\u5225)", main
+    assert extra == "", extra
+
+
+def test_multiline_inline_url_in_first_line():
+    loc = "3300 https://tiget.net/events/537991 (DRINK\u4ee3\u5225)<br>U-25 1,900"
+    main, extra = generate.split_ticket(loc)
+    assert main == "3300 (DRINK\u4ee3\u5225)", main
+    assert extra == "U-25 1,900", extra
+
+
 if __name__ == "__main__":
     test_multiline_br_input()
     test_multiline_literal_backslash_n()
@@ -83,4 +110,7 @@ if __name__ == "__main__":
     test_legacy_single_line_bar_split()
     test_empty()
     test_extra_html_lines()
+    test_single_line_inline_url_removed()
+    test_single_line_inline_url_real_data()
+    test_multiline_inline_url_in_first_line()
     print("all ticket split tests passed")
