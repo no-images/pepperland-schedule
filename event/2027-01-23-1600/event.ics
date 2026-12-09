@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:tc16g96un3t0qqldi51qdiviqk@google.com@pepperland-schedule
+DTSTAMP:20261209T233801Z
+DTSTART;TZID=Asia/Tokyo:20270123T160000
+DTEND;TZID=Asia/Tokyo:20270123T163000
+SUMMARY:【193ん企画 GoTo Heaven vol.9】
+DESCRIPTION:TICKET: 3000(DRINK代別)\n\nくるぐる\n\nPEACH RAMONE (
+ 高知)\n\nALONES\n\nBEAT THE WAKE (愛媛)\n\nキコウジバンド\n\nG
+ o→STRAIGHT (京都)\n\n武装衝突 (神戸)\n\nBOKKI★GUN (愛媛)\n\
+ nStrikeThree!\n\nDrainDust
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2027-01-23-1600/
+END:VEVENT
+END:VCALENDAR
