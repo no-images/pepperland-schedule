@@ -116,6 +116,7 @@ main > .month-pager{border-bottom:none;border-top:1px solid var(--line);margin-t
 .foot-notes li{margin:0 0 8px;padding-left:1.1em;text-indent:-1.1em;font-size:14px;line-height:1.7}
 .foot-notes li::before{content:"■ "}
 .foot-note-sub{font-size:13px;color:var(--ink2);margin:14px 0 0}
+.foot-notes .foot-note-inline{display:block;font-size:13px;color:var(--ink2);text-indent:0}
 .foot-info{text-align:center;margin-top:26px;border-top:1px solid var(--line);padding-top:22px}
 .foot-info .foot-h{font-size:15px}
 .foot-info p{font-size:12px;color:var(--ink2);margin:6px 0}
