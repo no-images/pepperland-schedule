@@ -1,0 +1,1041 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+X-WR-CALNAME:PEPPERLAND LIVE SCHEDULE
+BEGIN:VTIMEZONE
+TZID:Asia/Tokyo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:JST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:_8kq36gpg85346ba26cojib9k74ok2ba28ko32b9k70qk6e1p8h33adpn88@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261101T092000
+DTEND;TZID=Asia/Tokyo:20261101T093000
+SUMMARY:【岡大軽音ROCK学祭ライブ2026】
+DESCRIPTION:TICKET: 無料(DRINK代別)\n\n出演バンド多数!
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_6gs30e268ork8b9p8d2j0b9k6cpjab9o750k4b9n6kpjcc9j71244c1n68@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261102T203000
+DTEND;TZID=Asia/Tokyo:20261102T210000
+SUMMARY:【『世界の港町』presents\n\nYou Can Color Outside the Lin
+ es: The Story of the Big Boys Viewing Party】
+DESCRIPTION:TICKET: 1900(DRINK代別) 学割：¥1\,000引 ※要学生
+ 証\n\nBig Boys ドキュメンタリー映画『ユー・キャン・カ
+ ラー・アウトサイド・オブ・ザ・ラインズ』上映会\n\n
+ 本編の上映後、PEPPERLAND主宰・能勢伊勢雄氏を迎えての
+ アフタートークあり\n\n日本公式サイト\n\nhttps://www.youca
+ ncoloroutsidethelines.jp/\n\n音楽シーンの物語で欠けていた
+ ピースがついに埋まる――――テキサス・オースティ
+ ンで生まれ世界各地に今も影響を及ぼし続ける伝説の
+ バンド、Big Boys初のドキュメンタリー映画の大傑作が
+ アメリカで完成。\n\nオリジナルメンバーのTim Kerr（現 
+ Up Around the Sun）来日に合わせて、日本でのプレミアム
+ 上映会が10月から各地で開催決定。スケートボード、
+ 音楽、アート、コミュニティ。\n\n「とにかくやってみ
+ る」、DIYというあり方を素直な心で体現していた彼ら
+ の生き方が、大量の重要な証言と貴重な資料でダイレ
+ クトに表現されています。\n\n「枠からはみ出していい
+ んだよ」。\n\nこのバンドのことを全く知らなくても大
+ 丈夫。観終わったあと、勇気が伝わってきてきっと何
+ かをしたくなっているはず。魂の解放、創造の物語。
+ 本邦初公開です！\n\n出演：\n\nイアン・マッケイ、ス
+ ティーヴ・アルビニ、ジェフ・アメント、トニー・ア
+ ルバ、キース・モリス、J・マスキス、フレッド・アー
+ ミセン、マイク・ワット、ジョン・ドウ、エクセネ・
+ サーヴェンカ、デヴィッド・ヨー、グレン・E・フリー
+ ドマンなど\n\n監督 Joe Salinas\n\n共同脚本・編集 Andrew Lee
+ per\n\n問い合わせ：世界の港町\n\nketch.ishihara@gmail.com
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_6srkcc246d33ib9p64rjgb9k8h1j4b9p611jeb9h74rj0gq46kp42gpj6c@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261103T153000
+DTEND;TZID=Asia/Tokyo:20261103T160000
+SUMMARY:【let it be ! ＆sakisakihungry presents!】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\n​能勢慶子\n\nBADASS ROAR
+ \n\nじょん\n\nbug me\n\n八塔理沙\n\nテアトルム\n\nタナカ\n
+ \nイサオ&女子部\n\nsakisakihungry
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_64o3cd9o88pj4b9l6co3ab9k610j4ba264o3eba46d2kce9i8csj0da184@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261104T190000
+DTEND;TZID=Asia/Tokyo:20261104T193000
+SUMMARY:【〜ひとつ河を渡ってから　僕はどこへ行って
+ いた…〜】
+DESCRIPTION:TICKET: ¥2400(DRINK代別)\n\n昌己 feat. 藤原重利\n\nR
+ roseSelavy/Celine\n\nCHAOS&LANGUAGE(高松・伊豆)\n\nヒミツノコ
+ ウドウ(丸亀)\n\nマビキ団
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_6so4achn8h33ib9k6ks38b9k6ko36b9o64rj2ba368qj8h9o6goj0d9o6o@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261105T190000
+DTEND;TZID=Asia/Tokyo:20261105T193000
+SUMMARY:【LETITBE!】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\nチカエ嬢\n\nマナブ⭐
+ ︎ヘンダーソン\n\n黒チーム\n\n大塚洋子\n\nのべおか あ
+ きら(ももいろダイヤモンドΩ)
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_84sjgh226cskaba360r3ib9k6kqjcb9p8p138ba661334g9j8ksk8e1g8g@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261106T183000
+DTEND;TZID=Asia/Tokyo:20261106T190000
+SUMMARY:【ヤマナオートpresents - ギターウルフ \nシーラカ
+ ンスギャラクシーツアー \nワンマンライブ】
+DESCRIPTION:TICKET: 4500/5000(DRINK代別) https://eplus.jp/sf/detail/460
+ 5800001-P0030001\n\nギターウルフ\n\nワンマンライブ
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_8l236ea26co30b9k74p42b9k8p0j0ba16krjaba6690k8c1m68rkccpj8c@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261107T173000
+DTEND;TZID=Asia/Tokyo:20261107T180000
+SUMMARY:【＜黒チーム企画＞ 「弥栄 vol.1」 】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\nヤン\n\nZAPPER&ROSIE\n\nThee
+ ノリノリサーファー`s\n\n黒チーム\n\nR58\n\n群\n\nイサオ&
+ アホン$ズ
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:i25ku31j51up4b9kb4r50bnims@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261108T163000
+DTEND;TZID=Asia/Tokyo:20261108T170000
+SUMMARY:【hull × PEPPERLAND pre.『CHAMPLOO!! vol.1』】
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\n京極堂(from 和歌山)\n\nX-S
+ ATAN\n\nファズモトヒロユキ\n\nジュース買い行こうか〜(
+ S)\n\nロック変動時代\n\n森岡大輔\n\nO.A. hull
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:05jln4gpolk6cddg7kphkik9sc@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261110T183000
+DTEND;TZID=Asia/Tokyo:20261110T190000
+SUMMARY:【『世界の港町』\nCindytalk & Acrartep - Japan Tour 2026
+ 】
+DESCRIPTION:TICKET: 2500(DRINK代別) 学割1000円引 ※要学生証\n\
+ nCINDYTALK + FIRE AT WORK (Scotland\, UK & Roma\, Italia)\n\nACRARTEP (Ro
+ ma\, Italia)\n\nMANISDRON\n\nyerruy83\n\nRrose Selavy/Celine\n\nMIND's CR
+ UISER\n\n2003年にローマの地下から生まれたインディペン
+ デントレーベル/アーティスティックコレクティブであ
+ る"Stirpe999"が3名のアーティストによるジャパンツアー
+ を敢行！80年代初頭よりポストパンクやインダストリ
+ アルを起点にエクスペリメンタル、ダークアンビエン
+ トなど様々な領域を横断しながら、This Mortal Coilへのボ
+ ーカル参加やCocteau Twinsはじめ4AD周辺アーティストとの
+ コラボレーションでも知られるスコットランドのCindyta
+ lkが、何と13年ぶりに寄港！今回は、90年代後半から活
+ 動を続けるローマ出身の実験的電子音楽プロジェクトF
+ ire At Workがライブのパートナーを務める。同じくロー
+ マの出身で、アンビエント、ドローン、ミニマル、ノ
+ イズの境界を探求するAcrartepも登場。国を越えたロー
+ カルシーンの架け橋として、また硬直したジャンル定
+ 義やコマーシャリズムの制約に抵抗する電子音楽のビ
+ ジョンを推進すると言うレーベルの運営理念の下に、
+ 現代のサウンドデザインと歴史的な実験手法が結びつ
+ き観客を一層深く没入させるライブ空間が展開される
+ だろう。
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:4lff56ogfa9qfsm0dblpgqqi1g@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261111T200000
+DTEND;TZID=Asia/Tokyo:20261111T200000
+SUMMARY:【cafe Radio  PEPPERLAND at 喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\nゲスト: BOOCUSS\
+ n\nナビゲーター:重政淳志(駅前旅館/The NothingFace From Colo
+ mbia)\n\n仕事帰りに「ふらッ！」っと寄ってDJさんも、
+ バンドマンも、詩人の方、何もしてない人でも、どん
+ な方でも【雑談】ができる、サロンとしてのペパーラ
+ ンドの喫茶営業を始めます。「cafe Radio PEPPERLAND」の場
+ 合も喫茶営業をしており、どなたでも入店でき、ラジ
+ オの参加が可能です。\n\n「cafe Radio PEPPERLAND」とは\nRadi
+ oMOMOで放送中の「能勢伊勢雄 MUSICK SPECTACLE」の 新しい
+ アップデート・ブロードキャストとしてスタートしま
+ す。25 年にわたり、毎週、能勢伊勢雄が進化し続ける
+ 尖端音楽をリスナーと共に楽しんできましたが、番組
+ を、新たな形にリニューアルいたします。このアイデ
+ アは、世界的なバーテンダーであり、『THE BAR RADIO COCKT
+ AIL BOOK』Treville 刊などの名著の著者で あった故・尾崎
+ 浩司氏が、東京・青山で始めた「BAR Radio」の精神を受
+ け継ぎたいとい う願いから生まれました。その「BAR Ra
+ dio」は、文化人たちが毎晩店内で交わす会話 を放送し
+ 、全国に向けて発信されました。私たちはこの先進的
+ な試みを岡山でも実現させたいと考えました。 どなた
+ でも自由に参加し、音楽に限らず、自分の意見や感じ
+ たことを発表できる場とし てお楽しみいただければと
+ 思います。\n\n毎週水曜日20:00から開店\nワンドリンク
+ オーダー\n(水曜日にライブ等イベントがあるときは喫
+ 茶営業休み)
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_84rk6dhl84sjeb9h6cs34b9k8op3ib9p8l136b9k751j4cq26d2jac218c@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261112T190000
+DTEND;TZID=Asia/Tokyo:20261112T193000
+SUMMARY:【LET IT BE !】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\n鮭オーケストラ\n\nyayo(
+ 北海道)\nウネダカズヒロwithカジニシ\n\nヤン\n\n黒チー
+ ム\n\nイシイケンタ
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_60sjggq26cqkab9o8cpk2b9k89146ba28cpjib9o6sqjee216gsj0cpg6g@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261113T193000
+DTEND;TZID=Asia/Tokyo:20261113T200000
+SUMMARY:【オカルト・コレクター田中俊行の「トシが来
+ る！」in岡山】
+DESCRIPTION:TICKET: SOLDOUT!! 3500／4000(DRINK代別) 【チケット発
+ 売日】 10月10日\n\n【出演者】田中俊行\n\n【出店・協力
+ 】\n\n田中俊行 関連書籍・出張販売\n\n正夢書房\n\n【企
+ 画・主催】\n\nSalonアルハル\n～Absinthe Bar & Forbidden Museum
+ 〜\n\n【イベント詳細特設ページ】\nhttps://arhall.net/\n\n
+ ※本企画に関するお問い合わせを、岡山PEPPERLANDへ直接
+ お寄せいただくことはご遠慮ください。\nSalonアルハル
+ 宛にお願いいたします。
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_84ojch266l0kcb9l8l0k6b9k8p1k2b9p8l336b9k6d1j4c9p8523gd9k6c@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261114T163000
+DTEND;TZID=Asia/Tokyo:20261114T170000
+SUMMARY:【空き缶蹴飛ばすあの感じvol.46\n～こけしさんが
+ ロケットCDレコ発スペシャル～】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nこけしさんがロケット\n
+ \nハナクソ(高知)\n\nじょん\n\n藤掛正隆＋河本英樹＋SPAC
+ EGRINDER。\n\nトキコウジバンド\n\n渦\n\nsakisakihungry\n\nFreak
+  slaps:\n\nまつり(ヤサイ)
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:a23mcoj4fp7jica647v5f8qnbk@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261115T170000
+DTEND;TZID=Asia/Tokyo:20261115T173000
+SUMMARY:【無音の残響】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\n5F\n\n夕方童心団地（岩
+ 手）\n\nPeach Panic\n\nミミハギ\n\nトキコウジ\n\nkirinonaka\n\
+ n能勢慶子
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_70pj2c1i88r3iba464rjib9k8p1jeb9o88rk6b9p8gp4agq18grjee1p6c@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261117T183000
+DTEND;TZID=Asia/Tokyo:20261117T190000
+SUMMARY:【◆☆NOrRi☆自叙伝出版記念ライブ◆】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\nElectric Banana Moon\n（能
+ 勢慶子・近藤良・村岡充）\n\n黒瀬尚彦＆スプリングカ
+ ムカム\n\nトキコウジバンド\n\nおきしお\n\n☆NORi☆
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:b217ih4ubj7mn9rtf23091p3os@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261118T190000
+DTEND;TZID=Asia/Tokyo:20261118T193000
+SUMMARY:【SOUNDHOLI】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\nいとうさくら(三重)\n\n
+ タイツキのyaji (東村山)\n\nヨッ！係長\n\n黒チーム\n\nマ
+ ナブ⭐︎ヘンダーソン
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:e6cnf4l5hl2naeqsof09fassrs@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261119T190000
+DTEND;TZID=Asia/Tokyo:20261119T193000
+SUMMARY:【ザ・ブーン！飛び入りDAY】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nPEPPERLANDで行われる月例
+ 企画の飛び入りDAY！ザ・ブーン！！！\n\n「LIVEをした
+ いっ！」「曲を書いてるけど発表の場がないっ！」「
+ 友達とお笑いコンビを結成したけど第三者から見てど
+ うなのかわからないっ！」とにかく人前に立ちたいっ
+ ！\n\n解って欲しいっ！目立ちたいっ！この中のどれか
+ に当てはまったあなたに朗報です！\n\nなんとチケット
+ 代￥1500で15分間どなたでもステージに立っていただけ
+ ますよ！\n\nボサッと立ってるそこの君っ！デビューの
+ チャンスだっ！
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:r7dhl3rtrcmvpvfvo2ovft50to@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261120T180000
+DTEND;TZID=Asia/Tokyo:20261120T183000
+SUMMARY:【umbrella ONEMAN TOUR 『雨天、結構。』】
+DESCRIPTION:TICKET: ¥5000(DRINK代別)\n\numbrella\n\n【松山・岡山
+ 】(先行、一般URL共通)\n\nオフィシャル先行\n\n2026年9月6
+ 日（日）12:00 ～ 9月13日（日）23:59\n\n一般発売\n\n2026年9
+ 月27日（日）12:00～\n\n• 岡山：https://livepocket.jp/e/y2m8t
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:jk69rfi08p1et3vc6i92514880@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261121T170000
+DTEND;TZID=Asia/Tokyo:20261121T173000
+SUMMARY:【若旦那/新羅慎二\n「弾き語り全国ツアー2026」
+ 】
+DESCRIPTION:TICKET: 5900(DRINK代別)\n\n若旦那/新羅慎二
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_6sq42e9h8kqk2ba16p2k2b9k852j0b9p6sqj0b9i6sr46d1i64o46ga188_20261128T143000Z@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261121T233000
+DTEND;TZID=Asia/Tokyo:20261121T233000
+SUMMARY:【岡山遊会】
+DESCRIPTION:TICKET: 参加費は無料（レジュメなどのコピー
+ 代の実費はいただいております）\n\n月1回のペースで41
+ 年以上にわたり継続されている月例会。\nミュージシ
+ ャンの為のみならず、表現活動に携わる総ての人にひ
+ らかれている概念のバトルロイヤル。\n編集内容の先
+ 進性が今日でも伝説的に語られるobject magazine『遊』を
+ 手がけた松岡正剛氏が中心的コンセプトとして"遊学"
+ を提唱した。\nこのジャンルを問わぬ"概念の横超"を実
+ 践する場として『岡山遊会』が誕生し今日に至ってい
+ る。\n基本的には毎月最後の土曜23：30から行っており
+ ます。\n参加費は無料（レジュメなどのコピー代の実
+ 費はいただいております）
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:8077ct446mgockp7jij0eljq70@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261122T183000
+DTEND;TZID=Asia/Tokyo:20261122T190000
+SUMMARY:【GO FORWARD KEEP x TILL EWING PRE. BOMB 2 NUMB "TOKYO'S FINEST"
+  Release Bash 】
+DESCRIPTION:TICKET: 3000(DRINK代別) U22 ¥1\,500+1d¥600\n\nNUMB\n\nSPI
+ RITUALGAME\n\nTILL EWING\n\nDANCE MY DUNCE\n\n...and more ?\n\nDJ\n\ngowb
+ shiit /\nMACCOY /\nPIT DISCIPLINE\n\ninfo\n\ntillewing03@gmail.com
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:fg9u8s4mcaqg10egsohkkcjk08@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261123T180000
+DTEND;TZID=Asia/Tokyo:20261123T183000
+SUMMARY:BADASSROAR&AYAKA presents 【HAPIA x SOUNDHOLI】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nBADASS ROAR\n\nFood Fighters\n\n
+ トキコウジバンド\n\nロック変動時代\n\nyanagi\n\noa.能勢
+ 慶子
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:t3aalk90cdl7evf169tpk67b1c@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261125T183000
+DTEND;TZID=Asia/Tokyo:20261125T190000
+SUMMARY:【anthologys】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nSEDIMENTUM (canada)\n\n懺鉄\n\
+ nSchau-Essen\n\nシノノメロマンス\n\ntender\n\nengawa moon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_64pj0gq584qk2b9g6t23ab9k6t2k6ba18kqjgb9j8h330gi58gsjic9j6o@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261126T190000
+DTEND;TZID=Asia/Tokyo:20261126T193000
+SUMMARY:【ExVISION - Nicolas Melmann & DJ-SPEEDFARMER JAPAN TOUR】
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\nNicolas Melmann (from Argentina)
+ \n\nhttps://melmann.site/\n\nDJ-SPEEDFARMER（北九州）\n\nhttps://www
+ .instagram.com/reel/DZb5I02hEpI/?stkn=MWVvOTZobDJuODJkNA==\n\n巳巳\n\nR
+ roseSelavy/Celine\n\nPlugman\n\nデンキヒツジ\n\n能勢遊神
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:fcci488ajau0iuks3pljjm7g0c@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261127T190000
+DTEND;TZID=Asia/Tokyo:20261127T193000
+SUMMARY:【RAT KING&RE-BURIED japan tour2026】
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\nRAT KING(Seattle)\n\nRE-BURIED(S
+ eattle)\n\nNeed For Speed(ボーカル飛び入り希望)\n\ndios del mal
+ \n\n威丸オンベース\n\nScream of stupid
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:gcecjtakfl08nqiov12l46pvl8@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261128T121500
+DTEND;TZID=Asia/Tokyo:20261128T123000
+SUMMARY:【岡大軽音FOLK OB/OG LIVE\ns53〜s62 OLDWAVE IN 岡山\n2026
+ 】
+DESCRIPTION:TICKET: 無料(DRINK代別)\n\n百姓（田坂）\n\n吉備
+ 路のポール\n\nmazraGO with Y\n\n内田山直美とホットフラッ
+ シュ\n\nBATZ4\n\nピープル\n\nタローでんせつ\n\n能勢慶子\
+ n\n山崎らう
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_6p33gchn6oqj4b9h88oj2b9k6sp3aba275334ba474okcdhg6t242chn6s@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261129T103000
+DTEND;TZID=Asia/Tokyo:20261129T110000
+SUMMARY:【稀代の映像作家・美術家　大木裕之の 追悼特
+ 集上映 in 岡山】
+DESCRIPTION:TICKET: 1400(DRINK代別)\n\n「大木裕之・上映会」\n
+ \n■上映作品\n\n『SSS 20030430-0501ver.』（2001年- 40分）\n\n
+ 『ニホンノカテイ 140418mix』（2011年－60分）\n\n他
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_8gq46h236l1j0ba58gqk6b9k8gskaba18h2jeb9g88q38hhi8p146e9p84@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261129T170000
+DTEND;TZID=Asia/Tokyo:20261129T173000
+SUMMARY:【空き缶蹴飛ばすあの感じvol.47】
+DESCRIPTION:TICKET: ¥2500(DRINK代別)\n\no'summer vacation(神戸)\n\ne
+ nergyPOW(松山+高知)\n\nぐうたらマジック\n\nTHE NOUP\n\nいど
+ ほり (クラタカナデ+FEVER+MIND's CRUISER)\n\nSPACEGRINDER。(松
+ 山)
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:34lh2fhbej63hktscgqo62tdm0@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261202T190000
+DTEND;TZID=Asia/Tokyo:20261202T193000
+SUMMARY:【天輪骸pre. 4ray Release Tour 岡山編】
+DESCRIPTION:TICKET: 前売¥1400当日¥1900(DRINK代別)\n\n4ray（松
+ 山）\n\n天輪骸\n\ncalendula\n\n鶴と亀のサンクチュアリ
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:m12f5rc49qc6jjurm5r6q4o8dk@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261204T183000
+DTEND;TZID=Asia/Tokyo:20261204T190000
+SUMMARY:【a flood of circle TOUR 革命未遂の蝶が見る夢】
+DESCRIPTION:TICKET: 4800(DRINK代別)\n\na flood of circle\n\n【オフ
+ ィシャル先行：6/13(土)20:00～7/5(日)23:59】\n\nhttps://w.pia.j
+ p/t/afloodofcircle-tour2627/\n\n【チケット一般発売：2026年8月
+ 29日(土)10:00〜】\n\nぴあ / e＋ / ローチケ\n\ninfo 夢番地 
+ 岡山 086-231-3531
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:vckep355vvk74gvvg19tpn1lrg@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261205T153000
+DTEND;TZID=Asia/Tokyo:20261205T160000
+SUMMARY:【-岡山MASTER VIBRATION-】
+DESCRIPTION:TICKET: 2500/3000(DRINK代別)\n\nTILL EWING\n\nSHIT BLIZZARD
+ \n\nBELCH\n\nTUSKS\n\nTHE BROKEN HEARTS CLUB\n\nSTRONG BLOSSOM\n\nKiM\n\n
+ FIVE NO RISK\n\n書道アート 彩奏-saisou-
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:9cdnmc7i8s3gdqk01l75mjchjk@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261206T160000
+DTEND;TZID=Asia/Tokyo:20261206T163000
+SUMMARY:【LETITBE!】
+DESCRIPTION:TICKET: ¥2400(DRINK代別)\n\n川﨑 知&芦田 伸広DUO\n\
+ nNana Lala Fafafa\n\n原始放浪記ヤンシ\n\n能勢慶子\n\nタタ
+ 生カタリ\n\ncrazy chicken company\n\n黒チーム\n\nBecoming a speck
+ \n\nDIPPERS
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:imbag1q8lh2k47jut6teoqc3og@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261209T200000
+DTEND;TZID=Asia/Tokyo:20261209T200500
+SUMMARY:【「play:spiel!」ボードゲーム遊戯会 in 喫茶ペパ
+ ーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\nplayは英語、spi
+ elはドイツ語。どちらも「おもちゃやゲームで遊ぶ」
+ 「演奏する」という意味。これは、老舗ライブハウス
+ ペパーラソドで、ボードゲームを遊ぶイベントです。\
+ n音楽だけでなくボードゲームにも魅了され、kirinonaka
+ 、Ostro、霊体、Cielo Estrelladoなど、さまざまなバンドで
+ 活動する前原佑亮が主催する【ボードゲーム遊戯会】2
+ 年目突入！誰でもお気軽にお越しください！\n\n【喫茶
+ ペパーランド】\n\n仕事帰りに「ふらッ！」っと寄って
+ DJさんも、バンドマンも、詩人の方、何もしてない人
+ でも、どんな方でも【雑談】ができる、サロンとして
+ のペパーランドの喫茶営業を始めます。ライブイベン
+ トが開催されない水曜日にオープンするカフェ。バン
+ ドマンが音楽以外にも熱中するさまざまな文化を発表
+ ・体験できるイベントも開催しています。\n\n【ボード
+ ゲーム遊戯会】\n\n前原氏が持ち込む多彩なボードゲー
+ ムに触れ、楽しさを発見できるイベント。喫茶ペパー
+ ランドで三ヶ月に一度のペースで開催され、ボードゲ
+ ームの魅力を知るきっかけとして、多くの参加者を魅
+ 了しています。また、参加者自身がボードゲームを持
+ ち込むことも可能です。\n\n毎週水曜日20:00から開店\n\n
+ ワンドリンクオーダー\n\n(水曜日にライブ等イベント
+ があるときは喫茶営業休み)
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:et3jf2vcch7nggpslf0n7r0r8s@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261210T190000
+DTEND;TZID=Asia/Tokyo:20261210T193000
+SUMMARY:【LET IT BE!】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\n脱線ジョン(長崎)\n\nき
+ ょんちゃん\n\nトラッシュ\n\nきんたんめん\n\nヤン\n\n長
+ 崎市民が選ぶ、嫌いなバンド第1位：脱線ジョン/感動
+ とヒンシュクのモーレツ！脱線ジョンがペパーランド
+ にやって来る‼️
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:taeff0iq39fn8lue511h7d9pms@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261211T190000
+DTEND;TZID=Asia/Tokyo:20261211T193000
+SUMMARY:【LETITBE!】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\nじゅんじゅん\n\nタナ
+ クロ\n\nじょん\n\nイシイケンタ\n\n黒チーム
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_60q46e1j6h13iba16oqk2b9k8ksk4ba260pk4b9k74o36gi68kskch9n6k@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261212T133000
+DTEND;TZID=Asia/Tokyo:20261212T140000
+SUMMARY:【MUSH星川&SUMMER SLASH presents\nDORONUMA SUPERBOMB&STRANGERS
+ 】
+DESCRIPTION:TICKET: 2500/3000(DRINK代別) \n U-25 1\,900(＋1DRINK）\n\
+ nLIVE\n\n駅前旅館\n\nBROKEN HAAAAZ\n\nほうとう\n\nやっほー\n\
+ nウサギバニーボーイ\n\nPOPOWPOWPOW\n\nLARGE400\n\nアシスタ
+ ンツ\n\nもおじま\n\n320ズ\n\n&more!!\n\nDJ マイドーム堺\n\nD
+ J DDcoming\n\nDJ パーマネントギャラガー\n\nDJ 泥沼商店親
+ 方\n\nFOOD: いぶのカレー\n\nSHOP:ウエスギコーゾーのウエ
+ スギコーボー(レーザー彫刻)\n\n泥沼商店
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:2qbrdpfvr9m5v6b0pckrl811bo@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261213T173000
+DTEND;TZID=Asia/Tokyo:20261213T180000
+SUMMARY:【JUBEE 3rd ALBUM TOUR 2026-2027 "SUPER RAP ROCKERS】
+DESCRIPTION:TICKET: 3500/4500(DRINK代別)\n\nJUBEE\n\n⼀般発売⽇：
+ 10⽉2⽇(⾦)20:00\n\n前売 スタンディング【限定特典付き
+ チケット】 ¥4\,500\n\n特典内容【ランダムトレカ】&【
+ 限定⽸バッジ】
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:imda6kl30n0qri7v4ta43guack@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261215T183000
+DTEND;TZID=Asia/Tokyo:20261215T190000
+SUMMARY:【PSUDOKU Japan tour 2026】
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\nPSUDOKU(from Norway)\n\nTheeノ
+ リノリサーファー‘s\n\n5F\n\nPlugman\n\nN-style
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:gbm9i47aa5vipodqr6h3o8bbok@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261216T190000
+DTEND;TZID=Asia/Tokyo:20261216T193000
+SUMMARY:【天国注射「少しは社会に馴染めたか」\nLive Albu
+ m Release Tour】
+DESCRIPTION:TICKET: 3000/3500(DRINK代別)\n\n天国注射\n\nやっほ
+ ー\n\nヨークシン\n\n能勢慶子
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_612jicq66cp4cba384qj2b9k650k6b9p60ojiba18kpj0e236so4cchg8c@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261218T190000
+DTEND;TZID=Asia/Tokyo:20261218T193000
+SUMMARY:【ザ・ブーン！飛び入りDAY】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nPEPPERLANDで行われる月例
+ 企画の飛び入りDAY！ザ・ブーン！！！\n\n「LIVEをした
+ いっ！」「曲を書いてるけど発表の場がないっ！」「
+ 友達とお笑いコンビを結成したけど第三者から見てど
+ うなのかわからないっ！」とにかく人前に立ちたいっ
+ ！\n\n解って欲しいっ！目立ちたいっ！この中のどれか
+ に当てはまったあなたに朗報です！\n\nなんとチケット
+ 代￥1500で15分間どなたでもステージに立っていただけ
+ ますよ！\n\nボサッと立ってるそこの君っ！デビューの
+ チャンスだっ！
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:16ujrr6o0skfombnsdql878bc0@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261219T123000
+DTEND;TZID=Asia/Tokyo:20261219T130000
+SUMMARY:【軽音FOLK年末ライブ2026 Day 1】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:eo8tqaln23bu0los0cr3onreas@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261220T094500
+DTEND;TZID=Asia/Tokyo:20261220T100000
+SUMMARY:【軽音FOLK年末ライブ2026 Day 2】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:du0hgm5aa1i64l95a8vv4q9eh8@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261223T200000
+DTEND;TZID=Asia/Tokyo:20261223T200500
+SUMMARY:【喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\n仕事帰りに「
+ ふらッ！」っと寄ってDJさんも、バンドマンも、詩人
+ の方、何もしてない人でも、どんな方でも【雑談】が
+ できる、サロンとしてのペパーランドの喫茶営業を始
+ めます。\n\n毎週水曜日20:00から開店\n\nワンドリンクオ
+ ーダー\n\n(水曜日にライブ等イベントがあるときは喫
+ 茶営業休み)
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_8orjaghn74rjab9i6gr34b9k8d0k6b9o651jeb9g8cqk6cpj8koj8ga66k@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261226T111100
+DTEND;TZID=Asia/Tokyo:20261226T111100
+SUMMARY:【52th Anniversary 2026 - 2027 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n岡山を拠点に頑張って
+ いるバンドの為のイベントですが県内外問わず、初ラ
+ イブ、一回限りのバンド、どんなアーティストでも参
+ 加できます。社会人になってブランクがある方、コピ
+ ーバンドで出演したい方も気軽に出演していただきた
+ いです。今年1年の総決算、新年度へのステップとして
+ 奮ってご参加下さい。  http://www.pepperland.net/2026final.html
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_6sq42e9h8kqk2ba16p2k2b9k852j0b9p6sqj0b9i6sr46d1i64o46ga188_20261226T143000Z@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261226T233000
+DTEND;TZID=Asia/Tokyo:20261226T233000
+SUMMARY:【岡山遊会】
+DESCRIPTION:TICKET: 参加費は無料（レジュメなどのコピー
+ 代の実費はいただいております）\n\n月1回のペースで41
+ 年以上にわたり継続されている月例会。\nミュージシ
+ ャンの為のみならず、表現活動に携わる総ての人にひ
+ らかれている概念のバトルロイヤル。\n編集内容の先
+ 進性が今日でも伝説的に語られるobject magazine『遊』を
+ 手がけた松岡正剛氏が中心的コンセプトとして"遊学"
+ を提唱した。\nこのジャンルを問わぬ"概念の横超"を実
+ 践する場として『岡山遊会』が誕生し今日に至ってい
+ る。\n基本的には毎月最後の土曜23：30から行っており
+ ます。\n参加費は無料（レジュメなどのコピー代の実
+ 費はいただいております）
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_8l2k2gq46933ab9m891k2b9k84q3eb9o8l130b9h60o38g9g8coj0ga16k@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261227T111100
+DTEND;TZID=Asia/Tokyo:20261227T111100
+SUMMARY:【52th Anniversary 2026 - 2027 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n岡山を拠点に頑張って
+ いるバンドの為のイベントですが県内外問わず、初ラ
+ イブ、一回限りのバンド、どんなアーティストでも参
+ 加できます。社会人になってブランクがある方、コピ
+ ーバンドで出演したい方も気軽に出演していただきた
+ いです。今年1年の総決算、新年度へのステップとして
+ 奮ってご参加下さい。  http://www.pepperland.net/2026final.html
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_8gq4ah1m890kab9o6gpk2b9k612jaba26cqj4b9g8p0j2hhg8orj4d2374@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261228T111100
+DTEND;TZID=Asia/Tokyo:20261228T111100
+SUMMARY:【52th Anniversary 2026 - 2027 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n岡山を拠点に頑張って
+ いるバンドの為のイベントですが県内外問わず、初ラ
+ イブ、一回限りのバンド、どんなアーティストでも参
+ 加できます。社会人になってブランクがある方、コピ
+ ーバンドで出演したい方も気軽に出演していただきた
+ いです。今年1年の総決算、新年度へのステップとして
+ 奮ってご参加下さい。  http://www.pepperland.net/2026final.html
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_6d1jgh1n6kr44ba36ko3ab9k6oq4cba1651jab9j6orjih9p8orjgci288@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261229T111100
+DTEND;TZID=Asia/Tokyo:20261229T111100
+SUMMARY:【52th Anniversary 2026 - 2027 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n岡山を拠点に頑張って
+ いるバンドの為のイベントですが県内外問わず、初ラ
+ イブ、一回限りのバンド、どんなアーティストでも参
+ 加できます。社会人になってブランクがある方、コピ
+ ーバンドで出演したい方も気軽に出演していただきた
+ いです。今年1年の総決算、新年度へのステップとして
+ 奮ってご参加下さい。  http://www.pepperland.net/2026final.html
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_6gp42d9j6h148b9n6osj2b9k69234ba26sq46b9n84p4cchg64o34gq568@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261230T111100
+DTEND;TZID=Asia/Tokyo:20261230T111100
+SUMMARY:【52th Anniversary 2026 - 2027 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n岡山を拠点に頑張って
+ いるバンドの為のイベントですが県内外問わず、初ラ
+ イブ、一回限りのバンド、どんなアーティストでも参
+ 加できます。社会人になってブランクがある方、コピ
+ ーバンドで出演したい方も気軽に出演していただきた
+ いです。今年1年の総決算、新年度へのステップとして
+ 奮ってご参加下さい。  http://www.pepperland.net/2026final.html
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_64qj8ghi74q30ba48oojcb9k6os48b9p70qkab9h68o30e9h61246cq568@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20261231T111100
+DTEND;TZID=Asia/Tokyo:20261231T111100
+SUMMARY:【52th Anniversary 2026 - 2027 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n岡山を拠点に頑張って
+ いるバンドの為のイベントですが県内外問わず、初ラ
+ イブ、一回限りのバンド、どんなアーティストでも参
+ 加できます。社会人になってブランクがある方、コピ
+ ーバンドで出演したい方も気軽に出演していただきた
+ いです。今年1年の総決算、新年度へのステップとして
+ 奮ってご参加下さい。  http://www.pepperland.net/2026final.html
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:q3n1m2afa4s5ke73l53dgvvq8c@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270105T111100
+DTEND;TZID=Asia/Tokyo:20270105T111200
+SUMMARY:【タイトル未定】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:n3h60qirn977n6biqrdm76p1gs@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270106T200000
+DTEND;TZID=Asia/Tokyo:20270106T200500
+SUMMARY:【喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\n仕事帰りに「
+ ふらッ！」っと寄ってDJさんも、バンドマンも、詩人
+ の方、何もしてない人でも、どんな方でも【雑談】が
+ できる、サロンとしてのペパーランドの喫茶営業を始
+ めます。\n\n毎週水曜日20:00から開店\n\nワンドリンクオ
+ ーダー\n\n(水曜日にライブ等イベントがあるときは喫
+ 茶営業休み)
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:aq2e0v0mp9k2gbobrf764m765o@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270107T190000
+DTEND;TZID=Asia/Tokyo:20270107T193000
+SUMMARY:【 BNSU ＋ Spooky J Japan Tour】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\nBNSU\n\nSpooky J\n\n能勢遊
+ 神\n\nMinamiguchi Eri\n\nwednesday\n\nA Tribe Called NoiZ
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:8p0v3q300pf0cso0m3mbu130h4@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270110T180000
+DTEND;TZID=Asia/Tokyo:20270110T183000
+SUMMARY:【ILSKA / AGONAL GASP W RELEASE SHOW】
+DESCRIPTION:TICKET: 2500(DRINK代別)Under23 ¥1000\n\nSummer Of Death（
+ 東京）\n\nUnholy11（大阪）\n\nSTRESS（東京）\n\nilska\n\nAgona
+ l Gasp\n\nand more…
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:l7mi875kfde5ho3gbbqsa17ni8@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270111T111100
+DTEND;TZID=Asia/Tokyo:20270111T111200
+SUMMARY:【新春書き初めノンストップ轟音祭】
+DESCRIPTION:TICKET: 1400(DRINK代別)\n\n能勢遊神\n\n田淵祐喜\n\n
+ wednesday\n\nFever\n\nAtoms Lost in Space
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_84r44c1n8oqjcb9o8go34b9k852j6ba16op3cba68gokaga589142dhn74@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270113T190000
+DTEND;TZID=Asia/Tokyo:20270113T193000
+SUMMARY:【Paolo Montella Japan Tour】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\nPaolo Montella (from Italy)\nP
+ lugman\n\n木村匡孝\n\n能勢遊神
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_691j2d256oojcb9g8or4ab9k752k6b9p851k6ba28kskad218gq4adi26k@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270114T111100
+DTEND;TZID=Asia/Tokyo:20270114T111200
+SUMMARY:【Rae Spoon(canada) JAPAN TOUR 2027】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\nRae Spoon(canada)\n\nシノノ
+ メロマンス\n\nandmore
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:umjgai0908okcm1pidf13hr5b0@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270116T153000
+DTEND;TZID=Asia/Tokyo:20270116T160000
+SUMMARY:【アシタナンカクルナ】
+DESCRIPTION:TICKET: 1900(DRINK代別)\n\nRozzo（大阪 十三）\n\n鶴
+ と亀のサンクチュアリ\n\nKETCHUP HEADS\n\nアキラバンド\n\n
+ とんちもり\n\nTender\n\nミグルミ。\n\nアシタリ
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_6ook4ci68p334b9k6ss3cb9k88qj4ba16l1j6b9j8l2jcchm60o3ah9i6s@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270117T190000
+DTEND;TZID=Asia/Tokyo:20270117T193000
+SUMMARY:【ザ・ブーン！飛び入りDAY】
+DESCRIPTION:TICKET: 1500(DRINK代別)\n\nPEPPERLANDで行われる月例
+ 企画の飛び入りDAY！ザ・ブーン！！！\n\n「LIVEをした
+ いっ！」「曲を書いてるけど発表の場がないっ！」「
+ 友達とお笑いコンビを結成したけど第三者から見てど
+ うなのかわからないっ！」とにかく人前に立ちたいっ
+ ！\n\n解って欲しいっ！目立ちたいっ！この中のどれか
+ に当てはまったあなたに朗報です！\n\nなんとチケット
+ 代￥1500で15分間どなたでもステージに立っていただけ
+ ますよ！\n\nボサッと立ってるそこの君っ！デビューの
+ チャンスだっ！
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:9h49ijob5vjg4ul95llegcnekk@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270120T200000
+DTEND;TZID=Asia/Tokyo:20270120T200500
+SUMMARY:【喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\n仕事帰りに「
+ ふらッ！」っと寄ってDJさんも、バンドマンも、詩人
+ の方、何もしてない人でも、どんな方でも【雑談】が
+ できる、サロンとしてのペパーランドの喫茶営業を始
+ めます。\n\n毎週水曜日20:00から開店\n\nワンドリンクオ
+ ーダー\n\n(水曜日にライブ等イベントがあるときは喫
+ 茶営業休み)
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:gkf9islim2i59nu0a0lcngalbg@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270121T111100
+DTEND;TZID=Asia/Tokyo:20270121T111200
+SUMMARY:【タイトル未定】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:tc16g96un3t0qqldi51qdiviqk@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270123T111100
+DTEND;TZID=Asia/Tokyo:20270123T111200
+SUMMARY:【タイトル未定】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:aq20hq17rgrr36atunmfigc0ck@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270124T111100
+DTEND;TZID=Asia/Tokyo:20270124T111200
+SUMMARY:【タイトル未定】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:usr0pmerqohsf1c93j0agnj5qk@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270127T200000
+DTEND;TZID=Asia/Tokyo:20270127T200500
+SUMMARY:【喫茶ペパーランド】
+DESCRIPTION:TICKET: ワンドリンクオーダー\n\n仕事帰りに「
+ ふらッ！」っと寄ってDJさんも、バンドマンも、詩人
+ の方、何もしてない人でも、どんな方でも【雑談】が
+ できる、サロンとしてのペパーランドの喫茶営業を始
+ めます。\n\n毎週水曜日20:00から開店\n\nワンドリンクオ
+ ーダー\n\n(水曜日にライブ等イベントがあるときは喫
+ 茶営業休み)
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:fj2hrhs1583tp6rves5oecpdlc@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270128T111100
+DTEND;TZID=Asia/Tokyo:20270128T111200
+SUMMARY:【ザ・ルーディー「狂人病」ツアー2026-2027】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\nザ・ルーディー\n\nDr.VE
+ NUS\n\nand more...
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:n5pj5esuhe2ltim40refj5slj0@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270129T111100
+DTEND;TZID=Asia/Tokyo:20270129T111200
+SUMMARY:【タイトル未定】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_60o42h9n60sk8ba288ojcb9k6kpj4ba260p3cba26ss3agph70qjeghm6g@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270130T111100
+DTEND;TZID=Asia/Tokyo:20270130T111200
+SUMMARY:【タイトル未定】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_6sq42e9h8kqk2ba16p2k2b9k852j0b9p6sqj0b9i6sr46d1i64o46ga188_20270130T143000Z@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270130T233000
+DTEND;TZID=Asia/Tokyo:20270130T233000
+SUMMARY:【岡山遊会】
+DESCRIPTION:TICKET: 参加費は無料（レジュメなどのコピー
+ 代の実費はいただいております）\n\n月1回のペースで41
+ 年以上にわたり継続されている月例会。\nミュージシ
+ ャンの為のみならず、表現活動に携わる総ての人にひ
+ らかれている概念のバトルロイヤル。\n編集内容の先
+ 進性が今日でも伝説的に語られるobject magazine『遊』を
+ 手がけた松岡正剛氏が中心的コンセプトとして"遊学"
+ を提唱した。\nこのジャンルを問わぬ"概念の横超"を実
+ 践する場として『岡山遊会』が誕生し今日に至ってい
+ る。\n基本的には毎月最後の土曜23：30から行っており
+ ます。\n参加費は無料（レジュメなどのコピー代の実
+ 費はいただいております）
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:rdj8pggvg55tph1p97jld9tfm4@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270131T173000
+DTEND;TZID=Asia/Tokyo:20270131T180000
+SUMMARY:【Hammer Head Shark - air in hurt Tour】
+DESCRIPTION:TICKET: 3900(DRINK代別)\n\nHammer Head Shark\n\nHomecomings
+ \n\n主催：YUMEBANCHI(岡⼭)\n086-231-3531\n\n制作：AIR FLAG Inc
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:gi629fipjg3gud7fb233u7025g@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270207T111100
+DTEND;TZID=Asia/Tokyo:20270207T111200
+SUMMARY:【タイトル未定】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:vbfejscvqvv987db0ddqaq3blk@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270208T111100
+DTEND;TZID=Asia/Tokyo:20270208T111200
+SUMMARY:【タイトル未定】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:6lh32e9pc4p3gb9kclh3cb9k6ssm8bb16li34bb568o34e9o68pmcchm70@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270211T111100
+DTEND;TZID=Asia/Tokyo:20270211T111200
+SUMMARY:【TAKUI NAKAJIMA TOUR 2026〜2027「GLITTER & HIPSTER」\n\n】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:k6oi0olb0ttr6982vcddhcpfhk@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270213T163000
+DTEND;TZID=Asia/Tokyo:20270213T170000
+SUMMARY:【めろんDJくぴぽの東名阪ツアー\n『怒恋死好2027
+ 冬』】
+DESCRIPTION:TICKET: 3300(DRINK代別)  https://tiget.net/events/537991\n\
+ nDJ後藤まりこ\n\nめろん畑a go go\n\nくぴぽ
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:4ieuf9jtenc7l2jj1h8vlf0ekc@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270214T111100
+DTEND;TZID=Asia/Tokyo:20270214T111200
+SUMMARY:【タイトル未定】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:34ft7mtmu5hb3oc8nhn95sh26g@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270220T163000
+DTEND;TZID=Asia/Tokyo:20270220T170000
+SUMMARY:【38周年ツアー 『38 SPECIALS』】
+DESCRIPTION:TICKET: 5500(DRINK代別)※未就学児童入場不可\n\n
+ フラワーカンパニーズ
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:urnt7asfvpaeid02q6pg15d19k@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270225T111100
+DTEND;TZID=Asia/Tokyo:20270225T111200
+SUMMARY:【タイトル未定】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:dde2e2evnbbb3q8j57mmob94e0@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270226T111100
+DTEND;TZID=Asia/Tokyo:20270226T111200
+SUMMARY:【MORFIN JAPAN TOUR 2027】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\nMORFIN（Los Angeles\, USA）
+LOCATION:PEPPERLAND
+END:VEVENT
+BEGIN:VEVENT
+UID:_6sq42e9h8kqk2ba16p2k2b9k852j0b9p6sqj0b9i6sr46d1i64o46ga188_20270227T143000Z@pepperland-schedule
+DTSTAMP:20261209T194352Z
+DTSTART;TZID=Asia/Tokyo:20270227T233000
+DTEND;TZID=Asia/Tokyo:20270227T233000
+SUMMARY:【岡山遊会】
+DESCRIPTION:TICKET: 参加費は無料（レジュメなどのコピー
+ 代の実費はいただいております）\n\n月1回のペースで41
+ 年以上にわたり継続されている月例会。\nミュージシ
+ ャンの為のみならず、表現活動に携わる総ての人にひ
+ らかれている概念のバトルロイヤル。\n編集内容の先
+ 進性が今日でも伝説的に語られるobject magazine『遊』を
+ 手がけた松岡正剛氏が中心的コンセプトとして"遊学"
+ を提唱した。\nこのジャンルを問わぬ"概念の横超"を実
+ 践する場として『岡山遊会』が誕生し今日に至ってい
+ る。\n基本的には毎月最後の土曜23：30から行っており
+ ます。\n参加費は無料（レジュメなどのコピー代の実
+ 費はいただいております）
+LOCATION:PEPPERLAND
+END:VEVENT
+END:VCALENDAR
