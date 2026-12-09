@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:_84ojch266l0kcb9l8l0k6b9k8p1k2b9p8l336b9k6d1j4c9p8523gd9k6c@pepperland-schedule
+DTSTAMP:20261209T194932Z
+DTSTART;TZID=Asia/Tokyo:20261114T163000
+DTEND;TZID=Asia/Tokyo:20261114T170000
+SUMMARY:【空き缶蹴飛ばすあの感じvol.46\n～こけしさんが
+ ロケットCDレコ発スペシャル～】
+DESCRIPTION:TICKET: 2000(DRINK代別)\n\nこけしさんがロケット\n
+ \nハナクソ(高知)\n\nじょん\n\n藤掛正隆＋河本英樹＋SPAC
+ EGRINDER。\n\nトキコウジバンド\n\n渦\n\nsakisakihungry\n\nFreak
+  slaps:\n\nまつり(ヤサイ)
+LOCATION:PEPPERLAND
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:_6srkcc246d33ib9p64rjgb9k8h1j4b9p611jeb9h74rj0gq46kp42gpj6c@pepperland-schedule
+DTSTAMP:20261209T194932Z
+DTSTART;TZID=Asia/Tokyo:20261103T153000
+DTEND;TZID=Asia/Tokyo:20261103T160000
+SUMMARY:【let it be ! ＆sakisakihungry presents!】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\n​能勢慶子\n\nBADASS ROAR
+ \n\nじょん\n\nbug me\n\n八塔理沙\n\nテアトルム\n\nタナカ\n
+ \nイサオ&女子部\n\nsakisakihungry
+LOCATION:PEPPERLAND
+END:VEVENT
+END:VCALENDAR

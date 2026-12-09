@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:et3jf2vcch7nggpslf0n7r0r8s@pepperland-schedule
+DTSTAMP:20261209T194932Z
+DTSTART;TZID=Asia/Tokyo:20261210T190000
+DTEND;TZID=Asia/Tokyo:20261210T193000
+SUMMARY:【LET IT BE!】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\n脱線ジョン(長崎)\n\nき
+ ょんちゃん\n\nトラッシュ\n\nきんたんめん\n\nヤン\n\n長
+ 崎市民が選ぶ、嫌いなバンド第1位：脱線ジョン/感動
+ とヒンシュクのモーレツ！脱線ジョンがペパーランド
+ にやって来る‼️
+LOCATION:PEPPERLAND
+END:VEVENT
+END:VCALENDAR

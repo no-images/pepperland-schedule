@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:05jln4gpolk6cddg7kphkik9sc@pepperland-schedule
+DTSTAMP:20261209T194932Z
+DTSTART;TZID=Asia/Tokyo:20261110T183000
+DTEND;TZID=Asia/Tokyo:20261110T190000
+SUMMARY:【『世界の港町』\nCindytalk & Acrartep - Japan Tour 2026
+ 】
+DESCRIPTION:TICKET: 2500(DRINK代別) 学割1000円引 ※要学生証\n\
+ nCINDYTALK + FIRE AT WORK (Scotland\, UK & Roma\, Italia)\n\nACRARTEP (Ro
+ ma\, Italia)\n\nMANISDRON\n\nyerruy83\n\nRrose Selavy/Celine\n\nMIND's CR
+ UISER\n\n2003年にローマの地下から生まれたインディペン
+ デントレーベル/アーティスティックコレクティブであ
+ る"Stirpe999"が3名のアーティストによるジャパンツアー
+ を敢行！80年代初頭よりポストパンクやインダストリ
+ アルを起点にエクスペリメンタル、ダークアンビエン
+ トなど様々な領域を横断しながら、This Mortal Coilへのボ
+ ーカル参加やCocteau Twinsはじめ4AD周辺アーティストとの
+ コラボレーションでも知られるスコットランドのCindyta
+ lkが、何と13年ぶりに寄港！今回は、90年代後半から活
+ 動を続けるローマ出身の実験的電子音楽プロジェクトF
+ ire At Workがライブのパートナーを務める。同じくロー
+ マの出身で、アンビエント、ドローン、ミニマル、ノ
+ イズの境界を探求するAcrartepも登場。国を越えたロー
+ カルシーンの架け橋として、また硬直したジャンル定
+ 義やコマーシャリズムの制約に抵抗する電子音楽のビ
+ ジョンを推進すると言うレーベルの運営理念の下に、
+ 現代のサウンドデザインと歴史的な実験手法が結びつ
+ き観客を一層深く没入させるライブ空間が展開される
+ だろう。
+LOCATION:PEPPERLAND
+END:VEVENT
+END:VCALENDAR

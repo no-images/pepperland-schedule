@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:_70pj2c1i88r3iba464rjib9k8p1jeb9o88rk6b9p8gp4agq18grjee1p6c@pepperland-schedule
+DTSTAMP:20261209T194932Z
+DTSTART;TZID=Asia/Tokyo:20261117T183000
+DTEND;TZID=Asia/Tokyo:20261117T190000
+SUMMARY:【◆☆NOrRi☆自叙伝出版記念ライブ◆】
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\nElectric Banana Moon\n（能
+ 勢慶子・近藤良・村岡充）\n\n黒瀬尚彦＆スプリングカ
+ ムカム\n\nトキコウジバンド\n\nおきしお\n\n☆NORi☆
+LOCATION:PEPPERLAND
+END:VEVENT
+END:VCALENDAR

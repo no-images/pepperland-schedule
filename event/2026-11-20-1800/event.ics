@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:r7dhl3rtrcmvpvfvo2ovft50to@pepperland-schedule
+DTSTAMP:20261209T194932Z
+DTSTART;TZID=Asia/Tokyo:20261120T180000
+DTEND;TZID=Asia/Tokyo:20261120T183000
+SUMMARY:【umbrella ONEMAN TOUR 『雨天、結構。』】
+DESCRIPTION:TICKET: ¥5000(DRINK代別)\n\numbrella\n\n【松山・岡山
+ 】(先行、一般URL共通)\n\nオフィシャル先行\n\n2026年9月6
+ 日（日）12:00 ～ 9月13日（日）23:59\n\n一般発売\n\n2026年9
+ 月27日（日）12:00～\n\n• 岡山：https://livepocket.jp/e/y2m8t
+LOCATION:PEPPERLAND
+END:VEVENT
+END:VCALENDAR

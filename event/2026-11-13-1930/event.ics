@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:_60sjggq26cqkab9o8cpk2b9k89146ba28cpjib9o6sqjee216gsj0cpg6g@pepperland-schedule
+DTSTAMP:20261209T194932Z
+DTSTART;TZID=Asia/Tokyo:20261113T193000
+DTEND;TZID=Asia/Tokyo:20261113T200000
+SUMMARY:【オカルト・コレクター田中俊行の「トシが来
+ る！」in岡山】
+DESCRIPTION:TICKET: SOLDOUT!! 3500／4000(DRINK代別) 【チケット発
+ 売日】 10月10日\n\n【出演者】田中俊行\n\n【出店・協力
+ 】\n\n田中俊行 関連書籍・出張販売\n\n正夢書房\n\n【企
+ 画・主催】\n\nSalonアルハル\n～Absinthe Bar & Forbidden Museum
+ 〜\n\n【イベント詳細特設ページ】\nhttps://arhall.net/\n\n
+ ※本企画に関するお問い合わせを、岡山PEPPERLANDへ直接
+ お寄せいただくことはご遠慮ください。\nSalonアルハル
+ 宛にお願いいたします。
+LOCATION:PEPPERLAND
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:gcecjtakfl08nqiov12l46pvl8@pepperland-schedule
+DTSTAMP:20261209T194932Z
+DTSTART;TZID=Asia/Tokyo:20261128T121500
+DTEND;TZID=Asia/Tokyo:20261128T123000
+SUMMARY:【岡大軽音FOLK OB/OG LIVE\ns53〜s62 OLDWAVE IN 岡山\n2026
+ 】
+DESCRIPTION:TICKET: 無料(DRINK代別)\n\n百姓（田坂）\n\n吉備
+ 路のポール\n\nmazraGO with Y\n\n内田山直美とホットフラッ
+ シュ\n\nBATZ4\n\nピープル\n\nタローでんせつ\n\n能勢慶子\
+ n\n山崎らう
+LOCATION:PEPPERLAND
+END:VEVENT
+END:VCALENDAR

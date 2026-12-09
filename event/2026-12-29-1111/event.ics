@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:_6d1jgh1n6kr44ba36ko3ab9k6oq4cba1651jab9j6orjih9p8orjgci288@pepperland-schedule
+DTSTAMP:20261209T194932Z
+DTSTART;TZID=Asia/Tokyo:20261229T111100
+DTEND;TZID=Asia/Tokyo:20261229T111100
+SUMMARY:【52th Anniversary 2026 - 2027 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n岡山を拠点に頑張って
+ いるバンドの為のイベントですが県内外問わず、初ラ
+ イブ、一回限りのバンド、どんなアーティストでも参
+ 加できます。社会人になってブランクがある方、コピ
+ ーバンドで出演したい方も気軽に出演していただきた
+ いです。今年1年の総決算、新年度へのステップとして
+ 奮ってご参加下さい。  http://www.pepperland.net/2026final.html
+LOCATION:PEPPERLAND
+END:VEVENT
+END:VCALENDAR

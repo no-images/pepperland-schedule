@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:_64o3cd9o88pj4b9l6co3ab9k610j4ba264o3eba46d2kce9i8csj0da184@pepperland-schedule
+DTSTAMP:20261209T194932Z
+DTSTART;TZID=Asia/Tokyo:20261104T190000
+DTEND;TZID=Asia/Tokyo:20261104T193000
+SUMMARY:【〜ひとつ河を渡ってから　僕はどこへ行って
+ いた…〜】
+DESCRIPTION:TICKET: ¥2400(DRINK代別)\n\n昌己 feat. 藤原重利\n\nR
+ roseSelavy/Celine\n\nCHAOS&LANGUAGE(高松・伊豆)\n\nヒミツノコ
+ ウドウ(丸亀)\n\nマビキ団
+LOCATION:PEPPERLAND
+END:VEVENT
+END:VCALENDAR
