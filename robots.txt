@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://no-images.github.io/pepperland-schedule/sitemap.xml
