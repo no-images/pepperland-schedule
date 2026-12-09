@@ -455,7 +455,7 @@ FOOTER_HTML = """<footer class="site-foot">
 
 HEADER_TMPL = """<header class="site-head">
   <div class="head-inner">
-    <a class="head-logo" href="{venue_url}"><img src="{root}assets/pepperlogo2.png" alt="PEPPERLAND"></a>
+    <a class="head-logo" href="{venue_url}"><img src="{root}assets/pepperlogo2.svg" alt="PEPPERLAND"></a>
     <div class="head-side">
       <a class="sns" href="https://twitter.com/pepperland1974" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.3 22h-6.3l-4.9-6.4L6.5 22H3.4l7.3-8.3L1 2h6.5l4.4 5.9L18.9 2zm-1.1 18h1.7L7.6 3.9H5.7L17.8 20z"/></svg></a>
       <a class="sns" href="https://www.facebook.com/LivehousePEPPERLAND" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.6-1.6h1.6V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1v2.6H7.5V14h2.8v8h3.2z"/></svg></a>
@@ -545,7 +545,7 @@ def card_html(e, root):
         '<a href="%s" target="_blank" rel="noopener">カレンダー追加</a>'
         '</div>' % (x_url, th_url, esc(share_text), gcal))
     parts.append('</div>')  # card-body
-    parts.append('<div class="bar bar-bottom"><a href="%s"><img src="%sassets/pepperlogo2.png" alt="PEPPERLAND"></a></div>' % (VENUE_URL, root))
+    parts.append('<div class="bar bar-bottom"><a href="%s"><img src="%sassets/pepperlogo2.svg" alt="PEPPERLAND"></a></div>' % (VENUE_URL, root))
     parts.append('</article>')
     return "\n".join(parts)
 
@@ -659,7 +659,7 @@ def month_page(y, m, events, months, root, site_root_url):
 </html>""".format(
         title=esc(title), y=y, m=m, root=root,
         canonical=esc("%s%04d/%02d/" % (site_root_url, y, m)),
-        og_image=esc(site_root_url + "assets/pepperlogo2.png"),
+        og_image=esc(site_root_url + "assets/pepperlogo2.svg"),
         header=HEADER_TMPL.format(venue_url=VENUE_URL, root=root, translate_target=urllib.parse.quote(site_root_url + "%04d/%02d/" % (y, m))),
         month_en=MONTH_EN[m - 1],
         pager_top=month_pager(y, m, months, root),
@@ -751,7 +751,7 @@ def detail_page(e, root, site_root_url):
       <div class="acts-box"><div class="acts-label">ARTIST / 詳細</div><p class="acts-line">{body}</p></div>
       <p class="detail-actions"><a href="{gcal}" target="_blank" rel="noopener">Googleカレンダーに追加</a> ｜ <a href="event.ics">カレンダーに追加（iCal）</a> ｜ <a href="{month_url}">← {y}年{m}月のスケジュールへ</a></p>
     </div>
-    <div class="bar bar-bottom"><a href="{venue_url}"><img src="{root}assets/pepperlogo2.png" alt="PEPPERLAND"></a></div>
+    <div class="bar bar-bottom"><a href="{venue_url}"><img src="{root}assets/pepperlogo2.svg" alt="PEPPERLAND"></a></div>
   </article>
 </main>
 {footer}
@@ -892,6 +892,25 @@ def main():
         else:
             with open(src, "rb") as fsrc, open(os.path.join(assets_out, name), "wb") as fdst:
                 fdst.write(fsrc.read())
+
+    # The logo is referenced as an SVG wrapper (same technique as the
+    # flyer copies): the connector push path is text-only and cannot
+    # carry the binary PNG, while browsers render the wrapper as-is.
+    logo_png = os.path.join(assets_out, "pepperlogo2.png")
+    if os.path.exists(logo_png):
+        with open(logo_png, "rb") as f:
+            png = f.read()
+        try:
+            from PIL import Image
+            w, h = Image.open(io.BytesIO(png)).size
+        except Exception:
+            w, h = 600, 120
+        svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
+               'viewBox="0 0 %d %d"><image width="%d" height="%d" '
+               'href="data:image/png;base64,%s"/></svg>'
+               % (w, h, w, h, w, h, base64.b64encode(png).decode("ascii")))
+        with open(os.path.join(assets_out, "pepperlogo2.svg"), "w", encoding="ascii") as f:
+            f.write(svg)
 
     # local flyer copies (https delivery, avoids mixed-content blocks)
     prepare_flyer_copies(events, out)
