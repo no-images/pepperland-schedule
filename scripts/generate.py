@@ -889,18 +889,55 @@ def weekday_class(d):
     return ""
 
 
+_DRINK_NOTE_RE = re.compile(r"[（(]\s*DRINK代別\s*[）)]", re.I)
+# Characters a price pattern may consist of: digits, currency marks,
+# range/slash punctuation, ASCII letters (SOLD OUT / Under23 / U22 /
+# +1d style parts) and price punctuation.  The segment words 前売/当日
+# and the (DRINK代別) note are stripped before the check.  Anything
+# else -- kanji/kana prose -- makes the line a sentence, not a price.
+_PRICE_CHARS_RE = re.compile(
+    r"^[\s0-9０-９A-Za-z¥￥円/／〜~～\-−－,，.．+＋!！・]*$")
+
+
+def is_price_main(main):
+    """True when the ticket main line is a price pattern, i.e. built
+    only from price parts (amounts, ¥/円, / or 〜 ranges, 前売/当日
+    segments, the (DRINK代別) note).  Free prose -- e.g. the Okayama
+    Yukai's 参加費は無料（レジュメなどのコピー代の実費はいただいて
+    おります） -- returns False: it must render as a normal wrapping
+    sentence, because as one nowrap unit it is wider than the column
+    and overflows the card."""
+    t = _DRINK_NOTE_RE.sub("", main or "")
+    t = t.replace("前売", "").replace("当日", "")
+    if not t.strip():
+        return True  # the (DRINK代別) note alone: keep the unit form
+    return bool(_PRICE_CHARS_RE.match(t))
+
+
 def ticket_html(e):
     """TICKET line with wrap-safe units: each whitespace-separated price
     token is a nowrap .unit, and the (DRINK代別) note is glued to the
     last price token inside one unit, so a narrow (phone) column can
     only break BETWEEN units -- never inside a price, and the note can
-    neither split mid-word nor be orphaned away from its price."""
+    neither split mid-word nor be orphaned away from its price.
+
+    A main line that is not a price pattern at all (see is_price_main)
+    is a sentence: it is rendered as flowing text with no nowrap units
+    so it wraps inside the column; the (DRINK代別) note, when present,
+    is still styled and kept in one piece at the end."""
     main = e["ticket_main"]
     note = ""
-    m = re.search(r"[（(]\s*DRINK代別\s*[）)]", main, re.I)
+    m = _DRINK_NOTE_RE.search(main)
     if m:
         note = m.group(0)
         main = (main[:m.start()] + main[m.end():]).strip()
+    if not is_price_main(e["ticket_main"]):
+        text = esc(main)
+        if note:
+            note_html = '<span class="ticket-note">%s</span>' % esc(note)
+            text = ("%s %s" % (text, note_html)) if text else note_html
+        return ('<span class="tk"><span class="lab">TICKET</span> '
+                '<span class="ticket-text">%s</span></span>' % text)
     tokens = [t for t in re.split(r"\s+", main.strip()) if t]
     # Spaceless price runs (real data: "前売¥1400当日¥1900") are split
     # further at price-segment boundaries so each segment is a unit of
