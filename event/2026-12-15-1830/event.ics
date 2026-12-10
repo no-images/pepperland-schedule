@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:imda6kl30n0qri7v4ta43guack@google.com@pepperland-schedule
-DTSTAMP:20261210T161146Z
+DTSTAMP:20261210T175010Z
 DTSTART;TZID=Asia/Tokyo:20261215T183000
 DTEND;TZID=Asia/Tokyo:20261215T190000
 SUMMARY:【PSUDOKU Japan tour 2026】
 DESCRIPTION:TICKET: 2400(DRINK代別)\n\nPSUDOKU(from Norway)\n\nTheeノ
- リノリサーファー‘s\n\n5F\n\nPlugman\n\nN-style
+ リノリサーファー‘s\n\n5F\n\nPlugman\n\nn-style
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2026-12-15-1830/
 END:VEVENT
