@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:qurf9javttoiegusjflc1git68@google.com@pepperland-schedule
-DTSTAMP:20261210T175010Z
+DTSTAMP:20261210T190931Z
 DTSTART;TZID=Asia/Tokyo:20141113T190000
 DTEND;TZID=Asia/Tokyo:20141113T193000
 SUMMARY:【ViSiON! 】<font color="#ff0000">★出演者募集中!!</font
