@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:nb446ptseruahp3jvnmsl4rtbg@google.com@pepperland-schedule
-DTSTAMP:20261210T025004Z
+DTSTAMP:20261210T043252Z
 DTSTART;TZID=Asia/Tokyo:20250827T200000
 DTEND;TZID=Asia/Tokyo:20250827T200500
 SUMMARY:【「play:spiel!」ボードゲーム遊戯会 in 喫茶ペパ
