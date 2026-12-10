@@ -739,6 +739,7 @@ def prepare_flyer_copies(events, out_dir):
         url = e["flyer"]
         if url not in by_url:
             name = None
+            size = None
             data = e.get("_img")
             if data:
                 packed = compress_flyer(data)
@@ -752,8 +753,12 @@ def prepare_flyer_copies(events, out_dir):
                     with open(os.path.join(flyer_dir, fname), "w", encoding="ascii") as f:
                         f.write(svg)
                     name = "assets/flyers/" + fname
-            by_url[url] = name
-        e["flyer_copy"] = by_url[url]
+                    # The copy keeps the source aspect ratio (long edge
+                    # capped only), so its size drives the card layout
+                    # choice (wide vs tall) in flyer_layout().
+                    size = (w, h)
+            by_url[url] = (name, size)
+        e["flyer_copy"], e["flyer_size"] = by_url[url]
 
 
 # ---------------------------------------------------------------- templates
@@ -910,6 +915,73 @@ def display_flyer(e, root):
     return e["flyer"] or FALLBACK_FLYER
 
 
+def flyer_layout(e):
+    """Card layout chosen from the flyer's aspect ratio.
+
+    'wide'   -- landscape flyer (w > h): full-width flyer on top,
+                date / OPEN-START-TICKET on single lines below (A layout).
+    'tall'   -- portrait or square flyer: flyer at ~48% width on the
+                left, date / OPEN / START / TICKET stacked right (P2).
+    'legacy' -- no usable flyer (the 50th placeholder, or dimensions
+                unknown): the classic small-flyer layout.
+    """
+    if e.get("flyer") == FALLBACK_FLYER:
+        return "legacy"
+    size = e.get("flyer_size")
+    if not size:
+        return "legacy"
+    w, h = size
+    if not w or not h:
+        return "legacy"
+    return "wide" if w > h else "tall"
+
+
+def flyer_anchor(e, root, href, layout):
+    """The flyer <a> (lightbox source) with the layout variant class."""
+    flyer = display_flyer(e, root)
+    cls = "flyer"
+    if layout == "wide":
+        cls += " flyer-wide"
+    elif layout == "tall":
+        cls += " flyer-tall"
+    return (
+        '<a class="%s" href="%s" data-lightbox="%s">'
+        '<img class="flyer-bg" src="%s" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">'
+        '<img class="flyer-main" src="%s" alt="" loading="lazy" onerror="this.parentNode.classList.add(\'noimg\');this.remove()">'
+        '<span class="noimg-label">フライヤー準備中</span></a>'
+        % (cls, esc(href), esc(flyer), esc(flyer), esc(flyer)))
+
+
+def facts_inner(e, date_html, layout):
+    """The .facts contents (date row + times + ticket + extras + guides),
+    arranged per layout. date_html is the prebuilt .ev-date div (linked
+    on cards, plain on detail pages)."""
+    open_txt, start_txt = open_start_text(e)
+    parts = [date_html]
+    if layout == "wide":
+        line = ('<div class="os-line"><span class="lab">OPEN</span> %s '
+                '<span class="lab">START</span> %s' % (open_txt, start_txt))
+        if e["ticket_main"]:
+            line += " " + ticket_html(e)
+        parts.append(line + "</div>")
+    elif layout == "tall":
+        parts.append('<div class="time-row"><span class="lab">OPEN</span> %s</div>' % open_txt)
+        parts.append('<div class="time-row"><span class="lab">START</span> %s</div>' % start_txt)
+        if e["ticket_main"]:
+            parts.append(ticket_html(e))
+    else:
+        parts.append('<div class="times"><span class="lab">OPEN</span> %s <span class="lab">START</span> %s</div>' % (
+            open_txt, start_txt))
+        if e["ticket_main"]:
+            parts.append(ticket_html(e))
+    if e["ticket_extra"]:
+        parts.append(extra_html(e))
+    if e["guides"]:
+        pills = "".join('<a class="guide-pill" href="%s" target="_blank" rel="noopener">%s</a>' % (esc(g["url"]), esc(g["label"])) for g in e["guides"])
+        parts.append('<div class="guides"><span class="lab">プレイガイド</span> %s</div>' % pills)
+    return "".join(parts)
+
+
 def card_html(e, root):
     d = e["open"].date()
     flyer = display_flyer(e, root)
@@ -921,26 +993,18 @@ def card_html(e, root):
         urllib.parse.quote(share_text), urllib.parse.quote(detail_url))
     th_url = "https://www.threads.net/intent/post?text=%s" % urllib.parse.quote(share_text + " " + detail_url)
     gcal = google_cal_url(e)
+    layout = flyer_layout(e)
+    main_cls = "card-main" + (" layout-" + layout if layout != "legacy" else "")
+    date_html = '<div class="ev-date"><a href="%s">%s</a> <span class="wd %s">%s</span></div>' % (
+        detail_url, fmt_date(d), weekday_class(d), WEEKDAY_JP[d.weekday()])
     parts = []
     parts.append('<article class="card" data-date="%s" style="--barc:%s">' % (d.isoformat(), e["bar"]))
     parts.append('<div class="bar bar-top"><a href="%s">%s</a></div>' % (detail_url, esc(e["title"])))
     parts.append('<div class="card-body">')
-    parts.append(
-        '<div class="card-main">'
-        '<a class="flyer" href="%s" data-lightbox="%s"><img class="flyer-bg" src="%s" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()"><img class="flyer-main" src="%s" alt="" loading="lazy" onerror="this.parentNode.classList.add(\'noimg\');this.remove()"><span class="noimg-label">フライヤー準備中</span></a>'
-        % (detail_url, esc(flyer), esc(flyer), esc(flyer)))
-    parts.append('<div class="facts">')
-    parts.append('<div class="ev-date"><a href="%s">%s</a> <span class="wd %s">%s</span></div>' % (
-        detail_url, fmt_date(d), weekday_class(d), WEEKDAY_JP[d.weekday()]))
-    parts.append('<div class="times"><span class="lab">OPEN</span> %s <span class="lab">START</span> %s</div>' % (
-        open_txt, start_txt))
-    if e["ticket_main"]:
-        parts.append(ticket_html(e))
-    if e["ticket_extra"]:
-        parts.append(extra_html(e))
-    if e["guides"]:
-        pills = "".join('<a class="guide-pill" href="%s" target="_blank" rel="noopener">%s</a>' % (esc(g["url"]), esc(g["label"])) for g in e["guides"])
-        parts.append('<div class="guides"><span class="lab">プレイガイド</span> %s</div>' % pills)
+    parts.append('<div class="%s">' % main_cls)
+    parts.append(flyer_anchor(e, root, detail_url, layout))
+    parts.append('<div class="facts facts-%s">' % layout)
+    parts.append(facts_inner(e, date_html, layout))
     parts.append('</div></div>')  # facts / card-main
     if e["body"]:
         body_html = "<br>\n".join(linkify_line(ln) if ln else "" for ln in e["body"].split("\n"))
@@ -1118,13 +1182,15 @@ def detail_page(e, root, site_root_url):
     flyer = e["flyer"] or FALLBACK_FLYER
     flyer_disp = display_flyer(e, root)
     body_html = "<br>\n".join(linkify_line(ln) if ln else "" for ln in e["body"].split("\n")) if e["body"] else ""
-    guides = ""
-    if e["guides"]:
-        pills = "".join('<a class="guide-pill" href="%s" target="_blank" rel="noopener">%s</a>' % (esc(g["url"]), esc(g["label"])) for g in e["guides"])
-        guides = '<div class="guides"><span class="lab">プレイガイド</span> %s</div>' % pills
-    extra = extra_html(e)
     title = detail_title(e)
-    open_txt, start_txt = open_start_text(e)
+    layout = flyer_layout(e)
+    main_cls = "card-main" + (" layout-" + layout if layout != "legacy" else "")
+    date_html = '<div class="ev-date">%s <span class="wd %s">%s</span></div>' % (
+        fmt_date(d), weekday_class(d), WEEKDAY_JP[d.weekday()])
+    card_main = (
+        '<div class="%s">%s<div class="facts facts-%s">%s</div></div>'
+        % (main_cls, flyer_anchor(e, root, flyer_disp, layout),
+           layout, facts_inner(e, date_html, layout)))
     return """<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -1151,16 +1217,7 @@ def detail_page(e, root, site_root_url):
   <article class="card detail" style="--barc:{bar}">
     <div class="bar bar-top"><h1>{etitle}</h1></div>
     <div class="card-body">
-      <div class="card-main">
-        <a class="flyer" href="{flyer_disp}" data-lightbox="{flyer_disp}"><img class="flyer-bg" src="{flyer_disp}" alt="" aria-hidden="true" onerror="this.remove()"><img class="flyer-main" src="{flyer_disp}" alt="" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="noimg-label">フライヤー準備中</span></a>
-        <div class="facts">
-          <div class="ev-date">{date} <span class="wd {wdcls}">{wd}</span></div>
-          <div class="times"><span class="lab">OPEN</span> {open} <span class="lab">START</span> {start}</div>
-          {ticket}
-          {extra}
-          {guides}
-        </div>
-      </div>
+      {card_main}
       <div class="acts-box"><div class="acts-label">ARTIST / 詳細</div><p class="acts-line">{body}</p></div>
       <p class="detail-actions"><a href="{gcal}" target="_blank" rel="noopener">Googleカレンダーに追加</a> ｜ <a href="event.ics">カレンダーに追加（iCal）</a> ｜ <a href="{month_url}">← {y}年{m}月のスケジュールへ</a></p>
     </div>
@@ -1175,14 +1232,11 @@ def detail_page(e, root, site_root_url):
 </body>
 </html>""".format(
         title=esc(title), desc=esc(detail_description(e)),
-        page_url=page_url, flyer=esc(flyer), flyer_disp=esc(flyer_disp), root=root,
+        page_url=page_url, flyer=esc(flyer), root=root,
         header=HEADER_TMPL.format(venue_url=VENUE_URL, root=root, translate_target=urllib.parse.quote(page_url)),
         jsonld=json.dumps(event_jsonld(e, page_url), ensure_ascii=False),
         bar=e["bar"], etitle=esc(e["title"]),
-        date=fmt_date(d), wdcls=weekday_class(d), wd=WEEKDAY_JP[d.weekday()],
-        open=open_txt, start=start_txt,
-        ticket=ticket_html(e) if e["ticket_main"] else "",
-        extra=extra, guides=guides, body=body_html,
+        card_main=card_main, body=body_html,
         gcal=google_cal_url(e), month_url="%s%04d/%02d/" % (root, d.year, d.month),
         y=d.year, m=d.month, venue_url=VENUE_URL, footer=FOOTER_HTML)
 

@@ -98,6 +98,19 @@ main > .month-pager{border-bottom:none;border-top:1px solid var(--line);margin-t
 .acts-box{border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-top:14px}
 .acts-label{font-size:11px;letter-spacing:.12em;color:var(--muted);margin-bottom:6px}
 .acts-line{margin:0;font-size:17px;font-weight:700;line-height:1.65}
+/* long URLs / unbroken strings in body text wrap inside the card */
+.acts-line,.acts-line a,.extra-line{overflow-wrap:anywhere}
+
+/* flyer-aspect layouts: wide flyer = A (full width on top),
+   tall/square flyer = P2 (~48% left, facts stacked right) */
+.card-main.layout-wide{flex-direction:column}
+.flyer-wide{flex:none;width:100%;max-width:none;aspect-ratio:auto}
+.flyer-wide .flyer-main{height:auto;max-height:520px}
+.flyer-tall{flex:0 0 48%;max-width:none;aspect-ratio:auto}
+.flyer-tall .flyer-main{height:auto;max-height:640px}
+.flyer-wide.noimg,.flyer-tall.noimg{min-height:140px}
+.facts-wide{display:block}
+.facts-tall .time-row{flex:0 0 100%}
 .share-row{display:flex;justify-content:flex-end;align-items:center;gap:8px;
   margin-top:12px;font-size:13px}
 .share-row a{color:var(--link-blue);text-decoration:none}
