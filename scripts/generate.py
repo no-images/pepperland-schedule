@@ -890,14 +890,35 @@ def weekday_class(d):
 
 
 def ticket_html(e):
-    main = esc(e["ticket_main"])
+    """TICKET line with wrap-safe units: each whitespace-separated price
+    token is a nowrap .unit, and the (DRINK代別) note is glued to the
+    last price token inside one unit, so a narrow (phone) column can
+    only break BETWEEN units -- never inside a price, and the note can
+    neither split mid-word nor be orphaned away from its price."""
+    main = e["ticket_main"]
     note = ""
     m = re.search(r"[（(]\s*DRINK代別\s*[）)]", main, re.I)
     if m:
-        note = ' <span class="ticket-note">%s</span>' % esc(m.group(0))
-        main = esc((main[:m.start()] + main[m.end():]).strip())
-    h = '<span class="tk"><span class="lab">TICKET</span> %s%s</span>' % (main, note)
-    return h
+        note = m.group(0)
+        main = (main[:m.start()] + main[m.end():]).strip()
+    tokens = [t for t in re.split(r"\s+", main.strip()) if t]
+    # Spaceless price runs (real data: "前売¥1400当日¥1900") are split
+    # further at price-segment boundaries so each segment is a unit of
+    # its own and no single nowrap unit can exceed the column width.
+    segments = []
+    for t in tokens:
+        segments.extend(
+            p for p in re.split(r"(?=当日)|(?=前売)", t) if p)
+    units = ['<span class="unit">%s</span>' % esc(t) for t in segments]
+    if note:
+        note_html = '<span class="ticket-note">%s</span>' % esc(note)
+        if units:
+            units[-1] = ('<span class="unit">%s %s</span>'
+                         % (esc(segments[-1]), note_html))
+        else:
+            units = ['<span class="unit">%s</span>' % note_html]
+    return ('<span class="tk"><span class="lab">TICKET</span> %s</span>'
+            % " ".join(units))
 
 
 def extra_html(e):
@@ -957,21 +978,26 @@ def facts_inner(e, date_html, layout):
     arranged per layout. date_html is the prebuilt .ev-date div (linked
     on cards, plain on detail pages)."""
     open_txt, start_txt = open_start_text(e)
+    # OPEN+time and START+time are nowrap units: on narrow screens the
+    # line may only break between units, never between a label and its
+    # time (see .unit in style.css).
+    open_unit = ('<span class="unit"><span class="lab">OPEN</span> %s</span>'
+                 % open_txt)
+    start_unit = ('<span class="unit"><span class="lab">START</span> %s</span>'
+                  % start_txt)
     parts = [date_html]
     if layout == "wide":
-        line = ('<div class="os-line"><span class="lab">OPEN</span> %s '
-                '<span class="lab">START</span> %s' % (open_txt, start_txt))
+        line = '<div class="os-line">%s %s' % (open_unit, start_unit)
         if e["ticket_main"]:
             line += " " + ticket_html(e)
         parts.append(line + "</div>")
     elif layout == "tall":
-        parts.append('<div class="time-row"><span class="lab">OPEN</span> %s</div>' % open_txt)
-        parts.append('<div class="time-row"><span class="lab">START</span> %s</div>' % start_txt)
+        parts.append('<div class="time-row">%s</div>' % open_unit)
+        parts.append('<div class="time-row">%s</div>' % start_unit)
         if e["ticket_main"]:
             parts.append(ticket_html(e))
     else:
-        parts.append('<div class="times"><span class="lab">OPEN</span> %s <span class="lab">START</span> %s</div>' % (
-            open_txt, start_txt))
+        parts.append('<div class="times">%s %s</div>' % (open_unit, start_unit))
         if e["ticket_main"]:
             parts.append(ticket_html(e))
     if e["ticket_extra"]:
@@ -995,7 +1021,8 @@ def card_html(e, root):
     gcal = google_cal_url(e)
     layout = flyer_layout(e)
     main_cls = "card-main" + (" layout-" + layout if layout != "legacy" else "")
-    date_html = '<div class="ev-date"><a href="%s">%s</a> <span class="wd %s">%s</span></div>' % (
+    date_html = ('<div class="ev-date"><span class="unit"><a href="%s">%s</a> '
+                 '<span class="wd %s">%s</span></span></div>') % (
         detail_url, fmt_date(d), weekday_class(d), WEEKDAY_JP[d.weekday()])
     parts = []
     parts.append('<article class="card" data-date="%s" style="--barc:%s">' % (d.isoformat(), e["bar"]))
@@ -1185,7 +1212,8 @@ def detail_page(e, root, site_root_url):
     title = detail_title(e)
     layout = flyer_layout(e)
     main_cls = "card-main" + (" layout-" + layout if layout != "legacy" else "")
-    date_html = '<div class="ev-date">%s <span class="wd %s">%s</span></div>' % (
+    date_html = ('<div class="ev-date"><span class="unit">%s '
+                 '<span class="wd %s">%s</span></span></div>') % (
         fmt_date(d), weekday_class(d), WEEKDAY_JP[d.weekday()])
     card_main = (
         '<div class="%s">%s<div class="facts facts-%s">%s</div></div>'
