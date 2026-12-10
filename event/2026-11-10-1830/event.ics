@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:05jln4gpolk6cddg7kphkik9sc@google.com@pepperland-schedule
-DTSTAMP:20261210T204024Z
+DTSTAMP:20261210T220228Z
 DTSTART;TZID=Asia/Tokyo:20261110T183000
 DTEND;TZID=Asia/Tokyo:20261110T190000
 SUMMARY:【『世界の港町』\nCindytalk & Acrartep - Japan Tour 2026
