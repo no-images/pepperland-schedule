@@ -90,7 +90,11 @@ main > .month-pager{border-bottom:none;border-top:1px solid var(--line);margin-t
 .facts .tk{flex:0 0 100%}
 .facts .extra-line{flex:0 0 100%;margin-top:2px}
 .facts .guides{flex:0 0 100%;margin-top:2px}
-.ticket-note{color:var(--gold);font-size:13px}
+.ticket-note{color:var(--gold);font-size:13px;white-space:nowrap}
+/* wrap-safe units: date+weekday, OPEN+time, START+time, price tokens
+   (the last one glued to the (DRINK代別) note) never break internally;
+   narrow screens wrap only between units */
+.unit{white-space:nowrap}
 .extra-line{margin:10px 0 0;font-size:14px;color:var(--ink2)}
 .guides{margin-top:8px;font-size:14px}
 .guide-pill{display:inline-block;border:1px solid var(--link-blue);color:var(--link-blue);
@@ -147,7 +151,11 @@ main > .month-pager{border-bottom:none;border-top:1px solid var(--line);margin-t
 .toast[hidden]{display:none}
 
 @media (max-width:640px){
-  .ev-date{font-size:26px}
+  /* phone widths: shrink the facts area a step so date / OPEN / START /
+     TICKET units fit their intended lines (PC rendering unchanged) */
+  .ev-date{font-size:24px}
+  .facts{font-size:13px}
+  .extra-line{font-size:12.5px}
   .acts-line{font-size:15.5px}
   .card-body{padding:13px 13px 10px}
 }
