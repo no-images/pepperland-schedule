@@ -95,6 +95,9 @@ main > .month-pager{border-bottom:none;border-top:1px solid var(--line);margin-t
    (the last one glued to the (DRINK代別) note) never break internally;
    narrow screens wrap only between units */
 .unit{white-space:nowrap}
+/* sentence-style ticket text (not a price pattern): flows and wraps
+   inside the column like normal prose, never a nowrap unit */
+.ticket-text{overflow-wrap:anywhere}
 .extra-line{margin:10px 0 0;font-size:14px;color:var(--ink2)}
 .guides{margin-top:8px;font-size:14px}
 .guide-pill{display:inline-block;border:1px solid var(--link-blue);color:var(--link-blue);
