@@ -3,11 +3,12 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:00AE709D-BB16-4532-B026-B785C1857B64@pepperland-schedule
-DTSTAMP:20261210T122242Z
+DTSTAMP:20261210T142927Z
 DTSTART;TZID=Asia/Tokyo:20270130T111100
 DTEND;TZID=Asia/Tokyo:20270130T111200
-SUMMARY:【タイトル未定】
-DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+SUMMARY:【凶悪アトラクションズ ツアーin岡山】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\n凶悪アトラクションズ
+ \n\n良口病\n\nアンニュイ革命軍\n\nandmore
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2027-01-30-1111/
 END:VEVENT
