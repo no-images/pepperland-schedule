@@ -108,6 +108,11 @@ main > .month-pager{border-bottom:none;border-top:1px solid var(--line);margin-t
 .acts-box{border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-top:14px}
 .acts-label{font-size:11px;letter-spacing:.12em;color:var(--muted);margin-bottom:6px}
 .acts-line{margin:0;font-size:17px;font-weight:700;line-height:1.65}
+/* artist-list runs (body lines ending in ／): wide screens show one
+   act per line with the slashes hidden; phones pack the acts into
+   flowing lines with the slashes visible (user, 2026-12-11) */
+.act{display:block}
+.act-sep{display:none}
 /* long URLs / unbroken strings in body text wrap inside the card */
 .acts-line,.acts-line a,.extra-line{overflow-wrap:anywhere}
 
@@ -186,5 +191,7 @@ main > .month-pager{border-bottom:none;border-top:1px solid var(--line);margin-t
   .os-line .tk{display:block}
   .extra-line{font-size:12.5px}
   .acts-line{font-size:15.5px}
+  .act{display:inline}
+  .act-sep{display:inline}
   .card-body{padding:13px 13px 10px}
 }

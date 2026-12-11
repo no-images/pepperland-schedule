@@ -1049,19 +1049,36 @@ def facts_inner(e, date_html, layout):
 
 
 def body_to_html(body):
-    """Body text -> HTML. Lines ending with the full-width slash "／"
-    are joined to the next line (no <br>): staff write one act per line
-    with a trailing ／, and the display packs them into flowing lines
-    separated by ／ (user convention, 2026-12-11). A line not ending in
-    ／, and blank lines, keep their break."""
-    out = []
+    """Body text -> HTML.
+
+    A run of lines each ending with the full-width slash "／" (the
+    last line of the run needs none) is one artist list: staff write
+    one act per line with a trailing ／ (user convention, 2026-12-11).
+    The run renders as .act segments joined by .act-sep slashes --
+    on wide screens each act takes its own line and the slashes are
+    hidden; on phones the acts pack into flowing lines with the
+    slashes visible (see style.css). Lines outside a run, and blank
+    lines, keep their <br> breaks."""
     lines = body.split("\n")
-    for i, ln in enumerate(lines):
-        out.append(linkify_line(ln) if ln else "")
-        nxt = lines[i + 1] if i + 1 < len(lines) else ""
-        if ln.rstrip().endswith("／") and nxt.strip():
-            continue  # continued on the next line
-        if i + 1 < len(lines):
+    out = []
+    i, n = 0, len(lines)
+    while i < n:
+        ln = lines[i]
+        if ln.rstrip().endswith("／") and i + 1 < n and lines[i + 1].strip():
+            segs = []
+            cur = ln
+            while cur.rstrip().endswith("／") and i + 1 < n and lines[i + 1].strip():
+                segs.append(cur.rstrip()[:-1].strip())
+                i += 1
+                cur = lines[i]
+            segs.append(cur.strip())
+            out.append('<span class="act-sep">／</span>'.join(
+                '<span class="act">%s</span>' % linkify_line(s) for s in segs))
+            i += 1
+        else:
+            out.append(linkify_line(ln) if ln else "")
+            i += 1
+        if i < n:
             out.append("<br>\n")
     return "".join(out)
 
