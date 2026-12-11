@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:c8ojeoj46gqm4b9k6timab9kc4pj8bb26dh66b9j6sp3ephi6gsm6d9hco@google.com@pepperland-schedule
-DTSTAMP:20261211T105426Z
+DTSTAMP:20261211T121932Z
 DTSTART;TZID=Asia/Tokyo:20171215T190000
 DTEND;TZID=Asia/Tokyo:20171215T193000
 SUMMARY:【AcidMothersTemple&TheMeltingParaiso U.F.O -Western japan tour2
