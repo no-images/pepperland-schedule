@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:fj2hrhs1583tp6rves5oecpdlc@google.com@pepperland-schedule
-DTSTAMP:20261211T121932Z
+DTSTAMP:20261211T141356Z
 DTSTART;TZID=Asia/Tokyo:20270128T111100
 DTEND;TZID=Asia/Tokyo:20270128T111200
 SUMMARY:【ザ・ルーディー「狂人病」ツアー2026-2027】
-DESCRIPTION:TICKET: 未定(DRINK代別)\n\nザ・ルーディー\n\nDr.VE
- NUS\n\nほうとう\n\nトキコウジバンド\n\nロック変動時代\
- n\nandmore...
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\nザ・ルーディー(東京)\
+ n\nDr.VENUS(東京)\n\nほうとう\n\nトキコウジバンド\n\nロッ
+ ク変動時代\n\nandmore...
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2027-01-28-1111/
 END:VEVENT

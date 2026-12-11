@@ -2,11 +2,11 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
-UID:EEACD2F5-6BCA-4A47-8EB0-1004A0C10AA5@pepperland-schedule
-DTSTAMP:20261211T121932Z
+UID:5ugflaec5jt88r76bu0v9a0lhg@google.com@pepperland-schedule
+DTSTAMP:20261211T141356Z
 DTSTART;TZID=Asia/Tokyo:20261227T111100
-DTEND;TZID=Asia/Tokyo:20261227T111100
-SUMMARY:【52th Anniversary 2026 - 2027 Final and New Year Live!】
+DTEND;TZID=Asia/Tokyo:20261227T111200
+SUMMARY:【52nd Anniversary 2026 - 2027 Final and New Year Live!】
 DESCRIPTION:TICKET: 1200(DRINK代別)\n\n岡山を拠点に頑張って
  いるバンドの為のイベントですが県内外問わず、初ラ
  イブ、一回限りのバンド、どんなアーティストでも参

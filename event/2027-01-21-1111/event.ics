@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:gkf9islim2i59nu0a0lcngalbg@google.com@pepperland-schedule
-DTSTAMP:20261211T121932Z
+DTSTAMP:20261211T141356Z
 DTSTART;TZID=Asia/Tokyo:20270121T111100
 DTEND;TZID=Asia/Tokyo:20270121T111200
-SUMMARY:【タイトル未定】
+SUMMARY:【無音の残響】
 DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2027-01-21-1111/

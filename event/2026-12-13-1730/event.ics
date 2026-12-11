@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:2qbrdpfvr9m5v6b0pckrl811bo@google.com@pepperland-schedule
-DTSTAMP:20261211T121932Z
+DTSTAMP:20261211T141356Z
 DTSTART;TZID=Asia/Tokyo:20261213T173000
 DTEND;TZID=Asia/Tokyo:20261213T180000
 SUMMARY:【JUBEE 3rd ALBUM TOUR 2026-2027 "SUPER RAP ROCKERS】
-DESCRIPTION:TICKET: 3500/4500(DRINK代別)\n\nJUBEE\n\n⼀般発売⽇：
- 10⽉2⽇(⾦)20:00\n\n前売 スタンディング【限定特典付き
- チケット】 ¥4\,500\n\n特典内容【ランダムトレカ】&【
- 限定⽸バッジ】
+DESCRIPTION:TICKET: 3500/4500(DRINK代別)\n\nJUBEE\n\nAFTERVIOD\n\n⼀
+ 般発売⽇：10⽉2⽇(⾦)20:00\n\n前売 スタンディング【限
+ 定特典付きチケット】 ¥4\,500\n\n特典内容【ランダムト
+ レカ】&【限定⽸バッジ】
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2026-12-13-1730/
 END:VEVENT

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:04C834B9-A65A-4E9B-B03B-4903BFE9FE75@pepperland-schedule
-DTSTAMP:20261211T121932Z
+DTSTAMP:20261211T141356Z
 DTSTART;TZID=Asia/Tokyo:20261212T133000
 DTEND;TZID=Asia/Tokyo:20261212T140000
 SUMMARY:【MUSH星川&SUMMER SLASH presents\nDORONUMA SUPERBOMB&STRANGERS
@@ -11,10 +11,10 @@ SUMMARY:【MUSH星川&SUMMER SLASH presents\nDORONUMA SUPERBOMB&STRANGERS
 DESCRIPTION:TICKET: 2500/3000(DRINK代別) U-25 1\,900(＋1DRINK）\n\nLI
  VE\n\n駅前旅館\n\nBROKEN HAAAAZ\n\nほうとう\n\nやっほー\n\n
  ウサギバニーボーイ\n\nPOPOWPOWPOW\n\nLARGE400\n\nアシスタン
- ツ\n\nもおじま\n\n320ズ\n\n&more!!\n\nDJ マイドーム堺\n\nDJ D
- Dcoming\n\nDJ パーマネントギャラガー\n\nDJ 泥沼商店親方\
- n\nFOOD: いぶのカレー\n\nSHOP:ウエスギコーゾーのウエス
- ギコーボー(レーザー彫刻)\n\n泥沼商店
+ ツ\n\nもおじま\n\n320ズ\n\nBELCH\n\nDJ マイドーム堺\n\nDJ DDc
+ oming\n\nDJ パーマネントギャラガー\n\nDJ 泥沼商店親方\n\
+ nFOOD: いぶのカレー\n\nSHOP:ウエスギコーゾーのウエスギ
+ コーボー(レーザー彫刻)\n\n泥沼商店\n\nクラブシッキー
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2026-12-12-1330/
 END:VEVENT
