@@ -30,7 +30,10 @@ img{max-width:100%}
 .head-side .sns{color:#fff;display:inline-flex}
 .translate-btn{color:#fff;border:1px solid rgba(255,255,255,.7);border-radius:999px;
   padding:5px 12px;font-size:13px;text-decoration:none;white-space:nowrap}
-@media (max-width:640px){.head-inner{padding:15px}.head-logo img{height:36px}}
+@media (max-width:640px){
+  /* phones: no wrap — body returns to the bordered box, full width
+     below the flyer/facts row */
+  .layout-tall .acts-box{clear:both;border:1px solid var(--line);border-radius:6px;padding:12px 14px}.head-inner{padding:15px}.head-logo img{height:36px}}
 
 .wrap{max-width:960px;margin:0 auto;padding:0 16px 40px}
 
@@ -118,6 +121,14 @@ main > .month-pager{border-bottom:none;border-top:1px solid var(--line);margin-t
 .flyer-wide.noimg,.flyer-tall.noimg{min-height:140px}
 .facts-wide{display:block}
 .facts-tall .time-row{flex:0 0 100%}
+/* tall layout wrap (user-approved 2026-12-11): on PC the flyer floats
+   left and the ARTIST/body text flows into the space under TICKET,
+   continuing full width below the flyer when long. The bordered box
+   look is dropped in this mode. */
+.card-main.layout-tall{display:block}
+.card-main.layout-tall::after{content:"";display:block;clear:both}
+.layout-tall .flyer-tall{float:left;width:48%;margin:2px 16px 8px 0}
+.layout-tall .acts-box{border:none;padding:0;margin-top:16px}
 .share-row{display:flex;justify-content:flex-end;align-items:center;gap:8px;
   margin-top:12px;font-size:13px}
 .share-row a{color:var(--link-blue);text-decoration:none}
