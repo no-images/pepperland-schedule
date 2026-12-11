@@ -1048,6 +1048,24 @@ def facts_inner(e, date_html, layout):
     return "".join(parts)
 
 
+def body_to_html(body):
+    """Body text -> HTML. Lines ending with the full-width slash "／"
+    are joined to the next line (no <br>): staff write one act per line
+    with a trailing ／, and the display packs them into flowing lines
+    separated by ／ (user convention, 2026-12-11). A line not ending in
+    ／, and blank lines, keep their break."""
+    out = []
+    lines = body.split("\n")
+    for i, ln in enumerate(lines):
+        out.append(linkify_line(ln) if ln else "")
+        nxt = lines[i + 1] if i + 1 < len(lines) else ""
+        if ln.rstrip().endswith("／") and nxt.strip():
+            continue  # continued on the next line
+        if i + 1 < len(lines):
+            out.append("<br>\n")
+    return "".join(out)
+
+
 def card_html(e, root):
     d = e["open"].date()
     flyer = display_flyer(e, root)
@@ -1075,7 +1093,7 @@ def card_html(e, root):
     parts.append('</div>')  # facts
     acts = ""
     if e["body"]:
-        body_html = "<br>\n".join(linkify_line(ln) if ln else "" for ln in e["body"].split("\n"))
+        body_html = body_to_html(e["body"])
         acts = '<div class="acts-box"><div class="acts-label">ARTIST / 詳細</div><p class="acts-line">%s</p></div>' % body_html
     if layout in ("tall", "legacy"):
         # wrap layout: the body flows beside the floated flyer and
@@ -1258,7 +1276,7 @@ def detail_page(e, root, site_root_url):
     page_url = "%sevent/%s/" % (site_root_url, e["slug"])
     flyer = e["flyer"] or FALLBACK_FLYER
     flyer_disp = display_flyer(e, root)
-    body_html = "<br>\n".join(linkify_line(ln) if ln else "" for ln in e["body"].split("\n")) if e["body"] else ""
+    body_html = body_to_html(e["body"]) if e["body"] else ""
     title = detail_title(e)
     layout = flyer_layout(e)
     main_cls = "card-main layout-" + layout
