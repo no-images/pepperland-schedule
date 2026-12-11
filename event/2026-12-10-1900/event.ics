@@ -3,15 +3,15 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:et3jf2vcch7nggpslf0n7r0r8s@google.com@pepperland-schedule
-DTSTAMP:20261211T055342Z
+DTSTAMP:20261211T061448Z
 DTSTART;TZID=Asia/Tokyo:20261210T190000
 DTEND;TZID=Asia/Tokyo:20261210T193000
 SUMMARY:【LET IT BE!】
-DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\n脱線ジョン(長崎)\n\nき
- ょんちゃん\n\nトラッシュ\n\nきんたんめん\n\nヤン\n\n長
- 崎市民が選ぶ、嫌いなバンド第1位：脱線ジョン/感動
- とヒンシュクのモーレツ！脱線ジョンがペパーランド
- にやって来る‼️
+DESCRIPTION:TICKET: ¥1900(DRINK代別)\n\n脱線ジョン(長崎)／\n
+ きょんちゃん／\nトラッシュ／\nきんたんめん／\nヤン\
+ n\n長崎市民が選ぶ、嫌いなバンド第1位：脱線ジョン/
+ 感動とヒンシュクのモーレツ！脱線ジョンがペパーラ
+ ンドにやって来る‼️
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2026-12-10-1900/
 END:VEVENT
