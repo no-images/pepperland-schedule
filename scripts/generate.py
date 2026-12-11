@@ -1069,10 +1069,20 @@ def card_html(e, root):
     parts.append(flyer_anchor(e, root, detail_url, layout))
     parts.append('<div class="facts facts-%s">' % layout)
     parts.append(facts_inner(e, date_html, layout))
-    parts.append('</div></div>')  # facts / card-main
+    parts.append('</div>')  # facts
+    acts = ""
     if e["body"]:
         body_html = "<br>\n".join(linkify_line(ln) if ln else "" for ln in e["body"].split("\n"))
-        parts.append('<div class="acts-box"><div class="acts-label">ARTIST / 詳細</div><p class="acts-line">%s</p></div>' % body_html)
+        acts = '<div class="acts-box"><div class="acts-label">ARTIST / 詳細</div><p class="acts-line">%s</p></div>' % body_html
+    if layout == "tall":
+        # wrap layout: the body flows beside the floated flyer and
+        # continues full width below it (PC); see style.css
+        parts.append(acts)
+        parts.append('</div>')  # card-main
+    else:
+        parts.append('</div>')  # card-main
+        if acts:
+            parts.append(acts)
     parts.append(
         '<div class="share-row">'
         '<a href="%s" target="_blank" rel="noopener">X</a>'
