@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:74r30ohgcosjab9pccpj4b9kchhmabb169h68b9kc8r30dr36gsmcdj5cc@google.com@pepperland-schedule
-DTSTAMP:20261211T183731Z
+DTSTAMP:20261211T201011Z
 DTSTART;TZID=Asia/Tokyo:20260524T150000
 DTEND;TZID=Asia/Tokyo:20260524T153000
 SUMMARY:【24years party people】\nThe NothingFace From Colombia結成24
