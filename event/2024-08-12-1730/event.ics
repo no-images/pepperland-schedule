@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:ba0a8thacrtnj0v8qh5ifjrq0g@google.com@pepperland-schedule
-DTSTAMP:20261211T171804Z
+DTSTAMP:20261211T183731Z
 DTSTART;TZID=Asia/Tokyo:20240812T173000
 DTEND;TZID=Asia/Tokyo:20240812T180000
 SUMMARY:【Haze 3rd mini album "陰陽思想" release tour「ID」】
