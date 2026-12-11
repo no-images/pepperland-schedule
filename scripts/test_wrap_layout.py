@@ -45,16 +45,39 @@ assert "layout-wide" in wide
 assert "acts-box" not in card_main_inner(wide), "wide: acts-box stays outside card-main"
 assert "acts-box" in wide
 
+# legacy (dimensions unknown): acts-box inside card-main too (2026-12-11)
+leg = g.card_html(ev(None), "../")
+assert "layout-legacy" in leg
+assert "acts-box" in card_main_inner(leg), "legacy: acts-box must be inside card-main"
+
+# placeholder flyer: square sticker class, legacy wrap
+ph = ev(None)
+ph["flyer"] = g.FALLBACK_FLYER
+ph_html = g.card_html(ph, "../")
+assert "flyer-ph" in ph_html, "placeholder flyer must carry flyer-ph"
+assert "acts-box" in card_main_inner(ph_html)
+# detail page: placeholder also wraps inside card-main
+det = g.detail_page(ph, "../", "https://example.com/")
+i = det.find('<div class="card-main')
+j = det.find('detail-actions')
+assert "flyer-ph" in det[i:j] and "acts-box" in det[i:j], "detail: placeholder wraps inside card-main"
+
 # CSS: float wrap in base rules
 assert ".card-main.layout-tall{display:block}" in CSS
 assert ".layout-tall .flyer-tall{float:left" in CSS
 assert ".layout-tall .acts-box{border:none" in CSS
+assert ".card-main.layout-legacy{display:block}" in CSS
+assert ".layout-legacy .flyer{float:left" in CSS
+assert ".layout-legacy .acts-box{border:none" in CSS
+# placeholder sticker: square frame, no blurred backdrop
+assert ".flyer-ph{aspect-ratio:1/1}" in CSS
+assert ".flyer-ph .flyer-bg{display:none}" in CSS
 # phone restore inside a max-width:640px block
 m = re.search(r"@media \(max-width:640px\)\{(.*?)\n\}", CSS, re.S)
 found = False
 for mm in re.finditer(r"@media \(max-width:640px\)\{", CSS):
     block = CSS[mm.start():mm.start()+4000]
-    if ".layout-tall .acts-box{clear:both" in block:
+    if ".layout-tall .acts-box,.layout-legacy .acts-box{clear:both" in block:
         found = True
 assert found, "phone: acts-box clear+both restore must be in max-width:640px media"
 

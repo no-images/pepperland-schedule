@@ -33,7 +33,7 @@ img{max-width:100%}
 @media (max-width:640px){
   /* phones: no wrap — body returns to the bordered box, full width
      below the flyer/facts row */
-  .layout-tall .acts-box{clear:both;border:1px solid var(--line);border-radius:6px;padding:12px 14px}.head-inner{padding:15px}.head-logo img{height:36px}}
+  .layout-tall .acts-box,.layout-legacy .acts-box{clear:both;border:1px solid var(--line);border-radius:6px;padding:12px 14px}.head-inner{padding:15px}.head-logo img{height:36px}}
 
 .wrap{max-width:960px;margin:0 auto;padding:0 16px 40px}
 
@@ -129,6 +129,17 @@ main > .month-pager{border-bottom:none;border-top:1px solid var(--line);margin-t
 .card-main.layout-tall::after{content:"";display:block;clear:both}
 .layout-tall .flyer-tall{float:left;width:48%;margin:2px 16px 8px 0}
 .layout-tall .acts-box{border:none;padding:0;margin-top:16px}
+/* legacy layout joins the wrap family (user, 2026-12-11): small flyer
+   floats left, facts become a plain block, body flows beside/below.
+   Placeholder flyer (.flyer-ph) is a square sticker: the 50th image is
+   square, so a 1:1 frame shows it whole with no blurred backdrop. */
+.card-main.layout-legacy{display:block}
+.card-main.layout-legacy::after{content:"";display:block;clear:both}
+.layout-legacy .flyer{float:left;width:23%;max-width:200px;margin:2px 16px 8px 0}
+.layout-legacy .facts{display:block}
+.layout-legacy .acts-box{border:none;padding:0;margin-top:16px}
+.flyer-ph{aspect-ratio:1/1}
+.flyer-ph .flyer-bg{display:none}
 .share-row{display:flex;justify-content:flex-end;align-items:center;gap:8px;
   margin-top:12px;font-size:13px}
 .share-row a{color:var(--link-blue);text-decoration:none}

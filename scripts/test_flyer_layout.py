@@ -107,8 +107,10 @@ def test_card_tall():
 def test_card_legacy():
     h = generate.card_html(make_event(
         flyer=generate.FALLBACK_FLYER, flyer_size=(1000, 1000)), "")
-    assert 'class="card-main"' in h and "layout-" not in h, h
-    assert 'class="flyer"' in h
+    # since 2026-12-11 legacy cards also carry their layout class and
+    # join the wrap family; the placeholder flyer is a square sticker
+    assert 'class="card-main layout-legacy"' in h, h
+    assert 'class="flyer flyer-ph"' in h
     assert 'class="times"' in h  # classic OPEN/START combined row
     assert "os-line" not in h and "time-row" not in h
 
@@ -123,7 +125,7 @@ def test_detail_layouts():
     assert t.count('class="time-row"') == 2
     g = generate.detail_page(make_event(flyer_size=None), "../../",
                              generate.DEFAULT_BASE_URL)
-    assert 'class="card-main"' in g and "layout-" not in g
+    assert 'class="card-main layout-legacy"' in g
 
 
 def test_css_rules():

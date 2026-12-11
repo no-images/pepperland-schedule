@@ -1002,6 +1002,9 @@ def flyer_anchor(e, root, href, layout):
         cls += " flyer-wide"
     elif layout == "tall":
         cls += " flyer-tall"
+    if e.get("flyer") == FALLBACK_FLYER:
+        # placeholder: square "sticker" look, no blurred backdrop
+        cls += " flyer-ph"
     return (
         '<a class="%s" href="%s" data-lightbox="%s">'
         '<img class="flyer-bg" src="%s" alt="" aria-hidden="true" loading="lazy" onerror="this.remove()">'
@@ -1057,7 +1060,7 @@ def card_html(e, root):
     th_url = "https://www.threads.net/intent/post?text=%s" % urllib.parse.quote(share_text + " " + detail_url)
     gcal = google_cal_url(e)
     layout = flyer_layout(e)
-    main_cls = "card-main" + (" layout-" + layout if layout != "legacy" else "")
+    main_cls = "card-main layout-" + layout
     date_html = ('<div class="ev-date"><span class="unit"><a href="%s">%s</a> '
                  '<span class="wd %s">%s</span></span></div>') % (
         detail_url, fmt_date(d), weekday_class(d), WEEKDAY_JP[d.weekday()])
@@ -1074,7 +1077,7 @@ def card_html(e, root):
     if e["body"]:
         body_html = "<br>\n".join(linkify_line(ln) if ln else "" for ln in e["body"].split("\n"))
         acts = '<div class="acts-box"><div class="acts-label">ARTIST / 詳細</div><p class="acts-line">%s</p></div>' % body_html
-    if layout == "tall":
+    if layout in ("tall", "legacy"):
         # wrap layout: the body flows beside the floated flyer and
         # continues full width below it (PC); see style.css
         parts.append(acts)
@@ -1258,14 +1261,20 @@ def detail_page(e, root, site_root_url):
     body_html = "<br>\n".join(linkify_line(ln) if ln else "" for ln in e["body"].split("\n")) if e["body"] else ""
     title = detail_title(e)
     layout = flyer_layout(e)
-    main_cls = "card-main" + (" layout-" + layout if layout != "legacy" else "")
+    main_cls = "card-main layout-" + layout
     date_html = ('<div class="ev-date"><span class="unit">%s '
                  '<span class="wd %s">%s</span></span></div>') % (
         fmt_date(d), weekday_class(d), WEEKDAY_JP[d.weekday()])
+    acts_box = ""
+    if body_html:
+        acts_box = ('<div class="acts-box"><div class="acts-label">ARTIST / 詳細</div>'
+                    '<p class="acts-line">%s</p></div>' % body_html)
+    acts_inside = acts_box if layout in ("tall", "legacy") else ""
+    acts_outside = "" if layout in ("tall", "legacy") else acts_box
     card_main = (
-        '<div class="%s">%s<div class="facts facts-%s">%s</div></div>'
+        '<div class="%s">%s<div class="facts facts-%s">%s</div>%s</div>'
         % (main_cls, flyer_anchor(e, root, flyer_disp, layout),
-           layout, facts_inner(e, date_html, layout)))
+           layout, facts_inner(e, date_html, layout), acts_inside))
     return """<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -1293,7 +1302,7 @@ def detail_page(e, root, site_root_url):
     <div class="bar bar-top"><h1>{etitle}</h1></div>
     <div class="card-body">
       {card_main}
-      <div class="acts-box"><div class="acts-label">ARTIST / 詳細</div><p class="acts-line">{body}</p></div>
+      {acts_outside}
       <p class="detail-actions"><a href="{gcal}" target="_blank" rel="noopener">Googleカレンダーに追加</a> ｜ <a href="event.ics">カレンダーに追加（iCal）</a> ｜ <a href="{month_url}">← {y}年{m}月のスケジュールへ</a></p>
     </div>
     <div class="bar bar-bottom"><a href="{venue_url}"><img src="{root}assets/pepperlogo2.svg" alt="PEPPERLAND"></a></div>
@@ -1311,7 +1320,7 @@ def detail_page(e, root, site_root_url):
         header=HEADER_TMPL.format(venue_url=VENUE_URL, root=root, translate_target=urllib.parse.quote(page_url)),
         jsonld=json.dumps(event_jsonld(e, page_url), ensure_ascii=False),
         bar=e["bar"], etitle=esc(e["title"]),
-        card_main=card_main, body=body_html,
+        card_main=card_main, body=body_html, acts_outside=acts_outside,
         gcal=google_cal_url(e), month_url="%s%04d/%02d/" % (root, d.year, d.month),
         y=d.year, m=d.month, venue_url=VENUE_URL, footer=FOOTER_HTML)
 
