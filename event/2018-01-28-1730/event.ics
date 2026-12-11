@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:70rm4cb46gqj6b9mcopm2b9kc4q36bb264rmcbb5chimcpho60r68opk6k@google.com@pepperland-schedule
-DTSTAMP:20261211T090620Z
+DTSTAMP:20261211T105426Z
 DTSTART;TZID=Asia/Tokyo:20180128T173001
 DTEND;TZID=Asia/Tokyo:20180128T180001
 SUMMARY:【crispy fuzzy moon & let it be ！】
