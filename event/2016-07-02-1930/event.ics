@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:70qm8d1pccp3ab9nclimcb9k6tgjabb16tim4b9k6so3aohncli3ed1hcg@google.com@pepperland-schedule
-DTSTAMP:20261212T111928Z
+DTSTAMP:20261212T123310Z
 DTSTART;TZID=Asia/Tokyo:20160702T193001
 DTEND;TZID=Asia/Tokyo:20160702T200001
 SUMMARY:【Let it Be】<font color="#ff0000">★出演者募集中!!</fon
