@@ -510,6 +510,74 @@ def find_guide_links(desc_html, location):
     return found
 
 
+def _is_guide_url(url):
+    host = re.sub(r"^https?://", "", url).split("/")[0].lower()
+    return any(host == d or host.endswith("." + d) for d, _ in GUIDES)
+
+
+_LABEL_TAIL_RE = re.compile(
+    r"([ぁ-んァ-ヶ一-龥A-Za-z][ぁ-んァ-ヶ一-龥A-Za-zー・]*)[→▶≫>：:]?\s*$")
+
+
+def _label_from_chunk(chunk):
+    """(label, chunk_without_label) for the text right before a URL.
+
+    The label is the trailing word run of the chunk (the チケット予約
+    in '3000/3500 チケット予約→ '); the run stops at digits and price
+    symbols, so a bare price yields no label. A run that is itself the
+    (DRINK代別) note is not a label -- but a DRINK note earlier in the
+    same chunk does not disqualify a real label after it (the actual
+    2026-12-16 field is '3000/3500(DRINK代別)  チケット予約→ URL').
+    """
+    m = _LABEL_TAIL_RE.search(chunk)
+    if not m:
+        return None, chunk
+    label = m.group(1)
+    if not 2 <= len(label) <= 12:
+        return None, chunk
+    if "DRINK" in label.upper() or "代別" in label:
+        return None, chunk
+    return label, chunk[:m.start(1)]
+
+
+def extract_location_links(location):
+    """Split non-guide URLs out of the ticket block into pills.
+
+    Returns (cleaned_location, pills). Guide URLs keep the existing
+    behaviour (find_guide_links pills them; split_ticket strips them
+    from the text). A non-guide URL in the location field -- typically
+    a reservation form -- used to vanish entirely (user report,
+    2026-12-13); it now becomes a pill whose label is the word right
+    before it in the field (チケット予約→ URL), falling back to the
+    host name, and the label word is removed from the ticket text so
+    no dangling 'チケット予約→' remains.
+    """
+    pills, seen = [], set()
+    out_lines = []
+    for chunk in re.split(r"<br\s*/?>|\r?\n|\\n", location or "", flags=re.I):
+        text = html.unescape(re.sub(r"<[^>]+>", "", chunk))
+        rebuilt, pos = "", 0
+        for m in URL_RE.finditer(text):
+            url = m.group(0).rstrip(").,")
+            seg = text[pos:m.start()]
+            if _is_guide_url(url):
+                rebuilt += seg
+            else:
+                label, seg = _label_from_chunk(seg)
+                if url not in seen:
+                    seen.add(url)
+                    if not label:
+                        label = re.sub(r"^https?://", "", url).split("/")[0].lower()
+                        if label.startswith("www."):
+                            label = label[4:]
+                    pills.append({"url": url, "label": label})
+                rebuilt += seg
+            pos = m.end()
+        rebuilt += text[pos:]
+        out_lines.append(rebuilt)
+    return "\n".join(out_lines), pills
+
+
 def strip_tags_text(s):
     s = re.sub(r"<br\s*/?>", " ", s or "", flags=re.I)
     s = re.sub(r"<[^>]+>", "", s)
@@ -629,7 +697,8 @@ def build_events(raw_events):
             flyer = "http://www.pepperland.net/_userdata/ap/%dap/%s.jpg" % (
                 d0.year, d0.strftime("%Y-%m-%d"))
         body = clean_body_text(desc_for_body)
-        main_price, extra = split_ticket(e["location"])
+        cleaned_loc, link_pills = extract_location_links(e["location"])
+        main_price, extra = split_ticket(cleaned_loc)
         slug_base = e["open"].strftime("%Y-%m-%d-%H%M")
         events.append({
             **e,
@@ -638,6 +707,7 @@ def build_events(raw_events):
             "ticket_main": main_price,
             "ticket_extra": extra,
             "guides": find_guide_links(e["description"], e["location"]),
+            "links": link_pills,
             "slug": slug_base,
             "bar": None,
         })
@@ -1042,9 +1112,11 @@ def facts_inner(e, date_html, layout):
             parts.append(ticket_html(e))
     if e["ticket_extra"]:
         parts.append(extra_html(e))
-    if e["guides"]:
-        pills = "".join('<a class="guide-pill" href="%s" target="_blank" rel="noopener">%s</a>' % (esc(g["url"]), esc(g["label"])) for g in e["guides"])
-        parts.append('<div class="guides"><span class="lab">プレイガイド</span> %s</div>' % pills)
+    all_pills = e["guides"] + e.get("links", [])
+    if all_pills:
+        pills = "".join('<a class="guide-pill" href="%s" target="_blank" rel="noopener">%s</a>' % (esc(g["url"]), esc(g["label"])) for g in all_pills)
+        caption = '<span class="lab">プレイガイド</span> ' if e["guides"] else ""
+        parts.append('<div class="guides">%s%s</div>' % (caption, pills))
     return "".join(parts)
 
 
