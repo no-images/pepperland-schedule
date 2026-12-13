@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:gbm9i47aa5vipodqr6h3o8bbok@google.com@pepperland-schedule
-DTSTAMP:20261212T234422Z
+DTSTAMP:20261213T003219Z
 DTSTART;TZID=Asia/Tokyo:20261216T190000
 DTEND;TZID=Asia/Tokyo:20261216T193000
 SUMMARY:【天国注射「少しは社会に馴染めたか」\nLive Albu
  m Release Tour】
-DESCRIPTION:TICKET: 3000/3500(DRINK代別) チケット予約→\n\n天
- 国注射\n\nやっほー\n\nヨークシン\n\n能勢慶子
+DESCRIPTION:TICKET: 3000/3500(DRINK代別)\n\n天国注射\n\nやっほ
+ ー\n\nヨークシン\n\n能勢慶子
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2026-12-16-1900/
 END:VEVENT
