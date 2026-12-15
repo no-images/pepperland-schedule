@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:k8mbibml28if91dvpj862ucjuc@google.com@pepperland-schedule
-DTSTAMP:20261215T150129Z
-DTSTART;TZID=Asia/Tokyo:20261230T143000
-DTEND;TZID=Asia/Tokyo:20261230T150000
+DTSTAMP:20261215T163457Z
+DTSTART;TZID=Asia/Tokyo:20261230T150000
+DTEND;TZID=Asia/Tokyo:20261230T153000
 SUMMARY:【52nd Anniversary 2026 - 2027 Final and New Year Live!】
 DESCRIPTION:TICKET: 1200(DRINK代別)\n\n妹尾和成／ゆいな／ガ
  モウユウキ／R58／マジシャン古林大輔／トキコウジバ
@@ -15,6 +15,6 @@ DESCRIPTION:TICKET: 1200(DRINK代別)\n\n妹尾和成／ゆいな／ガ
  全体タイムテーブル、参加申込はこちら http://www.pepperl
  and.net/2026final.html
 LOCATION:PEPPERLAND
-URL:https://no-images.github.io/pepperland-schedule/event/2026-12-30-1430/
+URL:https://no-images.github.io/pepperland-schedule/event/2026-12-30-1500/
 END:VEVENT
 END:VCALENDAR
