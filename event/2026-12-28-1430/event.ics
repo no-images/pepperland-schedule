@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:8cf8qr8tm35s9h66ocdcams1m8@google.com@pepperland-schedule
+DTSTAMP:20261215T005725Z
+DTSTART;TZID=Asia/Tokyo:20261228T143000
+DTEND;TZID=Asia/Tokyo:20261228T150000
+SUMMARY:【52nd Anniversary 2026 - 2027 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n能勢慶子／「矢野ゾミ
+ ／八塔理沙／Toogood／超弦理音（ちょうげんりおん）／
+ EL-WORDS(きょんちゃん)／デンキヒツジ／SODA STREAM／マサ
+ キックス／micron／TAKAMITSU aka DOLIAN／神闘歌／YZ／THE NATIL
+ L／KHACT BOMB CHOSS／EAT IN JUICY(mush hoshikawa)／n-style／山岡迷
+ 子／田淵祐喜／Plugman／calendula／TWO-WENDYS\n\nイベント全
+ 体タイムテーブル、参加申込はこちら http://www.pepperland
+ .net/2026final.html
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-12-28-1430/
+END:VEVENT
+END:VCALENDAR

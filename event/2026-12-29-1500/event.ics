@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:fmvd9kgo2emgebkr9kti0ihsf4@google.com@pepperland-schedule
+DTSTAMP:20261215T005725Z
+DTSTART;TZID=Asia/Tokyo:20261229T150000
+DTEND;TZID=Asia/Tokyo:20261229T153000
+SUMMARY:【52nd Anniversary 2026 - 2027 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\nKOKI／タニユウキ／Sher-Ni
+ ca（シャーニカ）／DISSIPATED + MENTAL TORTURE／Thee Birthday／S
+ weet Chicken☆／良ロ病／CHO→TEN 狙おうゼ!／あんこのみ
+ そしる／ほうとう／くまくまキー／砂塵／マビキ団／
+ 木村匡孝／Becoming a speck／KETCH／The NothingFace From Colombia
+ （ナスフロ）／フィーバー／Rrose Selavy / Celine solo\n\nイ
+ ベント全体タイムテーブル、参加申込はこちら http://ww
+ w.pepperland.net/2026final.html
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-12-29-1500/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:g0canfjui4ahcurickm4ig3qqk@google.com@pepperland-schedule
+DTSTAMP:20261215T005725Z
+DTSTART;TZID=Asia/Tokyo:20261231T160000
+DTEND;TZID=Asia/Tokyo:20261231T163000
+SUMMARY:【52nd Anniversary 2026 - 2027 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\nKYYS／能勢遊神／りくり
+ ゅう/好きすぎて滅！/パンチくん/モナキ/夜の踊り子/
+ なんとかなれーッ/ちいかわ（現象）/ボンボンドロッ
+ プシール/だけ弁当/青切符/警戒レベル5/酷暑日/NISA貧乏
+ /キオクシアAI暴走/フィジカルAI/データセンター/声の
+ 権利/ドパガキ/スマホ農場/ホビ垢/setlog（セットログ）
+ ／hull（ハル）／ヤン／Bad Blood／TRASH／The刺激ex.／薮下
+ 明弘／AxD／wednesday／炭太郎／dios del mal／サーモン矢野
+ ／大原バカ／MIND's CRUISER／冷凍人間\n\nイベント全体タ
+ イムテーブル、参加申込はこちら http://www.pepperland.net/2
+ 026final.html
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-12-31-1600/
+END:VEVENT
+END:VCALENDAR

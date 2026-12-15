@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:5ugflaec5jt88r76bu0v9a0lhg@google.com@pepperland-schedule
+DTSTAMP:20261215T005725Z
+DTSTART;TZID=Asia/Tokyo:20261227T153000
+DTEND;TZID=Asia/Tokyo:20261227T160000
+SUMMARY:【52nd Anniversary 2026 - 2027 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n森山 大知／プリプリ部
+ ／point零／岡大平沢進同好会／THE TEE CUPS／George／faveur
+ ／昼下がりの病み上がり／ハニードロップ／快適フィ
+ ットマスク／kirinonaka／名前をつけてやる／巳巳／威丸
+ オンベース／枯れ威力丸薬\n\nイベント全体タイムテー
+ ブル、参加申込はこちら http://www.pepperland.net/2026final.htm
+ l
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-12-27-1530/
+END:VEVENT
+END:VCALENDAR

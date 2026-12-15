@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PEPPERLAND//Live Schedule//JA
+BEGIN:VEVENT
+UID:k8mbibml28if91dvpj862ucjuc@google.com@pepperland-schedule
+DTSTAMP:20261215T005725Z
+DTSTART;TZID=Asia/Tokyo:20261230T143000
+DTEND;TZID=Asia/Tokyo:20261230T150000
+SUMMARY:【52nd Anniversary 2026 - 2027 Final and New Year Live!】
+DESCRIPTION:TICKET: 1200(DRINK代別)\n\n妹尾和成／ゆいな／ガ
+ モウユウキ／R58／マジシャン古林大輔／トキコウジバ
+ ンド／ヤマモトヤ／OTONA SEA／閃光玉／猫田にこ♂／猫
+ だましい／三郎／FICUS LOT／ウチダユキトモ／See Emily Pla
+ y／Jackie'sマジックショー／Schau-Essen／DUNGUN\n\nイベント
+ 全体タイムテーブル、参加申込はこちら http://www.pepperl
+ and.net/2026final.html
+LOCATION:PEPPERLAND
+URL:https://no-images.github.io/pepperland-schedule/event/2026-12-30-1430/
+END:VEVENT
+END:VCALENDAR
