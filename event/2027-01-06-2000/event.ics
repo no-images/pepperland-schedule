@@ -3,10 +3,10 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:n3h60qirn977n6biqrdm76p1gs@google.com@pepperland-schedule
-DTSTAMP:20261217T061123Z
+DTSTAMP:20261217T070835Z
 DTSTART;TZID=Asia/Tokyo:20270106T200000
 DTEND;TZID=Asia/Tokyo:20270106T200500
-SUMMARY:【喫茶ペパーランド】
+SUMMARY:【新年SP！書き初め無料！喫茶ペパーランド】
 DESCRIPTION:TICKET: ワンドリンクオーダー\n\n仕事帰りに「
  ふらッ！」っと寄ってDJさんも、バンドマンも、詩人
  の方、何もしてない人でも、どんな方でも【雑談】が
