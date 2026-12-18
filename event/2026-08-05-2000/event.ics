@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:6pimcdhp61gm6b9lclhm2b9k6ph3ebb1cdhm2bb371ijiopoc8pj0p31cg@google.com@pepperland-schedule
-DTSTAMP:20261218T230442Z
+DTSTAMP:20261218T234328Z
 DTSTART;TZID=Asia/Tokyo:20260805T200000
 DTEND;TZID=Asia/Tokyo:20260805T200500
 SUMMARY:【cafe Radio  PEPPERLAND at 喫茶ペパーランド】
@@ -33,6 +33,6 @@ DESCRIPTION:TICKET: ワンドリンクオーダー\n\nゲスト:5F(Vo.Gu.
  開店\nワンドリンクオーダー\n(水曜日にライブ等イベ
  ントがあるときは喫茶営業休み)
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2026-08-05-2000/
+URL:30-3.jpg.b64event/2026-08-05-2000/
 END:VEVENT
 END:VCALENDAR

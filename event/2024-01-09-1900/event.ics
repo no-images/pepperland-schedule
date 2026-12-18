@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:uf64e7v9co2gifntnqdbhite5c@google.com@pepperland-schedule
-DTSTAMP:20261218T230442Z
+DTSTAMP:20261218T234328Z
 DTSTART;TZID=Asia/Tokyo:20240109T190000
 DTEND;TZID=Asia/Tokyo:20240109T192000
 SUMMARY:【LET IT BE - Voicehandler Japan Tour 】
@@ -15,6 +15,6 @@ DESCRIPTION:TICKET: 1900(DRINK代別)\n\nVoicehandler (from San Francisco
  https://humbler.bandcamp.com/album/light-from-another-light\n\nhttps://so
  undcloud.com/voicehandler
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2024-01-09-1900/
+URL:30-3.jpg.b64event/2024-01-09-1900/
 END:VEVENT
 END:VCALENDAR
