@@ -18,11 +18,29 @@ import json
 import pathlib
 import re
 import sys
+import unicodedata
 
 DEFAULT_SRC = pathlib.Path.home() / (
     "workspace/goals/goal-15/hidden_files/artist_search_data.json")
 DEFAULT_OUT = pathlib.Path(__file__).resolve().parent.parent / "data" / "artist_links.json"
+DEFAULT_UPCOMING = pathlib.Path(__file__).resolve().parent.parent / "data" / "upcoming_artists.json"
 REGIONS = ("近県", "県外", "海外")
+
+
+def _norm_key(s):
+    s = re.sub(r"[（(][^（）()]*[）)]\s*$", "", (s or "").strip())
+    s = unicodedata.normalize("NFKC", s)
+    return re.sub(r"\s+", "", s).lower()
+
+
+def split_variants(it):
+    raw = it.get("variants") or ""
+    if isinstance(raw, list):
+        variants = [str(v).strip() for v in raw]
+    else:
+        variants = [v.strip() for v in str(raw).split("、")]
+    # ※-prefixed entries are stage-turnover notes, not name forms.
+    return [v for v in variants if v and not v.startswith("※")]
 
 
 def to_url(value, service):
@@ -48,16 +66,9 @@ def build(src_path):
         url = to_url(it.get("instagram"), "instagram") or to_url(it.get("x"), "x")
         if not url:
             continue
-        raw_variants = it.get("variants") or ""
-        if isinstance(raw_variants, list):
-            variants = [str(v).strip() for v in raw_variants]
-        else:
-            variants = [v.strip() for v in str(raw_variants).split("、")]
-        # ※-prefixed entries are stage-turnover notes, not name forms.
-        variants = [v for v in variants if v and not v.startswith("※")]
         out.append({
             "name": it.get("name", ""),
-            "variants": variants,
+            "variants": split_variants(it),
             "region": it.get("region"),
             "url": url,
         })
@@ -65,9 +76,49 @@ def build(src_path):
     return out
 
 
+def merge_upcoming(entries, upcoming_path):
+    """Add booked-but-not-yet-played acts from the upcoming ledger.
+
+    The ledger (data/upcoming_artists.json) is maintained from the
+    booking rooms for acts the master does not know yet. An entry
+    with a URL joins the link table unless the master already covers
+    one of its names; once the act has played and entered the
+    master, the master entry takes over.
+    """
+    try:
+        upcoming = json.loads(
+            pathlib.Path(upcoming_path).read_text(encoding="utf-8"))
+    except Exception:
+        return entries, 0
+    seen = set()
+    for e in entries:
+        for n in [e.get("name", "")] + list(e.get("variants") or []):
+            seen.add(_norm_key(n))
+    added = 0
+    for it in upcoming:
+        url = (it.get("url") or "").strip()
+        if not url:
+            continue
+        variants = split_variants(it)
+        names = [it.get("name", "")] + variants
+        if any(_norm_key(n) in seen for n in names if n):
+            continue
+        entries.append({
+            "name": it.get("name", ""),
+            "variants": variants,
+            "region": it.get("region"),
+            "url": url,
+        })
+        added += 1
+    entries.sort(key=lambda e: e["name"])
+    return entries, added
+
+
 def main():
     src = sys.argv[1] if len(sys.argv) > 1 else str(DEFAULT_SRC)
     entries = build(src)
+    entries, added = merge_upcoming(entries, DEFAULT_UPCOMING)
+    print("upcoming merged:", added)
     DEFAULT_OUT.parent.mkdir(parents=True, exist_ok=True)
     DEFAULT_OUT.write_text(
         json.dumps(entries, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

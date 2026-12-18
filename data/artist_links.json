@@ -224,6 +224,14 @@
   "url": "https://x.com/__KOHAKU__band"
  },
  {
+  "name": "Kazuaki",
+  "variants": [
+   "KAZUAKI"
+  ],
+  "region": "海外",
+  "url": "https://www.instagram.com/__kazuaki"
+ },
+ {
   "name": "Keishi Tanaka",
   "variants": [
    "Keishi Tanaka (Band Set)"
@@ -362,6 +370,12 @@
   "url": "https://www.instagram.com/pump5band"
  },
  {
+  "name": "Paolo Montella",
+  "variants": [],
+  "region": "海外",
+  "url": "https://paolomontella.it"
+ },
+ {
   "name": "RAT KING",
   "variants": [
    "RAT KING(Seattle)"
@@ -477,6 +491,12 @@
   "variants": [],
   "region": "県外",
   "url": "https://x.com/takenobreak_com"
+ },
+ {
+  "name": "TEIP TRIO",
+  "variants": [],
+  "region": "海外",
+  "url": "https://teiptrio.com"
  },
  {
   "name": "THE BOHEMIANS",
