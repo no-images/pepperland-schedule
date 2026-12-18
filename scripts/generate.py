@@ -650,6 +650,23 @@ def act_html(seg):
         esc(prefix), esc(url), esc(name))
 
 
+def line_act_html(ln):
+    """Link a standalone body line that is exactly one linked act.
+
+    One-off shows (overseas acts especially) often list acts one per
+    line without the trailing-／ convention, so those lines never
+    become .act segments. A whole-line exact key match is still
+    conservative enough to link: prose lines do not equal an act
+    name. Long lines and lines containing a URL are left alone.
+    """
+    s = ln.strip()
+    if not s or len(s) > 40 or "http" in s:
+        return None
+    if not act_link_for(s):
+        return None
+    return act_html(s)
+
+
 def strip_tags_text(s):
     s = re.sub(r"<br\s*/?>", " ", s or "", flags=re.I)
     s = re.sub(r"<[^>]+>", "", s)
@@ -1220,7 +1237,8 @@ def body_to_html(body):
                 '<span class="act">%s</span>' % act_html(s) for s in segs))
             i += 1
         else:
-            out.append(linkify_line(ln) if ln else "")
+            hit = line_act_html(ln) if ln.strip() else None
+            out.append(hit if hit is not None else (linkify_line(ln) if ln else ""))
             i += 1
         if i < n:
             out.append("<br>\n")

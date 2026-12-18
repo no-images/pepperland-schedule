@@ -70,6 +70,14 @@ check("variant name linked", "https://www.instagram.com/variantact/" in out)
 out = g.body_to_html("Dup Band／\n岡山バンド")
 check("ambiguous act not linked", "act-link" not in out)
 
+# 5b. Standalone lines (no ／ convention, e.g. overseas one-offs):
+# a line that is exactly a linked act links; prose does not.
+out = g.body_to_html("Paolo的説明文です。\nMOON DROP\nただの文章の行")
+check("standalone act line linked", '<a class="act-link" href="https://www.instagram.com/moondrop_official/"' in out)
+check("prose lines stay plain", "Paolo的説明文です。<br>" in out and "ただの文章の行" in out)
+out = g.body_to_html("MOON DROP は素晴らしいバンドです、ぜひ観てください")
+check("act name inside a sentence not linked", "act-link" not in out)
+
 # 6. No data loaded: nothing links
 g.ARTIST_LINKS = {}
 out = g.body_to_html("MOON DROP／\n岡山バンド")
