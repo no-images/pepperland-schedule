@@ -58,6 +58,14 @@
   "url": "https://linktr.ee/orthodoxrecords"
  },
  {
+  "name": "BEAT THE WAKE",
+  "variants": [
+   "BEAT THE WAKE(愛媛)"
+  ],
+  "region": "近県",
+  "url": "https://www.instagram.com/beatthewake/"
+ },
+ {
   "name": "BLACK MARACAS",
   "variants": [],
   "region": "海外",
@@ -68,6 +76,12 @@
   "variants": [],
   "region": "海外",
   "url": "https://blackpestilence.bandcamp.com/music"
+ },
+ {
+  "name": "BNSU",
+  "variants": [],
+  "region": "海外",
+  "url": "https://bnsu.bandcamp.com"
  },
  {
   "name": "Burlesque Show - RITA GOLDIE",
@@ -120,6 +134,12 @@
   "url": "https://www.instagram.com/dj_speedfarmer/"
  },
  {
+  "name": "DJ後藤まりこ",
+  "variants": [],
+  "region": "近県",
+  "url": "https://www.instagram.com/510marik0/"
+ },
+ {
   "name": "DOOMBOYZ",
   "variants": [],
   "region": "海外",
@@ -157,6 +177,12 @@
   ],
   "region": "近県",
   "url": "https://www.instagram.com/dyshm_fukuyama"
+ },
+ {
+  "name": "Dr.VENUS",
+  "variants": [],
+  "region": "県外",
+  "url": "https://www.instagram.com/doctor_venus_/"
  },
  {
   "name": "ELECTRIC MAMA",
@@ -210,6 +236,12 @@
   "variants": [],
   "region": "県外",
   "url": "https://www.instagram.com/festerdecay"
+ },
+ {
+  "name": "GO→STRAIGHT",
+  "variants": [],
+  "region": "県外",
+  "url": "https://gostraight.aremond.com"
  },
  {
   "name": "Hammer Head Shark",
@@ -462,6 +494,12 @@
   "url": "https://www.instagram.com/parisonthecity"
  },
  {
+  "name": "PEACH RAMONE",
+  "variants": [],
+  "region": "近県",
+  "url": "https://www.instagram.com/peachramone/"
+ },
+ {
   "name": "POISON RUIN",
   "variants": [],
   "region": "海外",
@@ -532,6 +570,18 @@
   "variants": [],
   "region": "海外",
   "url": "https://ridiculousbitch.com"
+ },
+ {
+  "name": "Rae Spoon",
+  "variants": [],
+  "region": "海外",
+  "url": "https://www.instagram.com/raespoon/"
+ },
+ {
+  "name": "Rozzo",
+  "variants": [],
+  "region": "近県",
+  "url": "http://rozzo.jp"
  },
  {
   "name": "Ryosuke Kiyasu",
@@ -631,6 +681,12 @@
   "variants": [],
   "region": "県外",
   "url": "https://www.instagram.com/senna__rin"
+ },
+ {
+  "name": "Spooky J",
+  "variants": [],
+  "region": "海外",
+  "url": "https://www.instagram.com/spookyspooky.j/"
  },
  {
   "name": "TAKE NO BREAK",
@@ -916,6 +972,12 @@
   "url": "https://x.com/kuragetravolta"
  },
  {
+  "name": "くぴぽ",
+  "variants": [],
+  "region": "近県",
+  "url": "https://www.instagram.com/qppo_idol/"
+ },
+ {
   "name": "さとう。",
   "variants": [],
   "region": "県外",
@@ -942,6 +1004,12 @@
   "url": "https://www.instagram.com/toboemania"
  },
  {
+  "name": "めろん畑a go go",
+  "variants": [],
+  "region": "県外",
+  "url": "https://www.instagram.com/melonbatakeagogo/"
+ },
+ {
   "name": "ゆらぴこ",
   "variants": [],
   "region": "県外",
@@ -964,6 +1032,14 @@
   "variants": [],
   "region": "県外",
   "url": "https://www.instagram.com/the_moais_you"
+ },
+ {
+  "name": "ザ・ルーディー",
+  "variants": [
+   "ザ・ルーディー(東京)"
+  ],
+  "region": "県外",
+  "url": "https://www.instagram.com/therudy.official/"
  },
  {
   "name": "ジ･エンプティ",
@@ -1014,6 +1090,12 @@
   "variants": [],
   "region": "県外",
   "url": "https://www.instagram.com/info_banamon"
+ },
+ {
+  "name": "フラワーカンパニーズ",
+  "variants": [],
+  "region": "県外",
+  "url": "https://www.instagram.com/flowercompanyz_official/"
  },
  {
   "name": "プピリットパロ",
@@ -1116,6 +1198,22 @@
   "url": "https://x.com/youmayforgetit"
  },
  {
+  "name": "凶悪アトラクションズ",
+  "variants": [],
+  "region": "県外",
+  "url": "https://kyouaku666info.wixsite.com/my-site-5"
+ },
+ {
+  "name": "勃起★銃",
+  "variants": [
+   "勃起☆銃",
+   "勃起銃(愛媛)",
+   "BOKKI★GUN"
+  ],
+  "region": "近県",
+  "url": "https://www.bokkigun.com"
+ },
+ {
   "name": "天国注射",
   "variants": [],
   "region": "県外",
@@ -1178,6 +1276,12 @@
   "variants": [],
   "region": "県外",
   "url": "https://www.instagram.com/mori_ryota_"
+ },
+ {
+  "name": "武装衝突",
+  "variants": [],
+  "region": "近県",
+  "url": "https://www.instagram.com/busoushoutotsu/"
  },
  {
   "name": "河端一",
