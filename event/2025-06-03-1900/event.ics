@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:st8sgln74q2li3h1nk9tv4ovdo@google.com@pepperland-schedule
-DTSTAMP:20261218T220309Z
+DTSTAMP:20261218T223339Z
 DTSTART;TZID=Asia/Tokyo:20250603T190000
 DTEND;TZID=Asia/Tokyo:20250603T193000
 SUMMARY:【Vincent Grantman Japan tour】
@@ -11,6 +11,6 @@ DESCRIPTION:TICKET: 1900(DRINK代別)\n\nVincent Grantman(スイス)／
  サイケデリックアット／能勢遊神／Calendula／n-style／生
  霊
 LOCATION:PEPPERLAND
-URL:30-3.jpg.b64event/2025-06-03-1900/
+URL:29-15.jpg.b64event/2025-06-03-1900/
 END:VEVENT
 END:VCALENDAR
