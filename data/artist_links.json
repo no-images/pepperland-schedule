@@ -212,10 +212,22 @@
   "url": "https://www.instagram.com/festerdecay"
  },
  {
+  "name": "Hammer Head Shark",
+  "variants": [],
+  "region": "県外",
+  "url": "https://www.instagram.com/hammerheadshark_band"
+ },
+ {
   "name": "Haze",
   "variants": [],
   "region": "県外",
   "url": "https://www.instagram.com/haze__ig"
+ },
+ {
+  "name": "Homecomings",
+  "variants": [],
+  "region": "県外",
+  "url": "https://www.instagram.com/_homecomings_"
  },
  {
   "name": "ILLUSION FORCE",
@@ -286,6 +298,14 @@
   ],
   "region": "県外",
   "url": "https://www.instagram.com/keishitanaka"
+ },
+ {
+  "name": "KiM",
+  "variants": [
+   "KIM"
+  ],
+  "region": "県外",
+  "url": "https://www.instagram.com/kim_kchc"
  },
  {
   "name": "King of Foxes",
@@ -595,6 +615,12 @@
   "url": "https://www.instagram.com/strawday_official"
  },
  {
+  "name": "STRONG BLOSSOM",
+  "variants": [],
+  "region": "県外",
+  "url": "https://www.instagram.com/_strong_blossom_"
+ },
+ {
   "name": "SUNSHINE DUB",
   "variants": [],
   "region": "県外",
@@ -617,6 +643,12 @@
   "variants": [],
   "region": "海外",
   "url": "https://teiptrio.com"
+ },
+ {
+  "name": "TENDOUJI",
+  "variants": [],
+  "region": "県外",
+  "url": "https://www.instagram.com/tendouji_tendouji"
  },
  {
   "name": "THE BOHEMIANS",
@@ -699,6 +731,12 @@
   "variants": [],
   "region": "県外",
   "url": "https://www.instagram.com/yowll_jpn"
+ },
+ {
+  "name": "a flood of circle",
+  "variants": [],
+  "region": "県外",
+  "url": "https://www.instagram.com/a_flood_of_circle_official"
  },
  {
   "name": "bacho",
