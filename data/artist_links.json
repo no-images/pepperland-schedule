@@ -8,6 +8,12 @@
   "url": "https://www.instagram.com/4rray_myc/"
  },
  {
+  "name": "ABUSE",
+  "variants": [],
+  "region": "海外",
+  "url": "https://abusesk.bandcamp.com"
+ },
+ {
   "name": "AIR FLIP",
   "variants": [],
   "region": "県外",
@@ -46,6 +52,18 @@
   "url": "https://www.instagram.com/arakezurishiga"
  },
  {
+  "name": "BLACK MARACAS",
+  "variants": [],
+  "region": "海外",
+  "url": "https://blackmaracas.bandcamp.com"
+ },
+ {
+  "name": "BLACK PESTILENCE",
+  "variants": [],
+  "region": "海外",
+  "url": "https://blackpestilence.bandcamp.com/music"
+ },
+ {
   "name": "Burlesque Show - RITA GOLDIE",
   "variants": [],
   "region": "県外",
@@ -82,6 +100,12 @@
   "url": "https://x.com/2023-06-14"
  },
  {
+  "name": "DEVOURING VOID",
+  "variants": [],
+  "region": "海外",
+  "url": "https://devouringvoid.bandcamp.com/album/across-the-eternal-nothingness"
+ },
+ {
   "name": "DJ-SPEEDFARMER",
   "variants": [
    "DJ-SPEEDFARMER（北九州）"
@@ -90,10 +114,22 @@
   "url": "https://www.instagram.com/dj_speedfarmer/"
  },
  {
+  "name": "DOOMBOYZ",
+  "variants": [],
+  "region": "海外",
+  "url": "https://www.doomboyz.com/media"
+ },
+ {
   "name": "DRAW INTO DISORDER",
   "variants": [],
   "region": "県外",
   "url": "https://www.instagram.com/draw_into_disorder_staff"
+ },
+ {
+  "name": "DUNGEON KEEPER",
+  "variants": [],
+  "region": "海外",
+  "url": "https://dungeonkeeper.bandcamp.com"
  },
  {
   "name": "DYING WISH",
@@ -180,6 +216,12 @@
   "variants": [],
   "region": "県外",
   "url": "https://www.instagram.com/illusionforce"
+ },
+ {
+  "name": "JOINT OPERATION",
+  "variants": [],
+  "region": "海外",
+  "url": "https://jointoperation.bandcamp.com/album/the-thrill-of-stress"
  },
  {
   "name": "JURENIWA",
@@ -293,10 +335,34 @@
   "url": "https://www.instagram.com/lucietoo3"
  },
  {
+  "name": "MANIACAL FORCE",
+  "variants": [],
+  "region": "海外",
+  "url": "https://maniacalforce.bandcamp.com/album/blood-guts-and-steel"
+ },
+ {
   "name": "MARKET SHOP STORE",
   "variants": [],
   "region": "県外",
   "url": "https://twitter.com/marketshopstore"
+ },
+ {
+  "name": "MORFIN",
+  "variants": [],
+  "region": "海外",
+  "url": "https://fda-records.bandcamp.com/album/consumed-by-evil"
+ },
+ {
+  "name": "MUCOSAL",
+  "variants": [],
+  "region": "海外",
+  "url": "https://hpgd.bandcamp.com/album/egregore"
+ },
+ {
+  "name": "MUZAK+MUDA",
+  "variants": [],
+  "region": "海外",
+  "url": "https://muda-hxc.bandcamp.com"
  },
  {
   "name": "Masayoshi Sakaguchi",
@@ -314,6 +380,24 @@
   ],
   "region": "県外",
   "url": "https://www.instagram.com/mybesttape"
+ },
+ {
+  "name": "NECROMANCER",
+  "variants": [],
+  "region": "海外",
+  "url": "https://necromancerhro.bandcamp.com"
+ },
+ {
+  "name": "NIGHTMARE BODY",
+  "variants": [],
+  "region": "海外",
+  "url": "https://nightmarebody.bandcamp.com/album/nightmare-body"
+ },
+ {
+  "name": "NINTH REALM",
+  "variants": [],
+  "region": "海外",
+  "url": "https://ninthrealm-label.bandcamp.com/album/damnations-veil"
  },
  {
   "name": "NUILL",
@@ -364,6 +448,18 @@
   "url": "https://www.instagram.com/praedband"
  },
  {
+  "name": "PREHISTORIC WAR CULT",
+  "variants": [],
+  "region": "海外",
+  "url": "https://prehistoricwarcult.bandcamp.com"
+ },
+ {
+  "name": "PRISONER",
+  "variants": [],
+  "region": "海外",
+  "url": "https://prisoner.bandcamp.com/album/putrid-obsolete"
+ },
+ {
   "name": "PUMP5",
   "variants": [],
   "region": "海外",
@@ -400,6 +496,12 @@
   "url": "https://www.instagram.com/www_neoninja_com"
  },
  {
+  "name": "RIDICULOUS BITCH",
+  "variants": [],
+  "region": "海外",
+  "url": "https://ridiculousbitch.com"
+ },
+ {
   "name": "Ryosuke Kiyasu",
   "variants": [
    "清安亮介",
@@ -407,6 +509,12 @@
   ],
   "region": "県外",
   "url": "https://www.instagram.com/dr.kiyasu"
+ },
+ {
+  "name": "SAINTBREAKER",
+  "variants": [],
+  "region": "海外",
+  "url": "https://saintbreaker.bandcamp.com"
  },
  {
   "name": "SAKANAMON",
@@ -511,6 +619,12 @@
   "url": "https://www.instagram.com/fra_gile4"
  },
  {
+  "name": "THE LATTER DAY SKANKS",
+  "variants": [],
+  "region": "海外",
+  "url": "https://latterdayskanks.bandcamp.com"
+ },
+ {
   "name": "THE PERRY",
   "variants": [],
   "region": "県外",
@@ -551,10 +665,22 @@
   "url": "https://www.instagram.com/evicshen"
  },
  {
+  "name": "WITCHING",
+  "variants": [],
+  "region": "海外",
+  "url": "https://witching.bandcamp.com/music"
+ },
+ {
   "name": "WRECKAGE",
   "variants": [],
   "region": "海外",
   "url": "https://instagram.com/wreckagecthc"
+ },
+ {
+  "name": "WRETCHED BLESSING",
+  "variants": [],
+  "region": "海外",
+  "url": "https://wretchedblessing.bandcamp.com"
  },
  {
   "name": "YOWLL",
