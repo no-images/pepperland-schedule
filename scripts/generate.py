@@ -68,6 +68,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
@@ -576,6 +577,77 @@ def extract_location_links(location):
         rebuilt += text[pos:]
         out_lines.append(rebuilt)
     return "\n".join(out_lines), pills
+
+
+# ------------------------------------------------------- artist links
+# Acts from outside Okayama (近県・県外・海外) with a confirmed
+# official link in the artist-search master get their name linked on
+# the schedule (user decisions, 2026-12-18). The data file is built
+# by scripts/build_artist_links.py; a missing file simply means no
+# name links. Matching is deliberately conservative -- a wrong-band
+# link is worse than none -- so ambiguous keys are dropped.
+ARTIST_LINKS = {}
+
+
+def _act_key(s):
+    s = re.sub(r"[（(][^（）()]*[）)]\s*$", "", (s or "").strip())
+    s = unicodedata.normalize("NFKC", s)
+    return re.sub(r"\s+", "", s).lower()
+
+
+def load_artist_links(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            entries = json.load(f)
+    except Exception:
+        return {}
+    urls, ambiguous = {}, set()
+    for e in entries:
+        url = e.get("url") or ""
+        if not url:
+            continue
+        for name in [e.get("name", "")] + list(e.get("variants") or []):
+            k = _act_key(name)
+            if not k or k in ambiguous:
+                continue
+            if k in urls and urls[k] != url:
+                del urls[k]
+                ambiguous.add(k)
+            else:
+                urls[k] = url
+    return urls
+
+
+def act_link_for(seg):
+    """(prefix, name, url) if this lineup segment is a linked act.
+
+    Tries the whole segment, then the part after a label colon
+    (DJ：name); the lookup key also drops a trailing parenthetical
+    (脱線ジョン(長崎)), while the display text keeps it.
+    """
+    if not ARTIST_LINKS:
+        return None
+    cands = [("", seg)]
+    m = re.search(r"[：:]", seg)
+    if m:
+        cands.append((seg[:m.end()], seg[m.end():]))
+    for prefix, name in cands:
+        name = name.strip()
+        if not name:
+            continue
+        url = ARTIST_LINKS.get(_act_key(name))
+        if url:
+            return prefix, name, url
+    return None
+
+
+def act_html(seg):
+    hit = act_link_for(seg)
+    if not hit:
+        return linkify_line(seg)
+    prefix, name, url = hit
+    return '%s<a class="act-link" href="%s" target="_blank" rel="noopener">%s</a>' % (
+        esc(prefix), esc(url), esc(name))
 
 
 def strip_tags_text(s):
@@ -1145,7 +1217,7 @@ def body_to_html(body):
                 cur = lines[i]
             segs.append(cur.strip())
             out.append('<span class="act-sep">／</span>'.join(
-                '<span class="act">%s</span>' % linkify_line(s) for s in segs))
+                '<span class="act">%s</span>' % act_html(s) for s in segs))
             i += 1
         else:
             out.append(linkify_line(ln) if ln else "")
@@ -1496,7 +1568,12 @@ def main():
     ap.add_argument("--source-ics", help="local .ics file instead of fetching")
     ap.add_argument("--source-json", help="local Google Calendar API JSON (connector export) instead of fetching")
     ap.add_argument("--assets-dir", default=os.path.join(os.path.dirname(__file__), "..", "site_assets"))
+    ap.add_argument("--artist-links", default=os.path.join(os.path.dirname(__file__), "..", "data", "artist_links.json"),
+                    help="JSON of linkable non-Okayama acts (built by build_artist_links.py); missing file = no name links")
     args = ap.parse_args()
+
+    global ARTIST_LINKS
+    ARTIST_LINKS = load_artist_links(args.artist_links)
 
     if args.source_json:
         with open(args.source_json, encoding="utf-8") as f:
