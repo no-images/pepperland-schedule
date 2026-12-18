@@ -113,6 +113,7 @@ main > .month-pager{border-bottom:none;border-top:1px solid var(--line);margin-t
    flowing lines with the slashes visible (user, 2026-12-11) */
 .act{display:block}
 .acts-line a.act-link{color:var(--link-blue);text-decoration:none}
+.acts-line a.prof-link{text-decoration:underline dotted;text-underline-offset:3px}
 .act-sep{display:none}
 /* long URLs / unbroken strings in body text wrap inside the card */
 .acts-line,.acts-line a,.extra-line{overflow-wrap:anywhere}

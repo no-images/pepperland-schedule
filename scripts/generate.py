@@ -588,6 +588,27 @@ def extract_location_links(location):
 # link is worse than none -- so ambiguous keys are dropped.
 ARTIST_LINKS = {}
 
+# Year-end artist profile pages (site_assets/profiles/), keyed by
+# (event date ISO, act key) -> profile key. Only the year-end window
+# has profiles; a name links to its profile page instead of the
+# external SNS/site link on those dates. Built by
+# scripts/prepare_profiles.py; a missing file means no profile links.
+PROFILE_LINKS = {}
+
+
+def load_profiles(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            entries = json.load(f)
+    except Exception:
+        return {}
+    out = {}
+    for e in entries:
+        k = _act_key(e.get("name", ""))
+        if k and e.get("date") and e.get("key"):
+            out[(e["date"], k)] = e["key"]
+    return out
+
 
 def _act_key(s):
     s = re.sub(r"[（(][^（）()]*[）)]\s*$", "", (s or "").strip())
@@ -641,7 +662,31 @@ def act_link_for(seg):
     return None
 
 
-def act_html(seg):
+def profile_link_for(seg, ev_date):
+    """(prefix, name, profile_key) if this segment is an act with a
+    profile page on ev_date. Same candidate logic as act_link_for."""
+    if not ev_date or not PROFILE_LINKS:
+        return None
+    cands = [("", seg)]
+    m = re.search(r"[：:]", seg)
+    if m:
+        cands.append((seg[:m.end()], seg[m.end():]))
+    for prefix, name in cands:
+        name = name.strip()
+        if not name:
+            continue
+        key = PROFILE_LINKS.get((ev_date, _act_key(name)))
+        if key:
+            return prefix, name, key
+    return None
+
+
+def act_html(seg, root="", ev_date=None):
+    hit = profile_link_for(seg, ev_date)
+    if hit:
+        prefix, name, key = hit
+        return '%s<a class="act-link prof-link" href="%sprofiles/artists/%s.html">%s</a>' % (
+            esc(prefix), esc(root), esc(key), esc(name))
     hit = act_link_for(seg)
     if not hit:
         return linkify_line(seg)
@@ -650,7 +695,7 @@ def act_html(seg):
         esc(prefix), esc(url), esc(name))
 
 
-def line_act_html(ln):
+def line_act_html(ln, root="", ev_date=None):
     """Link a standalone body line that is exactly one linked act.
 
     One-off shows (overseas acts especially) often list acts one per
@@ -662,9 +707,9 @@ def line_act_html(ln):
     s = ln.strip()
     if not s or len(s) > 40 or "http" in s:
         return None
-    if not act_link_for(s):
+    if not act_link_for(s) and not profile_link_for(s, ev_date):
         return None
-    return act_html(s)
+    return act_html(s, root, ev_date)
 
 
 def strip_tags_text(s):
@@ -1209,7 +1254,7 @@ def facts_inner(e, date_html, layout):
     return "".join(parts)
 
 
-def body_to_html(body):
+def body_to_html(body, root="", ev_date=None):
     """Body text -> HTML.
 
     A run of lines each ending with the full-width slash "／" (the
@@ -1234,10 +1279,20 @@ def body_to_html(body):
                 cur = lines[i]
             segs.append(cur.strip())
             out.append('<span class="act-sep">／</span>'.join(
-                '<span class="act">%s</span>' % act_html(s) for s in segs))
+                '<span class="act">%s</span>' % act_html(s, root, ev_date) for s in segs))
             i += 1
         else:
-            hit = line_act_html(ln) if ln.strip() else None
+            hit = None
+            if ev_date and "／" in ln and "http" not in ln:
+                # Single-line act list (the year-end calendar format):
+                # names joined by ／ on one line. Link each segment
+                # that has a profile page for this date.
+                segs = [s.strip() for s in ln.split("／")]
+                hits = sum(1 for s in segs if profile_link_for(s, ev_date))
+                if len(segs) >= 2 and hits >= 2:
+                    hit = "／".join(act_html(s, root, ev_date) for s in segs)
+            if hit is None and ln.strip():
+                hit = line_act_html(ln, root, ev_date)
             out.append(hit if hit is not None else (linkify_line(ln) if ln else ""))
             i += 1
         if i < n:
@@ -1272,7 +1327,7 @@ def card_html(e, root):
     parts.append('</div>')  # facts
     acts = ""
     if e["body"]:
-        body_html = body_to_html(e["body"])
+        body_html = body_to_html(e["body"], root, d.isoformat())
         acts = '<div class="acts-box"><div class="acts-label">ARTIST / 詳細</div><p class="acts-line">%s</p></div>' % body_html
     if layout in ("tall", "legacy"):
         # wrap layout: the body flows beside the floated flyer and
@@ -1455,7 +1510,7 @@ def detail_page(e, root, site_root_url):
     page_url = "%sevent/%s/" % (site_root_url, e["slug"])
     flyer = e["flyer"] or FALLBACK_FLYER
     flyer_disp = display_flyer(e, root)
-    body_html = body_to_html(e["body"]) if e["body"] else ""
+    body_html = body_to_html(e["body"], root, d.isoformat()) if e["body"] else ""
     title = detail_title(e)
     layout = flyer_layout(e)
     main_cls = "card-main layout-" + layout
@@ -1588,10 +1643,13 @@ def main():
     ap.add_argument("--assets-dir", default=os.path.join(os.path.dirname(__file__), "..", "site_assets"))
     ap.add_argument("--artist-links", default=os.path.join(os.path.dirname(__file__), "..", "data", "artist_links.json"),
                     help="JSON of linkable non-Okayama acts (built by build_artist_links.py); missing file = no name links")
+    ap.add_argument("--profiles", default=os.path.join(os.path.dirname(__file__), "..", "data", "profiles.json"),
+                    help="JSON of year-end artist profiles (built by prepare_profiles.py); missing file = no profile links")
     args = ap.parse_args()
 
-    global ARTIST_LINKS
+    global ARTIST_LINKS, PROFILE_LINKS
     ARTIST_LINKS = load_artist_links(args.artist_links)
+    PROFILE_LINKS = load_profiles(args.profiles)
 
     if args.source_json:
         with open(args.source_json, encoding="utf-8") as f:
@@ -1645,6 +1703,43 @@ def main():
         else:
             with open(src, "rb") as fsrc, open(os.path.join(assets_out, name), "wb") as fdst:
                 fdst.write(fsrc.read())
+
+    # Year-end profile pages (site_assets/profiles/** -> out/profiles/**),
+    # with the same .b64 convention for the binary photos.
+    prof_src = os.path.join(args.assets_dir, "profiles")
+    if os.path.isdir(prof_src):
+        import base64 as _b64
+        for dirpath, _dirs, files in os.walk(prof_src):
+            rel = os.path.relpath(dirpath, prof_src)
+            dst_dir = os.path.join(out, "profiles") if rel == "." else os.path.join(out, "profiles", rel)
+            os.makedirs(dst_dir, exist_ok=True)
+            b64_parts = {}
+            for name in files:
+                m = re.match(r"^(.*\.b64)\.(\d+)$", name)
+                if m:
+                    b64_parts.setdefault(m.group(1), []).append(
+                        (int(m.group(2)), os.path.join(dirpath, name)))
+            joined = {os.path.basename(p) for grp in b64_parts.values()
+                      for _i, p in grp}
+            for base, grp in b64_parts.items():
+                data = ""
+                for _i, path in sorted(grp):
+                    with open(path, "r", encoding="ascii") as fsrc:
+                        data += fsrc.read()
+                with open(os.path.join(dst_dir, base[:-4]), "wb") as fdst:
+                    fdst.write(_b64.b64decode(data))
+            for name in files:
+                if name in joined:
+                    continue
+                src = os.path.join(dirpath, name)
+                if name.endswith(".b64"):
+                    with open(src, "r", encoding="ascii") as fsrc:
+                        data = _b64.b64decode(fsrc.read())
+                    with open(os.path.join(dst_dir, name[:-4]), "wb") as fdst:
+                        fdst.write(data)
+                else:
+                    with open(src, "rb") as fsrc, open(os.path.join(dst_dir, name), "wb") as fdst:
+                        fdst.write(fsrc.read())
 
     # The logo is referenced as an SVG wrapper (same technique as the
     # flyer copies): the connector push path is text-only and cannot
