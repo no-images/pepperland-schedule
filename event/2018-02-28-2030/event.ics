@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:6li34dpi74pj4bb4c8s3eb9kc8pjgbb2ckr6cb9gc8q64pj66ksjap35cg@google.com@pepperland-schedule
-DTSTAMP:20261218T113233Z
+DTSTAMP:20261218T121209Z
 DTSTART;TZID=Asia/Tokyo:20180228T203000
 DTEND;TZID=Asia/Tokyo:20180228T210000
 SUMMARY:【MUSH星川定例会】<font color="#ff0000">★出演者募集
@@ -12,6 +12,6 @@ DESCRIPTION:TICKET: 1200 (DRINK代別)\n\nマッシュ星川／河原龍
  峰／神闘歌／大倉真輔（Broken Hearts Club Band)／きむらま
  こと（古本ながいひる）／みちのぶたろう
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2018-02-28-2030/
+URL:30-3.jpg.b64event/2018-02-28-2030/
 END:VEVENT
 END:VCALENDAR
