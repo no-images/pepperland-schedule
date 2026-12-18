@@ -589,9 +589,10 @@ def extract_location_links(location):
 ARTIST_LINKS = {}
 
 # Year-end artist profile pages (site_assets/profiles/), keyed by
-# (event date ISO, act key) -> profile key. Only the year-end window
-# has profiles; a name links to its profile page instead of the
-# external SNS/site link on those dates. Built by
+# act key -> profile key. The profiles were built for the year-end
+# shows, but the user wants the names linked wherever they appear in
+# the schedule (any date), so the mapping is name-only; ambiguous
+# names (two profiles sharing a key) are dropped. Built by
 # scripts/prepare_profiles.py; a missing file means no profile links.
 PROFILE_LINKS = {}
 
@@ -602,11 +603,18 @@ def load_profiles(path):
             entries = json.load(f)
     except Exception:
         return {}
-    out = {}
+    out, ambiguous = {}, set()
     for e in entries:
         k = _act_key(e.get("name", ""))
-        if k and e.get("date") and e.get("key"):
-            out[(e["date"], k)] = e["key"]
+        if not k or not e.get("key"):
+            continue
+        if k in ambiguous:
+            continue
+        if k in out and out[k] != e["key"]:
+            del out[k]
+            ambiguous.add(k)
+        else:
+            out[k] = e["key"]
     return out
 
 
@@ -665,7 +673,7 @@ def act_link_for(seg):
 def profile_link_for(seg, ev_date):
     """(prefix, name, profile_key) if this segment is an act with a
     profile page on ev_date. Same candidate logic as act_link_for."""
-    if not ev_date or not PROFILE_LINKS:
+    if not PROFILE_LINKS:
         return None
     cands = [("", seg)]
     m = re.search(r"[：:]", seg)
@@ -675,14 +683,14 @@ def profile_link_for(seg, ev_date):
         name = name.strip()
         if not name:
             continue
-        key = PROFILE_LINKS.get((ev_date, _act_key(name)))
+        key = PROFILE_LINKS.get(_act_key(name))
         if key:
             return prefix, name, key, ""
         # Combined billing ("DISSIPATED + MENTAL TORTURE"): link the
         # profiled head act and leave the rest of the segment as text.
         m = re.match(r"^(.*?)\s*[+＋]\s*(.+)$", name)
         if m:
-            key = PROFILE_LINKS.get((ev_date, _act_key(m.group(1))))
+            key = PROFILE_LINKS.get(_act_key(m.group(1)))
             if key:
                 return prefix, m.group(1), key, " + " + m.group(2)
     return None
@@ -1296,7 +1304,8 @@ def body_to_html(body, root="", ev_date=None):
                 # that has a profile page for this date.
                 segs = [s.strip() for s in ln.split("／")]
                 hits = sum(1 for s in segs if profile_link_for(s, ev_date))
-                if len(segs) >= 2 and hits >= 2:
+                if len(segs) >= 2 and (hits >= 2 or (
+                        hits >= 1 and all(len(s) <= 40 for s in segs))):
                     hit = "／".join(act_html(s, root, ev_date) for s in segs)
             if hit is None and ln.strip():
                 hit = line_act_html(ln, root, ev_date)
