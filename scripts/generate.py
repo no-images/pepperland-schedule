@@ -677,16 +677,23 @@ def profile_link_for(seg, ev_date):
             continue
         key = PROFILE_LINKS.get((ev_date, _act_key(name)))
         if key:
-            return prefix, name, key
+            return prefix, name, key, ""
+        # Combined billing ("DISSIPATED + MENTAL TORTURE"): link the
+        # profiled head act and leave the rest of the segment as text.
+        m = re.match(r"^(.*?)\s*[+＋]\s*(.+)$", name)
+        if m:
+            key = PROFILE_LINKS.get((ev_date, _act_key(m.group(1))))
+            if key:
+                return prefix, m.group(1), key, " + " + m.group(2)
     return None
 
 
 def act_html(seg, root="", ev_date=None):
     hit = profile_link_for(seg, ev_date)
     if hit:
-        prefix, name, key = hit
-        return '%s<a class="act-link prof-link" href="%sprofiles/artists/%s.html">%s</a>' % (
-            esc(prefix), esc(root), esc(key), esc(name))
+        prefix, name, key, suffix = hit
+        return '%s<a class="act-link prof-link" href="%sprofiles/artists/%s.html">%s</a>%s' % (
+            esc(prefix), esc(root), esc(key), esc(name), esc(suffix))
     hit = act_link_for(seg)
     if not hit:
         return linkify_line(seg)
