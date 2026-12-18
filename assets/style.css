@@ -112,6 +112,7 @@ main > .month-pager{border-bottom:none;border-top:1px solid var(--line);margin-t
    act per line with the slashes hidden; phones pack the acts into
    flowing lines with the slashes visible (user, 2026-12-11) */
 .act{display:block}
+.acts-line a.act-link{color:var(--link-blue);text-decoration:none}
 .act-sep{display:none}
 /* long URLs / unbroken strings in body text wrap inside the card */
 .acts-line,.acts-line a,.extra-line{overflow-wrap:anywhere}
