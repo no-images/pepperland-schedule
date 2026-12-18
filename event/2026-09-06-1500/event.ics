@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:mgklmme095rvfie680ra7u3208@google.com@pepperland-schedule
-DTSTAMP:20261218T130400Z
+DTSTAMP:20261218T135319Z
 DTSTART;TZID=Asia/Tokyo:20260906T150000
 DTEND;TZID=Asia/Tokyo:20260906T153000
 SUMMARY:【Schau-Essen PRE.\n24th anniversary\n「METAL JIHAD」】
@@ -11,6 +11,6 @@ DESCRIPTION:TICKET: 3000/3500(DRINK代別)\n\nSchau-Essen\n\nBULL BARREL\
  n\n懺鉄\n\n良口病\n\nbizarre crown\n\nSmoker's Silence\n\nDonnerForc
  e(姫路)\n\nVULGAR(山口)\n\nA-BLAZEGUN(愛媛)
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2026-09-06-1500/
+URL:30-3.jpg.b64event/2026-09-06-1500/
 END:VEVENT
 END:VCALENDAR
