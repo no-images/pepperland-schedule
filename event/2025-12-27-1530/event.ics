@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:gp22tth9q8oum9946q3ldusdjg@google.com@pepperland-schedule
-DTSTAMP:20261218T105604Z
+DTSTAMP:20261218T113233Z
 DTSTART;TZID=Asia/Tokyo:20251227T153000
 DTEND;TZID=Asia/Tokyo:20251227T160000
 SUMMARY:【51th Anniversary 2025 - 2026 Final and New Year Live!】
@@ -23,6 +23,6 @@ DESCRIPTION:TICKET: 1200(DRINK代別)\n\n岡山を拠点に頑張って
  e life\n\n23:00 ぐうたらマジック\n\n23:30 ミミハギ\n\n24:00 s
  akisakihungry
 LOCATION:PEPPERLAND
-URL:https://no-images.github.io/pepperland-schedule/event/2025-12-27-1530/
+URL:29-15.jpg.b64event/2025-12-27-1530/
 END:VEVENT
 END:VCALENDAR

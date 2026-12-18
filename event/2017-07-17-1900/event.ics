@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:mk4690rrqg42q6132itnd37gdk@google.com@pepperland-schedule
-DTSTAMP:20261218T105604Z
+DTSTAMP:20261218T113233Z
 DTSTART;TZID=Asia/Tokyo:20170717T190000
 DTEND;TZID=Asia/Tokyo:20170717T193000
 SUMMARY:【LET IT BE】
@@ -11,6 +11,6 @@ DESCRIPTION:TICKET: ¥1500-(+1Drink¥500-)\n\nRUDO(高松)／板野光歩
  ／sheepdog／マッシュ星川／ナカノイサオ／ザ・ライダ
  ーズ／すぐる／ficuslot
 LOCATION:PEPPERLAND
-URL:https://no-images.github.io/pepperland-schedule/event/2017-07-17-1900/
+URL:29-15.jpg.b64event/2017-07-17-1900/
 END:VEVENT
 END:VCALENDAR
