@@ -3,13 +3,22 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:umjgai0908okcm1pidf13hr5b0@google.com@pepperland-schedule
-DTSTAMP:20261218T083235Z
+DTSTAMP:20261218T092148Z
 DTSTART;TZID=Asia/Tokyo:20270116T153000
 DTEND;TZID=Asia/Tokyo:20270116T160000
 SUMMARY:【アシタナンカクルナ】
 DESCRIPTION:TICKET: 1900(DRINK代別)\n\nRozzo（大阪 十三）\n\n鶴
  と亀のサンクチュアリ\n\nKETCHUP HEADS\n\nアキラバンド\n\n
- とんちもり\n\nTender\n\nミグルミ。\n\nアシタリ
+ とんちもり\n\nTender\n\nミグルミ。\n\nアシタリ\n\nアシタ
+ リのドラマー、フケさんの初企画！【アシタナンカク
+ ルナ】——今夜が終わってほしくない気持ちを、その
+ ままタイトルにした企画。アシタリが自分たちで仲間
+ を集めて楽しい一夜を作る、ロックバンドがずらりと
+ 並ぶ一日。大阪・十三からRozzoを呼び、8組が集まる大
+ ボリューム！ベテランのみならず、若さと勢いのある
+ ロックが聴ける日。「最近のバンドってどんなアーテ
+ ィストがいるの？」の答えは、こういう日に転がって
+ います。新しいお気に入り探しにどうぞ。
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2027-01-16-1530/
 END:VEVENT
