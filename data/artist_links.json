@@ -215,7 +215,7 @@
   "name": "Hammer Head Shark",
   "variants": [],
   "region": "県外",
-  "url": "https://www.instagram.com/hammerheadshark_band"
+  "url": "https://www.instagram.com/hammerheadshark_band/"
  },
  {
   "name": "Haze",
@@ -227,7 +227,7 @@
   "name": "Homecomings",
   "variants": [],
   "region": "県外",
-  "url": "https://www.instagram.com/_homecomings_"
+  "url": "https://www.instagram.com/_homecomings_/"
  },
  {
   "name": "ILLUSION FORCE",
@@ -266,6 +266,14 @@
   "url": "https://x.com/KATSUNORI10_31"
  },
  {
+  "name": "KIM",
+  "variants": [
+   "KiM"
+  ],
+  "region": "県外",
+  "url": "https://www.instagram.com/kim_kchc/"
+ },
+ {
   "name": "KINGBROTHERS",
   "variants": [],
   "region": "近県",
@@ -289,7 +297,7 @@
    "KAZUAKI"
   ],
   "region": "海外",
-  "url": "https://www.instagram.com/__kazuaki"
+  "url": "https://www.instagram.com/__kazuaki/"
  },
  {
   "name": "Keishi Tanaka",
@@ -298,14 +306,6 @@
   ],
   "region": "県外",
   "url": "https://www.instagram.com/keishitanaka"
- },
- {
-  "name": "KiM",
-  "variants": [
-   "KIM"
-  ],
-  "region": "県外",
-  "url": "https://www.instagram.com/kim_kchc"
  },
  {
   "name": "King of Foxes",
@@ -618,7 +618,7 @@
   "name": "STRONG BLOSSOM",
   "variants": [],
   "region": "県外",
-  "url": "https://www.instagram.com/_strong_blossom_"
+  "url": "https://www.instagram.com/_strong_blossom_/"
  },
  {
   "name": "SUNSHINE DUB",
@@ -648,7 +648,7 @@
   "name": "TENDOUJI",
   "variants": [],
   "region": "県外",
-  "url": "https://www.instagram.com/tendouji_tendouji"
+  "url": "https://www.instagram.com/tendouji_tendouji/"
  },
  {
   "name": "THE BOHEMIANS",
@@ -736,7 +736,7 @@
   "name": "a flood of circle",
   "variants": [],
   "region": "県外",
-  "url": "https://www.instagram.com/a_flood_of_circle_official"
+  "url": "https://www.instagram.com/a_flood_of_circle_official/"
  },
  {
   "name": "bacho",

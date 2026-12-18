@@ -49,6 +49,10 @@ def to_url(value, service):
         return ""
     if v.startswith("http://") or v.startswith("https://"):
         return v.rstrip("/")
+    if service == "website":
+        if "." in v and not re.search(r"\s", v):
+            return "https://" + v.rstrip("/")
+        return ""
     handle = v.lstrip("@").strip()
     if not handle or re.search(r"\s", handle):
         return ""
@@ -63,7 +67,8 @@ def build(src_path):
     for it in data:
         if it.get("region") not in REGIONS:
             continue
-        url = to_url(it.get("instagram"), "instagram") or to_url(it.get("x"), "x")
+        url = (to_url(it.get("instagram"), "instagram") or to_url(it.get("x"), "x")
+               or to_url(it.get("website"), "website"))
         if not url:
             continue
         out.append({
