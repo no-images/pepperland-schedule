@@ -34,7 +34,18 @@ DENY = re.compile(r"(http|www\.|@|円|。|発売|予約|問合|チケット|前�
                   r"詳細|情報|発売中|好評|中止|延期|振替|追加|決定|開催|開店|参加費|"
                   r"主催|制作|協力|後援)")
 ANDMORE = re.compile(r"^(and\s*more|andmore|coming soon)[.…]*$", re.I)
-SKIP_NAMES = {"岡山遊会"}
+SKIP_NAMES = {"岡山遊会",
+              # 2026-12-18 本人の精査で確定した除外（再検出しない）
+              "A Tribe Called NoiZ i",  # A Tribe Called NoiZ のミスタイプ・地元
+              "キコウジバンド",  # トキコウジバンドの誤字（カレンダー側修正済み）
+              "AIR FLAG Inc",  # 制作会社
+              "YUMEBANCHI",  # イベンター名
+              }
+# 対象外（サイトにリンクしないが原簿には保存する組）は再検出しない
+_EXCLUDE_PATH = pathlib.Path(__file__).resolve().parent.parent / "data" / "site_link_exclude.json"
+if _EXCLUDE_PATH.exists():
+    SKIP_NAMES |= {e["name"] for e in json.loads(
+        _EXCLUDE_PATH.read_text(encoding="utf-8"))}
 
 
 def segments_of(body):

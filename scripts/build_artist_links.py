@@ -24,6 +24,7 @@ DEFAULT_SRC = pathlib.Path.home() / (
     "workspace/goals/goal-15/hidden_files/artist_search_data.json")
 DEFAULT_OUT = pathlib.Path(__file__).resolve().parent.parent / "data" / "artist_links.json"
 DEFAULT_UPCOMING = pathlib.Path(__file__).resolve().parent.parent / "data" / "upcoming_artists.json"
+DEFAULT_EXCLUDE = pathlib.Path(__file__).resolve().parent.parent / "data" / "site_link_exclude.json"
 REGIONS = ("近県", "県外", "海外")
 
 
@@ -124,6 +125,12 @@ def main():
     entries = build(src)
     entries, added = merge_upcoming(entries, DEFAULT_UPCOMING)
     print("upcoming merged:", added)
+    if DEFAULT_EXCLUDE.exists():
+        excluded = {e["name"] for e in json.loads(
+            DEFAULT_EXCLUDE.read_text(encoding="utf-8"))}
+        before = len(entries)
+        entries = [e for e in entries if e["name"] not in excluded]
+        print("site-link excluded:", before - len(entries))
     DEFAULT_OUT.parent.mkdir(parents=True, exist_ok=True)
     DEFAULT_OUT.write_text(
         json.dumps(entries, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
