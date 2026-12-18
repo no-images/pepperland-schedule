@@ -3,11 +3,13 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:11tdemikbbql8uoe9ht3u5hrf4@google.com@pepperland-schedule
-DTSTAMP:20261218T023913Z
+DTSTAMP:20261218T024432Z
 DTSTART;TZID=Asia/Tokyo:20270217T111100
 DTEND;TZID=Asia/Tokyo:20270217T111200
-SUMMARY:【タイトル未定】
-DESCRIPTION:TICKET: 未定(DRINK代別)\n\ncoming soon
+SUMMARY:【『LET IT BE!』＆『彌栄 vol.3』共同企画】
+DESCRIPTION:TICKET: 未定(DRINK代別)\n\n黒チーム\n\n砂漠のペ
+ ンギン\n\n八塔りさ\n\nトキコウジ\n\n能勢慶子\n\nサブロ
+ ー＆ネオ
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2027-02-17-1111/
 END:VEVENT

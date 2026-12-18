@@ -3,12 +3,19 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:A6B07F56-8D02-4AE3-A626-FD1EAEBBA679@pepperland-schedule
-DTSTAMP:20261218T023913Z
+DTSTAMP:20261218T024432Z
 DTSTART;TZID=Asia/Tokyo:20270113T190000
 DTEND;TZID=Asia/Tokyo:20270113T193000
 SUMMARY:【Paolo Montella Japan Tour】
 DESCRIPTION:TICKET: 未定(DRINK代別)\n\nPaolo Montella (from Italy)\n\
- nPlugman\n\n木村匡孝\n\n能勢遊神
+ nPlugman\n\n木村匡孝\n\n能勢遊神\n\nイタリア・ナポリ拠
+ 点の作曲家／即興演奏家。エレクトロアコースティッ
+ ク、ライヴエレクトロニクス、ラディカルな即興が軸
+ 。演目は「i'm your big data」――2台のスマホがInstagramを
+ スクロールし、現れたリールをその場でサンプリング
+ して即興の素材にする。東京工科大学の客員研究員と
+ して来日中。地元アーティストとの即興セッションも
+ 予定。
 LOCATION:PEPPERLAND
 URL:https://no-images.github.io/pepperland-schedule/event/2027-01-13-1900/
 END:VEVENT
