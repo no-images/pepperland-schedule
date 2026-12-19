@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:qejiav7d40ssfi4gtr8c1id6q4@google.com@pepperland-schedule
-DTSTAMP:20261219T140301Z
+DTSTAMP:20261219T143055Z
 DTSTART;TZID=Asia/Tokyo:20140710T190000
 DTEND;TZID=Asia/Tokyo:20140710T193000
 SUMMARY:【COPY or COVER or DIE!! vol.13】<font color="#ff0000">★出
@@ -11,6 +11,6 @@ SUMMARY:【COPY or COVER or DIE!! vol.13】<font color="#ff0000">★出
 DESCRIPTION:TICKET: ¥1500-（＋1Drink¥500-）\n\n白鳥沢芋子／UM
  ／相澤雄斗／佐伯美紀／90's J-popper man／and more
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2014-07-10-1900/
+URL:30-3.jpg.b64event/2014-07-10-1900/
 END:VEVENT
 END:VCALENDAR
