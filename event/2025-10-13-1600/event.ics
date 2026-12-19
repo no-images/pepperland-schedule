@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:9j5vb4dkps944l8dj7bb6prisk@google.com@pepperland-schedule
-DTSTAMP:20261219T174122Z
+DTSTAMP:20261219T180920Z
 DTSTART;TZID=Asia/Tokyo:20251013T160000
 DTEND;TZID=Asia/Tokyo:20251013T163000
 SUMMARY:【CASCADE Debut 30th Anniversary Tour 2025「 ネブラマクラ
@@ -16,6 +16,6 @@ DESCRIPTION:TICKET: 前売 ¥6\,000 / 当日 ¥7\,000(DRINK代別)\n\nCAS
  い方は無理をせず来場をお控えください。\n\n・会場 /
  現地行政のガイドラインに沿って開催いたします。
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2025-10-13-1600/
+URL:30-3.jpg.b64event/2025-10-13-1600/
 END:VEVENT
 END:VCALENDAR

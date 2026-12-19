@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:g0canfjui4ahcurickm4ig3qqk@google.com@pepperland-schedule
-DTSTAMP:20261219T174122Z
+DTSTAMP:20261219T180920Z
 DTSTART;TZID=Asia/Tokyo:20261231T160000
 DTEND;TZID=Asia/Tokyo:20261231T163000
 SUMMARY:【52nd Anniversary 2026 - 2027 Final and New Year Live!】
@@ -19,6 +19,6 @@ DESCRIPTION:TICKET: 1200(DRINK代別)\n\nKYYS／能勢遊神／りくり
  イムテーブル、参加申込はこちら http://www.pepperland.net/2
  026final.html
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2026-12-31-1600/
+URL:30-3.jpg.b64event/2026-12-31-1600/
 END:VEVENT
 END:VCALENDAR
