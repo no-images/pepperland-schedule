@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:7quptcl4qn2abu28jlj250a8n4@google.com@pepperland-schedule
-DTSTAMP:20261219T143055Z
+DTSTAMP:20261219T150156Z
 DTSTART;TZID=Asia/Tokyo:20241104T160000
 DTEND;TZID=Asia/Tokyo:20241104T163000
 SUMMARY:【架空楽団復活ライブ！祝ペパーランド50周年！
@@ -13,6 +13,6 @@ DESCRIPTION:TICKET: SOLDOUT! (2400(DRINK代別)\n\n架空楽団2024\n\n
  /矢島俊輔(sampler)/岩本象一(dr)/片島博文(dr)/赤田晃一(sax
  )/シバ(cho)      スペシャルゲスト  小滝みつる(kb)
 LOCATION:PEPPERLAND
-URL:30-3.jpg.b64event/2024-11-04-1600/
+URL:29-15.jpg.b64event/2024-11-04-1600/
 END:VEVENT
 END:VCALENDAR
