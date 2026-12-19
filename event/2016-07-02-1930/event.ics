@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:70qm8d1pccp3ab9nclimcb9k6tgjabb16tim4b9k6so3aohncli3ed1hcg@google.com@pepperland-schedule
-DTSTAMP:20261219T123521Z
+DTSTAMP:20261219T132722Z
 DTSTART;TZID=Asia/Tokyo:20160702T193001
 DTEND;TZID=Asia/Tokyo:20160702T200001
 SUMMARY:【Let it Be】<font color="#ff0000">★出演者募集中!!</fon
@@ -11,6 +11,6 @@ SUMMARY:【Let it Be】<font color="#ff0000">★出演者募集中!!</fon
 DESCRIPTION:TICKET: ¥1800-（＋1Drink¥500-）\n\nThe Lost Ctrl(東京)
  ／ Trickster／Howl of Under Dog／NothingFaceFromClombia／FCFS／SIC
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2016-07-02-1930/
+URL:30-3.jpg.b64event/2016-07-02-1930/
 END:VEVENT
 END:VCALENDAR
