@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:i26dt0eubesicasakutdjtq2f8@google.com@pepperland-schedule
-DTSTAMP:20261219T064543Z
+DTSTAMP:20261219T073519Z
 DTSTART;TZID=Asia/Tokyo:20230820T163000
 DTEND;TZID=Asia/Tokyo:20230820T170000
 SUMMARY:【LET IT BE】
@@ -11,6 +11,6 @@ DESCRIPTION:TICKET: 1900(DRINK代別)\n\nサンドマン(高松)／旧こ
  いけ(神戸)\n／\n田中恵一\n／Minamiguchi Eri\n／マビキ団\n
  ／Wednesday／o.a  能勢慶子
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2023-08-20-1630/
+URL:30-3.jpg.b64event/2023-08-20-1630/
 END:VEVENT
 END:VCALENDAR
