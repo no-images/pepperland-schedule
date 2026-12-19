@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:mdnq23ilev09746t8uj3csmr2k@google.com@pepperland-schedule
-DTSTAMP:20261219T101807Z
+DTSTAMP:20261219T105108Z
 DTSTART;TZID=Asia/Tokyo:20170302T193000
 DTEND;TZID=Asia/Tokyo:20170302T200000
 SUMMARY:【ペパーランド読書部！始動開始！！！！】
@@ -15,6 +15,6 @@ DESCRIPTION:TICKET: 1Drink¥500-\n\n山口頌平／能勢慶子／木村
  にオススメ！一冊の本でもしかしたら貴方の人生が変
  わるかも？！ぜひぜひお越しください～！
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2017-03-02-1930/
+URL:30-3.jpg.b64event/2017-03-02-1930/
 END:VEVENT
 END:VCALENDAR

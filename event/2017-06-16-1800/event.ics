@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:iak782g66pb0i79nejuotugqt0@google.com@pepperland-schedule
-DTSTAMP:20261219T101807Z
+DTSTAMP:20261219T105108Z
 DTSTART;TZID=Asia/Tokyo:20170616T180000
 DTEND;TZID=Asia/Tokyo:20170616T183000
 SUMMARY:【おーたけ@じぇーむず 年増し前前前夜】
@@ -12,6 +12,6 @@ DESCRIPTION:TICKET: ¥1500-(+1Drink¥500-)\n\nおーたけ@じぇーむ
  ／plant some life／サワレレ(東京)／o.a能勢慶子／food:サワ
  レレ
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2017-06-16-1800/
+URL:30-3.jpg.b64event/2017-06-16-1800/
 END:VEVENT
 END:VCALENDAR
