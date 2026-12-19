@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:nb446ptseruahp3jvnmsl4rtbg@google.com@pepperland-schedule
-DTSTAMP:20261218T234328Z
+DTSTAMP:20261219T001342Z
 DTSTART;TZID=Asia/Tokyo:20250827T200000
 DTEND;TZID=Asia/Tokyo:20250827T200500
 SUMMARY:【「play:spiel!」ボードゲーム遊戯会 in 喫茶ペパ
@@ -32,6 +32,6 @@ DESCRIPTION:TICKET: ワンドリンクオーダー\n\nplayは英語、spi
  ワンドリンクオーダー\n\n(水曜日にライブ等イベント
  があるときは喫茶営業休み)
 LOCATION:PEPPERLAND
-URL:30-3.jpg.b64event/2025-08-27-2000/
+URL:29-15.jpg.b64event/2025-08-27-2000/
 END:VEVENT
 END:VCALENDAR

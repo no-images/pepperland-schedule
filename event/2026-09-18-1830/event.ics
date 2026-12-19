@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:ufgsdela89n2plu2n408ssobhs@google.com@pepperland-schedule
-DTSTAMP:20261218T234328Z
+DTSTAMP:20261219T001342Z
 DTSTART;TZID=Asia/Tokyo:20260918T183000
 DTEND;TZID=Asia/Tokyo:20260918T190000
 SUMMARY:【言い得て妙 × LET IT BE ! 】
@@ -11,6 +11,6 @@ DESCRIPTION:TICKET: 1900(DRINK代別)\n\n能勢慶子\nsakisakihungry\n\n
  黒チーム\n山下昂之\nイシイケンタ\n板橋末っ子の会(香
  川)\n八塔理沙
 LOCATION:PEPPERLAND
-URL:30-3.jpg.b64event/2026-09-18-1830/
+URL:29-15.jpg.b64event/2026-09-18-1830/
 END:VEVENT
 END:VCALENDAR
