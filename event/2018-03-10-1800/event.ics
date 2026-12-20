@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:6lgm2oppcdim2bb265i32b9kcpij8bb26or3cb9g71j36or46or3ec1g6g@google.com@pepperland-schedule
-DTSTAMP:20261220T101806Z
+DTSTAMP:20261220T105143Z
 DTSTART;TZID=Asia/Tokyo:20180310T180000
 DTEND;TZID=Asia/Tokyo:20180310T183000
 SUMMARY:【タニユウキ&アブラヤバンドpresents!『今夜はト
@@ -28,6 +28,6 @@ DESCRIPTION:TICKET: ￥2500(DRINK代別)\n\nタニユウキ&アブラヤ
  ってそれがパーティーだろ？\n\n是非あなたもこのパー
  ティーの当事者に◎
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2018-03-10-1800/
+URL:30-3.jpg.b64event/2018-03-10-1800/
 END:VEVENT
 END:VCALENDAR
