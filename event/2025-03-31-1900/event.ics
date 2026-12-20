@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:f7bfoc0vva9ih37so36leeiupc@google.com@pepperland-schedule
-DTSTAMP:20261220T033412Z
+DTSTAMP:20261220T041816Z
 DTSTART;TZID=Asia/Tokyo:20250331T190000
 DTEND;TZID=Asia/Tokyo:20250331T193000
 SUMMARY:【Wrong chicken Japan tour】
@@ -11,6 +11,6 @@ DESCRIPTION:TICKET: 2000(DRINK代別)\n\nWrong chicken(from France)\n\nht
  tps://youtu.be/W-QckomNDHs?si=RZ6K_US9TSYpoyaV／\n\nRrose Selavy/Celine\
  n\nFeaver\n\nAnasrava\n\nGRINNING\n\nPlugman
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2025-03-31-1900/
+URL:30-3.jpg.b64event/2025-03-31-1900/
 END:VEVENT
 END:VCALENDAR
