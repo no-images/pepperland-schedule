@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:aa2del0k5nqf8r61oup9r03ha4@google.com@pepperland-schedule
-DTSTAMP:20261221T213318Z
+DTSTAMP:20261221T221503Z
 DTSTART;TZID=Asia/Tokyo:20220202T183000
 DTEND;TZID=Asia/Tokyo:20220202T190000
 SUMMARY:【勃殺戒洞TheBossatsukaido\n中村達也x中尾憲太郎\n
@@ -18,6 +18,6 @@ DESCRIPTION:TICKET: 3500/4000(DRINK代別) 入場問診票\n\n勃殺戒
  ルス対策を実施しております。\n来場されるお客様、
  出演者の皆様は予めご一読ください。
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2022-02-02-1830/
+URL:30-3.jpg.b64event/2022-02-02-1830/
 END:VEVENT
 END:VCALENDAR
