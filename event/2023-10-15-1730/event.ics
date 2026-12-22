@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:p1tmlru7c30gckp4ffkot4krfk@google.com@pepperland-schedule
-DTSTAMP:20261222T113535Z
+DTSTAMP:20261222T122715Z
 DTSTART;TZID=Asia/Tokyo:20231015T173000
 DTEND;TZID=Asia/Tokyo:20231015T180000
 SUMMARY:【『世界の港町』Dogs Barking Japan Tour 2023】
@@ -12,6 +12,6 @@ DESCRIPTION:TICKET: 2000/2500(DRINK代別)\n\nDogs Barking (Sacramento US
  ックス (徳島)／ロバＱ／オッス！オラ和人！／ぐうた
  らマジック／Ketch
 LOCATION:PEPPERLAND
-URL:30-3.jpg.b64event/2023-10-15-1730/
+URL:29-15.jpg.b64event/2023-10-15-1730/
 END:VEVENT
 END:VCALENDAR
