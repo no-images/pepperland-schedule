@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:1miqaep63mg8ujob5273kuscik@google.com@pepperland-schedule
-DTSTAMP:20261222T183851Z
+DTSTAMP:20261222T193805Z
 DTSTART;TZID=Asia/Tokyo:20210116T173000
 DTEND;TZID=Asia/Tokyo:20210116T180000
 SUMMARY:【空き缶蹴飛ばすあの感じvol. 28 】
@@ -17,6 +17,6 @@ DESCRIPTION:TICKET: 2000(DRINK代別)\n\n帯化（東京）／ぐうた
  ルス対策を実施しております。\n来場されるお客様、
  出演者の皆様は予めご一読ください。
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2021-01-16-1730/
+URL:30-3.jpg.b64event/2021-01-16-1730/
 END:VEVENT
 END:VCALENDAR

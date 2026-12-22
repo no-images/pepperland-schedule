@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:5r4tqo30h2h0sj6p6dnjn1lrp4@google.com@pepperland-schedule
-DTSTAMP:20261222T183851Z
+DTSTAMP:20261222T193805Z
 DTSTART;TZID=Asia/Tokyo:20240830T183000
 DTEND;TZID=Asia/Tokyo:20240830T190000
 SUMMARY:【公演延期:Enfants Tour [TIMEOUT]】
@@ -29,6 +29,6 @@ DESCRIPTION:TICKET: 一般：¥4\,500/(DRINK代別) 学生：¥3\,000/(DR
  なくなりますのでご注意下さい。\n\nイベントページ：
  https://enfants-timeout.studio.site/\n-----
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2024-08-30-1830/
+URL:30-3.jpg.b64event/2024-08-30-1830/
 END:VEVENT
 END:VCALENDAR
