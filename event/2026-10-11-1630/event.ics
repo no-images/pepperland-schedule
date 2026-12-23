@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:cmu6lt8jc4l2amcndj6e6c1mk0@google.com@pepperland-schedule
-DTSTAMP:20261223T124432Z
+DTSTAMP:20261223T134616Z
 DTSTART;TZID=Asia/Tokyo:20261011T163000
 DTEND;TZID=Asia/Tokyo:20261011T170000
 SUMMARY:【『世界の港町』 shonen bat japan tour 2026】
@@ -35,6 +35,6 @@ DESCRIPTION:TICKET: ¥3\,000 + 1 drink ¥600 / 学割¥1\,000引 ※要
  ていただきました。年に数回のレアな週末回でもあり
  ますので、皆さま是非とも応答願いマス📡
 LOCATION:PEPPERLAND
-URL:30-3.jpg.b64event/2026-10-11-1630/
+URL:29-15.jpg.b64event/2026-10-11-1630/
 END:VEVENT
 END:VCALENDAR
