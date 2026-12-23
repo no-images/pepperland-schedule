@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:u6rpfu0267dgr2ifqnnujk61ik@google.com@pepperland-schedule
-DTSTAMP:20261223T194603Z
+DTSTAMP:20261223T202451Z
 DTSTART;TZID=Asia/Tokyo:20200822T195000
 DTEND;TZID=Asia/Tokyo:20200822T200000
 SUMMARY:【yoromeki presents「MUSICK SPACE」 at BROADCAST [MUSICK INFLU
@@ -12,6 +12,6 @@ DESCRIPTION:TICKET: 投げ銭\n\nyoromeki／ficus lot／Oz／little lampl
  ight\n\nPEPEPRLAND YOUTUBE\n\nhttps://www.youtube.com/user/xxxpepperland1
  974
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2020-08-22-1950/
+URL:30-3.jpg.b64event/2020-08-22-1950/
 END:VEVENT
 END:VCALENDAR

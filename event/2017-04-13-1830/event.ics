@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:s0hcoc7fbnjj9pqa63e2s12das@google.com@pepperland-schedule
-DTSTAMP:20261223T194603Z
+DTSTAMP:20261223T202451Z
 DTSTART;TZID=Asia/Tokyo:20170413T183000
 DTEND;TZID=Asia/Tokyo:20170413T190000
 SUMMARY:【Let It Be もちよりフリーマーケット】<font color="
@@ -12,6 +12,6 @@ DESCRIPTION:TICKET: ¥1500(+1Drink¥500-)\n\nおーたけ@じぇーむず
  ／きゃのん／能勢慶子／石原祐一\n／空夢姫歌／マッ
  シュ星川
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2017-04-13-1830/
+URL:30-3.jpg.b64event/2017-04-13-1830/
 END:VEVENT
 END:VCALENDAR

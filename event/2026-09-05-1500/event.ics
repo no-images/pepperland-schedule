@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:m53q9kacr0o0v1pm7enil1rlb4@google.com@pepperland-schedule
-DTSTAMP:20261223T194603Z
+DTSTAMP:20261223T202451Z
 DTSTART;TZID=Asia/Tokyo:20260905T150000
 DTEND;TZID=Asia/Tokyo:20260905T153000
 SUMMARY:【Schau-Essen PRE.\n24th anniversary\n「日本ドイツ化計
@@ -13,6 +13,6 @@ DESCRIPTION:TICKET: 3000/3500(DRINK代別)\n\nSchau-Essen\n\nMaelstrom\n\
  愛媛)\n\nスキッツォイドマン(地獄)\n\nSEE EMILY PLAY\n\nbug m
  e\n\nかなづちスイミー
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2026-09-05-1500/
+URL:30-3.jpg.b64event/2026-09-05-1500/
 END:VEVENT
 END:VCALENDAR
