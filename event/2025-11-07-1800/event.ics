@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:s29ge2thkq0loalug5mmqod5nk@google.com@pepperland-schedule
-DTSTAMP:20261223T202451Z
+DTSTAMP:20261223T211159Z
 DTSTART;TZID=Asia/Tokyo:20251107T180000
 DTEND;TZID=Asia/Tokyo:20251107T190000
 SUMMARY:【大木裕之追悼　遺作『メタドラマティック』
@@ -22,6 +22,6 @@ DESCRIPTION:TICKET: 1000円(ドリンク付き)＋カンパ ※皆様か
  とおもいますので、皆様のご来場を心よりお待ち申し
  上げます。
 LOCATION:PEPPERLAND
-URL:30-3.jpg.b64event/2025-11-07-1800/
+URL:29-15.jpg.b64event/2025-11-07-1800/
 END:VEVENT
 END:VCALENDAR
