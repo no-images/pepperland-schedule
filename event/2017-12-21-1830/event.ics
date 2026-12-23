@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:64rjgob560om2b9n64p64b9k71hjebb1cgq38b9k64q3ic1gc8o3gc9pc8@google.com@pepperland-schedule
-DTSTAMP:20261223T092103Z
+DTSTAMP:20261223T102130Z
 DTSTART;TZID=Asia/Tokyo:20171221T183001
 DTEND;TZID=Asia/Tokyo:20171221T190001
 SUMMARY:【PennyBlack presents!『OUR TOWN BEAT』】
@@ -25,6 +25,6 @@ DESCRIPTION:TICKET: ￥2000/￥2500(+1D代別途必要)\n\nPennyBlack／S
  ！\nぜひ2017年の一年を締めくくる\nPennyBlackの渾身のイ
  ベントへ\nぜひ起こしください！\n(PennyBlack 井上)
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2017-12-21-1830/
+URL:30-3.jpg.b64event/2017-12-21-1830/
 END:VEVENT
 END:VCALENDAR
