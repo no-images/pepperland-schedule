@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:2srbnu63tp9rqr908vmkmiuolj@google.com@pepperland-schedule
-DTSTAMP:20261223T102130Z
+DTSTAMP:20261223T111444Z
 DTSTART;TZID=Asia/Tokyo:20181012T194001
 DTEND;TZID=Asia/Tokyo:20181012T200001
 SUMMARY:【U.M presents! 「à la carte」】
@@ -28,6 +28,6 @@ DESCRIPTION:TICKET: 1500(DRINK代別)\n\nU.M.／ヤンバル☆Quintet／
  、とても楽しみにしています。\n皆様のお越しをお待
  ちしています。よろしくお願いします。
 LOCATION:PEPPERLAND
-URL:30-3.jpg.b64event/2018-10-12-1940/
+URL:29-15.jpg.b64event/2018-10-12-1940/
 END:VEVENT
 END:VCALENDAR
