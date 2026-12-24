@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:gge1mdpktu654eq180m3hm6t74@google.com@pepperland-schedule
-DTSTAMP:20261224T192159Z
+DTSTAMP:20261224T200934Z
 DTSTART;TZID=Asia/Tokyo:20231030T190000
 DTEND;TZID=Asia/Tokyo:20231030T193000
 SUMMARY:【There no More Seasons JAPAN TOUR】
@@ -13,6 +13,6 @@ DESCRIPTION:TICKET: 1900(DRINK代別)\n\nThere no More Seasons(Sweden)／
  tch?v=_J5O-aGluVM\n\nSoundcloud:\n\nhttps://soundcloud.com/therearenomore
  fourseasons/\n\nwww.nomoremusic.se
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2023-10-30-1900/
+URL:30-3.jpg.b64event/2023-10-30-1900/
 END:VEVENT
 END:VCALENDAR
