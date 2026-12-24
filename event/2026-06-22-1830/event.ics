@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:9fs6vpmfli8cg9sfrvaa98fcco@google.com@pepperland-schedule
-DTSTAMP:20261224T200934Z
+DTSTAMP:20261224T205226Z
 DTSTART;TZID=Asia/Tokyo:20260622T183000
 DTEND;TZID=Asia/Tokyo:20260622T190000
 SUMMARY:【Briana Marela(Oakland) Japan tour2026】
 DESCRIPTION:TICKET: 1900(DRINK代別)\n\nBriana Marela (Oakland)／Rrose 
  Celaya/celine／神田彩子／能勢慶子／あんこのみそしる／
 LOCATION:PEPPERLAND
-URL:30-3.jpg.b64event/2026-06-22-1830/
+URL:29-15.jpg.b64event/2026-06-22-1830/
 END:VEVENT
 END:VCALENDAR
