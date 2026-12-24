@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:4gppbk1f6po7481jj4e1viat2s@google.com@pepperland-schedule
-DTSTAMP:20261224T032356Z
+DTSTAMP:20261224T042350Z
 DTSTART;TZID=Asia/Tokyo:20240728T160000
 DTEND;TZID=Asia/Tokyo:20240728T163000
 SUMMARY:【LET IT BE!!】
@@ -11,6 +11,6 @@ DESCRIPTION:TICKET: 2400(DRINK代別)\n\nしじち〜オーペネ（荒
  木類EG、吉村政剛EB、辻睦詞VO\,DR）／Ficus lot／\nElectricBa
  nana moon\n／RroseSelavy/Celine twin\n／向こう岸\n／The刺激ex.
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2024-07-28-1600/
+URL:30-3.jpg.b64event/2024-07-28-1600/
 END:VEVENT
 END:VCALENDAR
