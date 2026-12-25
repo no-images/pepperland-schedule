@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:gjj3flbvc0kbsajhfhumbq8v4s@google.com@pepperland-schedule
-DTSTAMP:20261225T143254Z
+DTSTAMP:20261225T151409Z
 DTSTART;TZID=Asia/Tokyo:20200323T190000
 DTEND;TZID=Asia/Tokyo:20200323T193000
 SUMMARY:公演中止-【PARIS on the City！いろいろめぐるちゃ
@@ -15,6 +15,6 @@ DESCRIPTION:TICKET: 1700(DRINK代別)\n\nPARIS on the City！／ぐうた
  ■希望の公演日程（ツアー他会場の事前予約も受け付
  けております！）
 LOCATION:PEPPERLAND
-URL:30-3.jpg.b64event/2020-03-23-1900/
+URL:29-15.jpg.b64event/2020-03-23-1900/
 END:VEVENT
 END:VCALENDAR
