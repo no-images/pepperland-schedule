@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:dv7ta4n660s2pa3rlib7kfkqmk@google.com@pepperland-schedule
-DTSTAMP:20261225T093424Z
+DTSTAMP:20261225T102141Z
 DTSTART;TZID=Asia/Tokyo:20260131T163000
 DTEND;TZID=Asia/Tokyo:20260131T170000
 SUMMARY:【ExVISION - ライブやったら色んなことに出会える
@@ -13,6 +13,6 @@ DESCRIPTION:TICKET: ¥1400(DRINK別)\n\nWashless／n-style／Vanco-Hender
  ／ローガンズ／Drain Dust／渦／Schau-Essen／イサオ／and mor
  e\n\nFOOD:Flower kitchen T&Y
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2026-01-31-1630/
+URL:30-3.jpg.b64event/2026-01-31-1630/
 END:VEVENT
 END:VCALENDAR
