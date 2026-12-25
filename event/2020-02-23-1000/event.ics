@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:6656v0ocuabitn2lccc1o5fg68@google.com@pepperland-schedule
-DTSTAMP:20261225T134015Z
+DTSTAMP:20261225T143254Z
 DTSTART;TZID=Asia/Tokyo:20200223T100000
 DTEND;TZID=Asia/Tokyo:20200223T103000
 SUMMARY:【「A DAY IN THE AICHI 劇場版 さよならあいち」岡山
@@ -21,6 +21,6 @@ DESCRIPTION:TICKET: 1800／2000 (DRINK別500)\n\n【内容】\n\nあの
  督のトークあり\n\nチケット予約・問い合わせ\n\n夜の
  編集室　yoruhen@gmail.com\n\ntwitter ＠yoru_hen
 LOCATION:PEPPERLAND
-URL:29-15.jpg.b64event/2020-02-23-1000/
+URL:30-3.jpg.b64event/2020-02-23-1000/
 END:VEVENT
 END:VCALENDAR
