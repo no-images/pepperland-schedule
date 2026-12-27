@@ -3,19 +3,19 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:A6B07F56-8D02-4AE3-A626-FD1EAEBBA679@pepperland-schedule
-DTSTAMP:20261227T110200Z
+DTSTAMP:20261227T113833Z
 DTSTART;TZID=Asia/Tokyo:20270113T190000
 DTEND;TZID=Asia/Tokyo:20270113T193000
 SUMMARY:【Paolo Montella Japan Tour】
-DESCRIPTION:TICKET: 未定(DRINK代別)\n\nPaolo Montella (from Italy)\n\
- nPlugman\n\n木村匡孝\n\n能勢遊神\n\nRroseSelavy/Celine\n\nイタ
- リア・ナポリ拠点の作曲家／即興演奏家。エレクトロ
- アコースティック、ライヴエレクトロニクス、ラディ
- カルな即興が軸。演目は「i'm your big data」――2台のス
- マホがInstagramをスクロールし、現れたリールをその場
- でサンプリングして即興の素材にする。東京工科大学
- の客員研究員として来日中。地元アーティストとの即
- 興セッションも予定。
+DESCRIPTION:TICKET: 2400(DRINK代別)\n\nPaolo Montella (from Italy)\n\nP
+ lugman\n\n木村匡孝\n\n能勢遊神\n\nRroseSelavy/Celine\n\nイタリ
+ ア・ナポリ拠点の作曲家／即興演奏家。エレクトロア
+ コースティック、ライヴエレクトロニクス、ラディカ
+ ルな即興が軸。演目は「i'm your big data」――2台のスマ
+ ホがInstagramをスクロールし、現れたリールをその場で
+ サンプリングして即興の素材にする。東京工科大学の
+ 客員研究員として来日中。地元アーティストとの即興
+ セッションも予定。
 LOCATION:PEPPERLAND
 URL:29-15.jpg.b64event/2027-01-13-1900/
 END:VEVENT
