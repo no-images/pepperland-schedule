@@ -3,19 +3,24 @@ VERSION:2.0
 PRODID:-//PEPPERLAND//Live Schedule//JA
 BEGIN:VEVENT
 UID:2C14E616-0F6E-49EC-9ACC-BE9E4AD4E6B5@pepperland-schedule
-DTSTAMP:20261230T044101Z
+DTSTAMP:20261230T053859Z
 DTSTART;TZID=Asia/Tokyo:20270114T190000
 DTEND;TZID=Asia/Tokyo:20270114T193000
 SUMMARY:【Rae Spoon(canada) JAPAN TOUR 2027】
 DESCRIPTION:TICKET: ¥2400(DRINK代別)\n\nRae Spoon(canada)\n\nシノノ
  メロマンス\n\nDaily Charm\n\n滸浸（ほとりひたり / p.vo. 大
  塚洋子 & evc. 近藤良 of 増間\, マーマーヨ)\n\n山下 昂之(
- short*short)\n\nRae Spoon is a musician\, songwriter\, producer\, multi-i
- nstrumentalist\, and author. They have released twelve solo albums (Coax 
- Records) spanning folk\, country\, indie rock\, and electronic genres and
-  published three books (Arsenal Pulp Press). Rae has been nominated for t
- wo...
+ short*short)\n\nカナダのシンガーソングライター、Rae Spoon
+ 。バンジョーとギターで歌い始め、シンセや電子音を
+ 取り入れながら、13枚のアルバムでずっと自分の人生
+ を歌ってきた人です。半生がドキュメンタリー映画『M
+ y Prairie Home』になってサンダンスで上映され、Polaris Mus
+ ic Prizeに2度ノミネートされた実力派なのに、最新作で
+ は原点のカントリーへ回帰。静かなのに芯のある歌声
+ と、物語みたいな歌詞が好きな人には絶対に刺さるは
+ ず。Sufjan StevensやBon Iverが好きな人もぜひ。1月14日、ペ
+ パーランドでお待ちしています！
 LOCATION:PEPPERLAND
-URL:30-3.jpg.b64event/2027-01-14-1900/
+URL:29-15.jpg.b64event/2027-01-14-1900/
 END:VEVENT
 END:VCALENDAR
